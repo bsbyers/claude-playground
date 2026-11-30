@@ -1,0 +1,26 @@
+fiscal_year,seq,row_type,field,value,method,evidence
+1958,68,total,rank,69,page_image,"file_1958 p10 at 100 dpi: rank column prints 69. for both DUPONT and OMAN-FARNSWORTH-WRIGHT, so printed rank 69 kept as printed; seq 68 is the table position"
+1958,83,total,dollars,28.0,page_image+arithmetic_candidate,"file_1958 p11: total reads 28.0 with smudged first digits; components 25.6+0.8+1.2+0.4=28.0; top-100 sum closes exactly with 28.0"
+1958,85,total,name,"BLUE CROSS ASSOCATION, INC.",page_image,"file_1958 p11: misspelling ASSOCATION is in the print"
+1958,95,total,name,"GILFILLAN BROTHERS, INC.",page_image,file_1958 p11: GILFILLAN
+1960,100,total,dollars,23.4,page_image+arithmetic_candidate,"file_1960 p13 at 200 dpi: second digit is a broken 3, transcriber candidates 22.4 and 3-like; printed top-100 total 15410.4 minus the other 99 totals is exactly 23.4"
+1963,7,total,cum_pct,28.4,pass_a_reading+arithmetic_candidate,pass A read 28.4 clearly; pass B candidate 28.4
+1963,52,total,cum_pct,,illegible_kept_missing,both passes illegible; cum_pct not used in analysis
+1963,55,total,name,INTERNATIONAL HARVESTOR CO.,page_image,file_1963 p12: HARVESTOR is in the print
+1963,66,total,cum_pct,,illegible_kept_missing,both passes illegible
+1963,81,total,cum_pct,,illegible_kept_missing,last digit illegible in both passes
+1963,83,total,cum_pct,,illegible_kept_missing,last digit illegible in both passes
+1964,56,total,dollars,58.9,pass_b_reading+component_sum+rank_order,"components 57.2 + c/ + c/ + 1.7 = 58.9; must lie between rank 55 at 59.0 and rank 57 at 55.8, so first digit is 5"
+1964,56,total,pct,0.2,pass_b_reading+arithmetic,58.9 over grand total rounds to 0.2
+1964,58,total,pct,0.2,pass_b_reading+arithmetic,first digit of a sub-1 percent row
+1964,58,total,cum_pct,,illegible_kept_missing,candidates 67.5|67.8 not resolvable from print
+1964,59,total,pct,0.2,pass_b_reading+arithmetic,first digit of a sub-1 percent row
+1965,20,total,pct,1.0,pass_b_reading,"open glyph read as 0 by pass B, pass A candidate 1.0"
+1965,51,total,cum_pct,,illegible_kept_missing,second digit obscured in both passes
+1966,36,total,dollars,170.0,page_image+arithmetic_candidate,"file_1966 p9 at 250 dpi: total prints 170.C, an open 0; component line is 170.0 with the underline touching the last digit; printed top-100 total 21400.8 minus other 99 totals is 170.0"
+1966,77,total,name,NEWPORT NEWS SHIPBUILDING & DRY DOCK CO.,name_completion,"two letters obscured; identity unambiguous; name only, no value"
+1966,80,total,cum_pct,61.5,pass_b_reading,"pass A first digit damaged; ranks 79 and 81 bracket 61.5"
+1966,88,total,name,AMERICAN MANUFACTURING CO. OF TEXAS,name_completion,last letters obscured; name only
+1961,14,total,dollars,307.4,page_image+component_sum+rank_order,"file_1960 p17: component 307.4 clear; total must be at or below rank 13 at 307.7"
+1961,61,total,dollars,46.8,page_image+component_sum,"file_1960 p21 at 250 dpi: components 0.3+0.2+4.8+0.5+40.8+0.2=46.8; image consistent with 46.8"
+1961,76,total,name,RICHFIELD OIL CORP.,name_completion,first letter damaged; name only

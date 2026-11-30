@@ -1,25 +1,30 @@
 fiscal_year,field,pass_a,pass_b
-1958,grand_total_dollars,,21794.8
-1958,top100_dollars,,16164.3
-1958,top100_pct,,74.2
-1958,dollar_unit,,millions
-1959,grand_total_dollars,,22591.8
-1959,top100_dollars,,16681.3
-1959,top100_pct,,73.8
-1959,dollar_unit,,millions
-1960,grand_total_dollars,,20995.0
-1960,top100_dollars,,15410.4
-1960,top100_pct,,73.4
-1960,dollar_unit,,millions
+1958,dollar_unit,Millions of Dollars,millions
+1959,dollar_unit,Millions of Dollars,millions
+1960,dollar_unit,Millions of Dollars,millions
 1961,grand_total_dollars,,22693.1
 1961,top100_dollars,,16841.9
 1961,top100_pct,,74.2
 1961,dollar_unit,,millions
+1963,grand_total_dollars,25834.0,
+1963,top100_dollars,19092.6,
+1963,top100_pct,73.9,
+1963,dollar_unit,Millions of Dollars,
+1964,top100_dollars,1848?.6,1848?.?
+1964,dollar_unit,Millions of Dollars,millions
+1965,grand_total_dollars,24177.9,
+1965,top100_dollars,16662.1,
+1965,top100_pct,68.9,
+1965,dollar_unit,Millions of Dollars,
 1966,grand_total_dollars,,33532.6
 1966,top100_dollars,,21400.8
 1966,top100_pct,,63.8
 1966,dollar_unit,,millions
-1974,grand_total_dollars,,34357048
-1974,top100_dollars,,24023718
-1974,top100_pct,,69.92
-1974,dollar_unit,,thousands
+1967,grand_total_dollars,,39219.4
+1967,top100_dollars,,25693.1
+1967,top100_pct,,65.5
+1967,dollar_unit,,millions
+1971,grand_total_dollars,,29751718
+1971,top100_dollars,,21464359
+1971,top100_pct,,72.14
+1971,dollar_unit,,thousands

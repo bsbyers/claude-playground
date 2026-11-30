@@ -85,7 +85,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1971,10,13,total,TOTAL,477558,1.61,39.82,
 1971,10,14,component,RAYTHEON CO,447564,,,
 1971,10,14,component,AMANA REFRIGERATION INC,222,,,
-1971,10,14,component,HEATH D C & CO,43,,stray mark before digits,
+1971,10,14,component,HEATH D C & CO,43,,,stray mark before digits
 1971,10,14,component,"JAPANESE OVERSEAS SERVICE, INC",554,,,
 1971,10,14,component,LORAC SERVICE CORP,202,,,
 1971,10,14,component,MACHLETT LABORATORIES INC,4156,,,
@@ -192,8 +192,8 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1971,12,28,component,"CRESCENT INSUL WIRE & CABLE CO,INC",24,,,
 1971,12,28,component,GLOBE INDUSTRIES INC,110,,,
 1971,13,28,component,INTERNATIONAL CONTROLS CORP,169,,,
-1971,13,28,component,M?SION MFG CO,12,,"name partly obscured, probably MISSION",
-1971,13,28,component,?JEY CORP,92,,name partly obscured,
+1971,13,28,component,M?SION MFG CO,12,,,"name partly obscured, probably MISSION"
+1971,13,28,component,?JEY CORP,92,,,name partly obscured
 1971,13,28,component,"T R W COLORADO ELECTRONICS, INC",2048,,,
 1971,13,28,component,"T R W SEMICONDUCTORS, INC",75,,,
 1971,13,28,total,TOTAL,176633,0.59,53.90,
@@ -201,7 +201,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1971,13,29,component,AVCO ECONOMIC SYSTEMS CORP,6928,,,
 1971,13,29,total,TOTAL,170803,0.57,54.47,
 1971,13,30,component,OLIN CORP,159787,,,
-1971,13,30,component,SQUIBB BEECH NUT INC.,2990,,last digit partly obscured,
+1971,13,30,component,SQUIBB BEECH NUT INC.,2990,,,last digit partly obscured
 1971,13,30,total,TOTAL,162777,0.55,55.02,
 1971,13,31,component,BENDIX CORP,154401,,,
 1971,13,31,component,AMERICAN FOREST PRODUCTS CORP,71,,,
@@ -241,12 +241,12 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1971,14,37,component,KILBY STEEL CO INC,45,,,
 1971,14,37,total,TOTAL,126955,0.43,58.48,
 1971,14,38,component,STANDARD OIL CO OF CALIF,51367,,,
-1971,14,38,component,CALTEX ASIA LTD,2152,,footnote c/ on name,
-1971,14,38,component,CALTEX AUSTRALIA,7,,footnote c/ on name,
-1971,14,38,component,CALTEX OIL PRODUCTS CO,50811,,footnote c/ on name,
-1971,14,38,component,CALTEX OIL THAILAND LTD,2184,,footnote c/ on name,
-1971,14,38,component,CALTEX OVERSEAS LTD,254,,footnote c/ on name,
-1971,14,38,component,CALTEX PHILIPPINES INC,417,,footnote c/ on name,
+1971,14,38,component,CALTEX ASIA LTD,2152,,,footnote c/ on name
+1971,14,38,component,CALTEX AUSTRALIA,7,,,footnote c/ on name
+1971,14,38,component,CALTEX OIL PRODUCTS CO,50811,,,footnote c/ on name
+1971,14,38,component,CALTEX OIL THAILAND LTD,2184,,,footnote c/ on name
+1971,14,38,component,CALTEX OVERSEAS LTD,254,,,footnote c/ on name
+1971,14,38,component,CALTEX PHILIPPINES INC,417,,,footnote c/ on name
 1971,14,38,component,CHEVRON CHEMICAL CO,74,,,
 1971,14,38,component,CHEVRON OIL CO,17331,,,
 1971,14,38,component,CHEVRON SHIPPING CO,81,,,
@@ -281,12 +281,12 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1971,14,43,component,GRACE (WR) & CO,569,,,
 1971,14,43,total,TOTAL,102081,0.34,60.79,
 1971,14,44,component,TEXACO INC,16056,,,
-1971,14,44,component,CALTEX ASIA LTD,2151,,footnote c/ on name,
-1971,14,44,component,CALTEX AUSTRALIA,6,,footnote c/ on name,
-1971,14,44,component,CALTEX OIL PRODUCTS CO,50810,,footnote c/ on name,
-1971,14,44,component,CALTEX OIL THAILAND LTD,2184,,footnote c/ on name,
-1971,14,44,component,CALTEX OVERSEAS LTD,253,,footnote c/ on name,
-1971,14,44,component,CALTEX PHILIPPINES INC,416,,footnote c/ on name,
+1971,14,44,component,CALTEX ASIA LTD,2151,,,footnote c/ on name
+1971,14,44,component,CALTEX AUSTRALIA,6,,,footnote c/ on name
+1971,14,44,component,CALTEX OIL PRODUCTS CO,50810,,,footnote c/ on name
+1971,14,44,component,CALTEX OIL THAILAND LTD,2184,,,footnote c/ on name
+1971,14,44,component,CALTEX OVERSEAS LTD,253,,,footnote c/ on name
+1971,14,44,component,CALTEX PHILIPPINES INC,416,,,footnote c/ on name
 1971,15,44,component,JEFFERSON CHEMICAL CO INC,446,,,
 1971,15,44,component,"TEXACO ANTILLES, LTD",30,,,
 1971,15,44,component,TEXACO EXPORT INC,23584,,,

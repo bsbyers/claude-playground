@@ -13,21 +13,22 @@ fiscal_year,seq,rank,name,check,detail
 1961,56,56,GARRETT CORP.,pct_vs_dollars,implied 0.264 printed 0.2
 1961,79,79,MAGNAVOX CO.,pct_vs_dollars,implied 0.143 printed 0.2
 1961,,,,sum_vs_top100,sum 16794.9 printed 16841.9
+1962,92,92,UNIVERSAL AMERICAN CORP.,components_sum,sum 30.900 total 31.9
+1963,8,8,UNITED AIRCRAFT CORP.,cum_step,cum 30.5 prev 26.2 pct 2.1
+1963,30,30,REPUBLIC AVIATION CORP.,pct_vs_dollars,implied 0.762 printed 0.7
+1963,34,34,MERRITT-CHAPMAN & SCOTT CORP.,pct_vs_dollars,implied 0.658 printed 0.6
+1963,53,53,HAYES INTERNATIONAL CORP.,cum_step,cum 66.5 prev 65.9 pct 0.3
+1963,67,67,STANDARD OIL CO. (INDIANA),cum_step,cum 69.5 prev 69.1 pct 0.2
+1963,77,77,VITRO CORP. OF AMERICA,pct_vs_dollars,implied 0.143 printed 0.2
+1963,78,78,GILFILLAN CORP.,pct_vs_dollars,implied 0.143 printed 0.2
+1964,23,23,WESTINGHOUSE ELECTRIC CORP.,pct_vs_dollars,implied 0.941 printed 1.0
+1964,24,24,RADIO CORP. OF AMERICA,pct_vs_dollars,implied 0.928 printed 1.0
+1964,35,35,F M C CORP.,pct_vs_dollars,implied 0.562 printed 0.5
+1964,59,59,SYSTEM DEVELOPMENT CORP,cum_step,cum 68.0 prev 67.6 pct 0.2
 1966,17,17,Total,pct_vs_dollars,implied 1.040 printed 1.1
 1966,34,34,Total,pct_vs_dollars,implied 0.542 printed 0.6
 1966,55,55,Total,pct_vs_dollars,implied 0.258 printed 0.2
 1966,83,83,GENERAL TIME CORP.,pct_vs_dollars,implied 0.143 printed 0.2
 1966,,,,sum_vs_top100,sum 21230.8 printed 21400.8
-1974,1,1,GENERAL DYNAMICS CORP,components_sum,sum 1853203.000 total 1853195.0
-1974,3,3,MCDONNELL DOUGLAS CORP,pct_vs_dollars,implied 4.044 printed 3.91
-1974,4,4,UNITED AIRCRAFT CORP,components_sum,sum 1212108.000 total 1212028.0
-1974,5,5,GENERAL ELECTRIC CO,components_sum,sum 1211479.000 total 1211399.0
-1974,7,7,"LITTON INDUSTRIES, INC",components_sum,sum 1005720.000 total 925762.0
-1974,9,9,ROCKWELL INTERNATIONAL CORP,components_sum,sum 819251.000 total 819243.0
-1974,,,,sum_vs_top100,sum 11516204.0 printed 24023718.0
-1974,,,,company_count,10
-1989,29,29,FOUNDATION HEALTH CORPORATION,pct_vs_dollars,implied 0.496 printed 0.43
-1989,42,42,MORRISON KNUDSEN CORPORATION,cum_step,cum 57.87 prev 56.57 pct 0.3
-1989,43,43,MITRE CORPORATION,cum_step,cum 57.17 prev 57.87 pct 0.3
-1989,43,43,MITRE CORPORATION,cum_decreasing,57.87->57.17
-1989,,,,company_count,48
+1967,51,51,"T R W, INC.",cum_step,cum 56.4 prev 55.8 pct 0.3
+1971,,,,sum_vs_top100,sum 19908865.0 printed 21464359.0

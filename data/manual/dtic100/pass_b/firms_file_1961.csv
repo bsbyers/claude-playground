@@ -283,7 +283,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1962,15,92,component,Amron Corp.,16.8,0.1,,
 1962,15,92,component,"Hardeman (Paul), Inc.",14.0,d/,,
 1962,15,92,component,Norma-Hoffman Bearings Corp.,0.1,d/,,
-1962,15,92,total,UNIVERSAL AMERICAN CORP.,31.9,0.1,71.5,
+1962,15,92,total,UNIVERSAL AMERICAN CORP.,31.9,0.1,71.5,printed total 31.9 does not equal printed components 0.0+16.8+14.0+0.1=30.9; copied as printed
 1962,15,93,total,MITRE CORP.,30.2,0.1,71.6,
 1962,15,94,component,OGDEN CORP.,0.0,0.0,,
 1962,15,94,component,"Avondale Shipyards, Inc.",30.2,0.1,,

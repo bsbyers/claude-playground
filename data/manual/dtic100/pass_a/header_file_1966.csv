@@ -1,0 +1,11 @@
+fiscal_year,pdf_page,field,value,note
+1966,6,period_label,Fiscal Year 1966 (1 July 1965 - 30 June 1966),
+1966,6,dollar_unit,Millions of Dollars,column header Millions of Dollars
+1966,6,grand_total_label,U. S. TOTAL a/,
+1966,6,grand_total_dollars,33532.6,
+1966,6,grand_total_pct,100.0,
+1966,6,top100_dollars,21400.8,"label TOTAL, 100 COMPANIES AND THEIR SUBSIDIARIES b/"
+1966,6,top100_pct,63.8,cumulative column also 63.8
+1966,15,footnote_total_definition,"Net value of new procurement actions minus cancellations, terminations and other credit transactions. The data include debit and credit procurement actions of $10,000 or more, under military supply, service and construction contracts for work in the U. S. plus awards to listed companies and other U. S. companies for work overseas. Procurement actions include definitive contracts, the obligated portions of letter contracts, purchase orders, job orders, task orders, delivery orders, and any other orders against existing contracts. The data do not include that part of indefinite quantity contracts that have not been translated into specific orders on business firms, nor do they include purchase commitments or pending cancellations that have not yet become mutually binding agreements between the government and the company.",footnote a/
+1966,15,footnote_other,"b/ The assignment of subsidiaries to parent companies is based on stock ownership of 50% or more by the parent company, as indicated by data published in standard industrial reference sources. The company totals do not include contracts made by other U. S. Government agencies and financed with Department of Defense funds, or contracts awarded in foreign nations through their respective governments. The company names and corporate structures are those in effect as of 30 June 1966. Only those subsidiaries are shown for which procurement actions have been reported. | c/ Less than $50,000. | d/ Stock ownership is equally divided between Standard Oil Co. of California and Texaco, Inc.; half of the total of military awards is shown under each of the parent companies.",footnotes b/ to d/ in order
+1966,15,coverage_threshold,"procurement actions of $10,000 or more",phrase inside footnote a/

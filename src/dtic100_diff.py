@@ -47,11 +47,11 @@ def load(pass_):
     for f in sorted((BASE / pass_).glob("firms_*.csv")):
         for r in csv.DictReader(f.open(encoding="utf-8")):
             r["_file"] = f.name
-            fy = r["fiscal_year"].strip()
+            fy = re.sub(r"\D", "", r["fiscal_year"])
             firms[fy].append(r)
     for f in sorted((BASE / pass_).glob("header_*.csv")):
         for r in csv.DictReader(f.open(encoding="utf-8")):
-            fy = r["fiscal_year"].strip()
+            fy = re.sub(r"\D", "", r["fiscal_year"])
             headers[fy][r["field"].strip()] = (r.get("value") or "").strip()
     return firms, headers
 
@@ -67,6 +67,8 @@ def structure(rows):
         if rt == "component":
             pending.append(r)
         elif rt == "total":
+            if norm_name(r["name"]) == "TOTAL" and pending:
+                r = dict(r, name=pending[0]["name"])
             companies.append({"total": r, "components": pending})
             pending = []
     return aggs, companies
