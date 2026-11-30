@@ -42,10 +42,11 @@ def dd350():
     rows = []
     for fy, g in c.groupby("fiscal_year"):
         denom = y.loc[fy, "grand_total_musd"]
-        if pd.isna(denom) or g.dollars_musd.isna().any():
+        if pd.isna(denom) or g.dollars_lo_musd.isna().any():
             continue
-        sh = list(100 * g.dollars_musd / denom)
-        m = measures(sh)
+        m = measures(list(100 * g.dollars_lo_musd / denom))
+        mh = measures(list(100 * g.dollars_hi_musd / denom))
+        m["range_width_max"] = round(max(abs(mh[k] - m[k]) for k in ("cr5", "cr10", "cr25", "cr100")), 4)
         m.update(fiscal_year=fy, era="DD350_awards", basis="report_parent", scope="all",
                  denominator_usd=denom * 1e6, top100_printed_usd=y.loc[fy, "top100_musd"] * 1e6,
                  n_ranked=len(g))
@@ -70,7 +71,7 @@ def fpds():
 def main():
     out = pd.DataFrame(dd350() + fpds())
     cols = ["fiscal_year", "era", "basis", "scope", "cr5", "cr10", "cr25", "cr100", "hhi_lower", "hhi_upper",
-            "denominator_usd", "top100_printed_usd", "n_ranked"]
+            "denominator_usd", "top100_printed_usd", "n_ranked", "range_width_max"]
     out = out[cols].sort_values(["era", "basis", "scope", "fiscal_year"])
     (ROOT / "outputs/figures").mkdir(parents=True, exist_ok=True)
     out.to_csv(ROOT / "outputs/figures/a1_concentration.csv", index=False)

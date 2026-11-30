@@ -1,0 +1,116 @@
+fiscal_year,seq,row_type,field,value,method,evidence
+1969,7,total,cum_pct,23.85,auto_arithmetic_candidate,"pool ['23.85', '23.95'] from passes A=23.?5 B=23.?5; unique candidate passing checks"
+1969,18,total,dollars,405575,auto_arithmetic_candidate,"pool ['405575', '435575'] from passes A=4?5575 B=405575; unique candidate passing checks"
+1969,36,total,dollars,178907,auto_arithmetic_candidate,"pool ['172907', '178907'] from passes A=17?907 B=17?907; unique candidate passing checks"
+1969,36,total,pct,0.48,auto_arithmetic_candidate,"pool ['0.46', '0.48'] from passes A=0.48 B=0.4?; unique candidate passing checks"
+1969,66,total,dollars,106745,auto_arithmetic_candidate,"pool ['106745', '136745'] from passes A=106745 B=1?6745; unique candidate passing checks"
+1969,67,total,name,MASSACHUSETTS INSTITUTE TECHNOLOGY,auto_name,pass B ran words together: MASSACHUSETTS INSTITUTECHNOLOGY
+1969,61,total,dollars,115266,auto_confident_pass,A=11526? B=115266; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['115263']
+1969,55,total,dollars,118482,auto_top100_sum,"pool ['118482', '118483']; the only combination of open cells that makes the 100 totals equal the printed top-100 total 25175240.0"
+1970,31,total,pct,0.69,auto_arithmetic_candidate,"pool ['0.09', '0.69'] from passes A=0.?9 B=0.?9; unique candidate passing checks"
+1970,49,total,dollars,107715,auto_arithmetic_candidate,"pool ['107715', '167715'] from passes A=1?7715 B=1?7715; unique candidate passing checks"
+1970,52,total,pct,0.32,auto_arithmetic_candidate,"pool ['0.32', '0.72'] from passes A=0.?2 B=0.?2; unique candidate passing checks"
+1970,54,total,name,MASSACHUSETTS INSTITUTE TECHNOLOGY,auto_name,pass B ran words together: MASSACHUSETTS INSTITUTECHNOLOGY
+1970,70,total,dollars,69296,auto_arithmetic_candidate,pool ['69296'] from passes A=69296 B=6?2?6; unique candidate passing checks
+1970,75,total,pct,0.20,auto_arithmetic_candidate,"pool ['0.20', '0.23'] from passes A=0.2? B=0.2?; unique candidate passing checks"
+1970,13,total,dollars,430989,auto_confident_pass,A=4309?9 B=430989; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['430909']
+1970,9,total,dollars,543063|543863,candidate_range,"A=543063 B=543?63; seen readings ['543063', '543863']; no check separates them; carried as a range"
+1970,55,total,dollars,95225|96225,candidate_range,"A=9?225 B=9?225; seen readings ['95225', '96225']; no check separates them; carried as a range"
+1971,2,total,dollars,1488975,auto_arithmetic_candidate,"pool ['1488973', '1488975'] from passes A=148897? B=148897?; unique candidate passing checks"
+1971,26,total,dollars,186971,auto_arithmetic_candidate,"pool ['166971', '186971'] from passes A=1?6971 B=186971; unique candidate passing checks"
+1971,47,total,name,MASSACHUSETTS INSTITUTE TECHNOLOGY (N),auto_name,pass B ran words together: MASSACHUSETTS INSTITUTECHNOLOGY (N)
+1971,81,total,pct,0.15,auto_arithmetic_candidate,"pool ['0.15', '0.16'] from passes A=0.1? B=0.1?; unique candidate passing checks"
+1971,100,total,cum_pct,72.17,auto_footnote_marker,pass B kept footnote marker: 72.17 d/
+1971,65,total,dollars,66516|66518,candidate_range,"A=6651? B=6651?; seen readings ['66516', '66518']; no check separates them; carried as a range"
+1972,68,total,cum_pct,67.47,auto_arithmetic_candidate,"pool ['57.47', '67.47'] from passes A=?7.47 B=67.47; unique candidate passing checks"
+1972,100,total,cum_pct,72.15,auto_footnote_marker,pass B kept footnote marker: 72.15 d/
+1973,21,total,pct,0.79,auto_arithmetic_candidate,pool ['0.79'] from passes A=?.79 B=0.79; unique candidate passing checks
+1973,27,total,pct,0.60,auto_arithmetic_candidate,"pool ['0.60', '0.69'] from passes A=0.6? B=0.6?; unique candidate passing checks"
+1973,27,total,cum_pct,50.07,auto_arithmetic_candidate,"pool ['50.07', '50.37'] from passes A=50.?7 B=5?.?7; unique candidate passing checks"
+1973,29,total,dollars,177257,auto_arithmetic_candidate,pool ['177257'] from passes A=1772?7 B=177?57; unique candidate passing checks
+1973,30,total,pct,0.48,auto_arithmetic_candidate,pool ['0.48'] from passes A=0.48 B=0.4?; unique candidate passing checks
+1973,30,total,cum_pct,51.70,auto_arithmetic_candidate,pool ['51.70'] from passes A=51.7? B=51.7?; unique candidate passing checks
+1973,31,total,dollars,149784,auto_arithmetic_candidate,pool ['149784'] from passes A=149784 B=149?84; unique candidate passing checks
+1973,32,total,dollars,142851,auto_arithmetic_candidate,pool ['142851'] from passes A=1428?1 B=142?51; unique candidate passing checks
+1973,32,total,cum_pct,52.62,auto_arithmetic_candidate,"pool ['52.42', '52.62'] from passes A=52.62 B=52.?2; unique candidate passing checks"
+1973,33,total,dollars,141814,auto_arithmetic_candidate,pool ['141814'] from passes A=1418?4 B=141?14; unique candidate passing checks
+1973,33,total,cum_pct,53.07,auto_arithmetic_candidate,"pool ['53.07', '53.17'] from passes A=53.?7 B=53.?7; unique candidate passing checks"
+1973,52,total,cum_pct,59.81,auto_arithmetic_candidate,pool ['59.81'] from passes A=59.?1 B=59.81; unique candidate passing checks
+1973,54,total,dollars,98130,auto_arithmetic_candidate,pool ['98130'] from passes A=9813? B=98130; unique candidate passing checks
+1973,85,total,cum_pct,66.70,auto_arithmetic_candidate,"pool ['56.70', '66.70'] from passes A=66.70 B=?6.70; unique candidate passing checks"
+1974,3,total,dollars,1309284,auto_arithmetic_candidate,"pool ['1309284', '1389284'] from passes A=13?9284 B=13?92?4; unique candidate passing checks"
+1974,6,total,dollars,1076383,auto_arithmetic_candidate,pool ['1076383'] from passes A=1?76383 B=1076383; unique candidate passing checks
+1974,8,total,pct,2.40,auto_arithmetic_candidate,pool ['2.40'] from passes A=2.4? B=2.40; unique candidate passing checks
+1974,11,total,pct,2.01,auto_arithmetic_candidate,pool ['2.01'] from passes A=2.?1 B=2.01; unique candidate passing checks
+1974,11,total,cum_pct,35.28,auto_arithmetic_candidate,pool ['35.28'] from passes A=35.2? B=35.28; unique candidate passing checks
+1974,12,total,pct,2.00,auto_arithmetic_candidate,pool ['2.00'] from passes A=2.?0 B=2.00; unique candidate passing checks
+1974,14,total,dollars,460468,auto_arithmetic_candidate,"pool ['460468', '468468'] from passes A=46?468 B=46?46?; unique candidate passing checks"
+1974,16,total,pct,1.20,auto_arithmetic_candidate,pool ['1.20'] from passes A=1.2? B=1.20; unique candidate passing checks
+1974,18,total,pct,1.02,auto_arithmetic_candidate,pool ['1.02'] from passes A=1.?2 B=1.02; unique candidate passing checks
+1974,19,total,pct,0.99,auto_arithmetic_candidate,pool ['0.99'] from passes A=?.99 B=0.99; unique candidate passing checks
+1974,21,total,dollars,281020,auto_arithmetic_candidate,pool ['281020'] from passes A=281?20 B=281020; unique candidate passing checks
+1974,22,total,pct,0.78,auto_arithmetic_candidate,pool ['0.78'] from passes A=?.78 B=0.78; unique candidate passing checks
+1974,23,total,pct,0.78,auto_arithmetic_candidate,pool ['0.78'] from passes A=?.78 B=0.78; unique candidate passing checks
+1974,25,total,pct,0.73,auto_arithmetic_candidate,pool ['0.73'] from passes A=?.73 B=0.73; unique candidate passing checks
+1974,25,total,cum_pct,50.37,auto_arithmetic_candidate,pool ['50.37'] from passes A=5?.37 B=50.37; unique candidate passing checks
+1974,26,total,pct,0.72,auto_arithmetic_candidate,pool ['0.72'] from passes A=?.72 B=0.72; unique candidate passing checks
+1974,26,total,cum_pct,51.09,auto_arithmetic_candidate,pool ['51.09'] from passes A=51.?9 B=51.09; unique candidate passing checks
+1974,27,total,cum_pct,51.80,auto_arithmetic_candidate,pool ['51.80'] from passes A=51.?0 B=51.80; unique candidate passing checks
+1974,28,total,pct,0.69,auto_arithmetic_candidate,pool ['0.69'] from passes A=?.69 B=0.69; unique candidate passing checks
+1974,29,total,pct,0.66,auto_arithmetic_candidate,pool ['0.66'] from passes A=?.66 B=0.66; unique candidate passing checks
+1974,30,total,pct,0.59,auto_arithmetic_candidate,pool ['0.59'] from passes A=?.59 B=0.59; unique candidate passing checks
+1974,31,total,pct,0.56,auto_arithmetic_candidate,pool ['0.56'] from passes A=?.56 B=0.56; unique candidate passing checks
+1974,32,total,pct,0.51,auto_arithmetic_candidate,pool ['0.51'] from passes A=?.51 B=0.51; unique candidate passing checks
+1974,35,total,pct,0.45,auto_arithmetic_candidate,pool ['0.45'] from passes A=?.45 B=0.45; unique candidate passing checks
+1974,37,total,pct,0.37,auto_arithmetic_candidate,pool ['0.37'] from passes A=?.37 B=0.37; unique candidate passing checks
+1974,38,total,pct,0.37,auto_arithmetic_candidate,pool ['0.37'] from passes A=?.37 B=0.37; unique candidate passing checks
+1974,39,total,pct,0.36,auto_arithmetic_candidate,pool ['0.36'] from passes A=?.36 B=0.36; unique candidate passing checks
+1974,42,total,dollars,111660,auto_arithmetic_candidate,pool ['111660'] from passes A=11166? B=111660; unique candidate passing checks
+1974,44,total,dollars,106732,auto_arithmetic_candidate,"pool ['106732', '186732'] from passes A=106732 B=1?6732; unique candidate passing checks"
+1974,45,total,pct,0.30,auto_arithmetic_candidate,pool ['0.30'] from passes A=?.30 B=0.30; unique candidate passing checks
+1974,47,total,cum_pct,60.20,auto_arithmetic_candidate,pool ['60.20'] from passes A=6?.20 B=60.20; unique candidate passing checks
+1974,48,total,cum_pct,60.49,auto_arithmetic_candidate,pool ['60.49'] from passes A=6?.?9 B=60.49; unique candidate passing checks
+1974,61,total,dollars,80894,auto_arithmetic_candidate,"pool ['80094', '80894'] from passes A=80894 B=80?94; unique candidate passing checks"
+1974,64,total,dollars,78242,auto_arithmetic_candidate,"pool ['70242', '78242'] from passes A=78242 B=7?242; unique candidate passing checks"
+1974,86,total,dollars,45870,auto_arithmetic_candidate,"pool ['45070', '45870'] from passes A=45870 B=45?70; unique candidate passing checks"
+1974,95,total,dollars,38959,auto_arithmetic_candidate,"pool ['30959', '38959'] from passes A=38959 B=3?959; unique candidate passing checks"
+1974,96,total,dollars,38767,auto_arithmetic_candidate,"pool ['30767', '38767'] from passes A=38767 B=3?767; unique candidate passing checks"
+1974,98,total,dollars,38013,auto_arithmetic_candidate,"pool ['30013', '38013'] from passes A=38013 B=3?013; unique candidate passing checks"
+1974,4,total,dollars,1212028,auto_confident_pass,A=1212028 B=121202?; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['1212020']
+1974,24,total,dollars,263687,auto_confident_pass,A=263687 B=2636?7; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['263607']
+1974,24,total,pct,0.77,auto_arithmetic_candidate,pool ['0.77'] from passes A=?.77 B=0.77; unique candidate passing checks
+1974,51,total,dollars,90930,auto_confident_pass,A=90930 B=9093?; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['90938']
+1974,56,total,dollars,85099,auto_confident_pass,A=85099 B=85?99; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['85899']
+1974,63,total,dollars,78768,auto_confident_pass,A=78768 B=7?76?; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['78760']
+1974,75,total,dollars,58188,auto_confident_pass,"A=58188 B=5?1??; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['58100', '58108', '58180']"
+1974,78,total,dollars,56781,auto_confident_pass,A=56781 B=567?1; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['56701']
+1974,15,total,dollars,417670|417678,candidate_range,"A=41767? B=41767?; seen readings ['417670', '417678']; no check separates them; carried as a range"
+1974,20,total,dollars,299620|299628,candidate_range,"A=29962? B=29962?; seen readings ['299620', '299628']; no check separates them; carried as a range"
+1974,41,total,dollars,114500|114508,candidate_range,"A=11450? B=1145??; seen readings ['114500', '114508']; no check separates them; carried as a range"
+1974,58,total,dollars,83038|83330,candidate_range,"A=83038 B=83330; seen readings ['83038', '83330']; no check separates them; carried as a range"
+1975,22,total,cum_pct,46.37,auto_arithmetic_candidate,"pool ['45.37', '46.37'] from passes A=4?.37 B=4?.37; unique candidate passing checks"
+1975,23,total,dollars,291465,auto_arithmetic_candidate,pool ['291465'] from passes A=?91465 B=291465; unique candidate passing checks
+1975,24,total,dollars,286177,auto_arithmetic_candidate,pool ['286177'] from passes A=?86177 B=286177; unique candidate passing checks
+1975,24,total,pct,0.72,auto_arithmetic_candidate,pool ['0.72'] from passes A=0.7? B=0.72; unique candidate passing checks
+1975,25,total,dollars,286107,auto_arithmetic_candidate,pool ['286107'] from passes A=?86107 B=286107; unique candidate passing checks
+1975,25,total,pct,0.72,auto_arithmetic_candidate,pool ['0.72'] from passes A=0.7? B=0.72; unique candidate passing checks
+1975,26,total,dollars,282555,auto_arithmetic_candidate,pool ['282555'] from passes A=?82555 B=282555; unique candidate passing checks
+1975,26,total,pct,0.72,auto_arithmetic_candidate,pool ['0.72'] from passes A=0.7? B=0.72; unique candidate passing checks
+1975,27,total,dollars,259671,auto_arithmetic_candidate,pool ['259671'] from passes A=?59671 B=259671; unique candidate passing checks
+1975,28,total,dollars,241732,auto_arithmetic_candidate,pool ['241732'] from passes A=?4173? B=241732; unique candidate passing checks
+1975,30,total,dollars,233397,auto_arithmetic_candidate,pool ['233397'] from passes A=?33397 B=233397; unique candidate passing checks
+1975,31,total,dollars,226501,auto_arithmetic_candidate,pool ['226501'] from passes A=?26501 B=226501; unique candidate passing checks
+1975,32,total,dollars,213902,auto_arithmetic_candidate,pool ['213902'] from passes A=?13902 B=213902; unique candidate passing checks
+1975,33,total,dollars,204030,auto_arithmetic_candidate,pool ['204030'] from passes A=?04030 B=204030; unique candidate passing checks
+1975,33,total,pct,0.52,auto_arithmetic_candidate,pool ['0.52'] from passes A=0.5? B=0.52; unique candidate passing checks
+1975,42,total,dollars,144075,auto_arithmetic_candidate,"pool ['144075', '144975'] from passes A=144?75 B=144?75; unique candidate passing checks"
+1975,46,total,dollars,135083,auto_arithmetic_candidate,"pool ['135003', '135083'] from passes A=135003 B=135083; unique candidate passing checks"
+1975,70,total,cum_pct,64.42,auto_arithmetic_candidate,pool ['64.42'] from passes A=64.4? B=64.42; unique candidate passing checks
+1975,71,total,pct,0.20,auto_arithmetic_candidate,pool ['0.20'] from passes A=0.?0 B=0.20; unique candidate passing checks
+1975,71,total,cum_pct,64.62,auto_arithmetic_candidate,pool ['64.62'] from passes A=64.6? B=64.62; unique candidate passing checks
+1975,73,total,dollars,72852,auto_arithmetic_candidate,pool ['72852'] from passes A=7?852 B=72852; unique candidate passing checks
+1975,80,total,dollars,62886,auto_arithmetic_candidate,pool ['62886'] from passes A=6?886 B=62886; unique candidate passing checks
+1975,84,total,dollars,52316,auto_arithmetic_candidate,pool ['52316'] from passes A=5?316 B=52316; unique candidate passing checks
+1975,91,total,dollars,47605,auto_arithmetic_candidate,"pool ['47505', '47605'] from passes A=47605 B=47?05; unique candidate passing checks"
+1975,53,total,dollars,100552,auto_confident_pass,A=100552 B=10055?; one pass read a definite value that fits the other's pattern and passes checks; other seen candidates ['100557']
+1975,72,total,dollars,77181|78181,candidate_range,"A=7?181 B=7?181; seen readings ['77181', '78181']; no check separates them; carried as a range"

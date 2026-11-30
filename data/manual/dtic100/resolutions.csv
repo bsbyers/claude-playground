@@ -43,3 +43,6 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1968,55,total,dollars,123108,arithmetic_candidate,"pass B candidates 123100|123108|123180|123188; with Control Data at its component sum 56882, the 100 totals equal the printed top-100 total 26171192 only with 123108"
 1968,86,total,dollars,56882,pass_b_reading+component_sum,components 50225+1891+852+142+723+1785+1264=56882
 1968,96,total,cum_pct,,illegible_kept_missing,first decimal damaged in both passes
+1973,52,total,name,F M C CORP,pass_b_reading,middle letter unclear in pass A; name only
+1974,98,total,name,"AYERS, N W & SON, INC",pass_b_reading,name only
+1975,75,total,name,TOWNE REALTY HOFRFEL CORP ETAL JV,pass_b_reading,"name damaged; A read WOFRFEL; name only, firm is a construction JV outside any lineage"
