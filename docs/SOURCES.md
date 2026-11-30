@@ -8,6 +8,17 @@ Field notes.
 - Cell-level provenance, page, table and row, is carried in the clean CSVs as `source_id`, `page`, `row_label`.
 - `origin` DTIC_IA means an Internet Archive item uploaded from the DTIC collection. IA_compilation means a user-uploaded IA compilation of the same WHS reports, used only where no DTIC_IA item exists. Overlapping years were compared by MD5.
 
+## bea
+
+4 files. Manifest `data/raw/bea/manifest.csv`.
+
+| source_id | fiscal_year | origin | kind | title | url | retrieved | sha256 | bytes | file |
+|---|---|---|---|---|---|---|---|---|---|
+| bea_nipa_q |  | BEA | txt | BEA NIPA flat file NipaDataQ.txt; deflator series A191RG, Table 1.1.4 line 1 | https://apps.bea.gov/national/Release/TXT/NipaDataQ.txt | 2026-11-30 | 56e4666914456870… | 35579545 | data/raw/bea/NipaDataQ.txt |
+| bea_nipa_a |  | BEA | txt | BEA NIPA flat file NipaDataA.txt; deflator series A191RG, Table 1.1.4 line 1 | https://apps.bea.gov/national/Release/TXT/NipaDataA.txt | 2026-11-30 | ee5f1db60c96fa17… | 12094214 | data/raw/bea/NipaDataA.txt |
+| bea_series_register |  | BEA | txt | BEA NIPA flat file SeriesRegister.txt; deflator series A191RG, Table 1.1.4 line 1 | https://apps.bea.gov/national/Release/TXT/SeriesRegister.txt | 2026-11-30 | ca115f99e3695211… | 968671 | data/raw/bea/SeriesRegister.txt |
+| bea_tables_register |  | BEA | txt | BEA NIPA flat file TablesRegister.txt; deflator series A191RG, Table 1.1.4 line 1 | https://apps.bea.gov/national/Release/TXT/TablesRegister.txt | 2026-11-30 | b157006a64691e47… | 30329 | data/raw/bea/TablesRegister.txt |
+
 ## dtic_100co
 
 114 files. Manifest `data/raw/dtic_100co/manifest.csv`.
@@ -128,4 +139,12 @@ Field notes.
 | whscomp_fy1996 | 1996 | IA_compilation |  | ia_ocr_text | 100 Top Prime Contractors, FY1996 (WHS scan, IA user upload) | https://archive.org/download/DoDTopPrimeContractors1958-97/100%20Top%20Prime%20Contractors%2C%20FY1996_djvu.txt |  | 2026-11-30 | 5dc1792d57807376… | 63387 | data/raw/dtic_100co/compilation/FY1996/100 Top Prime Contractors, FY1996_djvu.txt |
 | whscomp_fy1997 | 1997 | IA_compilation |  | pdf | 100 Top Prime Contractors, FY1997 (WHS scan, IA user upload) | https://archive.org/download/DoDTopPrimeContractors1958-97/100%20Top%20Prime%20Contractors%2C%20FY1997.pdf |  | 2026-11-30 | 80bf63d70d4c27ca… | 1801101 | data/raw/dtic_100co/compilation/FY1997/100 Top Prime Contractors, FY1997.pdf |
 | whscomp_fy1997 | 1997 | IA_compilation |  | ia_ocr_text | 100 Top Prime Contractors, FY1997 (WHS scan, IA user upload) | https://archive.org/download/DoDTopPrimeContractors1958-97/100%20Top%20Prime%20Contractors%2C%20FY1997_djvu.txt |  | 2026-11-30 | 5ca14af6f8485b35… | 60075 | data/raw/dtic_100co/compilation/FY1997/100 Top Prime Contractors, FY1997_djvu.txt |
+
+## usaspending
+
+1 files. Manifest `data/raw/usaspending/manifest.csv`.
+
+| source_id | fiscal_year | origin | kind | title | url | retrieved | sha256 | bytes | file |
+|---|---|---|---|---|---|---|---|---|---|
+| usas_dod_fy2024 | 2024 | USAspending award data archive | zip_deleted_after_agg | DoD contracts transactions FY2024, snapshot 20261106 | https://files.usaspending.gov/award_data_archive/FY2024_097_Contracts_Full_20261106.zip | 2026-11-30 | af31e62ead7d162e… | 1065704428 | data/interim/usaspending/dod_contracts_fy2024.csv.gz |
 
