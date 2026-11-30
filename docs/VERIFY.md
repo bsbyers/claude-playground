@@ -4,8 +4,8 @@ Each row is a hypothesis from the earlier chat work. None may enter the essay un
 
 | id | claim from chat | workstream | status | project value | note |
 |---|---|---|---|---|---|
-| V01 | FY1960 top 100 held 73.4% of prime awards | A | open | | DTIC ADA954765 not on IA mirror |
-| V02 | FY1960 top 5 held 24.8% | A | open | | |
+| V01 | FY1960 top 100 held 73.4% of prime awards | A | reproduced | 73.4% | double-keyed FY1960 table, WHS scan via IA compilation; denominator U.S. total $20,995.0M as printed; outputs/figures/a1_concentration.csv |
+| V02 | FY1960 top 5 held 24.8% | A | reproduced | 24.8% | same source; CR5 computed from company totals |
 | V03 | FY1960 big-five lineage held at least 42% across 22 named firms | A | open | | needs dated lineage table |
 | V04 | FY1991 top 100 held 62.2% | A | open | | |
 | V05 | FY1991 top 5 held 21.4% | A | open | | |

@@ -1,0 +1,31 @@
+{
+ "filters": {
+  "prime_award_types": [
+   "A",
+   "B",
+   "C",
+   "D",
+   "IDV_A",
+   "IDV_B",
+   "IDV_B_A",
+   "IDV_B_B",
+   "IDV_B_C",
+   "IDV_C",
+   "IDV_D",
+   "IDV_E"
+  ],
+  "agencies": [
+   {
+    "type": "awarding",
+    "tier": "toptier",
+    "name": "Department of Defense"
+   }
+  ],
+  "date_type": "action_date",
+  "date_range": {
+   "start_date": "2004-10-01",
+   "end_date": "2005-09-30"
+  }
+ },
+ "file_format": "csv"
+}
