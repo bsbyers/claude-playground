@@ -1,131 +1,131 @@
 # Outline
 
-Bullets only. Figures trace to `stats.csv`. Verification notes for Branno are set in italics.
+Each paragraph follows PEEL. Point, Evidence, Explain, Link. Bullets only. Figures trace to `stats.csv`. Notes for Branno are in italics.
+
+## Shape and word budget
+
+| Part | Paragraphs | Words |
+|---|---|---|
+| Hook | 1 | 80 |
+| Main argument | 5 | 520 |
+| Objections | 3 | 240 |
+| The record | 1 | 80 |
+| Outlook and close | 1 | 100 |
+| Total | 11 | about 1,020 |
+
+The main argument carries about half the post. The objections carry under a quarter.
 
 ## Title options
 
-- The PDF is a record, not a channel
-- Scope as data
+- From relay to handshake
+- Scope as a handshake
 - When the GC's agent talks to the sub's agent
-
-## Name the idea
-
-- Candidate handles for the core idea are scope handshake, agent-to-agent scope and machine scope
-- Pick one and use it from the hook onward
 
 ## Hook
 
-- In 2002, drawings drawn in software still went to trades for bidding on paper
-- NIST put the cost of poor data exchange at $15.8B a year, in 2002 dollars
-- At 2026 prices that is about $41B. Scaled to today's market it is about $47B
-- *Restatement of a 2004 estimate. Keep the original figure visible*
-- Alternative hook. One architect's tower set grew from 126 sheets in 1987 to 768 in 2005, for twice the building
+**Paragraph 1. Construction got less productive**
+- **Point** Construction has lost productivity for two generations while the wider economy gained
+- **Evidence** Value added per worker fell about 40% from 1970 to 2020, NBER 2023
+- **Explain** One likely source is work passed between firms, where no single firm's tool reaches. *Branno's interpretation, not the paper's finding*
+- **Link** Precon is where that handoff starts
 
-## The PDF problem today
+## Main argument
 
-- Design data lives in models. Bid data still moves as sheets
-- Sheet counts grew sixfold while the information in them got thinner, per the AIA author
-- MasterFormat grew from 16 to 50 divisions in 2004 to hold more project data
-- GC tools now use AI to rebuild from PDFs what the model already held
-- About $174M has gone into AI precon tools since late 2024, most of it to read PDFs better
-- Bluebeam, a PDF company, is among the first AEC firms to ship an MCP server
-- *No study measures how much model data a PDF drops. Avoid the word most*
+**Paragraph 2. Precon runs as a relay**
+- **Point** Scope moves between GC and sub as a relay, and each runner reads and retypes it
+- **Evidence** The GC reads drawings and types a scope. The sub reads it again, redoes takeoff and types a proposal letter. The GC reads the letters and levels by hand
+- **Evidence** An average project raised about 800 RFIs, with a median reply of 9.7 days. *Navigant 2013, pre-LLM, mostly Australian sample*
+- **Explain** Each retype can drop or bend scope, and no step checks the one before
+- **Link** Figure 1, top panel
 
-## A borrowed frame
+**Paragraph 3. AI sped up the runners, not the relay**
+- **Point** Today's AI makes each runner faster but leaves the relay intact
+- **Evidence** About $174M went into AI precon tools from late 2024 to Oct 2026
+- **Evidence** Procore, Provision and Belidor all ship agents that read drawings and draft scope
+- **Explain** If both sides read the same drawings with separate agents, the scope is still rebuilt twice
+- **Link** The gain comes from changing what passes between the agents
 
-- Options for Branno
-- The PDF as lossy compression. Each handoff discards structure the receiver must guess back
-- Retail EDI as precedent. Large buyers made suppliers adopt it. *Verify before use*
-- The frame should explain why AI changes the incentive, not only the format
+**Paragraph 4. The handshake**
+- **Point** When the GC's agent output becomes the sub's agent input, the relay becomes a handshake
+- **Evidence** The GC's agent sends scope as data, linked to sheets and spec sections
+- **Evidence** The sub's agent checks it against the drawings and returns exclusions and questions as data
+- **Evidence** The GC answers before bid. The sub prices. The GC levels proposals like for like
+- **Explain** Questions arrive before price rather than after award, and people still approve, price and award
+- **Link** Figure 1, bottom panel
+- *Borrowed frame option. A network handshake confirms both ends agree before the payload moves*
+- *Name the idea here and keep the name through the close*
 
-## What changes when the GC's AI output becomes the sub's AI input
+**Paragraph 5. Why now**
+- **Point** The plumbing for a handshake arrived in two years, where exchange standards took three decades
+- **Evidence** The IFC effort began in 1994 and became an ISO standard in 2018
+- **Evidence** MCP, an open protocol for connecting agents to tools, arrived in Nov 2024
+- **Evidence** Autodesk, Bentley, Bluebeam and Trimble shipped or piloted agent connections in 2025 and 2026, and Procore bought Datagrid
+- **Explain** Standards asked every firm to adopt one schema first. Agents can read each other's tools without that agreement. *Test this claim with a skeptical estimator*
+- **Link** Figure 2. Plumbing is not adoption, which the objections test
 
-- The GC's agent writes scope as structured data, linked to sheets and spec sections
-- The sub's agent checks that scope against the drawings before anyone prices it
-- The sub's agent returns inclusions, exclusions and clarifications as data
-- Bid leveling becomes a comparison of fields rather than a reading of letters
-- Autodesk, Bentley, Bluebeam and Trimble have shipped or piloted MCP servers in 2025 and 2026
-- None yet connects a GC's scope to a sub's estimate
-- The bid networks own that channel and have been slowest to open it
-- Belidor is building an MCP for both sides. *Confirm wording with Marc*
+**Paragraph 6. What the change is worth**
+- **Point** The prize is waste spread across the chain, not hours inside one firm
+- **Evidence** NIST put poor data exchange at $15.8B a year in 2002, about $41B at 2026 prices
+- **Evidence** GCs and fabricators carried about $4B of it in 2002, roughly $12B at today's market size
+- **Explain** That cost sits at handoffs between firms, so only a shared workflow can reach it
+- **Link** Each objection is about that handoff too
 
-## Objection one. Bidding is not honest
+## Objections
 
-- Concede it. Subs underbid and overstate capacity to win work
-- On California paving contracts, renegotiating incomplete scope cost 7.5 to 14% of the winning bid
-- Bidder markups were much smaller than that
-- Scope gaps cost more than strategic bidding does
-- Structured scope makes each exclusion explicit and comparable
-- Data does not make a bidder honest. It makes a gap visible before award
-- *Vendor survey, Aug 2026. 48.5% of 200 subs missed margin on four or more of their last ten jobs. Weak*
+*Keep each to four short bullets*
 
-## Objection two. What is in it for subs
+**Paragraph 7. Bidding is not honest**
+- **Point** Subs underbid and overstate capacity, and data will not change that
+- **Evidence** On California paving contracts, renegotiating incomplete scope cost 7.5 to 14% of the winning bid, more than bidder markups
+- **Explain** A handshake does not make a bidder honest. It makes each gap visible before award
+- **Link** Visibility helps only if subs take part
 
-- Concede it. Nearly all AI precon funding builds GC tools
-- PataBid's $2M is the one sub-side round in the tally
-- Subs answer a small share of invitations. *Vendor figure 9 to 15%. Weak*
-- Reading the package is the sub's cost, and it is unpaid
-- An agent that triages a package in minutes lets a sub bid more or decline faster
-- A sub's agent that receives structured scope reads less and prices sooner
-- The sub keeps its own pricing logic. Only scope crosses the line
-- *Belidor data on sub use would make this section*
+**Paragraph 8. Subs need their own reason**
+- **Point** Subs will not adopt a tool that mainly serves the GC
+- **Evidence** Nearly all funded AI precon tools serve GCs. PataBid's $2M is the one sub-side round in the tally
+- **Explain** The handshake pays the sub in reading time, and the sub's agent and pricing stay the sub's own
+- **Link** *Belidor data on sub use would carry this paragraph*
 
-## Objection three. Legal status
+**Paragraph 9. Who can rely on the data**
+- **Point** Legal reliance on shared data is unsettled
+- **Evidence** By default under A201 a party relies on a model at its own risk. AIA's E201 of 2022 lets one saved model version become a contract document
+- **Explain** Contract forms already split live data from a frozen record
+- **Link** That split decides what the PDF is for. *Summarize the forms, give no legal opinion. Agent price collusion is a lab result, raise it as a question*
 
-- By default under A201, relying on a model is at the relying party's risk
-- AIA retired its 2013 BIM documents in July 2024
-- E201-2022 lets one saved model version become a Contract Document
-- That version stays fixed until a formal modification replaces it
-- ConsensusDocs 301 works whether or not a model is a contract document
-- A newer risk is that pricing agents can drift toward collusive prices without instruction
-- *Lab result, arXiv, revised Aug 2026. Frame as a question for counsel, not a finding*
-- *Summarize the forms. Give no legal opinion*
+## The record
 
-## Why the PDF survives as the frozen record
+**Paragraph 10. The PDF survives as the record**
+- **Point** The PDF stays, as the record rather than the channel
+- **Evidence** AIA defines a model version as unchanged once saved, and changes need a formal modification
+- **Explain** Agents move the data. People sign and file the frozen version
+- **Link** The workflow changes while the record stays familiar
 
-- A contract needs a version that cannot change
-- The AIA already defines a model version as unchanged once saved
-- The PDF is a good record and a poor channel
-- Data moves between agents. The PDF gets signed and filed
-- Standards like IFC stalled on incentives and liability, not only on technology
-- Concede that AI changes neither on its own
-- What changes is the cost of reading another party's format
-- *Test this claim with a skeptical estimator before publishing*
+## Outlook and close
 
-## Precon in two to three years
+**Paragraph 11. Precon in two to three years**
+- **Point** Precon may run as a series of handshakes, with people at each decision
+- **Evidence** Agent connections exist at the major vendors. The bid networks are still in pilots
+- **Explain** Whoever opens the GC to sub channel first will likely set the format
+- **Link** Close with plain instructions. GCs send scope as data beside the PDF. Subs ask for it. Owners write it into the BIM exhibit
 
-- Hedge every line here
-- GC scope may ship as data and PDF together
-- Sub agents may triage invitations before an estimator opens them
-- Bid networks may open agent endpoints or lose the channel to them
-- Contracts may name a model version and a scope dataset as the record
-- Construction value added per worker fell about 40% from 1970 to 2020
-- Precon data exchange is one concrete place to start reversing it
+## Figures
 
-## Close
-
-- Plain instruction to the reader
-- GCs publish scope as data beside the PDF
-- Subs ask for it
-- Owners write it into the BIM exhibit
+- **Lead figure** `charts/workflow_relay_handshake.png` shows today's relay beside the agent handshake. It sits with paragraphs 2 and 4
+- **Second figure** `charts/timeline_standards_agents.png` shows three decades of standards beside two years of agent releases. It sits with paragraph 5
+- **Alternates** `charts/nist_restated.png` is a stat card for paragraph 6. `charts/sheet_counts.png` is a unit chart of sheet growth
+- All four are 1080 by 1350, the portrait size LinkedIn shows largest in the feed, exported at 2x
 
 ## Stat shortlist
 
-- $15.8B a year in 2002 dollars, NIST 2004. About $41B at 2026 prices
-- 126 to 768 sheets, one architect, 1987 and 2005, AIA Best Practices
-- 7.5 to 14% of the winning bid lost to incomplete contracts, AER 2014
-- About $174M into AI precon tools, Sep 2024 to Oct 2026, author tally
 - 40% lower value added per worker, 2020 against 1970, NBER 2023
-- 796 RFIs per project and a 9.7 day median reply, Navigant 2013. *Pre-LLM, mostly Australian sample*
-
-## Chart candidates
-
-- `charts/nist_restated.png` shows the 2002 figure beside two 2026 restatements
-- `charts/sheet_counts.png` shows sheet counts in two sets from one architect
+- About 800 RFIs per project and a 9.7 day median reply, Navigant 2013. *Pre-LLM*
+- About $174M into AI precon tools, Sep 2024 to Oct 2026, author tally
+- $15.8B a year in 2002, about $41B at 2026 prices, NIST 2004 restated
+- 7.5 to 14% of the winning bid lost to incomplete scope, AER 2014
 
 ## For Marc
 
 - Anonymized product data. Conflicts per drawing set, RFIs generated, hours per scope package
 - Which system the MCP connects to first, and whether GCs or subs use it first
-- Permission to quote, and claims Belidor would rather not make
 - Any sub-side usage or time-saved data
+- Permission to quote, and claims Belidor would rather not make
