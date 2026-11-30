@@ -1,0 +1,517 @@
+{
+ "alternate_locations": {
+  "servers": [
+   {
+    "server": "dn710108.ca.archive.org",
+    "dir": "/0/items/DTIC_ADA342037"
+   },
+   {
+    "server": "dn760100.eu.archive.org",
+    "dir": "/0/items/DTIC_ADA342037"
+   }
+  ],
+  "workable": [
+   {
+    "server": "dn710108.ca.archive.org",
+    "dir": "/0/items/DTIC_ADA342037"
+   },
+   {
+    "server": "dn760100.eu.archive.org",
+    "dir": "/0/items/DTIC_ADA342037"
+   }
+  ]
+ },
+ "created": 1796004551,
+ "d1": "ia601804.us.archive.org",
+ "d2": "ia801804.us.archive.org",
+ "dir": "/21/items/DTIC_ADA342037",
+ "files": [
+  {
+   "name": "DTIC_ADA342037.pdf",
+   "source": "original",
+   "mtime": "1523603774",
+   "size": "1801101",
+   "md5": "8b3b4e8ffe21d4be3864fecd6aa37457",
+   "crc32": "ab683afb",
+   "sha1": "e61aaa3c5835d17b35c8d8d3d4fb70f142c92a58",
+   "format": "Image Container PDF"
+  },
+  {
+   "name": "DTIC_ADA342037_abbyy.gz",
+   "source": "derivative",
+   "format": "Abbyy GZ",
+   "original": "DTIC_ADA342037_jp2.zip",
+   "mtime": "1523607697",
+   "size": "855490",
+   "md5": "e23cf21a866fc618abba7aa63d3eb10e",
+   "crc32": "95b796a3",
+   "sha1": "21ffe201a6e7199d1746727cf1b09ffc796c76ce"
+  },
+  {
+   "name": "DTIC_ADA342037_archive.torrent",
+   "source": "metadata",
+   "btih": "7d125a6132a887947320b8701050474e708c77b7",
+   "mtime": "1769453734",
+   "size": "5742",
+   "md5": "9f08b4c5a09c15eb27462a8253fd6743",
+   "crc32": "2a2c93a7",
+   "sha1": "6b37e76f3aa4b17c8009ea6b1ba5bccc13ba6074",
+   "format": "Archive BitTorrent"
+  },
+  {
+   "name": "DTIC_ADA342037_chocr.html.gz",
+   "source": "derivative",
+   "ocr_module_version": "0.0.21",
+   "ocr_converted": "abbyy-to-hocr 1.1.37",
+   "format": "chOCR",
+   "original": "DTIC_ADA342037_abbyy.gz",
+   "mtime": "1706625606",
+   "size": "712012",
+   "md5": "bfceb5df1048e1bb59fc11352c57a2e5",
+   "crc32": "2faec888",
+   "sha1": "3cee708afc12195ac51fb3bce212eca202a4c9e6"
+  },
+  {
+   "name": "DTIC_ADA342037_djvu.txt",
+   "source": "derivative",
+   "format": "DjVuTXT",
+   "original": "DTIC_ADA342037_djvu.xml",
+   "mtime": "1706625666",
+   "size": "62901",
+   "md5": "960eefc601d7cb9dd8e52b57e8a507eb",
+   "crc32": "6007ca6f",
+   "sha1": "acce4165d7982616a2ba08726e4e1af2ff3edb09"
+  },
+  {
+   "name": "DTIC_ADA342037_djvu.xml",
+   "source": "derivative",
+   "format": "Djvu XML",
+   "original": "DTIC_ADA342037_hocr.html",
+   "mtime": "1706625648",
+   "size": "818935",
+   "md5": "81152b69ea272b3bb7ef5836e674a0c8",
+   "crc32": "bcedbc5c",
+   "sha1": "86ba6e8de7e405e85ea7210f7718e6e6a96d5da9"
+  },
+  {
+   "name": "DTIC_ADA342037_files.xml",
+   "source": "original",
+   "format": "Metadata",
+   "md5": "a991645d4ecbbafd5f10d9a8df81810b",
+   "summation": "md5"
+  },
+  {
+   "name": "DTIC_ADA342037_hocr.html",
+   "source": "derivative",
+   "hocr_char_to_word_module_version": "1.2.0",
+   "hocr_char_to_word_hocr_version": "1.1.45",
+   "ocr_module_version": "0.0.21",
+   "ocr_converted": "abbyy-to-hocr 1.1.37",
+   "format": "hOCR",
+   "original": "DTIC_ADA342037_chocr.html.gz",
+   "mtime": "1706625634",
+   "size": "2272926",
+   "md5": "b8841c344f687b7764147b6dded5a53e",
+   "crc32": "64d953fd",
+   "sha1": "a5b79c2b5b0910e4c30fc3c293d1733697654222"
+  },
+  {
+   "name": "DTIC_ADA342037_hocr_pageindex.json.gz",
+   "source": "derivative",
+   "hocr_pageindex_module_version": "1.0.0",
+   "hocr_pageindex_hocr_version": "1.1.15",
+   "format": "OCR Page Index",
+   "original": "DTIC_ADA342037_hocr.html",
+   "mtime": "1706625651",
+   "size": "395",
+   "md5": "81d136b2e94efe8ade146fe41f39dcf5",
+   "crc32": "6b9dadbe",
+   "sha1": "1a2e6dbc59875e9c3fabe9c1b4a3714877bb620d"
+  },
+  {
+   "name": "DTIC_ADA342037_hocr_searchtext.txt.gz",
+   "source": "derivative",
+   "hocr_fts_text_module_version": "1.1.0",
+   "hocr_fts_text_hocr_version": "1.1.15",
+   "word_conf_0_10": "137",
+   "word_conf_11_20": "89",
+   "word_conf_21_30": "112",
+   "word_conf_31_40": "110",
+   "word_conf_41_50": "193",
+   "word_conf_51_60": "326",
+   "word_conf_61_70": "519",
+   "word_conf_71_80": "921",
+   "word_conf_81_90": "1593",
+   "word_conf_91_100": "3839",
+   "format": "OCR Search Text",
+   "original": "DTIC_ADA342037_hocr.html",
+   "mtime": "1706625659",
+   "size": "19221",
+   "md5": "8d682ffa4e5e963f0d945dfdc2e3ca5d",
+   "crc32": "665f0f13",
+   "sha1": "341c7bba89939cc6a2eae7015ea0f43f7ef35862"
+  },
+  {
+   "name": "DTIC_ADA342037_jp2.zip",
+   "source": "derivative",
+   "format": "Single Page Processed JP2 ZIP",
+   "original": "DTIC_ADA342037.pdf",
+   "mtime": "1523603963",
+   "size": "35954742",
+   "md5": "e0e15034a6ffa033a33aadf61c0d0cef",
+   "crc32": "2785bf74",
+   "sha1": "e46eca6b73225b6cca36406fb057a0ea9f553d28",
+   "filecount": "33"
+  },
+  {
+   "name": "DTIC_ADA342037_meta.sqlite",
+   "source": "original",
+   "mtime": "1523603794",
+   "size": "12288",
+   "md5": "df58184cafa17afcce092aa2e91e7540",
+   "crc32": "237c23c6",
+   "sha1": "fdb20feec779a7f3b95cc6b76951c2d384210fcc",
+   "format": "Metadata"
+  },
+  {
+   "name": "DTIC_ADA342037_meta.xml",
+   "source": "original",
+   "mtime": "1769453732",
+   "size": "2733",
+   "format": "Metadata",
+   "md5": "e7a4996ab99eebf9456be7ecb556d338",
+   "crc32": "a3987801",
+   "sha1": "6c82cbe683642036b853280a3cbbc399e9e0b043"
+  },
+  {
+   "name": "DTIC_ADA342037_page_numbers.json",
+   "source": "derivative",
+   "hocr_pagenumber_module_version": "1.0.3",
+   "hocr_pagenumber_hocr_version": "1.1.54",
+   "hocr_pagenumber_confidence": "22",
+   "format": "Page Numbers JSON",
+   "original": "DTIC_ADA342037_hocr.html",
+   "mtime": "1706625708",
+   "size": "5731",
+   "md5": "ac5fe2a0e1305c3538b22492806f9583",
+   "crc32": "a3a27e7c",
+   "sha1": "a98511e50141b863ebad4ae4615d2726a8f0d432"
+  },
+  {
+   "name": "DTIC_ADA342037_scandata.xml",
+   "source": "derivative",
+   "format": "Scandata",
+   "original": "DTIC_ADA342037_djvu.xml",
+   "mtime": "1706625708",
+   "size": "11068",
+   "md5": "3c2ab14be51140b2d3edc2f2a8844c4d",
+   "crc32": "4f5e690c",
+   "sha1": "099f5c19b33b2acd0596a5ebfcbd82a683a83349"
+  },
+  {
+   "name": "DTIC_ADA342037_text.pdf",
+   "source": "derivative",
+   "pdf_module_version": "0.0.23",
+   "format": "Additional Text PDF",
+   "original": "DTIC_ADA342037_page_numbers.json",
+   "mtime": "1706625928",
+   "size": "7569264",
+   "md5": "c30e91b3a962e0653fb9903b97ff6668",
+   "crc32": "232a654b",
+   "sha1": "1d9e846dd0e9b44d2c4b880290a848adfa95fcd9"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "mtime": "1769453733",
+   "size": "12013",
+   "format": "JPEG Thumb",
+   "rotation": "0",
+   "md5": "758483db3bdba62042ddd822a6f1c155",
+   "crc32": "7b03a568",
+   "sha1": "8c062ebd6cbb9505b87345aa1959a6a03c83b968"
+  }
+ ],
+ "files_count": 17,
+ "item_last_updated": 1769453734,
+ "item_size": 50116562,
+ "metadata": {
+  "identifier": "DTIC_ADA342037",
+  "creator": "Defense Technical Information Center",
+  "date": "1997-01-01",
+  "description": "This report presents summary data on the 100 companies, and their subsidiaries, receiving the largest dollar volume of Department of Defense (DoD) prime contract awards during fiscal year (FY) 1997. Table 1, page 9, lists the 100 companies in alphabetical order and gives their associated rank. Table 2, page 11, identifies the parent companies in rank order, with their subsidiaries, and gives the total net value of awards for both the parent company and its subsidiaries. In many cases, the parent company receives no awards itself, but appears on the list because of its subsidiaries. Table 2 also shows what percentage of the total awards each company's awards represent, as well as the cumulative percentage represented by all companies. Table 3, page 27, lists the top 100 companies DoD-wide in rank order and breaks the totals into three categories of procurement: Research, Development, Test, and Evaluation (RDT&amp;E); Other Services and Construction; and Supplies and Equipment. Table 4, page 29, lists the top 50 companies for each of the Reporting Components in rank order, and by category of procurement.",
+  "language": "english",
+  "mediatype": "texts",
+  "subject": "DTIC Archive; ; WASHINGTON HEADQUARTERS SERVICES (DOD) ARLINGTON VA  DIRECTORATE FOR INFORMATION OPERATIONS AND REPORTS; *CONTRACTS; *AWARDS; DEPARTMENT OF DEFENSE; PROCUREMENT; COMPANY LEVEL ORGANIZATIONS; RANK ORDER STATISTICS.;",
+  "title": "DTIC ADA342037: 100 Companies Receiving the Largest Dollar Volume of Prime Contract Awards: Fiscal Year 1997.",
+  "year": "1997",
+  "collection": [
+   "dticarchive",
+   "usgovernmentmirrors",
+   "government-documents"
+  ],
+  "publicdate": "2018-04-13 07:16:15",
+  "uploader": "slaxemulator@gmail.com",
+  "addeddate": "2018-04-13 07:16:15",
+  "identifier-access": "http://archive.org/details/DTIC_ADA342037",
+  "identifier-ark": "ark:/13960/t6zw8459c",
+  "imagecount": "33",
+  "ppi": "600",
+  "backup_location": "ia906703_6",
+  "foldoutcount": "0",
+  "ocr_module_version": "0.0.21",
+  "ocr_converted": "abbyy-to-hocr 1.1.37",
+  "page_number_confidence": "22",
+  "page_number_module_version": "1.0.3",
+  "pdf_module_version": "0.0.23",
+  "collection_added": [
+   "usgovernmentmirrors",
+   "government-documents"
+  ]
+ },
+ "page_numbers": {
+  "identifier": "DTIC_ADA342037",
+  "format-version": "2",
+  "archive-hocr-tools-version": "1.1.54",
+  "confidence": 22,
+  "pages": [
+   {
+    "leafNum": 0,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 1,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 2,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 3,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 4,
+    "confidence": 68,
+    "pageNumber": "1",
+    "pageProb": 58,
+    "wordConf": 92
+   },
+   {
+    "leafNum": 5,
+    "confidence": null,
+    "pageNumber": "2",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 6,
+    "confidence": 63,
+    "pageNumber": "3",
+    "pageProb": 53,
+    "wordConf": 100
+   },
+   {
+    "leafNum": 7,
+    "confidence": null,
+    "pageNumber": "4",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 8,
+    "confidence": 65,
+    "pageNumber": "5",
+    "pageProb": 55,
+    "wordConf": 100
+   },
+   {
+    "leafNum": 9,
+    "confidence": null,
+    "pageNumber": "6",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 10,
+    "confidence": 64,
+    "pageNumber": "7",
+    "pageProb": 54,
+    "wordConf": 100
+   },
+   {
+    "leafNum": 11,
+    "confidence": 62,
+    "pageNumber": "20",
+    "pageProb": 52,
+    "wordConf": 100
+   },
+   {
+    "leafNum": 12,
+    "confidence": null,
+    "pageNumber": "21",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 13,
+    "confidence": null,
+    "pageNumber": "22",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 14,
+    "confidence": null,
+    "pageNumber": "23",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 15,
+    "confidence": null,
+    "pageNumber": "24",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 16,
+    "confidence": null,
+    "pageNumber": "25",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 17,
+    "confidence": null,
+    "pageNumber": "26",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 18,
+    "confidence": null,
+    "pageNumber": "27",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 19,
+    "confidence": null,
+    "pageNumber": "28",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 20,
+    "confidence": null,
+    "pageNumber": "29",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 21,
+    "confidence": null,
+    "pageNumber": "30",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 22,
+    "confidence": null,
+    "pageNumber": "31",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 23,
+    "confidence": null,
+    "pageNumber": "32",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 24,
+    "confidence": null,
+    "pageNumber": "33",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 25,
+    "confidence": null,
+    "pageNumber": "34",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 26,
+    "confidence": null,
+    "pageNumber": "35",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 27,
+    "confidence": null,
+    "pageNumber": "36",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 28,
+    "confidence": null,
+    "pageNumber": "37",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 29,
+    "confidence": 60,
+    "pageNumber": "38",
+    "pageProb": 50,
+    "wordConf": 71
+   },
+   {
+    "leafNum": 30,
+    "confidence": null,
+    "pageNumber": "44",
+    "pageProb": null,
+    "wordConf": null
+   },
+   {
+    "leafNum": 31,
+    "confidence": 66,
+    "pageNumber": "45",
+    "pageProb": 56,
+    "wordConf": 100
+   },
+   {
+    "leafNum": 32,
+    "confidence": null,
+    "pageNumber": "",
+    "pageProb": null,
+    "wordConf": null
+   }
+  ]
+ },
+ "server": "ia801804.us.archive.org",
+ "uniq": 732348085,
+ "workable_servers": [
+  "ia801804.us.archive.org",
+  "ia601804.us.archive.org"
+ ]
+}
