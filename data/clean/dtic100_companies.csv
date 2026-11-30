@@ -399,6 +399,106 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,pct_p
 1961,98,98,MARQUARDT CORP.,26.3,millions,26.3,0.1,74.0,whscomp_fy1961-fy1962,24,DD350 net prime contract awards
 1961,99,99,"TEXAS INSTRUMENTS, INC.",26.2,millions,26.2,0.1,74.1,whscomp_fy1961-fy1962,24,DD350 net prime contract awards
 1961,100,100,"MOTOROLA, INC.",25.6,millions,25.6,0.1,74.2,whscomp_fy1961-fy1962,24,DD350 net prime contract awards
+1962,1,1,LOCKHEED AIRCRAFT CORP.,1419.5,millions,1419.5,5.6,5.6,,7,DD350 net prime contract awards
+1962,2,2,GENERAL DYNAMICS CORP.,1196.6,millions,1196.6,4.7,10.3,,7,DD350 net prime contract awards
+1962,3,3,BOEING CO.,1132.8,millions,1132.8,4.4,14.7,,7,DD350 net prime contract awards
+1962,4,4,"NORTH AMERICAN AVIATION, INC.",1032.5,millions,1032.5,4.0,18.7,,7,DD350 net prime contract awards
+1962,5,5,GENERAL ELECTRIC CO.,975.9,millions,975.9,3.8,22.5,,7,DD350 net prime contract awards
+1962,6,6,MARTIN MARIETTA CORP.,802.7,millions,802.7,3.1,25.6,,7,DD350 net prime contract awards
+1962,7,7,UNITED AIRCRAFT CORP.,662.7,millions,662.7,2.6,28.2,,7,DD350 net prime contract awards
+1962,8,8,AMERICAN TELEPHONE & TELEGRAPH CO.,467.7,millions,467.7,1.8,30.0,,7,DD350 net prime contract awards
+1962,9,9,SPERRY RAND CORP.,465.6,millions,465.6,1.8,31.8,,8,DD350 net prime contract awards
+1962,10,10,GENERAL MOTORS CORP.,449.0,millions,449.0,1.8,33.6,,8,DD350 net prime contract awards
+1962,11,11,RAYTHEON Co.,406.6,millions,406.6,1.6,35.2,,8,DD350 net prime contract awards
+1962,12,12,GENERAL TIRE & RUBBER CO.,366.1,millions,366.1,1.4,36.6,,8,DD350 net prime contract awards
+1962,13,13,DOUGLAS AIRCRAFT CO.,365.6,millions,365.6,1.4,38.0,,8,DD350 net prime contract awards
+1962,14,14,RADIO CORP. OF AMERICA,339.6,millions,339.6,1.3,39.3,,8,DD350 net prime contract awards
+1962,15,15,REPUBLIC AVIATION CORP.,332.8,millions,332.8,1.3,40.6,,8,DD350 net prime contract awards
+1962,16,16,AVCO CORP.,323.3,millions,323.3,1.3,41.9,,8,DD350 net prime contract awards
+1962,17,17,McDONNELL AIRCRAFT CORP.,310.9,millions,310.9,1.2,43.1,,8,DD350 net prime contract awards
+1962,18,18,GRUMMAN AIRCRAFT ENGINEERING CORP.,303.6,millions,303.6,1.2,44.3,,8,DD350 net prime contract awards
+1962,19,19,BENDIX CORP.,285.9,millions,285.9,1.1,45.4,,8,DD350 net prime contract awards
+1962,20,20,FORD MOTOR CO.,269.1,millions,269.1,1.1,46.5,,8,DD350 net prime contract awards
+1962,21,21,WESTINGHOUSE ELECTRIC CORP.,246.0,millions,246.0,1.0,47.5,,9,DD350 net prime contract awards
+1962,22,22,INTERNATIONAL TELEPHONE & TELEGRAPH CORP.,243.6,millions,243.6,1.0,48.5,,9,DD350 net prime contract awards
+1962,23,23,HUGHES AIRCRAFT CO.,234.2,millions,234.2,0.9,49.4,,9,DD350 net prime contract awards
+1962,24,24,AMERICAN MACHINE & FOUNDRY CO.,187.3,millions,187.3,0.7,50.1,,9,DD350 net prime contract awards
+1962,25,25,NEWPORT NEWS SHIPBUILDING & DRY DOCK CO.,185.0,millions,185.0,0.7,50.8,,9,DD350 net prime contract awards
+1962,26,26,HERCULES POWDER CO.,181.6,millions,181.6,0.7,51.5,,9,DD350 net prime contract awards
+1962,27,27,CHRYSLER CORP.,181.5,millions,181.5,0.7,52.2,,9,DD350 net prime contract awards
+1962,28,28,STANDARD OIL CO. (NEW JERSEY),180.1,millions,180.1,0.7,52.9,,9,DD350 net prime contract awards
+1962,29,29,THIOKOL CHEMICAL CORP.,178.3,millions,178.3,0.7,53.6,,9,DD350 net prime contract awards
+1962,30,30,F M C CORP.,160.4,millions,160.4,0.6,54.2,,9,DD350 net prime contract awards
+1962,31,31,INTERNATIONAL BUSINESS MACHINES CORP.,155.5,millions,155.5,0.6,54.8,,10,DD350 net prime contract awards
+1962,32,32,NORTHROP CORP.,152.5,millions,152.5,0.6,55.4,,10,DD350 net prime contract awards
+1962,33,33,COLLINS RADIO CO.,150.1,millions,150.1,0.6,56.0,,10,DD350 net prime contract awards
+1962,34,34,"PAN AMERICAN WORLD AIRWAYS, INC.",146.7,millions,146.7,0.6,56.6,,10,DD350 net prime contract awards
+1962,35,35,CURTISS-WRIGHT CORP.,144.6,millions,144.6,0.6,57.2,,10,DD350 net prime contract awards
+1962,36,36,KIEWIT (PETER) SONS' CO.,142.7,millions,142.7,0.6,57.8,,10,DD350 net prime contract awards
+1962,37,37,"LING-TEMCO-VOUGHT, INC.",133.4,millions,133.4,0.5,58.3,,10,DD350 net prime contract awards
+1962,38,38,MINNEAPOLIS-HONEYWELL REGULATOR CO.,127.5,millions,127.5,0.5,58.8,,10,DD350 net prime contract awards
+1962,39,39,"TEXTRON, INC.",117.4,millions,117.4,0.5,59.3,,10,DD350 net prime contract awards
+1962,40,40,GENERAL TELEPHONE & ELECTRONICS CORP.,116.3,millions,116.3,0.5,59.8,,10,DD350 net prime contract awards
+1962,41,41,STANDARD OIL COMPANY OF CALIFORNIA,115.2,millions,115.2,0.5,60.3,,11,DD350 net prime contract awards
+1962,42,42,"TEXACO, INC.",108.0,millions,108.0,0.4,60.7,,11,DD350 net prime contract awards
+1962,43,43,"THOMPSON-RAMO-WOOLDRIDGE, Inc.",105.7,millions,105.7,0.4,61.1,,11,DD350 net prime contract awards
+1962,44,44,BETHLEHEM STEEL CORP.,99.9,millions,99.9,0.4,61.5,,11,DD350 net prime contract awards
+1962,45,45,"LITTON INDUSTRIES, INC.",88.3,millions,88.3,0.4,61.9,,11,DD350 net prime contract awards
+1962,46,46,WHITE MOTOR CO.,87.4,millions,87.4,0.3,62.2,,11,DD350 net prime contract awards
+1962,47,47,KAISER INDUSTRIES CORP.,87.1,millions,87.1,0.3,62.5,,12,DD350 net prime contract awards
+1962,48,48,BURROUGHS CORP.,86.8,millions,86.8,0.3,62.8,,12,DD350 net prime contract awards
+1962,49,49,CONTINENTAL MOTORS CORP.,86.6,millions,86.6,0.3,63.1,,12,DD350 net prime contract awards
+1962,50,50,KAMAN AIRCRAFT CORP.,83.8,millions,83.8,0.3,63.4,,12,DD350 net prime contract awards
+1962,51,51,GOODYEAR TIRE & RUBBER CO.,83.2,millions,83.2,0.3,63.7,,12,DD350 net prime contract awards
+1962,52,52,MASSACHUSETTS INSTITUTE OF TECHNOLOGY,82.1,millions,82.1,0.3,64.0,,12,DD350 net prime contract awards
+1962,53,53,AMERICAN BOSCH ARMA CORP.,81.4,millions,81.4,0.3,64.3,,12,DD350 net prime contract awards
+1962,54,54,INTERNATIONAL HARVESTER CO.,80.8,millions,80.8,0.3,64.6,,12,DD350 net prime contract awards
+1962,55,55,MAGNAVOX CO.,73.2,millions,73.2,0.3,64.9,,12,DD350 net prime contract awards
+1962,56,56,"LEAR-SIEGLER, INC.",73.1,millions,73.1,0.3,65.2,,12,DD350 net prime contract awards
+1962,57,57,GENERAL PRECISION EQUIPMENT CORP.,70.5,millions,70.5,0.3,65.5,,12,DD350 net prime contract awards
+1962,58,58,SHELL CARIBBEAN PETROLEUM CO.,67.4,millions,67.4,0.3,65.8,,13,DD350 net prime contract awards
+1962,59,59,SOCONY MOBIL OIL CO.,65.8,millions,65.8,0.3,66.1,,13,DD350 net prime contract awards
+1962,60,60,AEROSPACE CORP.,63.4,millions,63.4,0.3,66.4,,13,DD350 net prime contract awards
+1962,61,61,MORRISON-KNUDSEN & ASSOCIATES,61.0,millions,61.0,0.2,66.6,,13,DD350 net prime contract awards
+1962,62,62,"BOWEN-McLAUGHLIN-YORK, INC.",59.0,millions,59.0,0.2,66.8,,13,DD350 net prime contract awards
+1962,63,63,EASTMAN KODAK CO.,55.4,millions,55.4,0.2,67.0,,13,DD350 net prime contract awards
+1962,64,64,OLIN MATHIESON CHEMICAL CORP.,53.3,millions,53.3,0.2,67.2,,13,DD350 net prime contract awards
+1962,65,65,BATH IRON WORKS CORP.,51.2,millions,51.2,0.2,67.4,,13,DD350 net prime contract awards
+1962,66,66,HAYES INTERNATIONAL CORP.,51.0,millions,51.0,0.2,67.6,,13,DD350 net prime contract awards
+1962,67,67,GARRETT CORP.,46.7,millions,46.7,0.2,67.8,,13,DD350 net prime contract awards
+1962,68,68,MASON & HANGER - SILAS MASON CO.,44.3,millions,44.3,0.2,68.0,,13,DD350 net prime contract awards
+1962,69,69,CONTINENTAL OIL CO.,44.2,millions,44.2,0.2,68.2,,13,DD350 net prime contract awards
+1962,70,70,JOHNS HOPKINS UNIVERSITY,44.0,millions,44.0,0.2,68.4,,13,DD350 net prime contract awards
+1962,71,71,Du PONT (E. I.) De NEMOURS & CO.,42.2,millions,42.2,0.2,68.6,,13,DD350 net prime contract awards
+1962,72,72,HARDEMAN-FISCHBACK,40.9,millions,40.9,0.2,68.8,,13,DD350 net prime contract awards
+1962,73,73,TODD SHIPYARDS CORP.,40.4,millions,40.4,0.2,69.0,,14,DD350 net prime contract awards
+1962,74,74,"LABORATORY FOR ELECTRONICS, INC.",40.3,millions,40.3,0.2,69.2,,14,DD350 net prime contract awards
+1962,75,75,KAISER-RAYMOND-MACCO-PUGET SOUND,39.7,millions,39.7,0.2,69.4,,14,DD350 net prime contract awards
+1962,76,76,"FLYING TIGER LINE, INC.",39.1,millions,39.1,0.2,69.6,,14,DD350 net prime contract awards
+1962,77,77,MARQUARDT CORP.,38.8,millions,38.8,0.2,69.8,,14,DD350 net prime contract awards
+1962,78,78,"HARRINGTON & RICHARDSON, INC.",38.5,millions,38.5,0.2,70.0,,14,DD350 net prime contract awards
+1962,79,79,RICHFIELD OIL CORP.,38.4,millions,38.4,0.2,70.2,,14,DD350 net prime contract awards
+1962,80,80,STANDARD OIL CO. (INDIANA),36.8,millions,36.8,0.1,70.3,,14,DD350 net prime contract awards
+1962,81,81,HAZELTINE CORP.,36.0,millions,36.0,0.1,70.4,,14,DD350 net prime contract awards
+1962,82,82,CITIES SERVICE CO.,35.8,millions,35.8,0.1,70.5,,14,DD350 net prime contract awards
+1962,83,83,SYSTEM DEVELOPMENT CORP.,35.1,millions,35.1,0.1,70.6,,14,DD350 net prime contract awards
+1962,84,84,VITRO CORP. OF AMERICA,35.0,millions,35.0,0.1,70.7,,14,DD350 net prime contract awards
+1962,85,85,FAIRCHILD STRATOS CORP.,35.0,millions,35.0,0.1,70.8,,14,DD350 net prime contract awards
+1962,86,86,"MOTOROLA, INC.",33.5,millions,33.5,0.1,70.9,,14,DD350 net prime contract awards
+1962,87,87,RYAN AERONAUTICAL CO.,33.4,millions,33.4,0.1,71.0,,14,DD350 net prime contract awards
+1962,88,88,"MOTEC INDUSTRIES, INC.",33.1,millions,33.1,0.1,71.1,,15,DD350 net prime contract awards
+1962,89,89,"ARO, INC.",32.8,millions,32.8,0.1,71.2,,15,DD350 net prime contract awards
+1962,90,90,"SANDERS ASSOCIATES, INC.",32.1,millions,32.1,0.1,71.3,,15,DD350 net prime contract awards
+1962,91,91,PHILLIPS PETROLEUM CO.,32.0,millions,32.0,0.1,71.4,,15,DD350 net prime contract awards
+1962,92,92,UNIVERSAL AMERICAN CORP.,31.9,millions,31.9,0.1,71.5,,15,DD350 net prime contract awards
+1962,93,93,MITRE CORP.,30.2,millions,30.2,0.1,71.6,,15,DD350 net prime contract awards
+1962,94,94,OGDEN CORP.,30.2,millions,30.2,0.1,71.7,,15,DD350 net prime contract awards
+1962,95,95,"HARVEY ALUMINUM, INC.",29.0,millions,29.0,0.1,71.8,,15,DD350 net prime contract awards
+1962,96,96,"TEXAS INSTRUMENTS, INC.",29.0,millions,29.0,0.1,71.9,,15,DD350 net prime contract awards
+1962,97,97,GILFILLAN CORP.,28.9,millions,28.9,0.1,72.0,,15,DD350 net prime contract awards
+1962,98,98,BLOUNT BROTHERS CONSTRUCTION CO.,28.8,millions,28.8,0.1,72.1,,15,DD350 net prime contract awards
+1962,99,99,HALLICRAFTERS CO.,28.7,millions,28.7,0.1,72.2,,15,DD350 net prime contract awards
+1962,100,100,UNION CARBIDE CORP.,27.2,millions,27.2,0.1,72.3,,15,DD350 net prime contract awards
 1963,1,1,LOCKHEED AIRCRAFT CORP.,1517.0,millions,1517.0,5.9,5.9,whscomp_fy1963,7,DD350 net prime contract awards
 1963,2,2,BOEING CO.,1356.3,millions,1356.3,5.2,11.1,whscomp_fy1963,7,DD350 net prime contract awards
 1963,3,3,"NORTH AMERICAN AVIATION, INC.",1062.4,millions,1062.4,4.1,15.2,whscomp_fy1963,7,DD350 net prime contract awards
@@ -799,3 +899,103 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,pct_p
 1966,98,98,DOW CHEMICAL CO.,40.2,millions,40.2,0.1,63.6,whscomp_fy1966,14,DD350 net prime contract awards
 1966,99,99,BORG-WARNER CORP.,40.2,millions,40.2,0.1,63.7,whscomp_fy1966,14,DD350 net prime contract awards
 1966,100,100,CONTINENTAL OIL CO.,40.2,millions,40.2,0.1,63.8,whscomp_fy1966,14,DD350 net prime contract awards
+1967,1,1,McDONNELL DOUGLAS CORP.,2124.6,millions,2124.6,5.4,5.4,whscomp_fy1967,6,DD350 net prime contract awards
+1967,2,2,GENERAL DYNAMICS CORP.,1831.9,millions,1831.9,4.7,10.1,whscomp_fy1967,6,DD350 net prime contract awards
+1967,3,3,LOCKHEED AIRCRAFT CORP.,1807.2,millions,1807.2,4.6,14.7,whscomp_fy1967,6,DD350 net prime contract awards
+1967,4,4,GENERAL ELECTRIC CO.,1289.8,millions,1289.8,3.3,18.0,whscomp_fy1967,6,DD350 net prime contract awards
+1967,5,5,UNITED AIRCRAFT CORP.,1097.1,millions,1097.1,2.8,20.8,whscomp_fy1967,6,DD350 net prime contract awards
+1967,6,6,BOEING CO.,911.7,millions,911.7,2.3,23.1,whscomp_fy1967,6,DD350 net prime contract awards
+1967,7,7,"NORTH AMERICAN AVIATION, INC.",688.8,millions,688.8,1.8,24.9,whscomp_fy1967,6,DD350 net prime contract awards
+1967,8,8,AMERICAN TELEPHONE & TELEGRAPH CO.,673.0,millions,673.0,1.7,26.6,whscomp_fy1967,6,DD350 net prime contract awards
+1967,9,9,GENERAL MOTORS CORP.,625.1,millions,625.1,1.6,28.2,whscomp_fy1967,6,DD350 net prime contract awards
+1967,10,10,"LING-TEMCO-VOUGHT, INC.",534.7,millions,534.7,1.4,29.6,whscomp_fy1967,7,DD350 net prime contract awards
+1967,11,11,"TEXTRON, INC.",496.6,millions,496.6,1.3,30.9,whscomp_fy1967,7,DD350 net prime contract awards
+1967,12,12,GRUMMAN AIRCRAFT ENGINEERING CORP.,487.7,millions,487.7,1.2,32.1,whscomp_fy1967,7,DD350 net prime contract awards
+1967,13,13,SPERRY RAND CORP.,484.1,millions,484.1,1.2,,whscomp_fy1967,7,DD350 net prime contract awards
+1967,14,14,"RAYMOND INTERNATIONAL, INC.; MORRISON-KNUDSEN CO., INC.; BROWN & ROOT, INC.; & J. A. JONES CONSTRUCTION CO.",462.5,millions,462.5,1.2,34.5,whscomp_fy1967,7,DD350 net prime contract awards
+1967,15,15,WESTINGHOUSE ELECTRIC CORP.,453.1,millions,453.1,1.2,35.7,whscomp_fy1967,7,DD350 net prime contract awards
+1967,16,16,AVCO CORP.,448.6,millions,448.6,1.1,36.8,whscomp_fy1967,7,DD350 net prime contract awards
+1967,17,17,HUGHES AIRCRAFT CO.,419.5,millions,419.5,1.1,37.9,whscomp_fy1967,7,DD350 net prime contract awards
+1967,18,18,FORD MOTOR CO.,403.8,millions,403.8,1.0,38.9,whscomp_fy1967,7,DD350 net prime contract awards
+1967,19,19,RAYTHEON CO.,403.3,millions,403.3,1.0,39.9,whscomp_fy1967,7,DD350 net prime contract awards
+1967,20,20,"HONEYWELL, INC.",313.7,millions,313.7,0.8,40.7,whscomp_fy1967,8,DD350 net prime contract awards
+1967,21,21,NORTHROP CORP.,306.4,millions,306.4,0.8,41.5,whscomp_fy1967,8,DD350 net prime contract awards
+1967,22,22,KAISER INDUSTRIES CORP.,305.7,millions,305.7,0.8,42.3,whscomp_fy1967,8,DD350 net prime contract awards
+1967,23,23,BENDIX CORP.,296.1,millions,296.1,0.8,43.1,whscomp_fy1967,8,DD350 net prime contract awards
+1967,24,24,MARTIN MARIETTA CORP.,290.2,millions,290.2,0.7,43.8,whscomp_fy1967,8,DD350 net prime contract awards
+1967,25,25,RYAN AERONAUTICAL CO.,290.1,millions,290.1,0.7,44.5,whscomp_fy1967,8,DD350 net prime contract awards
+1967,26,26,GENERAL TIRE & RUBBER CO.,273.1,millions,273.1,0.7,45.2,whscomp_fy1967,8,DD350 net prime contract awards
+1967,27,27,RADIO CORP. OF AMERICA,268.4,millions,268.4,0.7,45.9,whscomp_fy1967,8,DD350 net prime contract awards
+1967,28,28,INTERNATIONAL TELEPHONE & TELEGRAPH CORP,255.2,millions,255.2,0.7,46.6,whscomp_fy1967,9,DD350 net prime contract awards
+1967,29,29,OGDEN CORP.,236.7,millions,236.7,0.6,47.2,whscomp_fy1967,9,DD350 net prime contract awards
+1967,30,30,STANDARD OIL CO. (NEW JERSEY),235.1,millions,235.1,0.6,47.8,whscomp_fy1967,9,DD350 net prime contract awards
+1967,31,31,"UNIROYAL, INC.",217.3,millions,217.3,0.6,48.4,whscomp_fy1967,9,DD350 net prime contract awards
+1967,32,32,COLLINS RADIO CO.,201.6,millions,201.6,0.5,48.9,whscomp_fy1967,9,DD350 net prime contract awards
+1967,33,33,"HERCULES, INC.",195.2,millions,195.2,0.5,49.4,whscomp_fy1967,9,DD350 net prime contract awards
+1967,34,34,INTERNATIONAL BUSINESS MACHINES CORP.,194.9,millions,194.9,0.5,49.9,whscomp_fy1967,9,DD350 net prime contract awards
+1967,35,35,NEWPORT NEWS SHIPBUIDING & DRY DOCK CO.,188.5,millions,188.5,0.5,50.4,whscomp_fy1967,9,DD350 net prime contract awards
+1967,36,36,"LITTON INDUSTRIES, INC.",180.3,millions,180.3,0.5,50.9,whscomp_fy1967,10,DD350 net prime contract awards
+1967,37,37,du PONT (E. I.) de NEMOURS & CO.,179.6,millions,179.6,0.5,51.4,whscomp_fy1967,10,DD350 net prime contract awards
+1967,38,38,THIOKOL CHEMICAL CORP.,172.7,millions,172.7,0.4,51.8,whscomp_fy1967,10,DD350 net prime contract awards
+1967,39,39,F M C CORP.,169.7,millions,169.7,0.4,52.2,whscomp_fy1967,10,DD350 net prime contract awards
+1967,40,40,CHRYSLER CORP.,164.7,millions,164.7,0.4,52.6,whscomp_fy1967,10,DD350 net prime contract awards
+1967,41,41,GOODYEAR TIRE & RUBBER CO.,154.5,millions,154.5,0.4,53.0,whscomp_fy1967,10,DD350 net prime contract awards
+1967,42,42,OLIN MATHIESON CHEMICAL CORP.,154.3,millions,154.3,0.4,53.4,whscomp_fy1967,10,DD350 net prime contract awards
+1967,43,43,STANDARD OIL CO. (CALIFORNIA),152.8,millions,152.8,0.4,53.8,whscomp_fy1967,10,DD350 net prime contract awards
+1967,44,44,"DAY & ZIMMERMAN, INC.",142.2,millions,142.2,0.4,54.2,whscomp_fy1967,10,DD350 net prime contract awards
+1967,45,45,GENERAL TELEPHONE & ELECTRONICS CORP.,138.5,millions,138.5,0.4,54.6,whscomp_fy1967,11,DD350 net prime contract awards
+1967,46,46,MORRISON-KNUDSEN CO.,135.7,millions,135.7,0.3,54.9,whscomp_fy1967,11,DD350 net prime contract awards
+1967,47,47,"NORRIS INDUSTRIES, INC.",127.6,millions,127.6,0.3,55.2,whscomp_fy1967,11,DD350 net prime contract awards
+1967,48,48,GENERAL PRECISION EQUIPMENT CORP.,124.2,millions,124.2,0.3,55.5,whscomp_fy1967,11,DD350 net prime contract awards
+1967,49,49,"TEXACO, INC.",124.2,millions,124.2,0.3,55.8,whscomp_fy1967,11,DD350 net prime contract awards
+1967,50,50,"SANDERS ASSOCIATES, INC.",124.0,millions,124.0,0.3,,whscomp_fy1967,11,DD350 net prime contract awards
+1967,51,51,"T R W, INC.",120.5,millions,120.5,0.3,56.4,whscomp_fy1967,11,DD350 net prime contract awards
+1967,52,52,ASIATIC PETROLEUM CORP.,117.2,millions,117.2,0.3,56.7,whscomp_fy1967,11,DD350 net prime contract awards
+1967,53,53,SIGNAL OIL & GAS CO.,116.8,millions,116.8,0.3,57.0,whscomp_fy1967,11,DD350 net prime contract awards
+1967,54,54,"HARVEY ALUMINUM, INC.",116.5,millions,116.5,0.3,57.3,whscomp_fy1967,12,DD350 net prime contract awards
+1967,55,55,"PAN AMERICAN WORLD AIRWAYS, INC.",115.1,millions,115.1,0.3,57.6,whscomp_fy1967,12,DD350 net prime contract awards
+1967,56,56,MOBIL OIL CORP.,109.3,millions,109.3,0.3,57.9,whscomp_fy1967,12,DD350 net prime contract awards
+1967,57,57,EASTMAN KODAK CO.,108.7,millions,108.7,0.3,58.2,whscomp_fy1967,12,DD350 net prime contract awards
+1967,58,58,MASON & HANGER-SILAS MASON CO.,108.4,millions,108.4,0.3,58.5,whscomp_fy1967,12,DD350 net prime contract awards
+1967,59,59,"PACIFIC ARCHITECTS & ENGINEERS, INC.",106.9,millions,106.9,0.3,58.8,whscomp_fy1967,12,DD350 net prime contract awards
+1967,60,60,"LEAR SIEGLER, INC.",100.8,millions,100.8,0.3,59.1,whscomp_fy1967,12,DD350 net prime contract awards
+1967,61,61,MAGNAVOX CO.,98.5,millions,98.5,0.3,59.4,whscomp_fy1967,12,DD350 net prime contract awards
+1967,62,62,MASSACHUSETTS INSTITUTE OF TECHNOLOGY,94.9,millions,94.9,0.2,59.6,whscomp_fy1967,12,DD350 net prime contract awards
+1967,63,63,AMERICAN MACHINE & FOUNDRY CO.,94.1,millions,94.1,0.2,59.8,whscomp_fy1967,12,DD350 net prime contract awards
+1967,64,64,"TEXAS INSTRUMENTS, INC.",93.7,millions,93.7,0.2,60.0,whscomp_fy1967,12,DD350 net prime contract awards
+1967,65,65,FAIRCHILD HILLER CORP.,93.5,millions,93.5,0.2,60.2,whscomp_fy1967,12,DD350 net prime contract awards
+1967,66,66,CURTISS-WRIGHT CORP.,90.8,millions,90.8,0.2,60.4,whscomp_fy1967,12,DD350 net prime contract awards
+1967,67,67,"TELEDYNE, INC.",87.8,millions,87.8,0.2,60.6,whscomp_fy1967,12,DD350 net prime contract awards
+1967,68,68,DILLINGHAM OVERSEAS CORP. & H. B. ZACHRY CO.,87.6,millions,87.6,0.2,60.8,whscomp_fy1967,12,DD350 net prime contract awards
+1967,69,69,CHAMBERLAIN CORP.,74.0,millions,74.0,0.2,61.0,whscomp_fy1967,12,DD350 net prime contract awards
+1967,70,70,"FLYING TIGER LINE, INC.",73.4,millions,73.4,0.2,61.2,whscomp_fy1967,12,DD350 net prime contract awards
+1967,71,71,INTERNATIONAL HARVESTER CO.,72.7,millions,72.7,0.2,61.4,whscomp_fy1967,13,DD350 net prime contract awards
+1967,72,72,FEDERAL CARTRIDGE CORP.,72.4,millions,72.4,0.2,61.6,whscomp_fy1967,13,DD350 net prime contract awards
+1967,73,73,JOHNS HOPKINS UNIVERSITY,71.1,millions,71.1,0.2,61.8,whscomp_fy1967,13,DD350 net prime contract awards
+1967,74,74,AEROSPACE CORP.,70.8,millions,70.8,0.2,62.0,whscomp_fy1967,13,DD350 net prime contract awards
+1967,75,75,DOW CHEMICAL CO.,67.0,millions,67.0,0.2,62.2,whscomp_fy1967,13,DD350 net prime contract awards
+1967,76,76,"CONTINENTAL AIRLINES, INC.",65.7,millions,65.7,0.2,62.4,whscomp_fy1967,13,DD350 net prime contract awards
+1967,77,77,WHITE MOTOR CORP.,64.7,millions,64.7,0.2,62.6,whscomp_fy1967,13,DD350 net prime contract awards
+1967,78,78,CONDEC CORP.,63.0,millions,63.0,0.2,62.8,whscomp_fy1967,13,DD350 net prime contract awards
+1967,79,79,WESTERN UNION TELEGRAPH CO.,62.4,millions,62.4,0.2,63.0,whscomp_fy1967,13,DD350 net prime contract awards
+1967,80,80,EMERSON ELECTRIC CO.,62.2,millions,62.2,0.2,63.2,whscomp_fy1967,13,DD350 net prime contract awards
+1967,81,81,FIRESTONE TIRE & RUBBER CO.,61.3,millions,61.3,0.2,63.4,whscomp_fy1967,13,DD350 net prime contract awards
+1967,82,82,BETHLEHEM STEEL CORP.,60.3,millions,60.3,0.2,63.6,whscomp_fy1967,13,DD350 net prime contract awards
+1967,83,83,"AIRLIFT INTERNATIONAL, INC.",59.0,millions,59.0,0.2,63.8,whscomp_fy1967,13,DD350 net prime contract awards
+1967,84,84,HUGHES TOOL CO.,58.6,millions,58.6,0.1,63.9,whscomp_fy1967,13,DD350 net prime contract awards
+1967,85,85,CESSNA AIRCRAFT CO.,56.7,millions,56.7,0.1,64.0,whscomp_fy1967,13,DD350 net prime contract awards
+1967,86,86,ATLANTIC RESEARCH CORP.,56.5,millions,56.5,0.1,64.1,whscomp_fy1967,13,DD350 net prime contract awards
+1967,87,87,"SVERDRUP & PARCEL, INC.",56.5,millions,56.5,0.1,64.2,whscomp_fy1967,14,DD350 net prime contract awards
+1967,88,88,AMERICAN MFG. CO. OF TEXAS,54.9,millions,54.9,0.1,64.3,whscomp_fy1967,14,DD350 net prime contract awards
+1967,89,89,"STEVENS (J. P.) & CO., INC.",53.4,millions,53.4,0.1,64.4,whscomp_fy1967,14,DD350 net prime contract awards
+1967,90,90,VINNELL CORP.,53.1,millions,53.1,0.1,64.5,whscomp_fy1967,14,DD350 net prime contract awards
+1967,91,91,WESTINGHOUSE AIR BRAKE CO.,51.9,millions,51.9,0.1,64.6,whscomp_fy1967,14,DD350 net prime contract awards
+1967,92,92,SYSTEM DEVELOPMENT CORP.,50.4,millions,50.4,0.1,64.7,whscomp_fy1967,14,DD350 net prime contract awards
+1967,93,93,"NORTHWEST AIRLINES, INC.",50.3,millions,50.3,0.1,64.8,whscomp_fy1967,14,DD350 net prime contract awards
+1967,94,94,GULF OIL CORP.,49.9,millions,49.9,0.1,64.9,whscomp_fy1967,14,DD350 net prime contract awards
+1967,95,95,SMITH INVESTMENT CO.,48.5,millions,48.5,0.1,65.0,whscomp_fy1967,14,DD350 net prime contract awards
+1967,96,96,"MOTOROLA, INC.",47.8,millions,47.8,0.1,65.1,whscomp_fy1967,14,DD350 net prime contract awards
+1967,97,97,CITIES SERVICE CO.,47.5,millions,47.5,0.1,65.2,whscomp_fy1967,14,DD350 net prime contract awards
+1967,98,98,"TUMPANE CO., INC.",46.9,millions,46.9,0.1,65.3,whscomp_fy1967,14,DD350 net prime contract awards
+1967,99,99,UNION CARBIDE CORP.,46.8,millions,46.8,0.1,65.4,whscomp_fy1967,14,DD350 net prime contract awards
+1967,100,100,MAXSON ELECTRONICS CORP.,46.0,millions,46.0,0.1,65.5,whscomp_fy1967,14,DD350 net prime contract awards

@@ -24,3 +24,12 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1961,14,total,dollars,307.4,page_image+component_sum+rank_order,"file_1960 p17: component 307.4 clear; total must be at or below rank 13 at 307.7"
 1961,61,total,dollars,46.8,page_image+component_sum,"file_1960 p21 at 250 dpi: components 0.3+0.2+4.8+0.5+40.8+0.2=46.8; image consistent with 46.8"
 1961,76,total,name,RICHFIELD OIL CORP.,name_completion,first letter damaged; name only
+1967,13,total,cum_pct,,illegible_kept_missing,passes disagree on damaged last digit; cum_pct not used in analysis
+1967,50,total,cum_pct,,illegible_kept_missing,second digit damaged in both passes
+1967,56,total,dollars,109.3,pass_b_reading+arithmetic_candidate,"pass B reads 3 at 300 dpi; pass A candidates 109.2 or 109.3; printed top-100 total minus the other 99 totals is 109.3"
+1967,57,total,cum_pct,58.2,pass_b_reading+arithmetic_candidate,pass B reads 58.2; pass A candidate 58.2
+1962,7,total,dollars,662.7,component_sum+arithmetic_candidate,"components 661.1+1.6=662.7; both passes list 662.7 as a candidate"
+1962,20,total,dollars,269.1,conflicting_constraints,"file_1961 p8 at 250 dpi: second digit overstruck. Components 110.1+159.0=269.1 and printed pct 1.1 support 269.1; top-100 residual favors 259.1 but FY1962 also has a printed component/total gap at rank 92. ALT=259.1; effect on any share is under 0.04 points"
+1962,45,total,name,"LITTON INDUSTRIES, INC.",pass_b_reading,name partly illegible in pass A; name only
+1962,48,total,dollars,86.8,component_sum+rank_order,"components 85.4+1.4=86.8; lies between rank 47 at 87.1 and rank 49 at 86.6"
+1962,49,total,dollars,86.6,component_sum+rank_order,"components 72.2+13.3+1.1+c/=86.6; lies between 86.8 and rank 50 at 83.8"
