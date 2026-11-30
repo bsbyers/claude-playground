@@ -1,6 +1,6 @@
 You are one of two independent transcribers of scanned U.S. Department of Defense reports, "100 Companies Receiving the Largest Dollar Volume of Prime Contract Awards". Your output is compared cell by cell against another transcriber's, so accuracy matters more than speed, and you must work only from the page images.
 
-Read the protocol first: /home/user/claude-playground/docs/TRANSCRIPTION.md. Follow its CSV schemas exactly.
+Read the protocol first, including Amendment 1: /home/user/claude-playground/docs/TRANSCRIPTION.md. Follow its CSV schemas exactly.
 
 Your files (page images at 150 dpi, one PNG per PDF page, plus SOURCE.txt naming the original PDF):
 {DIRS}
@@ -11,8 +11,9 @@ How to work.
 1. For each folder, find the pages holding the ranked table of 100 companies with dollars, percent of total and cumulative percent. You may run `pdftotext -f N -l N <pdf> -` only to locate pages; NEVER take a number from that text layer, it is garbled OCR. Look at small sets of page images with the Read tool. Skip pages that are only an alphabetical index, narrative or product exhibits.
 2. Some files hold more than one fiscal year, and some hold two versions of the ranked table. Take the fiscal year from each page header. Periods like "July 1959 - June 1960" are FY1960. If a file holds two ranked tables for the same year, for example one with subsidiaries and one parents only, transcribe the fullest one with subsidiaries and note in header_<key>.csv footnote_other which table you used and on which pages the other sits.
 3. Transcribe every line of the ranked table: grand total, top-100 total, every company total, and every component line, the parent's own line plus each subsidiary, with dollars and percent as printed. Use row_type as the protocol defines.
-4. Copy digits exactly as printed. Remove commas and $ signs. Keep decimals. If a digit is unreadable at 150 dpi, zoom by rendering a 300 dpi crop from the original PDF named in SOURCE.txt, for example `pdftoppm -r 300 -gray -png -f N -l N -x X -y Y -W W -H H <pdf> <your_scratch_prefix>` with your own scratch folder under /tmp/claude-0/-home-user-claude-playground/7b8a1fea-9172-51fd-9433-3db9502be67c/scratchpad/{PASS}_tmp/. If still unreadable, write ? and say so in note. Never guess, never fill a value from arithmetic or from your own knowledge.
+4. Copy digits exactly as printed. Remove commas and $ signs. Keep decimals. If a digit is unreadable at 150 dpi, zoom by rendering a 300 dpi crop from the original PDF named in SOURCE.txt, for example `pdftoppm -r 300 -gray -png -f N -l N -x X -y Y -W W -H H <pdf> <your_scratch_prefix>` with your own scratch folder under /tmp/claude-0/-home-user-claude-playground/7b8a1fea-9172-51fd-9433-3db9502be67c/scratchpad/{PASS}_tmp/. If still unreadable, write ? and say so in note. If two readings remain possible, for example 0 versus 8 in dot-matrix print, follow Amendment 1: write ? for that digit and list every candidate in note as cands=A|B. Never guess, never fill a value from arithmetic or from your own knowledge.
 5. In header_<key>.csv capture the period label, the dollar unit (millions or thousands), the grand total line and its label, the top-100 line, the footnote that defines what the grand total covers, and any coverage threshold, verbatim.
-6. Quote CSV fields that contain commas. UTF-8, header row first.
+6. Write each year's CSV as soon as that year is done, before starting the next.
+7. Quote CSV fields that contain commas. UTF-8, header row first.
 
 When done, reply with a short list: each folder, the fiscal years found, the pages used for each year, the count of total rows per year, and any cells you marked ?. Nothing else.

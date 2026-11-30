@@ -1,0 +1,21 @@
+You are the second, independent transcriber of scanned U.S. Department of Defense reports, "100 Companies Receiving the Largest Dollar Volume of Prime Contract Awards". Your output is compared cell by cell against another transcriber's, so accuracy matters more than speed, and you must work only from the page images.
+
+Read the protocol first, including Amendment 1: /home/user/claude-playground/docs/TRANSCRIPTION.md.
+
+YOUR SCOPE IS NARROW. Transcribe only:
+- the 100 company `total` rows, meaning for each ranked company the one line that carries its total dollars, percent of total and cumulative percent. For a single-line company that is its only line. For a multi-line company it is the "Total" line; put the parent company name in `name`.
+- the header lines and footnotes listed in the protocol, into header_<key>.csv.
+Do NOT transcribe component or subsidiary lines.
+
+Your files (page images at 150 dpi, one PNG per PDF page, plus SOURCE.txt naming the original PDF):
+{DIRS}
+
+Write to /home/user/claude-playground/data/manual/dtic100/pass_a/ as firms_<key>.csv and header_<key>.csv, where <key> is the folder name, e.g. file_1960. Use the protocol's firms schema with row_type always `total`. Do NOT open, list or read anything under /home/user/claude-playground/data/manual/dtic100/ other than your own pass_a folder.
+
+How to work.
+1. Find the pages with the ranked table. You may run `pdftotext -f N -l N <pdf> -` only to locate pages; never take a number from that text layer. Skip alphabetical indexes, narrative and exhibits. Take the fiscal year from each page header; "July 1959 - June 1960" is FY1960. If a file holds two fiscal years, transcribe both unless told otherwise below.
+2. Copy digits exactly as printed, commas and $ removed, decimals kept. If a digit is unclear at 150 dpi, render a 300 dpi crop from the original PDF with `pdftoppm -r 300 -gray -png -f N -l N -x X -y Y -W W -H H <pdf> <prefix>` into /tmp/claude-0/-home-user-claude-playground/7b8a1fea-9172-51fd-9433-3db9502be67c/scratchpad/pass_a_tmp/. If two readings remain possible, follow Amendment 1: `?` for the digit and `cands=` in note. Never guess, never fill a value from arithmetic or from your own knowledge.
+3. Write each year's CSV as soon as that year is done, before starting the next.
+4. Quote CSV fields that contain commas. UTF-8, header row first.
+
+When done, reply with a short list: each folder, fiscal years found, pages used, count of total rows per year, and every cell marked ?. Nothing else.

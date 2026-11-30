@@ -3,6 +3,5 @@ __pycache__/
 .DS_Store
 # Bulk downloads too large for git; hashes stay in manifests
 data/raw/usaspending/bulk/
-data/interim/
 data/raw/bea/NipaDataQ.txt
 data/raw/bea/NipaDataA.txt

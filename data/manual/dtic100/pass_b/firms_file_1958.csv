@@ -2,7 +2,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1958,4,,total,U. S. TOTAL,21794.8,100.0,100.0,grand total; footnote a/
 1958,4,,total,"TOTAL, 100 COMPANIES AND THEIR SUBSIDIARIES",16164.3,74.2,74.2,top-100 total; footnote b/
 1958,4,1,total,BOEING AIRPLANE CO.,2131.0,9.8,9.8,
-1958,4,2,component,GENERAL DYNAMICS CORP.,1362.6,6.4,,
+1958,4,2,component,GENERAL DYNAMICS CORP.,13?2.6,6.4,,third digit overtyped/smudged at 600 dpi (reads like 6 over 8)
 1958,4,2,component,"Electronic Control Systems, Inc.",0.6,d/,,
 1958,4,2,total,GENERAL DYNAMICS CORP.,1383.2,6.4,16.2,
 1958,4,3,total,GENERAL ELECTRIC CO.,783.4,3.6,19.8,

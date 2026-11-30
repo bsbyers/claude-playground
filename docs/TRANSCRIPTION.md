@@ -46,3 +46,17 @@ Footnotes and coverage text are copied verbatim.
 3. Components sum to the company total within one unit of the last printed digit times the number of components.
 4. The sum of the 100 totals equals the printed top-100 total within rounding.
 5. Exactly 100 ranks, unless the page shows ties.
+
+## Amendment 1, 2026-11-30
+
+Reason. The first launch ran 20 agents at once and all stopped on a usage limit after about ten minutes. One agent also stopped on the FY1974 dot-matrix print, where 0 and 8 look alike even at 300 dpi.
+
+Changes.
+
+- Pass B is the full transcription, every line, as above.
+- Pass A keys only the 100 company `total` rows and the header lines. Component lines are single-keyed and verified by check 3, components summing to the company total, instead of a second keying. The analysis uses company totals; components are used only to split lineage.
+- Ambiguous glyphs. If a digit could be one of two characters, write `?` for that digit and put every candidate reading in `note` as `cands=1846288|1846208`. The checks pick the candidate that satisfies the cumulative, percent and sum constraints. Each such pick is logged in `resolutions.csv` with method `arithmetic_candidate`. A pick is made only between readings the transcriber saw on the page, never by solving for a free value.
+- Both passes now run on the same model family, so pass independence rests on separate contexts and the arithmetic checks.
+- Agents run in waves of about eight, two report years per full-pass agent.
+
+Kept from before. Pass B outputs for files 1958, 1959, 1960 and 1966 finished before the limit and are kept. Partial outputs were deleted.

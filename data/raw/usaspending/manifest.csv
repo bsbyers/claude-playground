@@ -1,2 +1,0 @@
-source_id,fiscal_year,origin,kind,title,url,retrieved,sha256,bytes,file,rows,rows_fy_mismatch,net_obligation_total
-usas_dod_fy2024,2024,USAspending award data archive,zip_deleted_after_agg,"DoD contracts transactions FY2024, snapshot 20261106",https://files.usaspending.gov/award_data_archive/FY2024_097_Contracts_Full_20261106.zip,2026-11-30,af31e62ead7d162e94ccd4b09160a0f7a447d068b29baced87ebe94096dbcbb3,1065704428,data/interim/usaspending/dod_contracts_fy2024.csv.gz,4437183,0,492328938606.06

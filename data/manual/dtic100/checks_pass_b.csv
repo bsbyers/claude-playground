@@ -1,0 +1,33 @@
+fiscal_year,seq,rank,name,check,detail
+1960,42,42,GENERAL PRECISION EQUIPMENT CORP.,pct_vs_dollars,implied 0.342 printed 0.4
+1960,54,54,OGDEN CORP.,pct_vs_dollars,implied 0.242 printed 0.3
+1960,82,82,HAYES AIRCRAFT CORP.,pct_vs_dollars,implied 0.143 printed 0.2
+1960,92,92,FIRESTONE TIRE & RUBBER CO.,cum_step,cum 72.5 prev 72.6 pct 0.1
+1960,92,92,FIRESTONE TIRE & RUBBER CO.,cum_decreasing,72.6->72.5
+1960,,,,sum_vs_top100,sum 15387.0 printed 15410.4
+1961,1,1,GENERAL DYNAMICS CORP.,pct_vs_dollars,implied 6.436 printed 6.5
+1961,2,2,"NORTH AMERICAN AVIATION, INC.",pct_vs_dollars,implied 5.276 printed 5.2
+1961,7,7,UNITED AIRCRAFT CORP.,pct_vs_dollars,implied 2.756 printed 2.7
+1961,8,8,AMERICAN TELEPHONE & TELEGRAPH CO.,pct_vs_dollars,implied 2.426 printed 2.5
+1961,20,20,BENDIX CORP.,pct_vs_dollars,implied 1.176 printed 1.1
+1961,56,56,GARRETT CORP.,pct_vs_dollars,implied 0.264 printed 0.2
+1961,79,79,MAGNAVOX CO.,pct_vs_dollars,implied 0.143 printed 0.2
+1961,,,,sum_vs_top100,sum 16794.9 printed 16841.9
+1966,17,17,Total,pct_vs_dollars,implied 1.040 printed 1.1
+1966,34,34,Total,pct_vs_dollars,implied 0.542 printed 0.6
+1966,55,55,Total,pct_vs_dollars,implied 0.258 printed 0.2
+1966,83,83,GENERAL TIME CORP.,pct_vs_dollars,implied 0.143 printed 0.2
+1966,,,,sum_vs_top100,sum 21230.8 printed 21400.8
+1974,1,1,GENERAL DYNAMICS CORP,components_sum,sum 1853203.000 total 1853195.0
+1974,3,3,MCDONNELL DOUGLAS CORP,pct_vs_dollars,implied 4.044 printed 3.91
+1974,4,4,UNITED AIRCRAFT CORP,components_sum,sum 1212108.000 total 1212028.0
+1974,5,5,GENERAL ELECTRIC CO,components_sum,sum 1211479.000 total 1211399.0
+1974,7,7,"LITTON INDUSTRIES, INC",components_sum,sum 1005720.000 total 925762.0
+1974,9,9,ROCKWELL INTERNATIONAL CORP,components_sum,sum 819251.000 total 819243.0
+1974,,,,sum_vs_top100,sum 11516204.0 printed 24023718.0
+1974,,,,company_count,10
+1989,29,29,FOUNDATION HEALTH CORPORATION,pct_vs_dollars,implied 0.496 printed 0.43
+1989,42,42,MORRISON KNUDSEN CORPORATION,cum_step,cum 57.87 prev 56.57 pct 0.3
+1989,43,43,MITRE CORPORATION,cum_step,cum 57.17 prev 57.87 pct 0.3
+1989,43,43,MITRE CORPORATION,cum_decreasing,57.87->57.17
+1989,,,,company_count,48

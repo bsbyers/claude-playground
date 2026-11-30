@@ -67,6 +67,7 @@ Set before the analysis. Keep them fixed.
 6. Inconsistent definitions. Defense venture 2025 appeared as $8.8B Crunchbase, $19B PitchBook A&D, $49.1B PitchBook broad. Rule: never place different universes side by side without definitions.
 7. Conflicting figures for one quantity. DoD S&T FY2025 as $21.5B and $18.9B. Rule: resolve to one source and record why.
 8. Unverified history. Rule: every date needs a primary source.
+10. Backfilled identities. USAspending parent and recipient names reflect current registrations, not who owned a firm when the money moved. Rule: use the `_raw` as-reported fields for any contemporaneous roll-up, and treat current names as anachronistic.
 9. Undocumented judgment calls. Rule: every merger lineage assignment needs a dated M&A source, or goes in an "uncertain" class.
 
 ## 4. Repository layout

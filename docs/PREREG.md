@@ -145,4 +145,10 @@ This tests claim 1. It has two distinct readings, and the result decides which w
 
 ## Amendment log
 
-None yet.
+### Amendment A-1, 2026-11-30, before any FPDS-era share was computed
+
+- What changed. The FPDS-era parent roll-up. PREREG A1 said "parent UEI". USAspending's parent UEI and parent name, and even its recipient name, are backfilled from current registrations. FY2010 Sikorsky and Goodrich appear under RTX CORPORATION, and FY2010 Computer Sciences Corporation work appears under GENERAL DYNAMICS INFORMATION TECHNOLOGY. Using them would credit today's owners with past dollars, which builds consolidation into the data.
+- Primary parent, now. The contemporaneous parent as reported on each transaction, `recipient_parent_name_raw`, normalized, with name variants merged by a documented rules file `data/manual/fpds_parent_rules.csv`. This matches the DD350 convention, corporate structure at fiscal year end, as closely as transaction data allow.
+- Joint ventures. A 50/50 JV, such as United Launch Alliance or Bell Boeing, is split half to each parent, as the DD350 reports did per their footnotes.
+- Robustness, now. The backfilled USAspending parent UEI is reported as an alternative case, labeled as anachronistic.
+- Seen before this amendment. Top-15 lists of FY2010 and FY2024 parent IDs, viewed to diagnose the problem. No share, CR-N or HHI had been computed.
