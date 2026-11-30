@@ -1,0 +1,11 @@
+fiscal_year,field,value,pdf_page
+1976,period_label,Fiscal Year 1976 (1 July 1975 - 30 June 1976),8
+1976,dollar_unit,thousands,8
+1976,grand_total_label,TOTAL a/,8
+1976,grand_total_dollars,41976122,8
+1976,grand_total_pct,100.00,8
+1976,top100_dollars,28940541,8
+1976,top100_pct,6?.95 (cands=68.95|69.95),8
+1976,footnote_total_definition,"a/ The data include debit and credit procurement actions of $10,000 or more, world wide, under military supply, service and construction contracts. Procurement actions include definitive contracts, the obligated portions of letter contracts, purchase orders, job orders, task orders, delivery orders, and any other orders against existing contracts. The data do not include that part of indefinite quantity contracts that have not been translated into specific orders on business firms, nor do they include purchase commitments or pending cancellations that have not yet become mutually binding agreements between the government and the company.",19
+1976,footnote_other,"Only one ranked table (with subsidiaries) on pages 8-18 (printed pages 7-17); page 7 is an alphabetical index of parent companies with ranks (not transcribed); page 19 holds footnotes. Other footnotes. b/ The assignment of subsidiaries to parent companies is based on stock ownership of 50% or more by the parent company, as indicated by data published in standard industrial reference sources. The company totals do not include contracts made by other U. S. Government agencies and financed with Department of Defense funds, or contracts awarded in foreign nations through their respective governments. The company names and corporate structures are those in effect as of 30 June 1976 and for purposes of this report company names have been retained unless specific knowledge was available that a company had been merged into the parent or absorbed as a division with loss of company identity. Only those subsidiaries are shown for which procurement actions have been reported. c/ Stock ownership is equally divided between Standard Oil Co. of California and Texaco, Inc. d/ Stock ownership is equally divided between Morrison-Knudsen Co., Inc. and Kaiser Industries Corp.",19
+1976,coverage_threshold,"procurement actions of $10,000 or more, world wide (p. 19 footnote a/)",19
