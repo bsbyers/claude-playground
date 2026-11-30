@@ -60,7 +60,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,10,11,component,RAYTHEON TECHNICAL ASSISTANCE CO,5291,,,
 1977,10,11,component,UNITED ENGINEERS + CONSTRUCTORS,718,,,
 1977,10,11,total,RAYTHEON CO,1040927,2.07,32.55,
-1977,10,12,component,WESTINGHOUSE ELECTRIC CORP,?01080,,,cands=601080
+1977,10,12,component,WESTINGHOUSE ELECTRIC CORP,?01080,,,cands=601080|801080
 1977,10,12,component,THERMO KING CORP,19,,,
 1977,10,12,component,WESTINGHOUSE ELECTRIC SUPPLY CO,852,,,
 1977,10,12,component,WESTINGHOUSE LEARNING CORP,177,,,
@@ -98,7 +98,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,11,18,component,TODD SHIPYARDS CORP,466945,,,
 1977,11,18,component,"DESIGNERS + PLANNERS, INC",1457,,,
 1977,11,18,total,TODD SHIPYARDS CORP,468402,0.93,41.37,
-1977,11,19,component,AMERICAN TELEPHONE + TELEGRAPH CO,270?63,,,fourth digit glyph ambiguous; cands=270063
+1977,11,19,component,AMERICAN TELEPHONE + TELEGRAPH CO,270?63,,,fourth digit glyph ambiguous; cands=270063|270363
 1977,11,19,component,AMERICAN BELL INTERNATIONAL INC,16841,,,
 1977,11,19,component,CHESAPEAKE + POTOMAC TEL CO OF DC,34561,,,
 1977,11,19,component,ILLINOIS BELL TEL CO,286,,,
@@ -364,7 +364,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,16,59,component,KAISER STEEL CORP,904,,,
 1977,16,59,component,NATIONAL STEEL + SHIPBUILDING CO d/,107033,,,
 1977,16,59,total,KAISER INDUSTRIES CORP,115767,0.23,60.99,
-1977,16,60,component,AVCO CORP,9700?,,,last digit glyph damaged; cands=97000
+1977,16,60,component,AVCO CORP,9700?,,,last digit glyph damaged; cands=97000|97003
 1977,16,60,component,AVCO EVERETT RESEARCH LABORATORY,12554,,,
 1977,16,60,total,AVCO CORP,109554,0.22,61.21,
 1977,16,61,component,NORRIS INDUSTRIES,106415,,,
@@ -422,10 +422,10 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,18,75,component,BELCHER OIL CO,3705,,,
 1977,18,75,component,BELCHER OIL CO OF CAPE CANAVERAL,2578,,,
 1977,18,75,component,BELCHER TERMINALS INC,443,,,
-1977,18,75,component,"COASTAL STATES MARKETING, INC",647?4,,,middle digit glyph damaged; cands=64704
+1977,18,75,component,"COASTAL STATES MARKETING, INC",647?4,,,middle digit glyph damaged; cands=64704|64734
 1977,18,75,component,GLEN PETROLEUM CORP,34,,,
 1977,18,75,component,LO-VACA GATHERING CO,5982,,,
-1977,18,75,component,UNION PETROLEUM CORP,?323,,,first digit glyph ambiguous; cands=6323
+1977,18,75,component,UNION PETROLEUM CORP,?323,,,first digit glyph ambiguous; cands=6323|5323
 1977,18,75,total,COASTAL STATES GAS CORP,83769,0.17,64.13,
 1977,18,76,component,MOTOROLA INC,81786,,,
 1977,18,76,component,MOTOROLA OVERSEAS CORP,478,,,
@@ -451,9 +451,9 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,18,84,component,"CUTLER-HAMMER, INC",75378,,,
 1977,18,84,component,"CONTROL SWITCH, INC",289,,,
 1977,18,84,total,"CUTLER-HAMMER, INC",75667,0.15,65.54,
-1977,19,85,component,LORAL CORP,69?39,,,third digit glyph damaged; cands=69839
+1977,19,85,component,LORAL CORP,69?39,,,third digit glyph damaged; cands=69839|69039
 1977,19,85,component,CONIC CORP,4150,,,"last digit glyph damaged, read as 0"
-1977,19,85,total,LORAL CORP,7?9?9,0.15,65.69,second and fourth digit glyphs damaged; cands=73989
+1977,19,85,total,LORAL CORP,7?9?9,0.15,65.69,second and fourth digit glyphs damaged; cands=73989|73909
 1977,19,86,total,U S + SOUTH AERICAN ENTERPRISES IN,73985,0.15,65.84,
 1977,19,87,component,EMERSON ELECTRIC CO,70608,,,
 1977,19,87,component,CHANCE A B CO,81,,,
@@ -491,7 +491,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,19,96,component,SUN CO INC,56532,,,
 1977,19,96,component,SUN SHIPBUILDING + DRY DOCK CO,9053,,,
 1977,19,96,total,SUN CO INC,65585,0.13,67.21,
-1977,20,97,total,SANDERS ASSOCIATES INC,64?16,0.13,67.34,first digit after comma damaged; cands=64816
+1977,20,97,total,SANDERS ASSOCIATES INC,64?16,0.13,67.34,first digit after comma damaged; cands=64816|64016
 1977,20,98,component,"A T O, INC",11917,,,
 1977,20,98,component,AMERICAN LA FRANCE INC,34,,,
 1977,20,98,component,INTERSTATE ELECTRONICS CORP,49981,,,
@@ -499,6 +499,6 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1977,20,98,total,"A T O, INC",61947,0.12,67.46,
 1977,20,99,total,TACOMA BOATBUILDING CO INC,61699,0.12,67.58,
 1977,20,100,component,PROCTOR + GAMBLE CO,,,,no amount printed on parent line
-1977,20,100,component,FOLGER COFFEE CO,140?5,,,third digit after comma damaged; cands=14035
+1977,20,100,component,FOLGER COFFEE CO,140?5,,,third digit after comma damaged; cands=14035|14085
 1977,20,100,component,PROCTOR + GAMBLE DISTRIBUTING CO,47571,,,
 1977,20,100,total,PROCTOR + GAMBLE CO,61???,0.12,67.7?,total dollars last three digits illegible; cum_pct last digit illegible
