@@ -294,7 +294,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1979,14,41,total,GENERAL TELEPHONE + ELECTRNCS CORP,227120,0.36,54.23,
 1979,14,42,component,GENERAL TIRE + RUBBER CO,824,,,
 1979,14,42,component,AEROJET GENERAL CORP,219171,,,
-1979,14,42,total,GENERAL TIRE + RUBBER CO,219995,0.35,54.58,rank printed as 42 without period
+1979,14,42,total,GENERAL TIRE + RUBBER CO,219995,0.35,54.58,
 1979,15,43,total,HARSCO CORP,218596,0.35,54.93,
 1979,15,44,component,GOODYEAR TIRE + RUBBER CO,47396,,,
 1979,15,44,component,GOODYEAR AEROSPACE CORP,170227,,,
@@ -358,14 +358,14 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1979,16,57,component,ROYAL DUTCH SHELL GROUP,,,,no amount printed on parent line
 1979,16,57,component,SHELL CHEMICAL INC,147,,,
 1979,16,57,component,SHELL CO OF THE ISLAND,283,,,
-1979,16,57,component,SHELL CURACAO N V,"4?,493",,,"cands=46,493|48,493"
+1979,16,57,component,SHELL CURACAO N V,4?493,,,cands=46493|48493
 1979,16,57,component,SHELL EASTERN PETROLEUM PTE LTD,51418,,,
 1979,16,57,component,SHELL FRANCAISE,23295,,,
-1979,16,57,component,SHELL INTERNATIONAL,"?,560",,,"cands=6,560|8,560"
+1979,16,57,component,SHELL INTERNATIONAL,?560,,,cands=6560|8560
 1979,16,57,component,SHELL NEDERLAND,67,,,
-1979,16,57,component,SHELL OIL CO,"2?,905",,,"cands=26,905|28,905"
+1979,16,57,component,SHELL OIL CO,2?905,,,cands=26905|28905
 1979,16,57,component,SHELL UK LTD,52,,,
-1979,16,57,total,ROYAL DUTCH SHELL GROUP,"15?,220",0.25,59.02,"cands=158,220|159,220"
+1979,16,57,total,ROYAL DUTCH SHELL GROUP,15?220,0.25,59.02,cands=158220|159220
 1979,16,58,component,EMERSON ELECTRIC CO,152893,,,
 1979,16,58,component,CHANCE A B CO,450,,,
 1979,16,58,component,RIDGE TOOL CO,46,,,
@@ -406,8 +406,8 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1979,17,68,component,AMOCO OIL CO,130206,,,
 1979,17,68,total,STANDARD OIL OF INDIANA,130256,0.21,61.59,
 1979,17,69,component,AGIP S P A,107353,,,
-1979,17,69,component,AGIP PETROLEUM CO INC,"1?,836",,,"cands=16,836|18,836"
-1979,17,69,total,AGIP S P A,"12?,189",0.20,61.79,"cands=124,189|126,189"
+1979,17,69,component,AGIP PETROLEUM CO INC,1?836,,,cands=16836|18836
+1979,17,69,total,AGIP S P A,12?189,0.20,61.79,cands=124189|126189
 1979,17,70,total,MASSACHUSETTS INSTITUTE TECHNOLOGY,125269,0.20,61.99,
 1979,17,71,component,SVERDRUP + PARCEL + ASSOCS INC,3862,,,
 1979,17,71,component,ARO INC,118085,,,
@@ -455,7 +455,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1979,18,84,component,TEXACO INTERNATIONAL TRADER INC,22891,,,
 1979,18,84,component,TEXACO UK LTD,7813,,,
 1979,18,84,total,TEXACO INC,90729,0.14,64.34,component sum 91229 is 500 above printed total; 6/8/9 glyphs unresolved in components; check fails for resolution
-1979,18,85,total,SANDERS ASSOCIATES INC,"8?,345",0.14,64.48,"cands=86,345|88,345"
+1979,18,85,total,SANDERS ASSOCIATES INC,8?345,0.14,64.48,cands=86345|88345
 1979,19,86,total,CHAMBERLAIN MFG CORP,86055,0.14,64.62,
 1979,19,87,component,HEWLETT PACKARD CO,85746,,,
 1979,19,87,component,DATAMEC CORP,84,,,
@@ -497,11 +497,11 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1979,19,97,component,"JONES (T A D) + CO, INC",582,,,
 1979,20,97,component,KOREA OIL CORP,31322,,,
 1979,20,97,component,GULF OIL CORP,,,,header line repeated on continuation page with no amount
-1979,20,97,total,GULF OIL CORP,"77,0?3",0.12,66.01,cands=77063|77083
+1979,20,97,total,GULF OIL CORP,770?3,0.12,66.01,cands=77063|77083
 1979,20,98,component,BEECH AIRCRAFT CORP,71553,,,
 1979,20,98,component,BEECH AEROSPACE SERVICES,5266,,,
 1979,20,98,component,"DENVER BEECHCRAFT, INC",76,,,
-1979,20,98,total,BEECH AIRCRAFT CORP,"76,89?",0.12,66.13,cands=76895|76896
+1979,20,98,total,BEECH AIRCRAFT CORP,7689?,0.12,66.13,cands=76895|76896
 1979,20,99,component,EATON CORP,1273,,,
 1979,20,99,component,CUTLER HAMMER INC,75429,,,
 1979,20,99,total,EATON CORP,76702,0.12,66.25,
