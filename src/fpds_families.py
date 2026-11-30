@@ -97,6 +97,14 @@ def main():
                     rows.append((fy, "backfilled_parent_uei", scope, k or "UNIDENTIFIED", round(v, 2)))
         print(fy, "done", flush=True)
     out = pd.DataFrame(rows, columns=["fiscal_year", "basis", "scope", "family", "net_obligation_usd"])
+    # Keep the 300 largest per group and one ALL_OTHER residual row, so the denominator,
+    # CR-N up to 100 and the HHI bounds are unchanged while the file stays small.
+    out = out.sort_values("net_obligation_usd", ascending=False)
+    out["rk"] = out.groupby(["fiscal_year", "basis", "scope"]).cumcount()
+    head = out[out.rk < 300]
+    tail = (out[out.rk >= 300].groupby(["fiscal_year", "basis", "scope"]).net_obligation_usd.sum()
+            .reset_index().assign(family="ALL_OTHER"))
+    out = pd.concat([head.drop(columns="rk"), tail])[["fiscal_year", "basis", "scope", "family", "net_obligation_usd"]]
     out.to_csv(ROOT / "data/clean/fpds_family_year.csv.gz", index=False)
     print("rows", len(out))
 

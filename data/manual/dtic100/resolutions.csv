@@ -33,3 +33,13 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1962,45,total,name,"LITTON INDUSTRIES, INC.",pass_b_reading,name partly illegible in pass A; name only
 1962,48,total,dollars,86.8,component_sum+rank_order,"components 85.4+1.4=86.8; lies between rank 47 at 87.1 and rank 49 at 86.6"
 1962,49,total,dollars,86.6,component_sum+rank_order,"components 72.2+13.3+1.1+c/=86.6; lies between 86.8 and rank 50 at 83.8"
+1968,2,total,dollars,1870197,pass_a_reading+component_sum+pct,"components 1858363+11834=1870197; 1870197/38826625=4.817% matches printed 4.82, 1878197 would print 4.84"
+1968,2,total,cum_pct,10.59,pass_a_reading+arithmetic,5.77+4.82=10.59
+1968,5,total,dollars,1100837,pass_a_reading+pct,"1100837/38826625=2.835% prints 2.84; 1105837 and 1109837 would print 2.85 and 2.86"
+1968,27,total,cum_pct,46.90,pass_a_reading+arithmetic,46.25+0.65=46.90
+1968,41,total,name,GENERAL TELEPHONE + ELECTN CORP,pass_b_reading,abbreviation as printed; name only
+1968,41,total,cum_pct,53.85,pass_a_reading+arithmetic,53.44+0.41=53.85
+1968,42,total,pct,0.40,pass_a_reading+arithmetic,154299/38826625=0.397%
+1968,55,total,dollars,123108,arithmetic_candidate,"pass B candidates 123100|123108|123180|123188; with Control Data at its component sum 56882, the 100 totals equal the printed top-100 total 26171192 only with 123108"
+1968,86,total,dollars,56882,pass_b_reading+component_sum,components 50225+1891+852+142+723+1785+1264=56882
+1968,96,total,cum_pct,,illegible_kept_missing,first decimal damaged in both passes

@@ -20,7 +20,7 @@ import re
 import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-PLACEHOLDER = re.compile(r"MISCELLANEOUS|UNDISCLOSED|^UNIDENTIFIED$|^MULTIPLE RECIPIENTS|REDACTED")
+PLACEHOLDER = re.compile(r"MISCELLANEOUS|UNDISCLOSED|^UNIDENTIFIED$|^ALL_OTHER$|^MULTIPLE RECIPIENTS|REDACTED")
 
 
 def measures(shares, denom_share_listed=None):
