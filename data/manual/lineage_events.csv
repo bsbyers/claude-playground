@@ -1,0 +1,39 @@
+event_id,date,event,acquirer_after,target,target_share_to_big5,status,source_type,source_ref,note
+E001,1954,Convair becomes a General Dynamics division,GENERAL DYNAMICS,CONVAIR,full,PENDING_SOURCE,dod_report_structure,,check FY1958 report lists Convair inside GD
+E002,1961,Martin and American-Marietta merge to Martin Marietta,MARTIN MARIETTA,MARTIN CO,full,PENDING_SOURCE,dod_report_structure,dtic100_fy1961 vs fy1962 parent names,MARTIN CO THE last seen FY1961; MARTIN MARIETTA CORP first seen FY1962 in clean data
+E003,1961,Ford acquires Philco,FORD MOTOR,PHILCO,full,PENDING_SOURCE,dod_report_structure,,FY1962 lists Philco under Ford; Philco-Ford Aerospace later to Loral then LM
+E004,1967,McDonnell and Douglas merge,MCDONNELL DOUGLAS,DOUGLAS AIRCRAFT; MCDONNELL AIRCRAFT,full,PENDING_SOURCE,dod_report_structure,dtic100_fy1966 vs fy1967,MCDONNELL DOUGLAS CORP first seen FY1967
+E005,1967,North American Aviation and Rockwell-Standard merge,NORTH AMERICAN ROCKWELL,NORTH AMERICAN AVIATION,full,PENDING_SOURCE,dod_report_structure,dtic100_fy1967 vs fy1968,NORTH AMERICAN ROCKWELL CORP first seen FY1968
+E006,1973,Rockwell acquires Collins Radio,ROCKWELL INTERNATIONAL,COLLINS RADIO,full,PENDING_SOURCE,dod_report_structure,,Collins later Rockwell Collins then UTC 2018 then RTX
+E007,1969,Teledyne acquires Ryan Aeronautical,TELEDYNE,RYAN AERONAUTICAL,full,PENDING_SOURCE,dod_report_structure,,Teledyne Ryan to Northrop Grumman 1999
+E008,1975,United Aircraft renamed United Technologies,UNITED TECHNOLOGIES,UNITED AIRCRAFT,full,PENDING_SOURCE,dod_report_structure,dtic100_fy1974 vs fy1975,name change only
+E009,1982,Chrysler Defense to General Dynamics,GENERAL DYNAMICS,CHRYSLER (defense unit),partial,PENDING_SOURCE,dod_report_structure,,needs FY1982-83 subsidiary lines
+E010,1985,Hughes Aircraft to General Motors,GENERAL MOTORS,HUGHES AIRCRAFT,full,PENDING_SOURCE,dod_report_structure,,Hughes defense to Raytheon 1997; Hughes space to Boeing 2000
+E011,1986,Sperry and Burroughs merge to Unisys,UNISYS,SPERRY; BURROUGHS,partial,PENDING_SOURCE,dod_report_structure,,Unisys defense to Loral 1995
+E012,1986,GE acquires RCA,GENERAL ELECTRIC,RCA,partial,PENDING_SOURCE,dod_report_structure,,GE Aerospace incl RCA to Martin Marietta 1993
+E013,1986,Lockheed acquires Sanders,LOCKHEED,SANDERS ASSOCIATES,none_after_2000,PENDING_SOURCE,dod_report_structure,,Sanders to BAE 2000 leaves the big five
+E014,1990,Loral acquires Ford Aerospace,LORAL,FORD AEROSPACE,full,PENDING_SOURCE,edgar_or_report,,
+E015,1993,Lockheed acquires GD Fort Worth,LOCKHEED,GENERAL DYNAMICS (Fort Worth),within_big5,PENDING_SOURCE,edgar,,
+E016,1993,Martin Marietta acquires GE Aerospace,MARTIN MARIETTA,GENERAL ELECTRIC (Aerospace),partial,PENDING_SOURCE,edgar,,
+E017,1994,Northrop acquires Grumman,NORTHROP GRUMMAN,GRUMMAN,full,PENDING_SOURCE,edgar,,
+E018,1995,Lockheed and Martin Marietta merge,LOCKHEED MARTIN,LOCKHEED; MARTIN MARIETTA,full,PENDING_SOURCE,edgar,,
+E019,1995,Raytheon acquires E-Systems,RAYTHEON,E-SYSTEMS,full,PENDING_SOURCE,edgar,,
+E020,1996,Lockheed Martin acquires Loral defense,LOCKHEED MARTIN,LORAL,partial,PENDING_SOURCE,edgar,,
+E021,1996,Northrop Grumman acquires Westinghouse ESG,NORTHROP GRUMMAN,WESTINGHOUSE (defense),partial,PENDING_SOURCE,edgar,,
+E022,1996,Boeing acquires Rockwell aerospace and defense,BOEING,ROCKWELL INTERNATIONAL,partial,PENDING_SOURCE,edgar,,Collins stays with Rockwell then Rockwell Collins
+E023,1997,Boeing and McDonnell Douglas merge,BOEING,MCDONNELL DOUGLAS,full,PENDING_SOURCE,edgar,,
+E024,1997,Raytheon acquires TI defense,RAYTHEON,TEXAS INSTRUMENTS (defense),partial,PENDING_SOURCE,edgar,,
+E025,1997,Raytheon acquires Hughes defense,RAYTHEON,HUGHES (GM),partial,PENDING_SOURCE,edgar,,
+E026,1999,Northrop Grumman acquires Teledyne Ryan,NORTHROP GRUMMAN,TELEDYNE (Ryan),partial,PENDING_SOURCE,edgar,,
+E027,2000,Boeing acquires Hughes space and communications,BOEING,HUGHES (space),partial,PENDING_SOURCE,edgar,,
+E028,2001,Northrop Grumman acquires Litton,NORTHROP GRUMMAN,LITTON,partial,PENDING_SOURCE,edgar,,Ingalls part to HII 2011 leaves the big five
+E029,2002,Northrop Grumman acquires TRW,NORTHROP GRUMMAN,TRW,partial,PENDING_SOURCE,edgar,,
+E030,2001,ATK acquires Thiokol propulsion via Cordant,ALLIANT TECHSYSTEMS,THIOKOL,partial,PENDING_SOURCE,edgar,,then Orbital ATK to Northrop Grumman 2018
+E031,2011,Huntington Ingalls spun off from Northrop Grumman,HUNTINGTON INGALLS,NEWPORT NEWS; INGALLS,leaves_big5,SOURCED,sec_8k_2.01,NOC 8-K 0000950123-11-032455,
+E032,2018,Northrop Grumman acquires Orbital ATK,NORTHROP GRUMMAN,ORBITAL ATK,full,SOURCED,sec_8k_2.01,NOC 8-K 0001133421-18-000024,
+E033,2018,UTC acquires Rockwell Collins,UNITED TECHNOLOGIES,ROCKWELL COLLINS,full,SOURCED,sec_8k_2.01,UTC 8-K 0001193125-18-334171,
+E034,2020,Raytheon and UTC merge to RTX,RTX,RAYTHEON; UNITED TECHNOLOGIES,full,SOURCED,sec_8k_2.01,Raytheon 8-K 0001193125-20-097237,
+E035,2015,Lockheed Martin acquires Sikorsky from UTC,LOCKHEED MARTIN,SIKORSKY,within_big5,SOURCED,sec_8k_2.01,LMT 8-K 0001193125-15-369311,
+E036,2016,Lockheed Martin IS&GS to Leidos,LEIDOS,LOCKHEED MARTIN (IS&GS),leaves_big5,SOURCED,sec_8k_2.01,LMT 8-K 0001193125-16-687643,
+E037,2018,General Dynamics acquires CSRA,GENERAL DYNAMICS,CSRA,full,SOURCED,sec_8k_2.01,GD 8-K 0001193125-18-106365,
+E038,2025,Boeing acquires Spirit AeroSystems,BOEING,SPIRIT AEROSYSTEMS,full,SOURCED,sec_8k_2.01,Spirit 8-K 0001104659-25-119096,
