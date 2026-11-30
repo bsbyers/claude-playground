@@ -5,14 +5,14 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1976,8,4,total,GENERAL ELECTRIC CO,1346925,3.21,16.21,
 1976,8,5,total,UNITED TECHNOLOGIES CORP,1233115,2.94,19.15,"parent line on pdf page 8, total on page 8"
 1976,8,6,total,BOEING CO,1176346,2.80,21.95,
-1976,8,7,total,GENERAL DYNAMICS CORP,1?72978,2.56,24.51,digit 2 reads as 0 or 8; cands=1072978
-1976,8,8,total,GRUMMAN CORP,982026,2.34,2?.85,cum digit 2 reads 5 or 6; cands=25.85
+1976,8,7,total,GENERAL DYNAMICS CORP,1?72978,2.56,24.51,digit 2 reads as 0 or 8; cands=1072978|1872978
+1976,8,8,total,GRUMMAN CORP,982026,2.34,2?.85,cum digit 2 reads 5 or 6; cands=25.85|26.85
 1976,9,9,total,"LITTON INDUSTRIES, INC",978225,2.33,29.18,
 1976,9,10,total,ROCKWELL INTERNATIONAL CORP,965954,2.30,31.48,
 1976,9,11,total,HUGHES AIRCRAFT CO,910897,2.17,33.65,
 1976,9,12,total,RAYTHEON CO,784443,1.87,35.52,
 1976,9,13,total,TENNECO INC,767754,1.83,37.35,
-1976,9,14,total,SPERRY RAND CORP,5?5535,1.20,38.55,digit 2 reads 0 or 8; cands=505535
+1976,9,14,total,SPERRY RAND CORP,5?5535,1.20,38.55,digit 2 reads 0 or 8; cands=505535|585535
 1976,9,15,total,WESTINGHOUSE ELECTRIC CORP,482484,1.15,39.70,
 1976,10,16,total,CHRYSLER CORP,468540,1.12,40.82,parent line on pdf page 9
 1976,10,17,total,AMERICAN TELEPHONE + TELEGRAPH CO,447082,1.06,41.88,
@@ -20,13 +20,13 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1976,10,19,total,HONEYWELL INC,385674,0.92,43.80,
 1976,10,20,total,TEXTRON INC,371738,0.89,44.69,total line on pdf page 11
 1976,10,21,total,GENERAL MOTORS CORP,345179,0.82,45.51,
-1976,10,22,total,R C A CORP,330402,0.79,46.3?,cum last digit blob; cands=46.30
+1976,10,22,total,R C A CORP,330402,0.79,46.3?,cum last digit blob; cands=46.30|46.39
 1976,10,23,total,L T V CORP,315838,0.75,47.05,
 1976,11,24,total,TODD SHIPYARDS CORP,313980,0.75,47.80,"last digit of dollars and cum blob, read 0"
 1976,11,25,total,TELEDYNE INC,296284,0.71,48.51,
 1976,11,26,total,T R W INC,291530,0.69,49.20,total line on pdf page 12
 1976,11,27,total,FORD MOTOR CO,285417,0.68,49.88,
-1976,11,28,total,STANDARD OIL CO OF CALIF,280937,0.67,5?.55,cum digit 2 reads 0 or 1; cands=50.55
+1976,11,28,total,STANDARD OIL CO OF CALIF,280937,0.67,5?.55,cum digit 2 reads 0 or 1; cands=50.55|51.55
 1976,12,29,total,INTERNATIONAL TELEPHONE + TEL CORP,259979,0.62,51.17,last dollar digit blob; read 9
 1976,12,30,total,INTERNATIONAL BUSINESS MACHINES CO,255891,0.61,51.78,
 1976,12,31,total,CONGOLEUM CORP,250301,0.60,52.38,
@@ -39,17 +39,17 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1976,13,38,total,SINGER CO,191402,0.46,56.17,
 1976,13,39,total,GENERAL TELEPHONE + ELECTRNCS CORP,189763,0.45,56.62,
 1976,13,40,total,BENDIX CORP,161768,0.39,57.01,
-1976,13,41,total,TEXAS INSTRUMENTS INC,15677?,0.37,57.38,last dollar digit blob; cands=156778
+1976,13,41,total,TEXAS INSTRUMENTS INC,15677?,0.37,57.38,last dollar digit blob; cands=156778|156779
 1976,13,42,total,"MORRISON-KNUDSEN CO, INC",154753,0.37,57.75,
 1976,13,43,total,TEXACO INC,145895,0.35,58.10,
 1976,13,44,total,PACIFIC RESOURCES INC,139969,0.33,58.43,
-1976,14,45,total,"REYNOLDS (RJ) INDUSTRIES, INC",133972,0.32,5?.75,cum digit 2 reads 8 or 9; cands=58.75
+1976,14,45,total,"REYNOLDS (RJ) INDUSTRIES, INC",133972,0.32,5?.75,cum digit 2 reads 8 or 9; cands=58.75|59.75
 1976,14,46,total,AMERICAN MOTORS CORP,122455,0.29,59.04,
 1976,14,47,total,CONTROL DATA CORP,121690,0.29,59.33,
 1976,14,48,total,GUAM OIL + REFINING CO INC,120857,0.29,59.62,
-1976,14,49,total,GOODYEAR TIRE + RUBBER CO,119434,0.28,5?.90,cum digit 2 reads 3 or 9; cands=53.90
-1976,14,50,total,GENERAL TIRE + RUBBER CO,116439,0.28,6?.18,cum digit 2 reads 0 or 3; cands=60.18
-1976,14,51,total,"E SYSTEMS, INC",115375,0.27,6?.45,cum digit 2 reads 0 or 3; cands=60.45
+1976,14,49,total,GOODYEAR TIRE + RUBBER CO,119434,0.28,5?.90,cum digit 2 reads 3 or 9; cands=53.90|59.90
+1976,14,50,total,GENERAL TIRE + RUBBER CO,116439,0.28,6?.18,cum digit 2 reads 0 or 3; cands=60.18|63.18
+1976,14,51,total,"E SYSTEMS, INC",115375,0.27,6?.45,cum digit 2 reads 0 or 3; cands=60.45|63.45
 1976,14,52,total,KAISER INDUSTRIES CORP,108733,0.26,60.71,
 1976,14,53,total,PAN AMERICAN WORLD AIRWAYS INC,107486,0.26,60.97,
 1976,14,54,total,STANDARD OIL OF INDIANA,107339,0.26,61.23,
@@ -64,7 +64,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1976,15,63,total,MOTOROLA INC,89230,0.21,63.37,"last dollar digit blob, read 0"
 1976,15,64,total,HARRIS CORP,88277,0.21,63.58,
 1976,15,65,total,"AUTOMATION INDUSTRIES, INC",88021,0.21,63.79,
-1976,16,66,total,AEROSPACE CORP (N),86748,0.21,64.0?,cum last digit blob; cands=64.00
+1976,16,66,total,AEROSPACE CORP (N),86748,0.21,64.0?,cum last digit blob; cands=64.00|64.08
 1976,16,67,total,SANDERS ASSOCIATES INC,86550,0.21,64.21,
 1976,16,68,total,SANTA FE ENGINEERS INC,86467,0.21,64.42,
 1976,16,69,total,KIDDE WALTER + CO INC,82376,0.20,64.62,
@@ -89,13 +89,13 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1976,18,88,total,BURROUGHS CORP,55417,0.13,67.61,
 1976,18,89,total,PROCTOR + GAMBLE CO,54247,0.13,67.74,
 1976,18,90,total,ALGERNON BLAIR INC,54219,0.13,67.87,
-1976,18,91,total,"GOULD, INC",50729,0.12,67.99,dollar digit 2 reads 0 or 5; cands=50729
-1976,18,92,total,GENERAL FOODS CORP,50474,0.12,68.11,dollar digit 2 reads 0 or 8; cands=50474
+1976,18,91,total,"GOULD, INC",50729,0.12,67.99,dollar digit 2 reads 0 or 5; cands=50729|58729
+1976,18,92,total,GENERAL FOODS CORP,50474,0.12,68.11,dollar digit 2 reads 0 or 8; cands=50474|58474
 1976,18,93,total,MITRE (THE) CORP (N),48716,0.12,68.23,
 1976,18,94,total,TESORO PETROLEUM CORP,45319,0.11,68.34,
 1976,18,95,total,CITY INVESTING CO,45164,0.11,68.45,
 1976,18,96,total,WEBB DEL E CORP,44986,0.11,68.56,
 1976,18,97,total,HEWLETT PACKARD CO,44486,0.11,68.67,
-1976,18,98,total,COMPUTER SCIENCES CORP,44337,0.11,6?.78,cum digit 2 reads 8 or 9; cands=68.78
-1976,18,99,total,SATURN AIRWAYS INC,42584,0.1?,68.88,pct last digit reads 0 or 8; cands=0.10
-1976,18,100,total,LORAL CORP,42284,0.1?,6?.9?,pct last digit and cum digits unclear; pct cands=0.10
+1976,18,98,total,COMPUTER SCIENCES CORP,44337,0.11,6?.78,cum digit 2 reads 8 or 9; cands=68.78|69.78
+1976,18,99,total,SATURN AIRWAYS INC,42584,0.1?,68.88,pct last digit reads 0 or 8; cands=0.10|0.18; cum read 68.88 but digits 8 and 0 not distinguishable
+1976,18,100,total,LORAL CORP,42284,0.1?,6?.9?,pct last digit and cum digits unclear; pct cands=0.10|0.18; cum cands=68.98|69.98|68.90

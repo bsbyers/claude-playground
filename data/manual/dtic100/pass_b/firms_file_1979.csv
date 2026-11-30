@@ -495,3 +495,14 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1979,19,97,component,GULF RESEARCH + DEVELOPMENT CO,124,,,
 1979,19,97,component,INDUSTRIAL ASPHALT INC,71,,,
 1979,19,97,component,"JONES (T A D) + CO, INC",582,,,
+1979,20,97,component,KOREA OIL CORP,31322,,,
+1979,20,97,component,GULF OIL CORP,,,,header line repeated on continuation page with no amount
+1979,20,97,total,GULF OIL CORP,"77,0?3",0.12,66.01,cands=77063|77083
+1979,20,98,component,BEECH AIRCRAFT CORP,71553,,,
+1979,20,98,component,BEECH AEROSPACE SERVICES,5266,,,
+1979,20,98,component,"DENVER BEECHCRAFT, INC",76,,,
+1979,20,98,total,BEECH AIRCRAFT CORP,"76,89?",0.12,66.13,cands=76895|76896
+1979,20,99,component,EATON CORP,1273,,,
+1979,20,99,component,CUTLER HAMMER INC,75429,,,
+1979,20,99,total,EATON CORP,76702,0.12,66.25,
+1979,20,100,total,COASTAL DRY DOCK REPAIR,76164,0.12,66.37,cum_pct 66.37 differs from the 66.36 printed on the top-100 line

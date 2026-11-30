@@ -46,3 +46,6 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1973,52,total,name,F M C CORP,pass_b_reading,middle letter unclear in pass A; name only
 1974,98,total,name,"AYERS, N W & SON, INC",pass_b_reading,name only
 1975,75,total,name,TOWNE REALTY HOFRFEL CORP ETAL JV,pass_b_reading,"name damaged; A read WOFRFEL; name only, firm is a construction JV outside any lineage"
+1977,40,total,name,GENERAL TELEPHONE + ELECTRONICS CORP,pass_b_reading,abbreviation differences; name only
+1977,100,total,dollars,61000|61999,candidate_range,"total line mostly illegible; pass A blank, pass B sees leading 61 of a five-digit thousands value; carried as the range the visible digits allow, not solved from the top-100 total"
+1976,84,total,name,"A T O, INC",pass_a_reading,"dot-matrix C/O confusion noted by both transcribers in this run; name only, dollars agree at 60609"

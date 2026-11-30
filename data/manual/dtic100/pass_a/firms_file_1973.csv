@@ -19,19 +19,19 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1973,10,18,total,INTERNATIONAL BUSINESS MACHINES CO,301779,0.95,43.41,
 1973,10,19,total,HONEYWELL INC,272425,0.86,44.27,
 1973,10,20,total,R C A CORP,253829,0.80,45.07,
-1973,11,21,total,INTERNATIONAL TELEPHONE + TEL CORP,249171,?.79,45.86,pct first digit smudged; cands=0.79
+1973,11,21,total,INTERNATIONAL TELEPHONE + TEL CORP,249171,?.79,45.86,pct first digit smudged; cands=0.79|3.79
 1973,11,22,total,GENERAL MOTORS CORP,249115,0.79,46.65,
 1973,11,23,total,EXXON CORP,237610,0.75,47.40,
 1973,11,24,total,MARTIN MARIETTA CORP,224870,0.71,48.11,
 1973,11,25,total,TENNECO INC,214043,0.68,48.79,
 1973,11,26,total,FORD MOTOR CO,213888,0.68,49.47,
-1973,12,27,total,TELEDYNE INC,188194,0.6?,50.?7,degraded print; pct cands=0.60
+1973,12,27,total,TELEDYNE INC,188194,0.6?,50.?7,degraded print; pct cands=0.60|0.69; cum cands=50.07|50.37; dollar digits 2-3 read as 88 under heavy dither
 1973,12,28,total,GENERAL TIRE + RUBBER CO,186519,0.59,50.66,degraded print
-1973,12,29,total,T R W INC,1772?7,0.56,51.22,degraded print; cands=177247
-1973,12,30,total,CHRYSLER CORP,152275,0.48,51.7?,degraded print; cum cands=51.70
+1973,12,29,total,T R W INC,1772?7,0.56,51.22,degraded print; cands=177247|177297
+1973,12,30,total,CHRYSLER CORP,152275,0.48,51.7?,degraded print; cum cands=51.70|51.72
 1973,12,31,total,BENDIX CORP,149784,0.47,52.17,degraded print
-1973,12,32,total,TEXAS INSTRUMENTS INC,1428?1,0.45,52.62,degraded print; cands=142891
-1973,12,33,total,SINGER CO,1418?4,0.45,53.?7,degraded print; dollars cands=141834
+1973,12,32,total,TEXAS INSTRUMENTS INC,1428?1,0.45,52.62,degraded print; cands=142891|142851
+1973,12,33,total,SINGER CO,1418?4,0.45,53.?7,degraded print; dollars cands=141834|141874; cum cands=53.07|53.27
 1973,13,34,total,STANDARD OIL CO OF CALIF,132445,0.42,53.49,
 1973,13,35,total,MASSACHUSETTS INSTITUTE TECHNOLOGY,124828,0.39,53.88,
 1973,13,36,total,AVCO CORP,124230,0.39,54.27,
@@ -50,9 +50,9 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1973,14,49,total,NATIONAL PRESTO INDUSTRIES INC,103499,0.33,58.85,
 1973,14,50,total,BLAKE CONST CO + U S INDUSTRIES JV,102321,0.32,59.17,
 1973,14,51,total,AMERICAN MOTORS CORP,100917,0.32,59.49,
-1973,14,52,total,F > C CORP,100135,0.32,59.?1,middle character of name unclear; cum cands=59.81
+1973,14,52,total,F > C CORP,100135,0.32,59.?1,middle character of name unclear; cum cands=59.81|59.91
 1973,14,53,total,"GOULD, INC",99344,0.31,60.12,
-1973,14,54,total,MOBIL OIL CORP,9813?,0.31,60.43,last dollar digit unclear; cands=98130
+1973,14,54,total,MOBIL OIL CORP,9813?,0.31,60.43,last dollar digit unclear; cands=98130|98138
 1973,14,55,total,COLLINS RADIO CO,86327,0.27,60.70,
 1973,14,56,total,PAN AMERICAN WORLD AIRWAYS INC,82097,0.26,60.96,
 1973,15,57,total,"AUTOMATION INDUSTRIES, INC",79434,0.25,61.21,

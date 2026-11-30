@@ -1,52 +1,52 @@
 fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1974,9,1,total,GENERAL DYNAMICS CORP,1853195,5.39,5.39,
 1974,9,2,total,LOCKHEED AIRCRAFT CORP,1464445,4.26,9.65,
-1974,9,3,total,MCDONNELL DOUGLAS CORP,13?9284,3.81,13.46,dollar digit 3 solid blob; cands=1309284
+1974,9,3,total,MCDONNELL DOUGLAS CORP,13?9284,3.81,13.46,dollar digit 3 solid blob; cands=1309284|1389284
 1974,9,4,total,UNITED AIRCRAFT CORP,1212028,3.53,16.99,
 1974,9,5,total,GENERAL ELECTRIC CO,1211399,3.53,20.52,
-1974,9,6,total,BOEING CO,1?76383,3.13,23.65,dollar digit 2 solid blob; cands=1076383
+1974,9,6,total,BOEING CO,1?76383,3.13,23.65,dollar digit 2 solid blob; cands=1076383|1876383
 1974,9,7,total,"LITTON INDUSTRIES, INC",925762,2.69,26.34,
-1974,10,8,total,HUGHES AIRCRAFT CO,824898,2.4?,28.74,pct last digit solid blob; cands=2.40
+1974,10,8,total,HUGHES AIRCRAFT CO,824898,2.4?,28.74,pct last digit solid blob; cands=2.40|2.48
 1974,10,9,total,ROCKWELL INTERNATIONAL CORP,819243,2.38,31.12,
 1974,10,10,total,RAYTHEON CO,739567,2.15,33.27,
-1974,10,11,total,AMERICAN TELEPHONE & TELEGRAPH CO,691211,2.?1,35.2?,pct digit 3 and cum last digit solid blobs; pct cands=2.01
-1974,10,12,total,GRUMMAN CORP,687028,2.?0,37.28,pct digit 2 solid blob; cands=2.00
+1974,10,11,total,AMERICAN TELEPHONE & TELEGRAPH CO,691211,2.?1,35.2?,pct digit 3 and cum last digit solid blobs; pct cands=2.01|2.81; cum cands=35.28|35.25
+1974,10,12,total,GRUMMAN CORP,687028,2.?0,37.28,pct digit 2 solid blob; cands=2.00|2.80
 1974,10,13,total,NORTHROP CORP,490775,1.43,38.71,
-1974,11,14,total,WESTINGHOUSE ELECTRIC CORP,46?468,1.34,40.05,dollar digit 3 solid blob; cands=460468
-1974,11,15,total,TEXTRON INC,41767?,1.22,41.27,last dollar digit solid blob; cands=417670
-1974,11,16,total,CHRYSLER CORP,411552,1.2?,42.47,pct last digit solid blob; cands=1.20
+1974,11,14,total,WESTINGHOUSE ELECTRIC CORP,46?468,1.34,40.05,dollar digit 3 solid blob; cands=460468|468468
+1974,11,15,total,TEXTRON INC,41767?,1.22,41.27,last dollar digit solid blob; cands=417670|417678
+1974,11,16,total,CHRYSLER CORP,411552,1.2?,42.47,pct last digit solid blob; cands=1.20|1.28
 1974,11,17,total,SPERRY RAND CORP,393312,1.14,43.61,
-1974,11,18,total,F M C CORP,351135,1.?2,44.63,pct digit 3 solid blob; cands=1.02
-1974,11,19,total,EXXON CORP,339757,?.99,45.62,pct first digit solid blob; cands=0.99
-1974,11,20,total,GENERAL MOTORS CORP,29962?,?.87,46.49,last dollar digit and pct first digit solid blobs; dollar cands=299620
-1974,11,21,total,HONEYWELL INC,281?20,0.82,47.31,dollar digit 4 solid blob; cands=281020
-1974,12,22,total,L T V CORP,268063,?.78,48.09,"parent line printed on pdf page 11, total line on page 12"
-1974,12,23,total,STANDARD OIL CO OF CALIF,266834,?.78,48.87,
-1974,12,24,total,TENNECO INC,263687,?.77,49.64,
-1974,12,25,total,INTERNATIONAL BUSINESS MACHINES CO,252378,?.73,5?.37,cum digit 2 solid blob; cands=50.37
-1974,12,26,total,MARTIN MARIETTA CORP,245748,?.72,51.?9,cum digit 4 solid blob; cands=51.09
-1974,12,27,total,R C A CORP,243065,0.71,51.?0,cum digit 4 solid blob; cands=51.80
-1974,13,28,total,INTERNATIONAL TELEPHONE & TEL CORP,236705,?.69,52.49,
-1974,13,29,total,TELEDYNE INC,227992,?.66,53.15,
-1974,13,30,total,T R W INC,202961,?.59,53.74,
-1974,14,31,total,TEXACO INC,191957,?.56,54.30,"parent line on pdf page 13, total line on page 14"
-1974,14,32,total,FORD MOTOR CO,174837,?.51,54.81,
+1974,11,18,total,F M C CORP,351135,1.?2,44.63,pct digit 3 solid blob; cands=1.02|1.82
+1974,11,19,total,EXXON CORP,339757,?.99,45.62,pct first digit solid blob; cands=0.99|8.99
+1974,11,20,total,GENERAL MOTORS CORP,29962?,?.87,46.49,last dollar digit and pct first digit solid blobs; dollar cands=299620|299628; pct cands=0.87|8.87
+1974,11,21,total,HONEYWELL INC,281?20,0.82,47.31,dollar digit 4 solid blob; cands=281020|281820
+1974,12,22,total,L T V CORP,268063,?.78,48.09,"parent line printed on pdf page 11, total line on page 12; pct first digit solid blob; cands=0.78|8.78"
+1974,12,23,total,STANDARD OIL CO OF CALIF,266834,?.78,48.87,pct first digit solid blob; cands=0.78|8.78
+1974,12,24,total,TENNECO INC,263687,?.77,49.64,pct first digit solid blob; cands=0.77|8.77
+1974,12,25,total,INTERNATIONAL BUSINESS MACHINES CO,252378,?.73,5?.37,cum digit 2 solid blob; cands=50.37|58.37; pct first digit solid blob; cands=0.73|8.73
+1974,12,26,total,MARTIN MARIETTA CORP,245748,?.72,51.?9,cum digit 4 solid blob; cands=51.09|51.89; pct first digit solid blob; cands=0.72|8.72
+1974,12,27,total,R C A CORP,243065,0.71,51.?0,cum digit 4 solid blob; cands=51.80|51.50
+1974,13,28,total,INTERNATIONAL TELEPHONE & TEL CORP,236705,?.69,52.49,pct first digit solid blob; cands=0.69|8.69
+1974,13,29,total,TELEDYNE INC,227992,?.66,53.15,pct first digit solid blob; cands=0.66|8.66
+1974,13,30,total,T R W INC,202961,?.59,53.74,pct first digit solid blob; cands=0.59|8.59
+1974,14,31,total,TEXACO INC,191957,?.56,54.30,"parent line on pdf page 13, total line on page 14; pct first digit solid blob; cands=0.56|8.56"
+1974,14,32,total,FORD MOTOR CO,174837,?.51,54.81,pct first digit solid blob; cands=0.51|8.51
 1974,14,33,total,AMERICAN MOTORS CORP,171749,0.50,55.31,
 1974,14,34,total,MOBIL OIL CORP,155912,0.45,55.76,
-1974,14,35,total,BENDIX CORP,155454,?.45,56.21,
+1974,14,35,total,BENDIX CORP,155454,?.45,56.21,pct first digit solid blob; cands=0.45|8.45
 1974,14,36,total,GENERAL TELEPHONE & ELECTN CORP,137833,0.40,56.61,
-1974,14,37,total,AVCO CORP,126561,?.37,56.98,
-1974,14,38,total,SINGER CO,126436,?.37,57.35,
-1974,15,39,total,GULF OIL CORP,122691,?.36,57.71,
+1974,14,37,total,AVCO CORP,126561,?.37,56.98,pct first digit solid blob; cands=0.37|8.37
+1974,14,38,total,SINGER CO,126436,?.37,57.35,pct first digit solid blob; cands=0.37|8.37
+1974,15,39,total,GULF OIL CORP,122691,?.36,57.71,pct first digit solid blob; cands=0.36|8.36
 1974,15,40,total,"GOULD, INC",116987,0.34,58.05,
-1974,15,41,total,TEXAS INSTRUMENTS INC,11450?,?.33,58.38,last dollar digit solid blob; cands=114500
-1974,15,42,total,GOODYEAR TIRE & RUBBER CO,11166?,0.32,58.70,last dollar digit solid blob; cands=111660
+1974,15,41,total,TEXAS INSTRUMENTS INC,11450?,?.33,58.38,last dollar digit solid blob; cands=114500|114508; pct first digit solid blob; cands=0.33|8.33
+1974,15,42,total,GOODYEAR TIRE & RUBBER CO,11166?,0.32,58.70,last dollar digit solid blob; cands=111660|111668
 1974,15,43,total,AMERADA HESS CORP,107192,0.31,59.01,
 1974,15,44,total,THIOKOL CORP,106732,0.31,59.32,pct smudged but read as 0.31
-1974,15,45,total,NORRIS INDUSTRIES,101449,?.30,59.62,
+1974,15,45,total,NORRIS INDUSTRIES,101449,?.30,59.62,pct first digit solid blob; cands=0.30|8.30
 1974,15,46,total,"FAIRCHILD INDUSTRIES, INC",100132,0.29,59.91,
-1974,15,47,total,DUPONT E I DE NEMOURS & CO,99754,0.29,6?.20,cum digit 2 solid blob; cands=60.20
-1974,15,48,total,GENERAL TIRE & RUBBER CO,98902,0.29,6?.?9,"cum smudged, digits 2 and 4 unclear; cands=60.49"
+1974,15,47,total,DUPONT E I DE NEMOURS & CO,99754,0.29,6?.20,cum digit 2 solid blob; cands=60.20|68.20
+1974,15,48,total,GENERAL TIRE & RUBBER CO,98902,0.29,6?.?9,"cum smudged, digits 2 and 4 unclear; cands=60.49|68.49|60.99"
 1974,16,49,total,"REYNOLDS (RJ) INDUSTRIES, INC",97666,0.28,60.77,
 1974,16,50,total,STANDARD OIL OF INDIANA,95318,0.28,61.05,
 1974,16,51,total,"E SYSTEMS, INC",90930,0.26,61.31,
