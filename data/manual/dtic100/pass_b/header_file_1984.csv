@@ -1,0 +1,11 @@
+fiscal_year,field,value,pdf_page
+1984,period_label,FISCAL YEAR 1984 (OCTOBER 1983 - SEPTEMBER 1984),15
+1984,dollar_unit,thousands (column header THOUSANDS OF DOLLARS),15
+1984,grand_total_label,TOTAL,15
+1984,grand_total_dollars,133571275,15
+1984,grand_total_pct,100.00,15
+1984,top100_dollars,92283866,15
+1984,top100_pct,69.09,15
+1984,footnote_total_definition,"Data in this report reflect the net value of both debit and credit procurement actions over $25,000; e.g. the value of a terminated contract or other downward adjustment to a contract is deducted from a firm's total award amount, while modifications and other positive adjustments are treated as increases. Procurement actions include definitive contracts, the obligated portions of letter contracts, job orders, task orders, delivery orders, and any other orders against existing contracts. Research and development, services, construction, and supply and equipment contracts, worldwide, are included. The report does not include those parts of indefinite quantity contracts that have not been translated into specific orders to business firms, or those contracts that have not yet become mutually binding agreements between the government and the company. The company totals do not include contracts made by other U.S. Government agencies and financed with Department of Defense funds or contracts awarded in foreign nations through their respective governments. DATA RELATING TO COMPANIES IN THIS PUBLICATION ARE SUBJECT TO THE ACCURACY OF THE DUN & BRADSTREET CORPORATION'S DATA UNIVERSAL NUMBERING SYSTEM AND ITS ABILITY TO DESCRIBE RELATIONSHIPS OF COMPANIES. [source: NOTES ON COVERAGE, pdf p8, report p1; table pages carry no footnote markers]",8
+1984,footnote_other,"Only one ranked table, Table 2, parent companies only (dollars include awards to the parent and all subsidiaries per pdf p8 introduction), on pdf pages 15-18. Table 1 alphabetical index is on pdf p14 (not transcribed). No subsidiary lines are printed, so every ranked company has one total row and no component rows. Percent of total is printed without a leading zero from rank 18 onward, and for ranks 21 to 23 the decimal point is not visible.",15
+1984,coverage_threshold,"procurement actions over $25,000 (pdf p8 NOTES ON COVERAGE)",8
