@@ -1,0 +1,11 @@
+fiscal_year,field,value,pdf_page,note
+1981,period_label,FISCAL YEAR 1981 ( 1 OCT 1980 - 30 SEP 1981),13,
+1981,dollar_unit,THOUSANDS OF DOLLARS,13,
+1981,grand_total_label,TOTAL,13,
+1981,grand_total_dollars,97388528,13,printed with leading $
+1981,grand_total_pct,100.00,13,
+1981,top100_dollars,64659865,13,"label TOTAL, 100 COMPANIES + THEIR SUBSIDIARIES"
+1981,top100_pct,66.39,13,
+1981,footnote_total_definition,,13,none printed
+1981,footnote_other,"1/ Stock ownership in the Caltex Companies is equally divided between Standard Oil of California and Texaco, Inc.  (page 15 wording) ; page 20 wording: 1/ Stock ownership in the Caltex Companies is equally divided between Texaco, Inc., and Standard Oil of California.",15,marker 1/ on component Caltex lines of ranks 19 and 50
+1981,coverage_threshold,,6,not transcribed; foreword text not in scope pages checked
