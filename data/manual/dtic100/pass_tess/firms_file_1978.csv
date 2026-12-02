@@ -1,0 +1,25 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1978,9,1,total,ie,22369789,4.02,16.81,ocr_tess
+1978,10,2,total,K,14085558,2.50,30.22,ocr_tess
+1978,10,3,total,MP,850204,1.4,35.88,ocr_tess
+1978,10,4,total,ny,742489,1.26,38.59,ocr_tess
+1978,10,5,total,‘,12029,1.03,36.62,ocr_tess
+1978,11,6,total,"""",579187,0.0,43.36,ocr_tess
+1978,12,7,total,4,219442,0.71,47.32,ocr_tess
+1978,12,8,total,ie,325165,0.65,53.04,ocr_tess
+1978,14,9,total,es,24386,0.41,55.82,ocr_tess
+1978,14,10,total,4,211054,0.36,57.27,ocr_tess
+1978,15,11,total,&5e PETRCLECS MEXICANGS,199785,0.34,58.31,ocr_tess
+1978,16,12,total,aw,150779,0.25,61.08,ocr_tess
+1978,16,13,total,"""4",42312,0.26,61.82,ocr_tess
+1978,17,14,total,i,130247,0.22,62.51,ocr_tess
+1978,17,15,total,;,129764,0.22,62.73,ocr_tess
+1978,17,16,total,AGIF SFA,1265935,0.22,62.95,ocr_tess
+1978,17,17,total,TCTAL,1245146,0.21,63.16,ocr_tess
+1978,17,18,total,"b,",123375,0.21,63.37,ocr_tess
+1978,18,19,total,ee,106131,0.18,65.05,ocr_tess
+1978,18,20,total,93,103726,0.17,65.22,ocr_tess
+1978,18,21,total,re,100643,0.17,65.56,ocr_tess
+1978,18,22,total,~~ ',9011,0.15,66.35,ocr_tess
+1978,19,23,total,TCTAL,794724,0.12,67.05,ocr_tess
+1978,19,24,total,rf,69163,0.12,67.91,ocr_tess

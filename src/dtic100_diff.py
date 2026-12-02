@@ -56,6 +56,27 @@ def load(pass_):
     return firms, headers
 
 
+def load_keys():
+    """Per fiscal year, the two keys to compare. FY1958-77 pass_a vs pass_b.
+    FY1978 on, Amendment 2: pass_conf vs pass_b, or vs pass_base where no pass_b exists."""
+    PA, HPA = load("pass_a")
+    PB, HPB = load("pass_b")
+    PC, HPC = load("pass_conf")
+    PS, HPS = load("pass_base")
+    A, HA, B, HB = {}, {}, {}, {}
+    for fy in set(PA) | set(PB) | set(PC):
+        if int(fy) < 1978:
+            if fy in PA: A[fy], HA[fy] = PA[fy], HPA.get(fy, {})
+            if fy in PB: B[fy], HB[fy] = PB[fy], HPB.get(fy, {})
+        elif fy in PC:
+            A[fy], HA[fy] = PC[fy], HPC.get(fy, {})
+            if fy in PB and len([r for r in PB[fy] if r["row_type"].strip() == "total" and r["rank"].strip()]) == 100:
+                B[fy], HB[fy] = PB[fy], HPB.get(fy, {})
+            elif fy in PS:
+                B[fy], HB[fy] = PS[fy], HPS.get(fy, {})
+    return A, HA, B, HB
+
+
 def structure(rows):
     """Return aggregates and a list of companies, each with total row and components."""
     aggs, companies, pending = [], [], []

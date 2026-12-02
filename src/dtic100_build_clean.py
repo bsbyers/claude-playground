@@ -51,8 +51,7 @@ def unit_scale(u):
 
 
 def main():
-    A, HA = D.load("pass_a")
-    B, HB = D.load("pass_b")
+    A, HA, B, HB = D.load_keys()
     res = {}
     auto = BASE / "resolutions_auto.csv"
     for src in ([auto] if auto.exists() else []) + [BASE / "resolutions.csv"]:  # manual rows win

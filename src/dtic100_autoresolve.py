@@ -60,8 +60,7 @@ def pct_ok(dollars, pct_str, grand):
 
 
 def main():
-    A, HA = D.load("pass_a")
-    B, HB = D.load("pass_b")
+    A, HA, B, HB = D.load_keys()
     manual = {(r["fiscal_year"], r["seq"], r["field"]) for r in csv.DictReader((BASE / "resolutions.csv").open())}
     out = []
     for fy in sorted(set(A) & set(B)):

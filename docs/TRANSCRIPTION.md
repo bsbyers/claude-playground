@@ -60,3 +60,15 @@ Changes.
 - Agents run in waves of about eight, two report years per full-pass agent.
 
 Kept from before. Pass B outputs for files 1958, 1959, 1960 and 1966 finished before the limit and are kept. Partial outputs were deleted.
+
+## Amendment 2, 2026-12-02, cost control, FY1978 onward
+
+Reason. Vision transcription by agents cost about ten million tokens for FY1958 to FY1984, mostly from page images accumulating in agent context. Branno asked for a pared-down method.
+
+Changes, FY1978 to FY1997.
+
+- Scope. Company total rows and header lines only. Component lines stay as already keyed in pass B for FY1978 to FY1984; later years get component lines only for the firms that need a lineage split.
+- Keys. Two free OCR engines serve as keys. `pass_layer` is the PDF's own text layer, IA's ABBYY OCR. `pass_tess` is local Tesseract on 400 dpi renders. Both run on the Table 2 page range in `ocr_page_ranges.json`. Where pass B, a vision transcription, exists for FY1978 to FY1984, it is the base key and OCR is the confirming key.
+- Confirmation. A base value is confirmed when an independent key reads the same digits. A value seen by only one key is accepted only if it passes the row checks, printed percent against dollars over the grand total, and the cumulative step. Everything else is marked ? with the readings each key saw, and goes to the arithmetic resolver.
+- Precision. The row checks verify a firm's dollars to about 0.01 percent of the grand total. Lower digits rest on one or two OCR reads, plus the top-100 sum check across all rows.
+- Vision. Only cells the resolver cannot settle get a page-image look, one small crop per cell, by one Sonnet agent per batch, run one at a time.
