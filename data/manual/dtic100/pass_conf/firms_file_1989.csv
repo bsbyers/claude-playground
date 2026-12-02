@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1989,12,1,total,,8617202,6.68,6.68,confirmed_2_engines
+1989,12,2,total,,6899209,5.34,12.03,confirmed_2_engines
+1989,12,3,total,,5771028,4.47,16.5,confirmed_2_engines
+1989,12,4,total,,?,2.91,19.42,single_engine ['pass_layer']; cands=3760681
+1989,12,5,total,GENERAL MOTORS CORPORATION,3691507,2.86,22.28,vision_gapfill_chain_closed
+1989,13,6,total,,?,2.83,25.11,single_engine ['pass_tess']; cands=3651547
+1989,13,7,total,,3556292,2.75,27.87,confirmed_2_engines
+1989,13,8,total,,3336555,2.58,30.46,confirmed_2_engines
+1989,13,9,total,BOEING COMPANY THE,2868416,2.22,32.68,vision_gapfill_chain_closed
+1989,14,10,total,GRUMMAN CORPORATION,2373139,1.84,34.52,vision_gapfill_chain_closed
+1989,14,11,total,,2341539,1.81,36.34,confirmed_2_engines
+1989,14,12,total,,2132802,1.65,37.99,confirmed_2_engines
+1989,14,13,total,,1649613,1.27,39.27,confirmed_2_engines
+1989,14,14,total,,1555422,1.2,40.48,confirmed_2_engines
+1989,14,15,total,,?,1.11,41.59,single_engine ['pass_layer']; cands=1436607
+1989,14,16,total,,?,1.01,42.61,single_engine ['pass_layer']; cands=1308707
+1989,15,17,total,,1293554,1.0,43.61,confirmed_2_engines
+1989,15,18,total,,1244621,0.96,44.57,confirmed_2_engines
+1989,15,19,total,,1163322,0.9,45.48,confirmed_2_engines
+1989,15,20,total,,?,0.73,46.2,single_engine ['pass_tess4']; cands=946261
+1989,15,21,total,,915893,0.71,46.92,confirmed_2_engines
+1989,15,22,total,,908453,0.7,47.62,confirmed_2_engines
+1989,16,23,total,,905639,0.7,48.33,confirmed_2_engines
+1989,16,24,total,,878977,0.68,49.01,confirmed_2_engines
+1989,16,25,total,,795828,0.61,49.63,confirmed_2_engines
+1989,16,26,total,,788734,0.61,50.24,confirmed_2_engines
+1989,16,27,total,,757034,0.58,50.82,confirmed_2_engines
+1989,16,28,total,| ALLIED SIGNAL INC,?,0.58,51.4,single_engine ['pass_tess4']; cands=754011
+1989,16,29,total,FOUNDATION HEALTH CORPORATION,639309,0.49,51.9,vision_gapfill_chain_closed
+1989,16,30,total,NORTHROP CORPORATION,631079,0.48,52.39,vision_gapfill_chain_closed
+1989,17,31,total,,620000,0.48,52.87,confirmed_2_engines
+1989,17,32,total,,?,0.42,53.3,single_engine ['pass_layer']; cands=552173
+1989,17,33,total,,537275,0.41,53.72,confirmed_2_engines
+1989,17,34,total,,517276,0.4,54.12,confirmed_2_engines
+1989,17,35,total,,513989,0.39,54.52,confirmed_2_engines
+1989,17,36,total,,490209,0.38,54.9,confirmed_2_engines
+1989,18,37,total,,451069,0.34,55.25,confirmed_2_engines
+1989,18,38,total,,438864,0.34,55.59,confirmed_2_engines
+1989,18,39,total,,?,0.33,55.93,single_engine ['pass_layer']; cands=432764
+1989,18,40,total,,414731,0.32,56.25,confirmed_2_engines
+1989,18,41,total,,412480,0.31,56.57,confirmed_2_engines
+1989,19,42,total,MORRISON KNUDSEN CORPORATION,389530,0.3,56.87,vision_gapfill_chain_closed
+1989,19,43,total,,388517,0.3,57.17,confirmed_2_engines
+1989,19,44,total,,378254,0.29,57.46,confirmed_2_engines
+1989,19,45,total,,360478,0.27,57.74,confirmed_2_engines
+1989,19,46,total,,337414,0.26,58.0,confirmed_2_engines
+1989,19,47,total,,333478,0.25,58.26,confirmed_2_engines
+1989,19,48,total,,328231,0.25,58.52,confirmed_2_engines
+1989,20,49,total,,319964,0.24,58.77,confirmed_2_engines
+1989,20,50,total,,312103,0.24,59.0,confirmed_2_engines
+1989,20,51,total,,?,0.24,59.25,single_engine ['pass_layer']; cands=310858
+1989,20,52,total,,306245,0.23,59.49,confirmed_2_engines
+1989,20,53,total,,?,0.23,59.72,single_engine ['pass_tess']; cands=306219
+1989,21,54,total,EATON CORPORATION,304494,0.23,59.96,vision_gapfill_chain_closed
+1989,21,55,total,,303250,0.23,60.2,confirmed_2_engines
+1989,21,56,total,,301430,0.23,60.43,confirmed_2_engines
+1989,21,57,total,,286167,0.22,60.65,confirmed_2_engines
+1989,21,58,total,,284035,0.22,60.87,confirmed_2_engines
+1989,21,59,total,,249550,0.19,61.06,confirmed_2_engines
+1989,21,60,total,,245922,0.19,61.26,confirmed_2_engines
+1989,21,61,total,,240952,0.18,61.44,confirmed_2_engines
+1989,22,62,total,,224904,0.17,61.62,confirmed_2_engines
+1989,22,63,total,,220486,0.17,61.79,confirmed_2_engines
+1989,22,64,total,,218592,0.16,61.96,confirmed_2_engines
+1989,22,65,total,,?,0.16,62.13,single_engine ['pass_layer']; cands=217783
+1989,22,66,total,COASTAL CORPORATION THE,214401,0.16,62.29,vision_gapfill_chain_closed
+1989,22,67,total,PETERSON BUILDERS INC,212854,0.16,62.46,vision_gapfill_chain_closed
+1989,23,68,total,,211026,0.16,62.62,confirmed_2_engines
+1989,23,69,total,,208622,0.16,62.78,confirmed_2_engines
+1989,23,70,total,,207578,0.16,62.94,confirmed_2_engines
+1989,23,71,total,,196487,0.15,63.1,confirmed_2_engines
+1989,23,72,total,,184358,0.14,63.24,confirmed_2_engines
+1989,23,73,total,,182455,0.14,63.38,confirmed_2_engines
+1989,24,74,total,,?,0.13,63.52,single_engine ['pass_layer']; cands=175436
+1989,24,75,total,,168410,0.13,63.65,confirmed_2_engines
+1989,24,76,total,,168024,0.13,63.78,confirmed_2_engines
+1989,24,77,total,DIGITAL EQUIPMENT CORPORATION,165666,0.13,63.91,vision_gapfill_chain_closed
+1989,25,78,total,,165467,0.12,64.03,confirmed_2_engines
+1989,25,79,total,,163340,0.12,64.16,confirmed_2_engines
+1989,25,80,total,,162145,0.12,64.29,confirmed_2_engines
+1989,25,81,total,,160504,0.12,64.41,confirmed_2_engines
+1989,25,82,total,CSX CORPORATION,159909,0.12,64.53,vision_gapfill_chain_closed
+1989,25,83,total,CONTEL CORPORATION,159750,0.12,64.66,vision_gapfill_chain_closed
+1989,25,84,total,MOBIL CORPORATION,159595,0.12,64.78,vision_gapfill_chain_closed
+1989,26,85,total,,155514,0.12,64.9,confirmed_2_engines
+1989,26,86,total,,?,0.11,65.02,single_engine ['pass_layer']; cands=149399
+1989,26,87,total,,140640,0.1,65.13,confirmed_2_engines
+1989,26,88,total,,137752,0.1,65.23,confirmed_2_engines
+1989,26,89,total,,135850,0.1,65.34,confirmed_2_engines
+1989,26,90,total,| ALLIED SIGNAL INC,?,0.1,65.44,single_engine ['pass_tess4']; cands=133436
+1989,26,91,total,SUNDSTRAND CORPORATION,131737,0.1,65.55,vision_gapfill_chain_closed
+1989,27,92,total,,127904,0.09,65.64,confirmed_2_engines
+1989,27,93,total,,123154,0.09,65.74,confirmed_2_engines
+1989,27,94,total,,?,0.09,65.83,single_engine ['pass_layer']; cands=120508
+1989,27,95,total,,120422,0.09,65.93,confirmed_2_engines
+1989,27,96,total,,119364,0.09,66.02,confirmed_2_engines
+1989,27,97,total,,118089,0.09,66.11,confirmed_2_engines
+1989,27,98,total,CONTINENTAL MARITIME INDS,116609,0.09,66.2,vision_gapfill_chain_closed
+1989,27,99,total,GENERAL INSTRUMENT CORP DEL,115203,0.08,66.29,vision_gapfill_chain_closed
+1989,28,100,total,,109861,0.08,66.38,confirmed_2_engines

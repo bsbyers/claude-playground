@@ -16,6 +16,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 BASE = ROOT / "data" / "manual" / "dtic100"
 R = json.loads((BASE / "ocr_page_ranges.json").read_text())
 
+MANUAL = {r["fiscal_year"]: r for r in csv.DictReader((BASE / "units_manual.csv").open())} \
+    if (BASE / "units_manual.csv").exists() else {}
+
 for fy in sys.argv[1:]:
     a, b, pdf = R[fy]
     fb = BASE / "pass_base" / f"firms_file_{fy}.csv"
@@ -32,12 +35,15 @@ for fy in sys.argv[1:]:
         t2 = subprocess.run(["tesseract", str(png), "-", "--psm", "6"], capture_output=True, text=True).stdout.upper()
         png.unlink()
         unit = "thousands" if "THOUSAND" in t2 else ("millions" if "MILLION" in t2 else "")
+    src = "from Table 2 column heading, OCR"
+    if not unit and fy in MANUAL:
+        unit, src = MANUAL[fy]["dollar_unit"], MANUAL[fy]["evidence"]
     for folder in ("pass_base", "pass_conf"):
         f = BASE / folder / f"header_file_{fy}.csv"
         if not f.exists() or not unit:
             continue
         rows = [r for r in csv.DictReader(f.open()) if r["field"] != "dollar_unit"]
-        rows.append({"fiscal_year": fy, "field": "dollar_unit", "value": f"{unit} (from Table 2 column heading, OCR)"})
+        rows.append({"fiscal_year": fy, "field": "dollar_unit", "value": f"{unit} ({src})"})
         with f.open("w", newline="") as g:
             w = csv.DictWriter(g, fieldnames=["fiscal_year", "field", "value"])
             w.writeheader()

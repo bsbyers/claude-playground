@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1992,12,1,total,MCDONNELL DOUGLAS CORPORATION,5311151,4.37,4.37,vision_gapfill
+1992,12,2,total,NORTHROP CORPORATION,4851015,3.99,8.36,vision_gapfill
+1992,12,3,total,LOCKHEED CORPORATION,4650404,3.82,12.19,vision_gapfill
+1992,12,4,total,GENERAL DYNAMICS CORPORATION,4463771,3.67,15.87,vision_gapfill
+1992,12,5,total,GENERAL ELECTRIC COMPANY,4007764,3.3,19.17,vision_gapfill
+1992,13,6,total,,3694122,3.04,22.21,pass_tess+pass_tess4
+1992,13,7,total,,2840686,2.33,24.55,pass_layer+pass_tess+pass_tess4
+1992,13,8,total,,2802878,2.3,26.86,pass_layer+pass_tess+pass_tess4
+1992,13,9,total,,2495191,2.05,28.91,pass_layer+pass_tess+pass_tess4
+1992,14,10,total,,2356077,1.94,30.85,pass_layer+pass_tess4
+1992,14,11,total,,2334436,1.92,32.78,pass_layer+pass_tess+pass_tess4
+1992,14,12,total,,2182739,1.79,34.57,pass_layer+pass_tess+pass_tess4
+1992,14,13,total,,1815445,1.49,36.07,pass_layer+pass_tess+pass_tess4
+1992,14,14,total,,1337587,1.1,37.17,pass_layer+pass_tess+pass_tess4
+1992,14,15,total,,1233435,1.01,38.18,pass_layer
+1992,15,16,total,,1161072,0.95,39.14,pass_layer+pass_tess+pass_tess4
+1992,15,17,total,,1148372,0.94,40.09,pass_layer+pass_tess+pass_tess4
+1992,15,18,total,,1147210,0.94,41.03,pass_layer+pass_tess+pass_tess4
+1992,15,19,total,,1012521,0.83,41.86,pass_layer+pass_tess+pass_tess4
+1992,15,20,total,,931776,0.76,42.63,pass_layer+pass_tess+pass_tess4
+1992,15,21,total,,834011,0.68,43.32,pass_layer+pass_tess+pass_tess4
+1992,16,22,total,,797273,0.65,43.98,pass_layer+pass_tess+pass_tess4
+1992,16,23,total,,761262,0.52,44.6,pass_tess+pass_tess4
+1992,16,24,total,,730601,0.6,45.2,pass_layer+pass_tess+pass_tess4
+1992,16,25,total,,724489,0.59,45.8,pass_layer+pass_tess+pass_tess4
+1992,16,26,total,,685606,0.56,46.37,pass_layer+pass_tess+pass_tess4
+1992,17,27,total,,609676,0.5,46.87,pass_layer+pass_tess+pass_tess4
+1992,17,28,total,,584822,0.48,47.35,pass_layer+pass_tess+pass_tess4
+1992,17,29,total,,573331,0.47,47.82,pass_layer+pass_tess+pass_tess4
+1992,17,30,total,,500880,0.41,48.23,pass_layer+pass_tess+pass_tess4
+1992,17,31,total,,495419,0.4,48.64,pass_layer+pass_tess+pass_tess4
+1992,17,32,total,,462143,0.38,49.02,pass_layer+pass_tess+pass_tess4
+1992,17,33,total,,458869,0.37,49.4,pass_layer+pass_tess4
+1992,17,34,total,,458619,0.37,49.78,pass_layer+pass_tess+pass_tess4
+1992,18,35,total,,447648,0.36,50.15,pass_layer+pass_tess+pass_tess4
+1992,18,36,total,,447616,0.36,50.51,pass_layer+pass_tess
+1992,18,37,total,,446517,0.36,50.88,pass_layer+pass_tess+pass_tess4
+1992,18,38,total,,434253,0.35,51.24,pass_layer+pass_tess+pass_tess4
+1992,18,39,total,,406267,0.22,51.57,pass_tess+pass_tess4
+1992,18,40,total,,401602,0.33,51.91,pass_layer+pass_tess4
+1992,18,41,total,,389144,0.32,52.23,pass_layer
+1992,18,42,total,,373738,0.3,52.53,pass_layer
+1992,18,43,total,,372228,0.3,52.84,pass_layer
+1992,19,44,total,HERCULES INCORPORATED,364165,0.29,53.14,vision_gapfill
+1992,19,45,total,,353384,0.29,53.43,pass_layer+pass_tess+pass_tess4
+1992,19,46,total,,344473,0.28,53.71,pass_layer+pass_tess+pass_tess4
+1992,19,47,total,,339078,0.27,53.99,pass_layer+pass_tess+pass_tess4
+1992,19,48,total,,307604,0.25,54.25,pass_layer+pass_tess+pass_tess4
+1992,19,49,total,,306543,0.25,54.5,pass_layer+pass_tess+pass_tess4
+1992,19,50,total,,306116,0.25,54.75,pass_layer+pass_tess+pass_tess4
+1992,20,51,total,,297826,0.24,55.0,pass_layer+pass_tess+pass_tess4
+1992,20,52,total,,296372,0.24,55.24,pass_layer+pass_tess+pass_tess4
+1992,20,53,total,,270414,0.22,55.46,pass_layer+pass_tess+pass_tess4
+1992,20,54,total,,264731,0.21,55.68,pass_layer+pass_tess+pass_tess4
+1992,20,55,total,,259951,0.21,55.9,pass_layer+pass_tess+pass_tess4
+1992,20,56,total,,258479,0.21,56.11,pass_layer
+1992,20,57,total,,256349,0.21,56.32,pass_layer+pass_tess+pass_tess4
+1992,20,58,total,,253455,0.2,56.53,pass_layer+pass_tess+pass_tess4
+1992,20,59,total,,245998,0.2,56.73,pass_layer+pass_tess4
+1992,21,60,total,,231506,0.19,56.92,pass_layer
+1992,21,61,total,,229430,0.18,57.11,pass_layer+pass_tess+pass_tess4
+1992,21,62,total,,223554,0.18,57.29,pass_tess
+1992,22,63,total,,209348,0.17,57.47,pass_layer+pass_tess4
+1992,22,64,total,,199224,0.16,57.63,pass_layer+pass_tess4
+1992,22,65,total,,197300,0.16,57.79,pass_layer+pass_tess
+1992,22,66,total,,197270,0.16,57.96,pass_layer+pass_tess
+1992,22,67,total,,197157,0.16,58.12,pass_layer+pass_tess
+1992,22,68,total,,196060,0.16,58.28,pass_layer+pass_tess
+1992,22,69,total,,195749,0.16,58.44,pass_layer+pass_tess
+1992,22,70,total,,192035,0.15,58.6,pass_layer+pass_tess
+1992,23,71,total,,186818,0.15,58.75,pass_layer+pass_tess4
+1992,23,72,total,,185876,0.15,58.91,pass_layer
+1992,23,73,total,,173080,0.14,59.05,pass_layer+pass_tess+pass_tess4
+1992,23,74,total,,169054,0.13,59.19,pass_layer+pass_tess+pass_tess4
+1992,23,75,total,,167004,0.13,59.32,pass_layer+pass_tess+pass_tess4
+1992,23,76,total,,163985,0.13,59.46,pass_layer+pass_tess+pass_tess4
+1992,23,77,total,,161972,0.13,59.59,pass_layer+pass_tess+pass_tess4
+1992,24,78,total,,161607,0.13,59.73,pass_layer
+1992,24,79,total,,156721,0.12,59.86,pass_layer+pass_tess+pass_tess4
+1992,24,80,total,,154737,0.12,59.98,pass_layer+pass_tess+pass_tess4
+1992,24,81,total,,143854,0.11,60.1,pass_layer
+1992,24,82,total,,142804,0.11,60.22,pass_layer
+1992,24,83,total,,141446,0.11,60.34,pass_layer
+1992,24,84,total,,140330,0.11,60.45,pass_layer+pass_tess+pass_tess4
+1992,24,85,total,,136113,0.11,60.56,pass_layer
+1992,25,86,total,,134175,0.11,60.67,pass_layer
+1992,25,87,total,,131554,0.1,60.78,pass_layer
+1992,25,88,total,,130836,0.1,60.89,pass_layer
+1992,25,89,total,,126700,0.1,60.99,pass_tess
+1992,25,90,total,,126543,0.1,61.1,pass_layer
+1992,25,91,total,,126543,0.1,61.19,pass_tess
+1992,25,92,total,,124677,0.1,61.3,pass_layer
+1992,25,93,total,XEROX CORP,123714,0.1,61.41,vision_gapfill
+1992,25,94,total,DUCHOSSOIS ENTERPRISES INC,123444,0.1,61.51,vision_gapfill
+1992,26,95,total,,121509,0.1,61.61,pass_layer
+1992,26,96,total,,121360,0.09,61.71,pass_layer
+1992,26,97,total,UNITED INDUSTRIAL CORPORATION,118687,0.09,61.81,vision_gapfill
+1992,26,98,total,ARVIN INDUSTRIES INC,117605,0.09,61.9,vision_gapfill
+1992,26,99,total,,116446,0.09,62.0,pass_layer
+1992,27,100,total,,116392,0.09,62.09,pass_layer+pass_tess4

@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1994,12,1,total,,9266462,7.84,7.84,confirmed_2_engines
+1994,12,2,total,,6518209,5.51,13.36,confirmed_2_engines
+1994,12,3,total,,5202162,4.4,17.76,confirmed_2_engines
+1994,12,4,total,,3133682,2.65,20.42,confirmed_2_engines
+1994,13,5,total,,3040540,2.57,22.99,confirmed_2_engines
+1994,13,6,total,,2800828,2.37,25.36,confirmed_2_engines
+1994,13,7,total,RAYTHEON COMPANY,2737562,2.31,27.68,vision_gapfill_chain_closed
+1994,13,8,total,,2704796,2.28,29.97,confirmed_2_engines
+1994,13,9,total,,2677444,2.26,32.24,confirmed_2_engines
+1994,14,10,total,,1681127,1.42,33.66,confirmed_2_engines
+1994,14,11,total,,1575547,1.33,34.99,confirmed_2_engines
+1994,14,12,total,,1357125,1.14,36.14,confirmed_2_engines
+1994,14,13,total,,?,1.04,37.19,single_engine ['pass_tess4']; cands=1235577
+1994,14,14,total,,1194641,1.01,38.2,confirmed_2_engines
+1994,15,15,total,,1061583,0.89,39.1,confirmed_2_engines
+1994,15,16,total,,902098,0.76,39.86,confirmed_2_engines
+1994,15,17,total,,867683,0.73,40.6,confirmed_2_engines
+1994,15,18,total,,848045,0.71,41.32,confirmed_2_engines
+1994,15,19,total,,797525,0.67,41.99,confirmed_2_engines
+1994,15,20,total,,788301,0.66,42.66,confirmed_2_engines
+1994,15,21,total,,769395,0.65,43.31,confirmed_2_engines
+1994,16,22,total,,690486,0.58,43.89,confirmed_2_engines
+1994,16,23,total,,639587,0.54,44.44,confirmed_2_engines
+1994,16,24,total,,608651,0.51,44.95,confirmed_2_engines
+1994,16,25,total,,589159,0.49,45.45,confirmed_2_engines
+1994,16,26,total,,582256,0.49,45.94,confirmed_2_engines
+1994,16,27,total,,562414,0.47,46.42,confirmed_2_engines
+1994,16,28,total,,537587,0.45,46.87,confirmed_2_engines
+1994,17,29,total,,530368,0.44,47.32,confirmed_2_engines
+1994,17,30,total,,528049,0.44,47.77,confirmed_2_engines
+1994,17,31,total,,495366,0.41,48.19,confirmed_2_engines
+1994,17,32,total,,488781,0.41,48.6,confirmed_2_engines
+1994,17,33,total,,465146,0.39,49.0,confirmed_2_engines
+1994,17,34,total,,453653,0.38,49.38,confirmed_2_engines
+1994,18,35,total,,453338,0.38,49.76,confirmed_2_engines
+1994,18,36,total,| TRACOR INC,442341,0.37,50.14,confirmed_2_engines
+1994,18,37,total,,436358,0.36,50.51,confirmed_2_engines
+1994,18,38,total,MITRE CORPORATION,425274,0.36,50.87,vision_gapfill_chain_closed
+1994,18,39,total,,421849,0.35,51.23,confirmed_2_engines
+1994,18,40,total,,409359,0.34,51.57,confirmed_2_engines
+1994,18,41,total,,351104,0.29,51.87,confirmed_2_engines
+1994,18,42,total,,350586,0.29,52.17,confirmed_2_engines
+1994,19,43,total,,340120,0.28,52.45,confirmed_2_engines
+1994,19,44,total,,331339,0.28,52.74,confirmed_2_engines
+1994,19,45,total,,330025,0.27,53.01,confirmed_2_engines
+1994,19,46,total,,327548,0.27,53.29,confirmed_2_engines
+1994,19,47,total,,327175,0.27,53.57,confirmed_2_engines
+1994,19,48,total,,323665,0.27,53.84,confirmed_2_engines
+1994,19,49,total,| TRACOR INC,318409,0.26,54.11,confirmed_2_engines
+1994,19,50,total,,290521,0.24,54.36,confirmed_2_engines
+1994,19,51,total,,278081,0.23,54.59,confirmed_2_engines
+1994,20,52,total,,277397,0.23,54.83,confirmed_2_engines
+1994,20,53,total,,265472,0.22,55.05,confirmed_2_engines
+1994,20,54,total,,262538,0.22,55.28,confirmed_2_engines
+1994,20,55,total,,255356,0.21,55.49,confirmed_2_engines
+1994,20,56,total,,252135,0.21,55.71,confirmed_2_engines
+1994,20,57,total,,250924,0.21,55.92,confirmed_2_engines
+1994,20,58,total,| TRACOR INC,248146,0.21,56.13,confirmed_2_engines
+1994,21,59,total,| TRACOR INC,248158,0.21,56.34,confirmed_2_engines
+1994,21,60,total,,247486,0.2,56.55,confirmed_2_engines
+1994,21,61,total,,238945,0.2,56.75,confirmed_2_engines
+1994,21,62,total,,235703,0.19,56.95,confirmed_2_engines
+1994,21,63,total,,?,0.18,57.13,single_engine ['pass_tess4']; cands=216812
+1994,21,64,total,,213831,0.18,57.31,confirmed_2_engines
+1994,21,65,total,,201909,0.17,57.48,confirmed_2_engines
+1994,21,66,total,| TRACOR INC,197089,0.16,57.65,confirmed_2_engines
+1994,22,67,total,| TRACOR INC,186491,0.15,57.81,confirmed_2_engines
+1994,22,68,total,| TRACOR INC,186081,0.15,57.97,confirmed_2_engines
+1994,22,69,total,| TRACOR INC,185777,0.15,58.12,confirmed_2_engines
+1994,22,70,total,| TRACOR INC,182554,0.15,58.28,confirmed_2_engines
+1994,22,71,total,| TRACOR INC,180750,0.15,58.43,confirmed_2_engines
+1994,22,72,total,| TRACOR INC,178080,0.15,58.58,confirmed_2_engines
+1994,23,73,total,,176116,0.14,58.73,confirmed_2_engines
+1994,23,74,total,INTERNATIONAL TECHNOLOGY CORP,170886,0.14,58.88,vision_gapfill_chain_closed
+1994,23,75,total,,169547,0.14,59.02,confirmed_2_engines
+1994,23,76,total,| TRACOR INC,157238,0.13,59.15,confirmed_2_engines
+1994,23,77,total,| TRACOR INC,156149,0.13,59.29,confirmed_2_engines
+1994,24,78,total,| TRACOR INC,154353,0.13,59.42,confirmed_2_engines
+1994,24,79,total,| TRACOR INC,153130,0.12,59.55,confirmed_2_engines
+1994,24,80,total,,?,0.12,59.67,single_engine ['pass_tess4']; cands=152206
+1994,24,81,total,| TRACOR INC,149678,0.12,59.8,confirmed_2_engines
+1994,24,82,total,,148599,0.12,59.93,confirmed_2_engines
+1994,24,83,total,|,147318,0.12,60.05,confirmed_2_engines
+1994,24,84,total,|,142248,0.12,60.17,confirmed_2_engines
+1994,24,85,total,,139504,0.11,60.29,confirmed_2_engines
+1994,25,86,total,,?,0.11,60.41,single_engine ['pass_layer']; cands=138623
+1994,25,87,total,,?,0.11,60.53,single_engine ['pass_layer']; cands=138518
+1994,25,88,total,| TRACOR INC,133031,0.11,60.64,confirmed_2_engines
+1994,25,89,total,| TRACOR INC,128383,0.1,60.75,confirmed_2_engines
+1994,25,90,total,,128258,0.1,60.86,confirmed_2_engines
+1994,25,91,total,| TRACOR INC,127889,0.1,60.96,confirmed_2_engines
+1994,25,92,total,| TRACOR INC,126686,0.1,61.07,confirmed_2_engines
+1994,25,93,total,| TRACOR INC,125561,0.1,61.18,confirmed_2_engines
+1994,26,94,total,| TRACOR INC,124126,0.1,61.28,confirmed_2_engines
+1994,26,95,total,| TRACOR INC,124007,0.1,61.39,confirmed_2_engines
+1994,26,96,total,| TRACOR INC,123650,0.1,61.49,confirmed_2_engines
+1994,26,97,total,| TRACOR INC,122439,0.1,61.6,confirmed_2_engines
+1994,26,98,total,,121652,0.1,61.7,confirmed_2_engines
+1994,26,99,total,| TRACOR INC,121483,0.1,61.8,confirmed_2_engines
+1994,26,100,total,,113230,0.09,61.9,confirmed_2_engines

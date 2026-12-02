@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1995,13,1,total,,10482787,8.91,8.91,pass_tess+pass_tess4
+1995,13,2,total,|,8020868,6.82,15.74,pass_tess+pass_tess4
+1995,13,3,total,,3709810,3.15,18.89,pass_tess+pass_tess4
+1995,13,4,total,TOT AT,2992929,2.54,21.44,pass_layer+pass_tess+pass_tess4
+1995,13,5,total,198,2913072,2.47,23.92,pass_layer+pass_tess+pass_tess4
+1995,14,6,total,,2890409,2.45,26.37,pass_tess+pass_tess4
+1995,14,7,total,,2103657,1.78,28.16,pass_tess+pass_tess4
+1995,14,8,total,198,1967305,1.67,29.84,pass_layer+pass_tess+pass_tess4
+1995,14,9,total,,1780287,1.51,31.35,pass_tess+pass_tess4
+1995,15,10,total,,1774835,1.5,32.86,pass_tess+pass_tess4
+1995,15,11,total,,1695254,1.44,34.3,pass_tess4
+1995,15,12,total,198,1237209,1.05,35.36,pass_layer+pass_tess+pass_tess4
+1995,15,13,total,WESTINGHOUSE ELECTRIC CORP,1225438,1.04,36.4,vision_gapfill
+1995,15,14,total,198,1209971,1.02,37.43,pass_layer+pass_tess+pass_tess4
+1995,15,15,total,198,1069000,0.9,38.34,pass_layer+pass_tess+pass_tess4
+1995,16,16,total,198,931391,0.79,39.13,pass_layer
+1995,16,17,total,198,866963,0.73,39.87,pass_layer+pass_tess+pass_tess4
+1995,16,18,total,198,656135,0.55,40.43,pass_layer+pass_tess+pass_tess4
+1995,16,19,total,198,647888,0.55,40.98,pass_layer+pass_tess+pass_tess4
+1995,16,20,total,198,633070,0.53,41.52,pass_layer+pass_tess+pass_tess4
+1995,16,21,total,198,563480,0.47,41.99,pass_layer+pass_tess
+1995,16,22,total,198,554389,0.47,42.47,pass_layer+pass_tess+pass_tess4
+1995,17,23,total,198,510465,0.43,42.9,pass_layer+pass_tess+pass_tess4
+1995,17,24,total,198,503032,0.42,43.33,pass_layer+pass_tess+pass_tess4
+1995,17,25,total,|WESTINGHOUSE ELECTRIC CORP,485551,0.41,43.74,pass_tess+pass_tess4
+1995,17,26,total,|WESTINGHOUSE ELECTRIC CORP,472974,0.4,44.14,pass_tess+pass_tess4
+1995,17,27,total,198,471859,0.4,44.55,pass_layer+pass_tess+pass_tess4
+1995,17,28,total,198,468753,0.39,44.94,pass_layer+pass_tess+pass_tess4
+1995,17,29,total,198,448409,0.38,45.33,pass_layer+pass_tess+pass_tess4
+1995,18,30,total,|WESTINGHOUSE ELECTRIC CORP,442144,0.37,45.7,pass_tess+pass_tess4
+1995,18,31,total,198,434060,0.36,46.07,pass_layer+pass_tess+pass_tess4
+1995,18,32,total,|WESTINGHOUSE ELECTRIC CORP,425566,0.36,46.43,pass_tess+pass_tess4
+1995,18,33,total,198,422289,0.35,46.79,pass_layer+pass_tess+pass_tess4
+1995,18,34,total,|WESTINGHOUSE ELECTRIC CORP,393315,0.33,47.13,pass_tess+pass_tess4
+1995,18,35,total,|WESTINGHOUSE ELECTRIC CORP,386706,0.32,47.46,pass_tess+pass_tess4
+1995,18,36,total,|WESTINGHOUSE ELECTRIC CORP,372556,0.31,47.77,pass_tess+pass_tess4
+1995,18,37,total,198,370277,0.31,48.09,pass_layer+pass_tess+pass_tess4
+1995,19,38,total,198,350469,0.29,48.39,pass_layer+pass_tess+pass_tess4
+1995,19,39,total,198,343644,0.29,48.68,pass_layer+pass_tess+pass_tess4
+1995,19,40,total,,340266,0.28,48.97,pass_tess4
+1995,19,41,total,|WESTINGHOUSE ELECTRIC CORP,319667,0.27,49.24,pass_tess+pass_tess4
+1995,19,42,total,198,317293,0.26,49.51,pass_layer+pass_tess+pass_tess4
+1995,19,43,total,198,302221,0.25,49.77,pass_layer+pass_tess+pass_tess4
+1995,19,44,total,198,300760,0.25,50.02,pass_layer+pass_tess+pass_tess4
+1995,19,45,total,198,289231,0.24,50.27,pass_layer+pass_tess+pass_tess4
+1995,20,46,total,198,286350,0.24,50.51,pass_layer+pass_tess+pass_tess4
+1995,20,47,total,|WESTINGHOUSE ELECTRIC CORP,276180,0.23,50.75,pass_tess+pass_tess4
+1995,20,48,total,198,275654,0.23,50.98,pass_layer+pass_tess+pass_tess4
+1995,20,49,total,198,274258,0.23,51.21,pass_layer+pass_tess+pass_tess4
+1995,20,50,total,198,271525,0.23,51.45,pass_layer+pass_tess+pass_tess4
+1995,20,51,total,198,269839,0.22,51.68,pass_layer+pass_tess+pass_tess4
+1995,20,52,total,198,254315,0.21,51.89,pass_layer+pass_tess+pass_tess4
+1995,21,53,total,|UNC INCORPORATED,253359,0.21,52.11,pass_tess+pass_tess4
+1995,21,54,total,|UNC INCORPORATED,250072,0.21,52.32,pass_tess+pass_tess4
+1995,21,55,total,198,247727,0.21,52.53,pass_layer+pass_tess+pass_tess4
+1995,21,56,total,198,242003,0.2,52.74,pass_layer+pass_tess+pass_tess4
+1995,21,57,total,198,240368,0.2,52.94,pass_layer+pass_tess+pass_tess4
+1995,21,58,total,|UNC INCORPORATED,240007,0.2,53.15,pass_tess+pass_tess4
+1995,21,59,total,),231653,0.19,53.34,pass_tess+pass_tess4
+1995,21,60,total,|UNC INCORPORATED,230587,0.19,53.54,pass_tess+pass_tess4
+1995,22,61,total,|UNC INCORPORATED,229442,0.19,53.73,pass_tess+pass_tess4
+1995,22,62,total,|UNC INCORPORATED,218562,0.18,53.92,pass_tess+pass_tess4
+1995,22,63,total,|UNC INCORPORATED,212155,0.18,54.1,pass_tess+pass_tess4
+1995,22,64,total,|UNC INCORPORATED,188847,0.16,54.26,pass_tess+pass_tess4
+1995,22,65,total,|UNC INCORPORATED,187842,0.15,54.42,pass_tess+pass_tess4
+1995,22,66,total,|UNC INCORPORATED,185398,0.15,54.58,pass_tess+pass_tess4
+1995,22,67,total,|UNC INCORPORATED,185188,0.15,54.74,pass_tess+pass_tess4
+1995,22,68,total,,180725,0.15,54.89,pass_tess4
+1995,23,69,total,|UNC INCORPORATED,176981,0.15,55.04,pass_tess+pass_tess4
+1995,23,70,total,|UNC INCORPORATED,174529,0.14,55.19,pass_tess+pass_tess4
+1995,23,71,total,|UNC INCORPORATED,170601,0.14,55.33,pass_tess+pass_tess4
+1995,23,72,total,198,170095,0.14,55.48,pass_layer+pass_tess
+1995,23,73,total,|UNC INCORPORATED,168356,0.14,55.62,pass_tess+pass_tess4
+1995,23,74,total,|UNC INCORPORATED,167598,0.14,55.76,pass_tess+pass_tess4
+1995,24,75,total,|UNC INCORPORATED,167270,0.14,55.91,pass_tess+pass_tess4
+1995,24,76,total,|UNC INCORPORATED,165789,0.14,56.05,pass_tess+pass_tess4
+1995,24,77,total,|UNC INCORPORATED,157114,0.13,56.18,pass_tess+pass_tess4
+1995,24,78,total,198,152879,0.13,56.31,pass_layer+pass_tess+pass_tess4
+1995,24,79,total,|UNC INCORPORATED,152146,0.12,56.44,pass_tess+pass_tess4
+1995,24,80,total,|UNC INCORPORATED,150609,0.12,56.57,pass_tess+pass_tess4
+1995,24,81,total,198,149576,0.12,56.7,pass_layer+pass_tess+pass_tess4
+1995,25,82,total,|UNC INCORPORATED,147611,0.12,56.82,pass_tess+pass_tess4
+1995,25,83,total,|UNC INCORPORATED,146443,0.12,56.95,pass_tess+pass_tess4
+1995,25,84,total,198,146412,0.12,57.07,pass_layer+pass_tess+pass_tess4
+1995,25,85,total,|UNC INCORPORATED,145539,0.12,57.19,pass_tess+pass_tess4
+1995,25,86,total,|UNC INCORPORATED,145067,0.12,57.32,pass_tess+pass_tess4
+1995,25,87,total,|UNC INCORPORATED,143369,0.12,57.44,pass_tess+pass_tess4
+1995,25,88,total,|UNC INCORPORATED,139852,0.11,57.56,pass_tess+pass_tess4
+1995,25,89,total,198,137100,0.11,57.68,pass_layer+pass_tess
+1995,26,90,total,198,137052,0.11,57.79,pass_layer+pass_tess4
+1995,26,91,total,198,134547,0.11,57.91,pass_layer+pass_tess
+1995,26,92,total,198,130899,0.11,58.02,pass_layer
+1995,26,93,total,|UNC INCORPORATED,129297,0.1,58.13,pass_tess+pass_tess4
+1995,26,94,total,|UNC INCORPORATED,128213,0.1,58.24,pass_tess+pass_tess4
+1995,26,95,total,|UNC INCORPORATED,124180,0.1,58.34,pass_tess+pass_tess4
+1995,26,96,total,|UNC INCORPORATED,124124,0.1,58.45,pass_tess+pass_tess4
+1995,27,97,total,|UNC INCORPORATED,123762,0.1,58.55,pass_tess+pass_tess4
+1995,27,98,total,|UNC INCORPORATED,122143,0.1,58.66,pass_tess+pass_tess4
+1995,27,99,total,|UNC INCORPORATED,118730,0.1,58.76,pass_tess+pass_tess4
+1995,27,100,total,|UNC INCORPORATED,118369,0.1,58.86,pass_tess+pass_tess4

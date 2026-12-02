@@ -40,7 +40,7 @@ def main():
         ax.annotate(f"{label} {last[col]:.0f}%", (last.fiscal_year, last[col]), xytext=(6, 0),
                     textcoords="offset points", va="center", fontsize=8, color="#191919")
     ax.axvspan(last_dd + 0.5, first_fpds - 0.5, color="#e9e9e9", zorder=0)
-    ax.text((last_dd + first_fpds) / 2, 3, "not yet transcribed or\nnot comparable", ha="center",
+    ax.text((last_dd + first_fpds) / 2, 3, f"FY{last_dd + 1}-{first_fpds - 1}\nno data yet;\nDD350 and FPDS\nnot comparable", ha="center",
             fontsize=7, color="#666666")
     ax.text(last_dd, 96, "DD350 net awards", ha="right", fontsize=8, color="#666666")
     ax.text(first_fpds, 96, "FPDS net obligations", ha="left", fontsize=8, color="#666666")
@@ -57,8 +57,8 @@ def main():
                  fontsize=10, loc="left")
     ax.legend(frameon=False, fontsize=8, loc="upper left", bbox_to_anchor=(0.0, 0.93), ncol=4)
     fig.text(0.01, 0.01,
-             "Source. DoD/WHS 100 Companies reports FY1958-67, double-keyed from IA scans, denominator as printed. "
-             "USAspending award data archive FY2005-26, awarding agency DoD,\ncontemporaneous parent per PREREG A-1. "
+             "Source. DoD/WHS 100 Companies reports FY1958-97 from IA scans, keyed per docs/TRANSCRIPTION.md, denominator as printed. "
+             "USAspending award data FY2001-26, awarding agency DoD,\ncontemporaneous parent per PREREG A-1. "
              "Shaded years are missing or break between DD350 awards and FPDS obligations; the two eras are not spliced.",
              fontsize=6, color="#666666")
     fig.tight_layout(rect=(0, 0.05, 1, 1))

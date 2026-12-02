@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1990,12,1,total,,8211427,6.27,6.27,confirmed_2_engines
+1990,12,2,total,,?,4.82,11.1,single_engine ['pass_layer']; cands=6306093
+1990,12,3,total,,5588964,4.27,15.37,confirmed_2_engines
+1990,12,4,total,,4106570,3.14,18.5,confirmed_2_engines
+1990,13,5,total,,4070955,3.11,21.63,confirmed_2_engines
+1990,13,6,total,,3552628,2.71,24.34,confirmed_2_engines
+1990,13,7,total,,3491992,2.67,27.01,confirmed_2_engines
+1990,13,8,total,,2855766,2.18,29.2,confirmed_2_engines
+1990,13,9,total,,2696966,2.06,31.26,confirmed_2_engines
+1990,14,10,total,,2409935,1.84,33.1,confirmed_2_engines
+1990,14,11,total,,2266620,1.73,34.84,confirmed_2_engines
+1990,14,12,total,,2243391,1.71,36.55,confirmed_2_engines
+1990,14,13,total,,2217299,1.69,38.25,confirmed_2_engines
+1990,14,14,total,,1576193,1.2,39.45,confirmed_2_engines
+1990,14,15,total,,1388137,1.06,40.51,confirmed_2_engines
+1990,15,16,total,,1375922,1.05,41.57,confirmed_2_engines
+1990,15,17,total,,1294491,0.98,42.56,confirmed_2_engines
+1990,15,18,total,,1285771,0.98,43.54,confirmed_2_engines
+1990,15,19,total,,1190378,0.91,44.45,confirmed_2_engines
+1990,15,20,total,,1182949,0.9,45.36,confirmed_2_engines
+1990,16,21,total,,1132819,0.86,46.22,confirmed_2_engines
+1990,16,22,total,,1087295,0.83,47.05,confirmed_2_engines
+1990,16,23,total,,917130,0.7,47.75,confirmed_2_engines
+1990,16,24,total,,870228,0.66,48.42,confirmed_2_engines
+1990,16,25,total,,768835,0.58,49.01,confirmed_2_engines
+1990,16,26,total,,746439,0.57,49.58,confirmed_2_engines
+1990,16,27,total,,733856,0.56,50.14,confirmed_2_engines
+1990,17,28,total,,724513,0.55,50.69,confirmed_2_engines
+1990,17,29,total,,704238,0.53,51.23,confirmed_2_engines
+1990,17,30,total,,634030,0.48,51.72,confirmed_2_engines
+1990,17,31,total,,618184,0.47,52.19,confirmed_2_engines
+1990,17,32,total,,575720,0.44,52.63,confirmed_2_engines
+1990,17,33,total,,555000,0.42,53.06,confirmed_2_engines
+1990,17,34,total,,541482,0.41,53.47,confirmed_2_engines
+1990,17,35,total,,515255,0.39,53.86,confirmed_2_engines
+1990,17,36,total,,515206,0.39,54.26,confirmed_2_engines
+1990,18,37,total,,510494,0.39,54.65,confirmed_2_engines
+1990,18,38,total,,491728,0.37,55.02,confirmed_2_engines
+1990,18,39,total,,479874,0.36,55.39,confirmed_2_engines
+1990,18,40,total,,460100,0.35,55.74,confirmed_2_engines
+1990,18,41,total,,460057,0.35,56.09,confirmed_2_engines
+1990,18,42,total,,437728,0.33,56.43,confirmed_2_engines
+1990,18,43,total,,416217,0.31,56.75,confirmed_2_engines
+1990,18,44,total,,412354,0.31,57.06,confirmed_2_engines
+1990,19,45,total,,402633,0.3,57.37,confirmed_2_engines
+1990,19,46,total,,395029,0.3,57.67,confirmed_2_engines
+1990,19,47,total,,390507,0.29,57.97,confirmed_2_engines
+1990,19,48,total,,374819,0.28,58.26,confirmed_2_engines
+1990,19,49,total,,373286,0.28,58.54,confirmed_2_engines
+1990,19,50,total,,370735,0.28,58.83,confirmed_2_engines
+1990,20,51,total,,370632,0.28,59.11,confirmed_2_engines
+1990,20,52,total,,358511,0.27,59.39,confirmed_2_engines
+1990,20,53,total,,?,0.24,59.63,single_engine ['pass_layer']; cands=319028
+1990,20,54,total,,318577,0.24,59.87,confirmed_2_engines
+1990,20,55,total,,298765,0.22,60.1,confirmed_2_engines
+1990,20,56,total,,296519,0.22,60.33,confirmed_2_engines
+1990,21,57,total,,268566,0.2,60.53,confirmed_2_engines
+1990,21,58,total,,259183,0.19,60.73,confirmed_2_engines
+1990,21,59,total,,253792,0.19,60.93,confirmed_2_engines
+1990,21,60,total,,253470,0.19,61.12,confirmed_2_engines
+1990,21,61,total,,237735,0.18,61.3,confirmed_2_engines
+1990,21,62,total,,228953,0.17,61.48,confirmed_2_engines
+1990,22,63,total,,226836,0.17,61.65,confirmed_2_engines
+1990,22,64,total,,221349,0.16,61.82,confirmed_2_engines
+1990,22,65,total,,215422,0.16,61.98,confirmed_2_engines
+1990,22,66,total,,211294,0.16,62.15,confirmed_2_engines
+1990,22,67,total,,200655,0.15,62.3,confirmed_2_engines
+1990,22,68,total,,190924,0.14,62.44,confirmed_2_engines
+1990,22,69,total,,190747,0.14,62.59,confirmed_2_engines
+1990,23,70,total,,188228,0.14,62.73,confirmed_2_engines
+1990,23,71,total,,188188,0.14,62.88,confirmed_2_engines
+1990,23,72,total,,186898,0.14,63.02,confirmed_2_engines
+1990,23,73,total,,186316,0.14,63.16,confirmed_2_engines
+1990,23,74,total,,183530,0.14,63.3,confirmed_2_engines
+1990,23,75,total,,177999,0.13,63.44,confirmed_2_engines
+1990,23,76,total,,177638,0.13,63.58,confirmed_2_engines
+1990,24,77,total,,176144,0.13,63.71,confirmed_2_engines
+1990,24,78,total,,173302,0.13,63.84,confirmed_2_engines
+1990,24,79,total,,172825,0.13,63.98,confirmed_2_engines
+1990,24,80,total,,166791,0.12,64.1,confirmed_2_engines
+1990,24,81,total,,165521,0.12,64.23,confirmed_2_engines
+1990,24,82,total,,161202,0.12,64.35,confirmed_2_engines
+1990,24,83,total,,161011,0.12,64.48,confirmed_2_engines
+1990,24,84,total,,160275,0.12,64.6,confirmed_2_engines
+1990,24,85,total,,?,0.12,64.72,single_engine ['pass_layer']; cands=160263
+1990,25,86,total,,157324,0.12,64.84,confirmed_2_engines
+1990,25,87,total,,157121,0.12,64.96,confirmed_2_engines
+1990,25,88,total,,?,0.11,65.08,single_engine ['pass_tess']; cands=149640
+1990,25,89,total,,?,0.11,65.19,single_engine ['pass_tess']; cands=149038
+1990,25,90,total,,?,0.11,65.29,single_engine ['pass_layer']; cands=149038
+1990,25,91,total,MIP INSTANDSETZUNGSBETRIC,138857,0.1,65.4,vision_gapfill_chain_closed
+1990,25,92,total,BOLT BERANEK & NEWMAN INC,138694,0.1,65.51,vision_gapfill_chain_closed
+1990,25,93,total,ARVIN INDUSTRIES INC,134196,0.1,65.61,vision_gapfill_chain_closed
+1990,26,94,total,TUTAL,133858,0.1,65.72,confirmed_2_engines
+1990,26,95,total,,129470,0.09,65.81,confirmed_2_engines
+1990,26,96,total,AMERADA HESS CORPORATION,124708,0.09,65.91,vision_gapfill_chain_closed
+1990,26,97,total,TALLEY INDUSTRIES INC,122674,0.09,66.0,vision_gapfill_chain_closed
+1990,26,98,total,EASTMAN KODAK COMPANY,119919,0.09,66.1,vision_gapfill_chain_closed
+1990,26,99,total,GOODYEAR TIRE & RUBBER CO THE,119708,0.09,66.19,vision_gapfill_chain_closed
+1990,26,100,total,,119328,0.09,66.28,confirmed_2_engines

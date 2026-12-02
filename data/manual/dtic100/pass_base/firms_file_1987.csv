@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1987,14,1,total,,7715243,5.41,5.41,pass_layer+pass_tess+pass_tess4
+1987,14,2,total,,7040956,4.94,10.35,pass_layer+pass_tess+pass_tess4
+1987,14,3,total,",",6801795,4.07,14.42,pass_tess+pass_tess4
+1987,14,4,total,,5573547,3.91,18.34,pass_layer+pass_tess
+1987,15,5,total,,4081723,2.86,21.2,pass_layer+pass_tess+pass_tess4
+1987,15,6,total,th,3819984,2.68,23.88,pass_tess4
+1987,15,7,total,,3726483,2.61,26.5,pass_layer+pass_tess+pass_tess4
+1987,15,8,total,,3587022,2.51,29.01,pass_layer+pass_tess
+1987,16,9,total,,3547343,2.48,31.5,pass_layer+pass_tess+pass_tess4
+1987,16,10,total,,3392714,2.38,33.88,pass_layer+pass_tess+pass_tess4
+1987,16,11,total,,2267911,1.59,35.48,pass_layer+pass_tess+pass_tess4
+1987,16,12,total,,2237847,1.57,37.05,pass_layer+pass_tess+pass_tess4
+1987,16,13,total,,2052941,1.44,38.49,pass_layer+pass_tess+pass_tess4
+1987,16,14,total,as!,2038397,1.42,39.92,pass_tess+pass_tess4
+1987,17,15,total,,2007993,1.4,41.33,pass_layer+pass_tess+pass_tess4
+1987,17,16,total,,1821625,1.27,42.6,pass_layer+pass_tess
+1987,17,17,total,‘s,1684123,1.18,43.79,pass_tess+pass_tess4
+1987,17,18,total,,1546349,1.08,44.87,pass_layer+pass_tess+pass_tess4
+1987,18,19,total,.,1478078,1.03,45.91,pass_tess4
+1987,18,20,total,i“,1307673,0.91,46.82,pass_tess+pass_tess4
+1987,18,21,total,A,1138038,0.79,47.62,pass_tess+pass_tess4
+1987,18,22,total,,1109377,0.77,48.4,pass_layer+pass_tess+pass_tess4
+1987,18,23,total,,1068222,0.74,49.15,pass_layer+pass_tess+pass_tess4
+1987,19,24,total,“a,995127,0.69,49.85,pass_tess+pass_tess4
+1987,19,25,total,""",",943001,0.66,50.51,pass_tess+pass_tess4
+1987,19,26,total,,873780,0.61,51.12,pass_layer+pass_tess+pass_tess4
+1987,19,27,total,,814348,0.57,51.69,pass_layer+pass_tess+pass_tess4
+1987,19,28,total,*y,743691,0.52,52.22,pass_tess+pass_tess4
+1987,20,29,total,,721027,0.5,52.72,pass_layer+pass_tess4
+1987,20,30,total,"""",705041,0.49,53.22,pass_tess
+1987,20,31,total,a,693593,0.48,53.7,pass_tess+pass_tess4
+1987,20,32,total,sf,691686,0.48,54.19,pass_tess4
+1987,20,33,total,sf,640696,0.44,54.64,pass_tess4
+1987,20,34,total,A,637274,0.44,55.09,pass_tess+pass_tess4
+1987,21,35,total,PHILIPS GLOEILAMPENFABRIEKEN,603142,0.42,55.51,vision_gapfill
+1987,21,36,total,MOTOROLA INC,564741,0.39,55.91,vision_gapfill
+1987,21,37,total,FORD MOTOR COMPANY,508578,0.35,56.26,vision_gapfill
+1987,21,38,total,HUGHES AIRCRAFT COMPANY,499608,0.35,56.61,pass_tess+pass_tess4
+1987,21,39,total,HUGHES AIRCRAFT COMPANY,434979,0.3,56.92,pass_tess+pass_tess4
+1987,22,40,total,,420316,0.29,57.21,pass_layer
+1987,22,41,total,MASSACHUSETTS INST OF TECHNOLOGY,411483,0.28,57.5,vision_gapfill
+1987,22,42,total,COMPUTER SCIENCES CORPORATION,389089,0.27,57.78,vision_gapfill
+1987,22,43,total,EMERSON ELECTRIC CO,378296,0.26,58.04,vision_gapfill
+1987,22,44,total,‘,378273,0.26,58.3,pass_tess
+1987,22,45,total,CHEVRON CORPORATION,368418,0.25,58.56,vision_gapfill
+1987,23,46,total,,359364,0.25,58.81,pass_layer+vision_gapfill
+1987,23,47,total,,356007,0.24,59.06,pass_layer+vision_gapfill
+1987,23,48,total,MITRE CORPORATION THE,353360,0.24,59.31,vision_gapfill
+1987,23,49,total,OSHKOSH TRUCK CORPORATION,352728,0.24,59.56,vision_gapfill
+1987,23,50,total,OLIN CORPORATION,352057,0.24,59.8,vision_gapfill
+1987,23,51,total,HUGHES AIRCRAFT COMPANY,338026,0.23,60.04,pass_tess+pass_tess4
+1987,23,52,total,,336990,0.23,60.28,pass_layer+pass_tess+pass_tess4
+1987,24,53,total,,336909,0.23,60.52,pass_layer+pass_tess+pass_tess4
+1987,24,54,total,sf,318332,0.22,60.74,pass_tess4
+1987,24,55,total,th,316728,0.22,60.96,pass_tess+pass_tess4
+1987,24,56,total,sf,312184,0.21,61.18,pass_tess4
+1987,24,57,total,wy,302624,0.21,61.39,pass_tess
+1987,24,58,total,wy,299126,0.2,61.6,pass_tess+pass_tess4
+1987,24,59,total,sf,298420,0.2,61.81,pass_tess4
+1987,25,60,total,,279881,0.19,62.01,pass_layer+pass_tess+pass_tess4
+1987,25,61,total,wae,272016,0.19,62.2,pass_tess+pass_tess4
+1987,25,62,total,fad,269748,0.18,62.39,pass_tess+pass_tess4
+1987,25,63,total,Pe,268081,0.18,62.57,pass_tess+pass_tess4
+1987,25,64,total,,260613,0.18,62.76,pass_layer+pass_tess
+1987,25,65,total,,253248,0.17,62.94,pass_layer
+1987,25,66,total,aye,229617,0.16,63.1,pass_tess+pass_tess4
+1987,26,67,total,,221488,0.15,63.25,pass_layer+pass_tess+pass_tess4
+1987,26,68,total,,218462,0.15,63.4,pass_layer+pass_tess+pass_tess4
+1987,26,69,total,,208234,0.14,63.55,pass_layer+pass_tess+pass_tess4
+1987,26,70,total,,199395,0.13,63.69,pass_layer+pass_tess+pass_tess4
+1987,26,71,total,DRAPER CHARLES STARK LAB INC,198249,0.13,63.83,vision_gapfill
+1987,26,72,total,,196999,0.13,63.97,pass_layer+pass_tess+pass_tess4
+1987,26,73,total,,188262,0.13,64.1,pass_layer
+1987,27,74,total,,185254,0.13,64.23,pass_layer+pass_tess+pass_tess4
+1987,27,75,total,,178211,0.12,64.36,pass_layer+pass_tess+pass_tess4
+1987,27,76,total,my,178697,0.12,64.48,pass_tess
+1987,27,77,total,we,178350,0.12,64.6,pass_tess
+1987,27,78,total,,173866,0.12,64.72,pass_layer+pass_tess+pass_tess4
+1987,27,79,total,,163109,0.11,64.84,pass_layer
+1987,27,80,total,,161162,0.11,64.95,pass_layer+pass_tess+pass_tess4
+1987,28,81,total,,156768,0.11,65.06,pass_layer
+1987,28,82,total,,155245,0.1,65.17,pass_layer+pass_tess+pass_tess4
+1987,28,83,total,,152975,0.1,65.28,pass_layer+pass_tess+pass_tess4
+1987,28,84,total,,150668,0.1,65.38,pass_layer+pass_tess+pass_tess4
+1987,28,85,total,,146899,0.1,65.49,pass_layer+pass_tess+pass_tess4
+1987,28,86,total,,146471,0.1,65.59,pass_layer+pass_tess+pass_tess4
+1987,28,87,total,MASON COMPANY THE,144085,0.1,65.69,vision_gapfill
+1987,28,88,total,,142749,0.1,65.79,pass_layer+pass_tess
+1987,29,89,total,,142298,0.09,65.89,pass_layer+pass_tess+pass_tess4
+1987,29,90,total,,140825,0.09,65.99,pass_layer
+1987,29,91,total,,139827,0.09,66.09,pass_layer+pass_tess+pass_tess4
+1987,29,92,total,,139009,0.09,66.19,pass_layer+pass_tess+pass_tess4
+1987,29,93,total,,138704,0.09,66.28,pass_layer+pass_tess+pass_tess4
+1987,30,94,total,,138078,0.09,66.38,pass_layer+pass_tess+pass_tess4
+1987,30,95,total,,136563,0.09,66.48,pass_layer+pass_tess+pass_tess4
+1987,30,96,total,,130924,0.09,66.57,pass_layer+pass_tess+pass_tess4
+1987,30,97,total,,130898,0.09,66.66,pass_layer+pass_tess+pass_tess4
+1987,30,98,total,55 |PENN CENTRAL CORPORATION,124086,0.08,66.75,pass_tess+pass_tess4
+1987,30,99,total,.,122983,0.08,66.83,pass_tess+pass_tess4
+1987,30,100,total,,122390,0.08,66.92,pass_layer+pass_tess+pass_tess4

@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1988,12,1,total,MC DONNELL DOUGLAS CORPORATION,8002741,5.83,5.83,vision_gapfill_chain_closed
+1988,12,2,total,Boeing Co.. Inc. The,6522124,4.75,10.59,confirmed_2_engines
+1988,12,3,total,Boeing Co.. Inc. The,5700635,4.15,14.75,confirmed_2_engines
+1988,12,4,total,TENNECO INC,5057922,3.69,18.44,vision_gapfill_chain_closed
+1988,13,5,total,Boeing Co.. Inc. The,4055346,2.95,21.4,confirmed_2_engines
+1988,13,6,total,Boeing Co.. Inc. The,3715106,2.71,24.11,confirmed_2_engines
+1988,13,7,total,Boeing Co.. Inc. The,3550180,2.59,26.7,confirmed_2_engines
+1988,13,8,total,Boeing Co.. Inc. The,3537658,2.58,29.28,confirmed_2_engines
+1988,13,9,total,Boeing Co.. Inc. The,3508055,2.55,31.84,confirmed_2_engines
+1988,14,10,total,Boeing Co.. Inc. The,3017839,2.2,34.05,confirmed_2_engines
+1988,14,11,total,Boeing Co.. Inc. The,2847711,2.07,36.12,confirmed_2_engines
+1988,14,12,total,"Boeing Co., Inc. The",2661321,1.86,37.99,confirmed_2_engines
+1988,14,13,total,Boeing Co.. Inc. The,2184957,1.59,39.59,confirmed_2_engines
+1988,14,14,total,Boeing Co.. Inc. The,2183875,1.59,41.18,confirmed_2_engines
+1988,14,15,total,Boeing Co.. Inc. The,1379517,1.0,42.19,confirmed_2_engines
+1988,14,16,total,Boeing Co.. Inc. The,1365830,0.99,43.18,confirmed_2_engines
+1988,15,17,total,Boeing Co.. Inc. The,1275992,0.93,44.12,confirmed_2_engines
+1988,15,18,total,Boeing Co.. Inc. The,1250225,0.91,45.03,confirmed_2_engines
+1988,15,19,total,Boeing Co.. Inc. The,1232422,0.89,45.93,confirmed_2_engines
+1988,15,20,total,Boeing Co.. Inc. The,1064658,0.77,46.7,confirmed_2_engines
+1988,15,21,total,Boeing Co.. Inc. The,941595,0.68,47.39,confirmed_2_engines
+1988,15,22,total,Boeing Co.. Inc. The,861952,0.62,48.02,confirmed_2_engines
+1988,16,23,total,Boeing Co.. Inc. The,790553,0.57,48.6,confirmed_2_engines
+1988,16,24,total,"Boeing Co., Inc. The",?,0.57,49.17,single_engine ['pass_tess']; cands=784616
+1988,16,25,total,Boeing Co.. Inc. The,768784,0.56,49.73,confirmed_2_engines
+1988,16,26,total,Boeing Co.. Inc. The,710700,0.51,50.25,confirmed_2_engines
+1988,16,27,total,Boeing Co.. Inc. The,692002,0.5,50.75,confirmed_2_engines
+1988,16,28,total,Boeing Co.. Inc. The,639445,0.46,51.22,confirmed_2_engines
+1988,17,29,total,"Boeing Co., Inc. The",579797,0.42,51.64,confirmed_2_engines
+1988,17,30,total,Boeing Co.. Inc. The,565414,0.41,52.06,confirmed_2_engines
+1988,17,31,total,Boeing Co.. Inc. The,532707,0.38,52.44,confirmed_2_engines
+1988,17,32,total,Boeing Co.. Inc. The,532638,0.38,52.83,confirmed_2_engines
+1988,17,33,total,Boeing Co.. Inc. The,498937,0.36,53.2,confirmed_2_engines
+1988,17,34,total,Boeing Co.. Inc. The,495916,0.36,53.56,confirmed_2_engines
+1988,17,35,total,Boeing Co.. Inc. The,493589,0.36,53.92,confirmed_2_engines
+1988,18,36,total,Boeing Co.. Inc. The,469497,0.34,54.26,confirmed_2_engines
+1988,18,37,total,Boeing Co.. Inc. The,426674,0.31,54.57,confirmed_2_engines
+1988,18,38,total,Boeing Co.. Inc. The,422544,0.3,54.88,confirmed_2_engines
+1988,18,39,total,Boeing Co.. Inc. The,421440,0.3,55.19,confirmed_2_engines
+1988,18,40,total,Boeing Co.. Inc. The,408471,0.29,55.49,confirmed_2_engines
+1988,19,41,total,Boeing Co.. Inc. The,400620,0.29,55.78,confirmed_2_engines
+1988,19,42,total,Boeing Co.. Inc. The,391500,0.28,56.06,confirmed_2_engines
+1988,19,43,total,Boeing Co.. Inc. The,389859,0.28,56.35,confirmed_2_engines
+1988,19,44,total,Boeing Co.. Inc. The,381280,0.27,56.63,confirmed_2_engines
+1988,19,45,total,Boeing Co.. Inc. The,371452,0.27,56.9,confirmed_2_engines
+1988,19,46,total,Boeing Co.. Inc. The,367700,0.26,57.17,confirmed_2_engines
+1988,19,47,total,Boeing Co.. Inc. The,367000,0.26,57.43,confirmed_2_engines
+1988,19,48,total,Boeing Co.. Inc. The,356840,0.26,57.7,confirmed_2_engines
+1988,20,49,total,Boeing Co.. Inc. The,356681,0.26,57.96,confirmed_2_engines
+1988,20,50,total,Boeing Co.. Inc. The,354830,0.25,58.21,confirmed_2_engines
+1988,20,51,total,Boeing Co.. Inc. The,343542,0.25,58.47,confirmed_2_engines
+1988,20,52,total,Boeing Co.. Inc. The,330789,0.24,58.71,confirmed_2_engines
+1988,20,53,total,Boeing Co.. Inc. The,328570,0.23,58.95,confirmed_2_engines
+1988,20,54,total,Boeing Co.. Inc. The,327769,0.23,59.19,confirmed_2_engines
+1988,20,55,total,Boeing Co.. Inc. The,315301,0.23,59.42,confirmed_2_engines
+1988,21,56,total,"Boeing Co., Inc. The",303207,0.22,59.64,confirmed_2_engines
+1988,21,57,total,Boeing Co.. Inc. The,302333,0.22,59.86,confirmed_2_engines
+1988,21,58,total,Boeing Co.. Inc. The,291302,0.21,60.07,confirmed_2_engines
+1988,21,59,total,"Boeing Co., Inc. The",?,0.2,60.28,single_engine ['pass_tess']; cands=282145
+1988,21,60,total,"Boeing Co., Inc. The",262682,0.19,60.47,confirmed_2_engines
+1988,22,61,total,Boeing Co.. Inc. The,261223,0.19,60.66,confirmed_2_engines
+1988,22,62,total,Boeing Co.. Inc. The,259932,0.18,60.85,confirmed_2_engines
+1988,22,63,total,Boeing Co.. Inc. The,253105,0.18,61.03,confirmed_2_engines
+1988,22,64,total,Boeing Co.. Inc. The,250817,0.18,61.22,confirmed_2_engines
+1988,22,65,total,Boeing Co.. Inc. The,?,0.18,61.4,single_engine ['pass_layer']; cands=247827
+1988,23,66,total,Boeing Co.. Inc. The,236788,0.17,61.57,confirmed_2_engines
+1988,23,67,total,Boeing Co.. Inc. The,219606,0.16,61.73,confirmed_2_engines
+1988,23,68,total,Boeing Co.. Inc. The,217926,0.15,61.89,confirmed_2_engines
+1988,23,69,total,Boeing Co.. Inc. The,?,0.15,62.04,single_engine ['pass_layer']; cands=213368
+1988,23,70,total,Boeing Co.. Inc. The,210864,0.15,62.2,confirmed_2_engines
+1988,23,71,total,Boeing Co.. Inc. The,198016,0.14,62.34,confirmed_2_engines
+1988,23,72,total,Boeing Co.. Inc. The,192922,0.14,62.48,confirmed_2_engines
+1988,24,73,total,|GENERAL ELECTRIC CO P.L.C.,192501,0.14,62.62,confirmed_2_engines
+1988,24,74,total,Boeing Co.. Inc. The,191959,0.14,62.76,confirmed_2_engines
+1988,24,75,total,Boeing Co.. Inc. The,187826,0.13,62.9,confirmed_2_engines
+1988,24,76,total,",",186154,0.13,63.04,confirmed_2_engines
+1988,24,77,total,"Boeing Co., Inc. The",?,0.13,63.17,single_engine ['pass_tess4']; cands=186011
+1988,25,78,total,Boeing Co.. Inc. The,184847,0.13,63.31,confirmed_2_engines
+1988,25,79,total,Boeing Co.. Inc. The,183767,0.13,63.44,confirmed_2_engines
+1988,25,80,total,Boeing Co.. Inc. The,180996,0.13,63.57,confirmed_2_engines
+1988,25,81,total,Boeing Co.. Inc. The,175256,0.12,63.7,confirmed_2_engines
+1988,25,82,total,Boeing Co.. Inc. The,170238,0.12,63.83,confirmed_2_engines
+1988,25,83,total,Boeing Co.. Inc. The,168779,0.12,63.95,confirmed_2_engines
+1988,26,84,total,Boeing Co.. Inc. The,166201,0.12,64.07,confirmed_2_engines
+1988,26,85,total,|GENERAL ELECTRIC CO P.L.C.,165299,0.12,64.19,confirmed_2_engines
+1988,26,86,total,ITT & VARO JOINT VENTURE,164698,0.12,64.31,vision_gapfill_chain_closed
+1988,26,87,total,Boeing Co.. Inc. The,160928,0.11,64.43,confirmed_2_engines
+1988,26,88,total,Boeing Co.. Inc. The,?,0.11,64.54,single_engine ['pass_layer']; cands=154980
+1988,26,89,total,MOTOR OILS HELLAS CORINTH REFI,149629,0.1,64.65,vision_gapfill_chain_closed
+1988,26,90,total,HEWLETT-PACKARD COMPANY,148739,0.1,64.76,vision_gapfill_chain_closed
+1988,26,91,total,HONEYWELL BULL AG,146991,0.1,64.87,vision_gapfill_chain_closed
+1988,26,92,total,TIGER INTERNATIONAL INC,145192,0.1,64.97,vision_gapfill_chain_closed
+1988,27,93,total,Boeing Co.. Inc. The,144765,0.1,65.08,confirmed_2_engines
+1988,27,94,total,Boeing Co.. Inc. The,141036,0.1,65.18,confirmed_2_engines
+1988,27,95,total,Boeing Co.. Inc. The,139277,0.1,65.28,confirmed_2_engines
+1988,27,96,total,Boeing Co.. Inc. The,133527,0.09,65.38,confirmed_2_engines
+1988,27,97,total,Boeing Co.. Inc. The,131840,0.09,65.48,confirmed_2_engines
+1988,27,98,total,Boeing Co.. Inc. The,130937,0.09,65.57,confirmed_2_engines
+1988,27,99,total,Boeing Co.. Inc. The,129607,0.09,65.67,confirmed_2_engines
+1988,28,100,total,Boeing Co.. Inc. The,128683,0.09,65.76,confirmed_2_engines

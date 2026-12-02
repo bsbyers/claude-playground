@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1992,12,1,total,MCDONNELL DOUGLAS CORPORATION,5311151,4.37,4.37,vision_gapfill_chain_closed
+1992,12,2,total,NORTHROP CORPORATION,4851015,3.99,8.36,vision_gapfill_chain_closed
+1992,12,3,total,LOCKHEED CORPORATION,4650404,3.82,12.19,vision_gapfill_chain_closed
+1992,12,4,total,GENERAL DYNAMICS CORPORATION,4463771,3.67,15.87,vision_gapfill_chain_closed
+1992,12,5,total,GENERAL ELECTRIC COMPANY,4007764,3.3,19.17,vision_gapfill_chain_closed
+1992,13,6,total,,3694122,3.04,22.21,confirmed_2_engines
+1992,13,7,total,,2840686,2.33,24.55,confirmed_2_engines
+1992,13,8,total,,2802878,2.3,26.86,confirmed_2_engines
+1992,13,9,total,,2495191,2.05,28.91,confirmed_2_engines
+1992,14,10,total,,2356077,1.94,30.85,confirmed_2_engines
+1992,14,11,total,,2334436,1.92,32.78,confirmed_2_engines
+1992,14,12,total,,2182739,1.79,34.57,confirmed_2_engines
+1992,14,13,total,,1815445,1.49,36.07,confirmed_2_engines
+1992,14,14,total,,1337587,1.1,37.17,confirmed_2_engines
+1992,14,15,total,,?,1.01,38.18,single_engine ['pass_layer']; cands=1233435
+1992,15,16,total,,1161072,0.95,39.14,confirmed_2_engines
+1992,15,17,total,,1148372,0.94,40.09,confirmed_2_engines
+1992,15,18,total,,1147210,0.94,41.03,confirmed_2_engines
+1992,15,19,total,,1012521,0.83,41.86,confirmed_2_engines
+1992,15,20,total,,931776,0.76,42.63,confirmed_2_engines
+1992,15,21,total,,834011,0.68,43.32,confirmed_2_engines
+1992,16,22,total,,797273,0.65,43.98,confirmed_2_engines
+1992,16,23,total,,761262,0.52,44.6,confirmed_2_engines
+1992,16,24,total,,730601,0.6,45.2,confirmed_2_engines
+1992,16,25,total,,724489,0.59,45.8,confirmed_2_engines
+1992,16,26,total,,685606,0.56,46.37,confirmed_2_engines
+1992,17,27,total,,609676,0.5,46.87,confirmed_2_engines
+1992,17,28,total,,584822,0.48,47.35,confirmed_2_engines
+1992,17,29,total,,573331,0.47,47.82,confirmed_2_engines
+1992,17,30,total,,500880,0.41,48.23,confirmed_2_engines
+1992,17,31,total,,495419,0.4,48.64,confirmed_2_engines
+1992,17,32,total,,462143,0.38,49.02,confirmed_2_engines
+1992,17,33,total,,458869,0.37,49.4,confirmed_2_engines
+1992,17,34,total,,458619,0.37,49.78,confirmed_2_engines
+1992,18,35,total,,447648,0.36,50.15,confirmed_2_engines
+1992,18,36,total,,447616,0.36,50.51,confirmed_2_engines
+1992,18,37,total,,446517,0.36,50.88,confirmed_2_engines
+1992,18,38,total,,434253,0.35,51.24,confirmed_2_engines
+1992,18,39,total,,406267,0.22,51.57,confirmed_2_engines
+1992,18,40,total,,401602,0.33,51.91,confirmed_2_engines
+1992,18,41,total,,?,0.32,52.23,single_engine ['pass_layer']; cands=389144
+1992,18,42,total,,?,0.3,52.53,single_engine ['pass_layer']; cands=373738
+1992,18,43,total,,?,0.3,52.84,single_engine ['pass_layer']; cands=372228
+1992,19,44,total,HERCULES INCORPORATED,364165,0.29,53.14,vision_gapfill_chain_closed
+1992,19,45,total,,353384,0.29,53.43,confirmed_2_engines
+1992,19,46,total,,344473,0.28,53.71,confirmed_2_engines
+1992,19,47,total,,339078,0.27,53.99,confirmed_2_engines
+1992,19,48,total,,307604,0.25,54.25,confirmed_2_engines
+1992,19,49,total,,306543,0.25,54.5,confirmed_2_engines
+1992,19,50,total,,306116,0.25,54.75,confirmed_2_engines
+1992,20,51,total,,297826,0.24,55.0,confirmed_2_engines
+1992,20,52,total,,296372,0.24,55.24,confirmed_2_engines
+1992,20,53,total,,270414,0.22,55.46,confirmed_2_engines
+1992,20,54,total,,264731,0.21,55.68,confirmed_2_engines
+1992,20,55,total,,259951,0.21,55.9,confirmed_2_engines
+1992,20,56,total,,?,0.21,56.11,single_engine ['pass_layer']; cands=258479
+1992,20,57,total,,256349,0.21,56.32,confirmed_2_engines
+1992,20,58,total,,253455,0.2,56.53,confirmed_2_engines
+1992,20,59,total,,245998,0.2,56.73,confirmed_2_engines
+1992,21,60,total,,?,0.19,56.92,single_engine ['pass_layer']; cands=231506
+1992,21,61,total,,229430,0.18,57.11,confirmed_2_engines
+1992,21,62,total,,?,0.18,57.29,single_engine ['pass_tess']; cands=223554
+1992,22,63,total,,209348,0.17,57.47,confirmed_2_engines
+1992,22,64,total,,199224,0.16,57.63,confirmed_2_engines
+1992,22,65,total,,197300,0.16,57.79,confirmed_2_engines
+1992,22,66,total,,197270,0.16,57.96,confirmed_2_engines
+1992,22,67,total,,197157,0.16,58.12,confirmed_2_engines
+1992,22,68,total,,196060,0.16,58.28,confirmed_2_engines
+1992,22,69,total,,195749,0.16,58.44,confirmed_2_engines
+1992,22,70,total,,192035,0.15,58.6,confirmed_2_engines
+1992,23,71,total,,186818,0.15,58.75,confirmed_2_engines
+1992,23,72,total,,?,0.15,58.91,single_engine ['pass_layer']; cands=185876
+1992,23,73,total,,173080,0.14,59.05,confirmed_2_engines
+1992,23,74,total,,169054,0.13,59.19,confirmed_2_engines
+1992,23,75,total,,167004,0.13,59.32,confirmed_2_engines
+1992,23,76,total,,163985,0.13,59.46,confirmed_2_engines
+1992,23,77,total,,161972,0.13,59.59,confirmed_2_engines
+1992,24,78,total,,?,0.13,59.73,single_engine ['pass_layer']; cands=161607
+1992,24,79,total,,156721,0.12,59.86,confirmed_2_engines
+1992,24,80,total,,154737,0.12,59.98,confirmed_2_engines
+1992,24,81,total,,?,0.11,60.1,single_engine ['pass_layer']; cands=143854
+1992,24,82,total,,?,0.11,60.22,single_engine ['pass_layer']; cands=142804
+1992,24,83,total,,?,0.11,60.34,single_engine ['pass_layer']; cands=141446
+1992,24,84,total,,140330,0.11,60.45,confirmed_2_engines
+1992,24,85,total,,?,0.11,60.56,single_engine ['pass_layer']; cands=136113
+1992,25,86,total,,?,0.11,60.67,single_engine ['pass_layer']; cands=134175
+1992,25,87,total,,?,0.1,60.78,single_engine ['pass_layer']; cands=131554
+1992,25,88,total,,?,0.1,60.89,single_engine ['pass_layer']; cands=130836
+1992,25,89,total,,?,0.1,60.99,single_engine ['pass_tess']; cands=126700
+1992,25,90,total,,?,0.1,61.1,single_engine ['pass_layer']; cands=126543
+1992,25,91,total,,?,0.1,61.19,single_engine ['pass_tess']; cands=126543
+1992,25,92,total,,?,0.1,61.3,single_engine ['pass_layer']; cands=124677
+1992,25,93,total,XEROX CORP,123714,0.1,61.41,vision_gapfill_chain_closed
+1992,25,94,total,DUCHOSSOIS ENTERPRISES INC,123444,0.1,61.51,vision_gapfill_chain_closed
+1992,26,95,total,,?,0.1,61.61,single_engine ['pass_layer']; cands=121509
+1992,26,96,total,,?,0.09,61.71,single_engine ['pass_layer']; cands=121360
+1992,26,97,total,UNITED INDUSTRIAL CORPORATION,118687,0.09,61.81,vision_gapfill_chain_closed
+1992,26,98,total,ARVIN INDUSTRIES INC,117605,0.09,61.9,vision_gapfill_chain_closed
+1992,26,99,total,,?,0.09,62.0,single_engine ['pass_layer']; cands=116446
+1992,27,100,total,,116392,0.09,62.09,confirmed_2_engines

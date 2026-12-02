@@ -1,7 +1,7 @@
 """Rebuild a year's 100 company totals from several OCR reads by cumulative-chain search.
 
 Every row any engine read becomes a node (dollars, pct, cum, page, engine). A valid table
-has dollars non-increasing and cum_k = cum_(k-1) + pct_k. A dynamic program finds the
+has dollars non-increasing, within 1% for printed inversions, and cum_k = cum_(k-1) + pct_k. A dynamic program finds the
 path through the nodes with the most exact steps; a gap step, where cum jumps by more than
 the row's pct, marks rows that no engine read. Garbage reads cannot join the chain.
 
@@ -69,9 +69,24 @@ def main(years):
             for r in csv.DictReader(GAPFILL.open()):
                 if r["fiscal_year"].strip() != str(fy) or r["row_type"].strip() != "total":
                     continue
-                d, p, c = num(r["dollars"]), num(r["pct"]), num(r["cum_pct"])
-                if d and p is not None and c is not None:
-                    nodes.append(dict(d=d, p=p, c=c, page=r["pdf_page"], eng="vision_gapfill", name=r["name"], raw=r))
+                # a ? cell enters once per candidate reading in the note; the chain picks
+                cands = re.findall(r"cands?\s*=\s*([0-9.|]+)", r.get("note", ""))
+                cl = [c for grp in cands for c in grp.split("|") if c]
+                opts = {}
+                for fld in ("dollars", "pct", "cum_pct"):
+                    v = r[fld].replace(",", "").strip()
+                    if "?" in v:
+                        pat = re.compile("^" + v.replace(".", r"\.").replace("?", r"\d") + "$")
+                        opts[fld] = [c for c in cl if pat.match(c)]
+                    else:
+                        opts[fld] = [v]
+                for dv in opts["dollars"]:
+                    for pv in opts["pct"]:
+                        for cv in opts["cum_pct"]:
+                            d, p, c = num(dv), num(pv), num(cv)
+                            if d and p is not None and c is not None:
+                                nodes.append(dict(d=d, p=p, c=c, page=r["pdf_page"], eng="vision_gapfill",
+                                                  name=r["name"], raw=r))
         h = header(fy)
         if GAPFILL.exists():
             for r in csv.DictReader(GAPFILL.open()):
@@ -85,7 +100,9 @@ def main(years):
         for n in nodes:
             k = (n["d"], n["p"], n["c"])
             uniq.setdefault(k, dict(n, engs=set()))["engs"].add(n["eng"])
-        nodes = sorted(uniq.values(), key=lambda n: (-n["d"], n["c"]))
+        # order by cumulative percent; the printed ranking can invert near-equal dollar values,
+        # e.g. FY1994 rank 58 Javelin JV 248,146 above rank 59 Coastal 248,158
+        nodes = sorted(uniq.values(), key=lambda n: (n["c"], -n["d"]))
         N = len(nodes)
         best = [None] * N  # (score, exact_steps, prev, gap_before)
         for j, b in enumerate(nodes):
@@ -97,7 +114,7 @@ def main(years):
                 if best[i] is None:
                     continue
                 a = nodes[i]
-                if b["d"] > a["d"] or b["c"] < a["c"] - 1e-9:
+                if b["d"] > a["d"] * 1.01 or b["c"] < a["c"] - 1e-9:
                     continue
                 step = b["c"] - a["c"]
                 if abs(step - b["p"]) <= TOL:
@@ -128,7 +145,10 @@ def main(years):
             nxt = nodes[path[k][0]]
             gaps_out.append([fy, prev["d"] if prev else "", prev["c"] if prev else "", nxt["d"], nxt["c"], g,
                              prev["page"] if prev else nxt["page"], nxt["page"]])
-        if len(path) == 100 and not gaps:
+        end_ok = tp is not None and abs(nodes[path[-1][0]]["c"] - tp) <= 0.015
+        # with 100 rows ending at the printed top-100 share, any remaining gap is a misread
+        # pct or cum on a row that is present, not a missing row; dollars are still checked
+        if len(path) == 100 and (all(g <= 0.025 for _, g in gaps) or end_ok):
             for folder, conf in (("pass_base", False), ("pass_conf", True)):
                 (BASE / folder).mkdir(exist_ok=True)
                 with (BASE / folder / f"firms_file_{fy}.csv").open("w", newline="") as f:
