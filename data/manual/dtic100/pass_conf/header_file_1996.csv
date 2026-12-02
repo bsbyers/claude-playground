@@ -2,3 +2,4 @@ fiscal_year,field,value
 1996,grand_total_dollars,119555763
 1996,top100_dollars,69864556
 1996,top100_pct,58.43
+1996,dollar_unit,"thousands (from Table 2 column heading, OCR)"

@@ -165,7 +165,7 @@ def main(years):
             ok = False
             for ov in other_vals:
                 for od, oc, onote in ov:
-                    near = oc is not None and c is not None and abs(oc - c) < 1.0
+                    near = oc is not None and c is not None and abs(oc - c) < 0.006
                     if near:
                         seen.add(od)
                     if od == d and d:

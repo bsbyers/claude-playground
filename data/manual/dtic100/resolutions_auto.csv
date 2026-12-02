@@ -151,28 +151,30 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1977,95,total,dollars,65832,auto_arithmetic_candidate,"pool ['65032', '65832'] from passes A=65?32 B=65032; unique candidate passing checks"
 1977,91,total,dollars,68605|68635,candidate_range,"A=68635 B=68605; seen readings ['68605', '68635']; no check separates them; carried as a range"
 1977,97,total,dollars,64016|64816,candidate_range,"A=64?16 B=64?16; seen readings ['64016', '64816']; no check separates them; carried as a range"
+1978,37,total,dollars,268721,auto_arithmetic_candidate,pool ['268721'] from passes A=? B=268721; unique candidate passing checks
 1978,13,total,dollars,742489|742689,candidate_range,"A=? B=742?89; seen readings ['742489', '742689']; no check separates them; carried as a range"
-1978,37,total,dollars,24386|268721,candidate_range,"A=? B=268721; seen readings ['199765', '222602', '24386', '268721']; no check separates them; carried as a range"
-1978,45,total,dollars,21039|199785,candidate_range,"A=? B=1997?5; seen readings ['199725', '199765', '199785', '21039']; no check separates them; carried as a range"
-1978,56,total,dollars,13463|1486132,candidate_range,"A=? B=148?53; seen readings ['13463', '1486132', '148653', '148853', '150779', '15079', '42312']; no check separates them; carried as a range"
-1978,60,total,dollars,13463|1486132,candidate_range,"A=? B=1348?3; seen readings ['1245146', '1265935', '1289935', '129764', '130247', '13463', '134853', '134893', '1486132', '42312']; no check separates them; carried as a range"
-1978,73,total,dollars,100643|111933,candidate_range,"A=? B=1056?8; seen readings ['100643', '102067', '103126', '103726', '105658', '105698', '106131', '107876', '110913', '111933']; no check separates them; carried as a range"
-1978,77,total,dollars,2179|107876,candidate_range,"A=? B=100?43; seen readings ['100643', '100843', '102067', '103126', '103726', '106131', '107876', '2179', '7598', '9011']; no check separates them; carried as a range"
-1978,86,total,dollars,2179|794724,candidate_range,"A=? B=855?6; seen readings ['2179', '69163', '70512', '75522', '7598', '78571', '794724', '85556', '85596', '9011', '9969']; no check separates them; carried as a range"
-1978,97,total,dollars,65006|75522,candidate_range,"A=? B=650?6; seen readings ['65006', '65066', '65086', '69163', '70512', '75522']; no check separates them; carried as a range"
+1978,45,total,dollars,199725|199785,candidate_range,"A=? B=1997?5; seen readings ['199725', '199765', '199785']; no check separates them; carried as a range"
+1978,56,total,dollars,148653|148853,candidate_range,"A=? B=148?53; seen readings ['148653', '148853']; no check separates them; carried as a range"
+1978,60,total,dollars,134853|134893,candidate_range,"A=? B=1348?3; seen readings ['134853', '134893']; no check separates them; carried as a range"
+1978,73,total,dollars,105658|105698,candidate_range,"A=? B=1056?8; seen readings ['105658', '105698']; no check separates them; carried as a range"
+1978,77,total,dollars,100643|100843,candidate_range,"A=? B=100?43; seen readings ['100643', '100843']; no check separates them; carried as a range"
+1978,86,total,dollars,85556|85596,candidate_range,"A=? B=855?6; seen readings ['85556', '85596']; no check separates them; carried as a range"
+1978,97,total,dollars,65006|65086,candidate_range,"A=? B=650?6; seen readings ['65006', '65066', '65086']; no check separates them; carried as a range"
 1979,45,total,cum_pct,55.60,auto_arithmetic_candidate,"pool ['55.60', '55.80'] from passes A=55.?0 B=55.?0; unique candidate passing checks"
-1979,54,total,dollars,162044|208622,candidate_range,"A=? B=178018; seen readings ['162044', '178018', '178882', '182064', '208622']; no check separates them; carried as a range"
-1979,57,total,dollars,158220|208622,candidate_range,"A=? B=15?220; seen readings ['158220', '159220', '208622']; no check separates them; carried as a range"
-1979,69,total,dollars,14006|140068,candidate_range,"A=? B=12?189; seen readings ['120648', '121947', '124189', '126189', '128269', '130173', '130256', '138268', '14006', '140068']; no check separates them; carried as a range"
-1979,85,total,dollars,7745|1133124,candidate_range,"A=? B=8?345; seen readings ['102362', '102903', '109362', '1133124', '62562', '62667', '646832', '66055', '68345', '7745', '84832', '85830', '860355', '86345', '88345', '90729', '96101', '97072']; no check separates them; carried as a range"
-1979,97,total,dollars,7745|77083,candidate_range,"A=? B=770?3; seen readings ['62562', '62667', '73612', '76434', '77063', '77083', '7745']; no check separates them; carried as a range"
-1979,98,total,dollars,62562|76896,candidate_range,"A=? B=7689?; seen readings ['62562', '73612', '76434', '76895', '76896']; no check separates them; carried as a range"
+1979,54,total,dollars,178018,auto_arithmetic_candidate,pool ['178018'] from passes A=? B=178018; unique candidate passing checks
+1979,57,total,dollars,159220,auto_arithmetic_candidate,"pool ['158220', '159220'] from passes A=? B=15?220; unique candidate passing checks"
+1979,69,total,dollars,126189,auto_arithmetic_candidate,"pool ['124189', '126189'] from passes A=? B=12?189; unique candidate passing checks"
+1979,85,total,dollars,86345|88345,candidate_range,"A=? B=8?345; seen readings ['86345', '88345']; no check separates them; carried as a range"
+1979,97,total,dollars,77063|77083,candidate_range,"A=? B=770?3; seen readings ['77063', '77083']; no check separates them; carried as a range"
+1979,98,total,dollars,76895|76896,candidate_range,"A=? B=7689?; seen readings ['76895', '76896']; no check separates them; carried as a range"
 1981,18,total,dollars,1052468|1052488,candidate_range,"A=? B=1052488; seen readings ['1052468', '1052488']; no check separates them; carried as a range"
-1981,63,total,dollars,228756|243109,candidate_range,"A=? B=23?829; seen readings ['228756', '236829', '237030', '238336', '242680', '243091', '243109']; no check separates them; carried as a range"
+1982,56,total,dollars,292687,auto_arithmetic_candidate,pool ['292687'] from passes A=? B=29?687; unique candidate passing checks
 1982,69,total,cum_pct,61.22,auto_arithmetic_candidate,pool ['61.22'] from passes A=6?.22 B=6?.22; unique candidate passing checks
 1982,85,total,cum_pct,63.91,auto_arithmetic_candidate,pool ['63.91'] from passes A=63.9? B=63.9?; unique candidate passing checks
-1982,56,total,dollars,8541|308955,candidate_range,"A=? B=29?687; seen readings ['208955', '287877', '292687', '308541', '308955', '8541']; no check separates them; carried as a range"
-1982,86,total,dollars,152970|182485,candidate_range,"A=? B=174699; seen readings ['152970', '164437', '167467', '174699', '175675', '176539', '179150', '179159', '182480', '182485']; no check separates them; carried as a range"
-1982,99,total,dollars,121651|76841770,candidate_range,"A=? B=13?437; seen readings ['121651', '138437', '140965', '143943', '152970', '76841770']; no check separates them; carried as a range"
-1984,64,total,dollars,252985|273409,candidate_range,"A=? B=2693?6; seen readings ['252985', '254432', '259189', '263163', '265250', '269366', '269386', '269818', '273218', '273400', '273409']; no check separates them; carried as a range"
-1991,2,total,dollars,848241|7848241,candidate_range,"A=? B=848241; seen readings ['7848241', '848241']; no check separates them; carried as a range"
+1982,86,total,dollars,174699,auto_arithmetic_candidate,pool ['174699'] from passes A=? B=174699; unique candidate passing checks
+1982,99,total,dollars,138437,auto_arithmetic_candidate,pool ['138437'] from passes A=? B=13?437; unique candidate passing checks
+1984,64,total,dollars,269366|269386,candidate_range,"A=? B=2693?6; seen readings ['269366', '269386']; no check separates them; carried as a range"
+1986,12,total,dollars,1846445,auto_arithmetic_candidate,pool ['1846445'] from passes A=? B=1846445; unique candidate passing checks
+1986,23,total,dollars,1041218,auto_arithmetic_candidate,pool ['1041218'] from passes A=? B=1041218; unique candidate passing checks
+1986,57,total,dollars,301781,auto_arithmetic_candidate,pool ['301781'] from passes A=? B=301781; unique candidate passing checks
+1991,2,total,dollars,7848241,auto_arithmetic_candidate,"pool ['7848241', '848241'] from passes A=? B=848241; unique candidate passing checks"

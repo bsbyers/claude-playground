@@ -62,7 +62,7 @@ fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
 1984,17,61,total,Penn Central Corporation The,273400,.20,63.27,confirmed
 1984,17,62,total,Johns Hopkins University,273218,.20,63.47,confirmed
 1984,17,63,total,Oshkosh Truck Corporation,269818,.20,63.67,confirmed
-1984,17,64,total,Royal Dutch Shell Group,?,.20,63.87,cands=252985|254432|259189|263163|265250|269366|269386|269818|273218|273400|273409
+1984,17,64,total,Royal Dutch Shell Group,?,.20,63.87,cands=269366|269386
 1984,17,65,total,Burroughs Corporation,265250,.20,64.07,confirmed
 1984,17,66,total,Massachusetts Institute Tech,263163,.20,64.27,confirmed
 1984,17,67,total,E-Systems Inc,259189,.19,64.46,confirmed

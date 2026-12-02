@@ -56,3 +56,4 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1984,21,total,dollars,1116551,pass_b_reading+pct,"pct printed without decimal point as 84; 0.836% matches .84"
 1984,22,total,dollars,1116193,pass_b_reading+pct,"pct printed without decimal point as 84; 0.836% matches .84"
 1984,23,total,dollars,1018695,pass_b_reading+pct,"pct printed without decimal point as 76; 0.763% matches .76"
+1981,63,total,dollars,238829,page_image+top100_sum,"DTIC_ADA150277 p22 at 200 dpi: third digit is an 8 with a broken left stroke; 238829 is also the only reading that closes the printed top-100 total"

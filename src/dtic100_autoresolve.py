@@ -41,6 +41,8 @@ def cands_from(note, field):
 
 def fits(pattern, value):
     pattern, value = pattern.replace(",", ""), value.replace(",", "")
+    if pattern == "?":
+        return True  # no reading at all; the candidate must still pass the row checks
     if len(pattern) != len(value):
         return False
     return all(p == v or p == "?" for p, v in zip(pattern, value))

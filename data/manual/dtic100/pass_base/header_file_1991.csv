@@ -2,3 +2,4 @@ fiscal_year,field,value
 1991,grand_total_dollars,136640307
 1991,top100_dollars,84963299
 1991,top100_pct,62.18
+1991,dollar_unit,"thousands (from Table 2 column heading, OCR)"

@@ -1,0 +1,100 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1995,13,1,total,,10482787,8.91,8.91,ocr_tess4
+1995,13,2,total,|,8020868,6.82,15.74,ocr_tess4
+1995,13,3,total,,3709810,3.15,18.89,ocr_tess4
+1995,13,4,total,|,2992929,2.54,21.44,ocr_tess4
+1995,13,5,total,,2913072,2.47,23.92,ocr_tess4
+1995,14,6,total,,2890409,2.45,26.37,ocr_tess4
+1995,14,7,total,,2103657,1.78,28.16,ocr_tess4
+1995,14,8,total,,1967305,1.67,29.84,ocr_tess4
+1995,14,9,total,,1780287,1.51,31.35,ocr_tess4
+1995,15,10,total,,1774835,1.50,32.86,ocr_tess4
+1995,15,11,total,,1695254,1.44,34.30,ocr_tess4
+1995,15,12,total,,1237209,1.05,35.36,ocr_tess4
+1995,15,13,total,,1209971,1.02,37.43,ocr_tess4
+1995,15,14,total,,1069000,0.90,38.34,ocr_tess4
+1995,16,15,total,,931391,0.73,39.13,ocr_tess4
+1995,16,16,total,,866963,0.73,39.87,ocr_tess4
+1995,16,17,total,,656135,0.55,40.43,ocr_tess4
+1995,16,18,total,,647888,0.55,40.98,ocr_tess4
+1995,16,19,total,,633070,0.53,41.52,ocr_tess4
+1995,16,20,total,,63480,0.47,41.993,ocr_tess4
+1995,16,21,total,,554389,0.47,42.47,ocr_tess4
+1995,17,22,total,|,510465,0.43,42.90,ocr_tess4
+1995,17,23,total,|,503032,0.42,43.33,ocr_tess4
+1995,17,24,total,,485551,0.41,43.74,ocr_tess4
+1995,17,25,total,,472974,0.40,44.14,ocr_tess4
+1995,17,26,total,,471859,0.40,44.55,ocr_tess4
+1995,17,27,total,,468753,0.39,44.94,ocr_tess4
+1995,17,28,total,|,448409,0.38,45.33,ocr_tess4
+1995,18,29,total,,442144,0.37,45.70,ocr_tess4
+1995,18,30,total,,434060,0.36,46.07,ocr_tess4
+1995,18,31,total,,425566,0.36,46.43,ocr_tess4
+1995,18,32,total,,422289,0.35,46.79,ocr_tess4
+1995,18,33,total,,393315,0.33,47.13,ocr_tess4
+1995,18,34,total,,386706,0.32,47.46,ocr_tess4
+1995,18,35,total,,372556,0.31,47.77,ocr_tess4
+1995,18,36,total,,370277,0.31,48.09,ocr_tess4
+1995,19,37,total,,350469,0.29,48.39,ocr_tess4
+1995,19,38,total,,343644,0.29,48.68,ocr_tess4
+1995,19,39,total,,340266,0.28,48.97,ocr_tess4
+1995,19,40,total,,319667,0.27,49.24,ocr_tess4
+1995,19,41,total,,317293,0.26,49.51,ocr_tess4
+1995,19,42,total,,302221,0.25,49.77,ocr_tess4
+1995,19,43,total,,300760,0.25,50.02,ocr_tess4
+1995,19,44,total,,289231,0.24,50.27,ocr_tess4
+1995,20,45,total,,286350,0.24,50.51,ocr_tess4
+1995,20,46,total,,276180,0.23,50.75,ocr_tess4
+1995,20,47,total,,275654,0.23,50.98,ocr_tess4
+1995,20,48,total,,274258,0.23,51.21,ocr_tess4
+1995,20,49,total,,271525,0.23,51.45,ocr_tess4
+1995,20,50,total,,269839,0.22,51.68,ocr_tess4
+1995,20,51,total,,254315,0.21,51.89,ocr_tess4
+1995,21,52,total,,253359,0.21,52.11,ocr_tess4
+1995,21,53,total,,250072,0.21,52.32,ocr_tess4
+1995,21,54,total,,247727,0.21,52.53,ocr_tess4
+1995,21,55,total,,242003,0.20,52.74,ocr_tess4
+1995,21,56,total,,240368,0.20,52.94,ocr_tess4
+1995,21,57,total,,240007,0.20,53.15,ocr_tess4
+1995,21,58,total,),231653,0.19,53.34,ocr_tess4
+1995,21,59,total,,230587,0.19,53.54,ocr_tess4
+1995,22,60,total,,229442,0.19,53.73,ocr_tess4
+1995,22,61,total,,218562,0.18,53.92,ocr_tess4
+1995,22,62,total,,212155,0.18,54.10,ocr_tess4
+1995,22,63,total,,188847,0.16,54.26,ocr_tess4
+1995,22,64,total,,187842,0.15,54.42,ocr_tess4
+1995,22,65,total,,185398,0.15,54.58,ocr_tess4
+1995,22,66,total,,185188,0.15,54.74,ocr_tess4
+1995,22,67,total,,180725,0.15,54.89,ocr_tess4
+1995,23,68,total,,176981,0.15,55.04,ocr_tess4
+1995,23,69,total,,174529,0.14,55.19,ocr_tess4
+1995,23,70,total,"| WORLDCORP, INC",170601,0.14,55.33,ocr_tess4
+1995,23,71,total,"| WORLDCORP, INC",170085,0.14,55.48,ocr_tess4
+1995,23,72,total,"| WORLDCORP, INC",168356,0.14,55.62,ocr_tess4
+1995,23,73,total,"| WORLDCORP, INC",167598,0.14,55.76,ocr_tess4
+1995,24,74,total,"| WORLDCORP, INC",167270,0.14,55.91,ocr_tess4
+1995,24,75,total,"| WORLDCORP, INC",165789,0.14,56.05,ocr_tess4
+1995,24,76,total,"| WORLDCORP, INC",157114,0.13,56.18,ocr_tess4
+1995,24,77,total,"| WORLDCORP, INC",152879,0.13,56.31,ocr_tess4
+1995,24,78,total,"| WORLDCORP, INC",152146,0.12,56.44,ocr_tess4
+1995,24,79,total,"| WORLDCORP, INC",150609,0.12,56.57,ocr_tess4
+1995,24,80,total,"| WORLDCORP, INC",149576,0.12,56.70,ocr_tess4
+1995,25,81,total,"| WORLDCORP, INC",147611,0.12,56.82,ocr_tess4
+1995,25,82,total,"| WORLDCORP, INC",146443,0.12,56.95,ocr_tess4
+1995,25,83,total,"| WORLDCORP, INC",146412,0.12,57.07,ocr_tess4
+1995,25,84,total,"| WORLDCORP, INC",145539,0.12,57.19,ocr_tess4
+1995,25,85,total,"| WORLDCORP, INC",145067,0.12,57.32,ocr_tess4
+1995,25,86,total,"| WORLDCORP, INC",143369,0.12,57.44,ocr_tess4
+1995,25,87,total,"| WORLDCORP, INC",139852,0.11,57.56,ocr_tess4
+1995,25,88,total,"| WORLDCORP, INC",137100,0.41,57.68,ocr_tess4
+1995,26,89,total,"| WORLDCORP, INC",137052,0.11,57.79,ocr_tess4
+1995,26,90,total,"| WORLDCORP, INC",134547,0.41,57.91,ocr_tess4
+1995,26,91,total,"| WORLDCORP, INC",130899,0.41,58.02,ocr_tess4
+1995,26,92,total,"| WORLDCORP, INC",129297,0.10,58.13,ocr_tess4
+1995,26,93,total,"| WORLDCORP, INC",128213,0.10,58.24,ocr_tess4
+1995,26,94,total,"| WORLDCORP, INC",124180,0.10,58.34,ocr_tess4
+1995,26,95,total,"| WORLDCORP, INC",124124,0.10,58.45,ocr_tess4
+1995,27,96,total,"| WORLDCORP, INC",123762,0.10,58.55,ocr_tess4
+1995,27,97,total,"| WORLDCORP, INC",122143,0.10,58.66,ocr_tess4
+1995,27,98,total,"| WORLDCORP, INC",118730,0.10,58.76,ocr_tess4
+1995,27,99,total,"| WORLDCORP, INC",118369,0.10,58.86,ocr_tess4

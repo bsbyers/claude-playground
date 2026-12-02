@@ -7,11 +7,3 @@
 1984,pass_b,100,87,9,4
 1991,merged_ocr,100,91,8,1
 1996,pass_tess,100,85,15,0
-1997,merged_ocr,100,79,19,2
-1991,merged_ocr,100,91,8,1
-1996,pass_tess,100,85,15,0
-1997,merged_ocr,100,79,19,2
-1991,merged_ocr,100,91,8,1
-1997,merge_rejected,100,98,,
-1997,no_clean_base,"{'pass_layer': 83, 'pass_tess': 98}",,,
-1991,merged_ocr,100,91,8,1

@@ -2035,7 +2035,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1978,34,34,CONGOLEUM CORP,282275,thousands (THOUSANDS OF DOLLARS),282.275,282.275,282.275,0.47,,dtic100_fy1978,13,DD350 net prime contract awards
 1978,35,35,SINGER CO,281744,thousands (THOUSANDS OF DOLLARS),281.744,281.744,281.744,0.47,,dtic100_fy1978,13,DD350 net prime contract awards
 1978,36,36,TELEDYNE INC,272281,thousands (THOUSANDS OF DOLLARS),272.281,272.281,272.281,0.46,,dtic100_fy1978,13,DD350 net prime contract awards
-1978,37,37,INTERNATIONAL TELEPHONE + TEL CORP,24386|268721,thousands (THOUSANDS OF DOLLARS),,24.386,268.721,0.45,55.41,dtic100_fy1978,14,DD350 net prime contract awards
+1978,37,37,INTERNATIONAL TELEPHONE + TEL CORP,268721,thousands (THOUSANDS OF DOLLARS),268.721,268.721,268.721,0.45,55.41,dtic100_fy1978,14,DD350 net prime contract awards
 1978,38,38,STANDARD OIL CO OF CALIF,243866,thousands (THOUSANDS OF DOLLARS),243.866,243.866,243.866,0.41,55.82,dtic100_fy1978,14,DD350 net prime contract awards
 1978,39,39,AMERICAN MOTORS CORP,222602,thousands (THOUSANDS OF DOLLARS),222.602,222.602,222.602,0.37,56.19,dtic100_fy1978,14,DD350 net prime contract awards
 1978,40,40,BENDIX CORP,220048,thousands (THOUSANDS OF DOLLARS),220.048,220.048,220.048,0.37,56.56,dtic100_fy1978,14,DD350 net prime contract awards
@@ -2043,7 +2043,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1978,42,42,BRITISH PETROLEUM CO LTD,211054,thousands (THOUSANDS OF DOLLARS),211.054,211.054,211.054,0.35,57.27,dtic100_fy1978,14,DD350 net prime contract awards
 1978,43,43,ENGELHARD MINERALS + CHEMICALS CORP,210369,thousands (THOUSANDS OF DOLLARS),210.369,210.369,210.369,0.35,57.62,dtic100_fy1978,14,DD350 net prime contract awards
 1978,44,44,HARSCO CORP,206320,thousands (THOUSANDS OF DOLLARS),206.32,206.32,206.32,0.35,57.97,dtic100_fy1978,14,DD350 net prime contract awards
-1978,45,45,PETROLEOS MEXICANOS,21039|199785,thousands (THOUSANDS OF DOLLARS),,21.039,199.785,0.34,58.31,dtic100_fy1978,15,DD350 net prime contract awards
+1978,45,45,PETROLEOS MEXICANOS,199725|199785,thousands (THOUSANDS OF DOLLARS),,199.725,199.785,0.34,58.31,dtic100_fy1978,15,DD350 net prime contract awards
 1978,46,46,GENERAL TELEPHONE + ELECTRONICS CORP,194516,thousands (THOUSANDS OF DOLLARS),194.516,194.516,194.516,0.33,58.64,dtic100_fy1978,15,DD350 net prime contract awards
 1978,47,47,ROYAL DUTCH SHELL GROUP,170677,thousands (THOUSANDS OF DOLLARS),170.677,170.677,170.677,0.29,58.93,dtic100_fy1978,15,DD350 net prime contract awards
 1978,48,48,MOBIL CORP,168471,thousands (THOUSANDS OF DOLLARS),168.471,168.471,168.471,0.28,59.21,dtic100_fy1978,15,DD350 net prime contract awards
@@ -2054,11 +2054,11 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1978,53,53,COASTAL CORP,154374,thousands (THOUSANDS OF DOLLARS),154.374,154.374,154.374,0.26,60.57,dtic100_fy1978,16,DD350 net prime contract awards
 1978,54,54,"HERCULES, INC",153452,thousands (THOUSANDS OF DOLLARS),153.452,153.452,153.452,0.26,60.83,dtic100_fy1978,16,DD350 net prime contract awards
 1978,55,55,"GOULD, INC",150779,thousands (THOUSANDS OF DOLLARS),150.779,150.779,150.779,0.25,61.08,dtic100_fy1978,16,DD350 net prime contract awards
-1978,56,56,AGIP SPA,13463|1486132,thousands (THOUSANDS OF DOLLARS),,13.463,1486.132,0.25,61.33,dtic100_fy1978,16,DD350 net prime contract awards
+1978,56,56,AGIP SPA,148653|148853,thousands (THOUSANDS OF DOLLARS),,148.653,148.853,0.25,61.33,dtic100_fy1978,16,DD350 net prime contract awards
 1978,57,57,NORTH AMERICAN PHILIPS CORP,147293,thousands (THOUSANDS OF DOLLARS),147.293,147.293,147.293,0.25,61.58,dtic100_fy1978,16,DD350 net prime contract awards
 1978,58,58,"E SYSTEMS, INC",142312,thousands (THOUSANDS OF DOLLARS),142.312,142.312,142.312,0.24,61.82,dtic100_fy1978,16,DD350 net prime contract awards
 1978,59,59,GUAM OIL + REFINING CO INC,140132,thousands (THOUSANDS OF DOLLARS),140.132,140.132,140.132,0.24,62.06,dtic100_fy1978,16,DD350 net prime contract awards
-1978,60,60,JOHNS HOPKINS UNIVERSITY (N),13463|1486132,thousands (THOUSANDS OF DOLLARS),,13.463,1486.132,0.23,62.29,dtic100_fy1978,17,DD350 net prime contract awards
+1978,60,60,JOHNS HOPKINS UNIVERSITY (N),134853|134893,thousands (THOUSANDS OF DOLLARS),,134.853,134.893,0.23,62.29,dtic100_fy1978,17,DD350 net prime contract awards
 1978,61,61,CHAMBERLAIN MFG CORP,130247,thousands (THOUSANDS OF DOLLARS),130.247,130.247,130.247,0.22,62.51,dtic100_fy1978,17,DD350 net prime contract awards
 1978,62,62,SUN CO INC,129754,thousands (THOUSANDS OF DOLLARS),129.754,129.754,129.754,0.22,62.73,dtic100_fy1978,17,DD350 net prime contract awards
 1978,63,63,GENERAL CABLE CORP,128935,thousands (THOUSANDS OF DOLLARS),128.935,128.935,128.935,0.22,62.95,dtic100_fy1978,17,DD350 net prime contract awards
@@ -2071,11 +2071,11 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1978,70,70,THIOKOL CORP,111543,thousands (THOUSANDS OF DOLLARS),111.543,111.543,111.543,0.19,64.32,dtic100_fy1978,17,DD350 net prime contract awards
 1978,71,71,CONTROL DATA CORP,110913,thousands (THOUSANDS OF DOLLARS),110.913,110.913,110.913,0.19,64.51,dtic100_fy1978,17,DD350 net prime contract awards
 1978,72,72,EASTMAN KODAK CO,107876,thousands (THOUSANDS OF DOLLARS),107.876,107.876,107.876,0.18,64.69,dtic100_fy1978,17,DD350 net prime contract awards
-1978,73,73,PAN AMERICAN WORLD AIRWAYS INC,100643|111933,thousands (THOUSANDS OF DOLLARS),,100.643,111.933,0.18,64.87,dtic100_fy1978,18,DD350 net prime contract awards
+1978,73,73,PAN AMERICAN WORLD AIRWAYS INC,105658|105698,thousands (THOUSANDS OF DOLLARS),,105.658,105.698,0.18,64.87,dtic100_fy1978,18,DD350 net prime contract awards
 1978,74,74,HARRIS CORP,105131,thousands (THOUSANDS OF DOLLARS),105.131,105.131,105.131,0.18,65.05,dtic100_fy1978,18,DD350 net prime contract awards
 1978,75,75,VINNELL CORP,103726,thousands (THOUSANDS OF DOLLARS),103.726,103.726,103.726,0.17,65.22,dtic100_fy1978,18,DD350 net prime contract awards
 1978,76,76,STANDARD OIL OF INDIANA,102067,thousands (THOUSANDS OF DOLLARS),102.067,102.067,102.067,0.17,65.39,dtic100_fy1978,18,DD350 net prime contract awards
-1978,77,77,LEAR SIEGLER INC,2179|107876,thousands (THOUSANDS OF DOLLARS),,2.179,107.876,0.17,65.56,dtic100_fy1978,18,DD350 net prime contract awards
+1978,77,77,LEAR SIEGLER INC,100643|100843,thousands (THOUSANDS OF DOLLARS),,100.643,100.843,0.17,65.56,dtic100_fy1978,18,DD350 net prime contract awards
 1978,78,78,BEECH AIRCRAFT CORP,98305,thousands (THOUSANDS OF DOLLARS),98.305,98.305,98.305,0.16,65.72,dtic100_fy1978,18,DD350 net prime contract awards
 1978,79,79,PACIFIC RESOURCES INC,96394,thousands (THOUSANDS OF DOLLARS),96.394,96.394,96.394,0.16,65.88,dtic100_fy1978,18,DD350 net prime contract awards
 1978,80,80,U S + SOUTH AMERICAN ENTERPRISES,94882,thousands (THOUSANDS OF DOLLARS),94.882,94.882,94.882,0.16,66.04,dtic100_fy1978,18,DD350 net prime contract awards
@@ -2084,7 +2084,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1978,83,83,SVERDRUP + PARCEL + ASSOCS INC,87998,thousands (THOUSANDS OF DOLLARS),87.998,87.998,87.998,0.15,66.50,dtic100_fy1978,18,DD350 net prime contract awards
 1978,84,84,NORRIS INDUSTRIES,85989,thousands (THOUSANDS OF DOLLARS),85.989,85.989,85.989,0.14,66.64,dtic100_fy1978,18,DD350 net prime contract awards
 1978,85,85,TRANSAMERICA CORP,85748,thousands (THOUSANDS OF DOLLARS),85.748,85.748,85.748,0.14,66.78,dtic100_fy1978,18,DD350 net prime contract awards
-1978,86,86,BETHLEHEM STEEL CORP,2179|794724,thousands (THOUSANDS OF DOLLARS),,2.179,794.724,0.14,66.92,dtic100_fy1978,19,DD350 net prime contract awards
+1978,86,86,BETHLEHEM STEEL CORP,85556|85596,thousands (THOUSANDS OF DOLLARS),,85.556,85.596,0.14,66.92,dtic100_fy1978,19,DD350 net prime contract awards
 1978,87,87,GULF OIL CORP,79724,thousands (THOUSANDS OF DOLLARS),79.724,79.724,79.724,0.13,67.05,dtic100_fy1978,19,DD350 net prime contract awards
 1978,88,88,COMPUTER SCIENCES CORP,78571,thousands (THOUSANDS OF DOLLARS),78.571,78.571,78.571,0.13,67.18,dtic100_fy1978,19,DD350 net prime contract awards
 1978,89,89,ATLANTIC RICHFIELD CO,75522,thousands (THOUSANDS OF DOLLARS),75.522,75.522,75.522,0.13,67.31,dtic100_fy1978,19,DD350 net prime contract awards
@@ -2095,7 +2095,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1978,94,94,RICH MARC + CO,69193,thousands (THOUSANDS OF DOLLARS),69.193,69.193,69.193,0.12,67.91,dtic100_fy1978,19,DD350 net prime contract awards
 1978,95,95,INTERNATIONAL HARVESTER CO,66565,thousands (THOUSANDS OF DOLLARS),66.565,66.565,66.565,0.11,68.02,dtic100_fy1978,19,DD350 net prime contract awards
 1978,96,96,BURROUGHS CORP,65314,thousands (THOUSANDS OF DOLLARS),65.314,65.314,65.314,0.11,68.13,dtic100_fy1978,19,DD350 net prime contract awards
-1978,97,97,DAY + ZIMMERMAN INC,65006|75522,thousands (THOUSANDS OF DOLLARS),,65.006,75.522,0.11,68.24,dtic100_fy1978,19,DD350 net prime contract awards
+1978,97,97,DAY + ZIMMERMAN INC,65006|65086,thousands (THOUSANDS OF DOLLARS),,65.006,65.086,0.11,68.24,dtic100_fy1978,19,DD350 net prime contract awards
 1978,98,98,CUBIC CORP,62179,thousands (THOUSANDS OF DOLLARS),62.179,62.179,62.179,0.10,68.34,dtic100_fy1978,19,DD350 net prime contract awards
 1978,99,99,NATOMAS COMPANY,60999,thousands (THOUSANDS OF DOLLARS),60.999,60.999,60.999,0.10,68.44,dtic100_fy1978,20,DD350 net prime contract awards
 1978,100,100,UNITED INDUSTRIAL CORP,60577,thousands (THOUSANDS OF DOLLARS),60.577,60.577,60.577,0.10,68.54,dtic100_fy1978,20,DD350 net prime contract awards
@@ -2152,10 +2152,10 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1979,51,51,"MORRISON-KNUDSEN CO, INC",182084,thousands (column heading THOUSANDS OF DOLLARS),182.084,182.084,182.084,0.29,57.38,dtic100_fy1979,15,DD350 net prime contract awards
 1979,52,52,"E SYSTEMS, INC",178552,thousands (column heading THOUSANDS OF DOLLARS),178.552,178.552,178.552,0.28,57.66,dtic100_fy1979,15,DD350 net prime contract awards
 1979,53,53,CHIN HEUNG INTERNATIONAL INC,178440,thousands (column heading THOUSANDS OF DOLLARS),178.44,178.44,178.44,0.28,57.94,dtic100_fy1979,16,DD350 net prime contract awards
-1979,54,54,COASTAL CORP,162044|208622,thousands (column heading THOUSANDS OF DOLLARS),,162.044,208.622,,58.22,dtic100_fy1979,16,DD350 net prime contract awards
+1979,54,54,COASTAL CORP,178018,thousands (column heading THOUSANDS OF DOLLARS),178.018,178.018,178.018,,58.22,dtic100_fy1979,16,DD350 net prime contract awards
 1979,55,55,G K TECHNOLOGIES INC,176809,thousands (column heading THOUSANDS OF DOLLARS),176.809,176.809,176.809,0.28,58.50,dtic100_fy1979,16,DD350 net prime contract awards
 1979,56,56,HARRIS CORP,169371,thousands (column heading THOUSANDS OF DOLLARS),169.371,169.371,169.371,0.27,58.77,dtic100_fy1979,16,DD350 net prime contract awards
-1979,57,57,ROYAL DUTCH SHELL GROUP,158220|208622,thousands (column heading THOUSANDS OF DOLLARS),,158.22,208.622,0.25,59.02,dtic100_fy1979,16,DD350 net prime contract awards
+1979,57,57,ROYAL DUTCH SHELL GROUP,159220,thousands (column heading THOUSANDS OF DOLLARS),159.22,159.22,159.22,0.25,59.02,dtic100_fy1979,16,DD350 net prime contract awards
 1979,58,58,EMERSON ELECTRIC CO,158863,thousands (column heading THOUSANDS OF DOLLARS),158.863,158.863,158.863,0.25,59.27,dtic100_fy1979,16,DD350 net prime contract awards
 1979,59,59,SIGNAL COMPANIES INC (THE),156796,thousands (column heading THOUSANDS OF DOLLARS),156.796,156.796,156.796,0.25,59.52,dtic100_fy1979,16,DD350 net prime contract awards
 1979,60,60,"GOULD, INC",156113,thousands (column heading THOUSANDS OF DOLLARS),156.113,156.113,156.113,0.25,59.77,dtic100_fy1979,16,DD350 net prime contract awards
@@ -2167,7 +2167,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1979,66,66,AVCO CORP,138268,thousands (column heading THOUSANDS OF DOLLARS),138.268,138.268,138.268,0.22,61.17,dtic100_fy1979,17,DD350 net prime contract awards
 1979,67,67,AEROSPACE CORP (N),130373,thousands (column heading THOUSANDS OF DOLLARS),130.373,130.373,130.373,0.21,61.38,dtic100_fy1979,17,DD350 net prime contract awards
 1979,68,68,STANDARD OIL OF INDIANA,130256,thousands (column heading THOUSANDS OF DOLLARS),130.256,130.256,130.256,0.21,61.59,dtic100_fy1979,17,DD350 net prime contract awards
-1979,69,69,AGIP S P A,14006|140068,thousands (column heading THOUSANDS OF DOLLARS),,14.006,140.068,0.20,61.79,dtic100_fy1979,17,DD350 net prime contract awards
+1979,69,69,AGIP S P A,126189,thousands (column heading THOUSANDS OF DOLLARS),126.189,126.189,126.189,0.20,61.79,dtic100_fy1979,17,DD350 net prime contract awards
 1979,70,70,MASSACHUSETTS INSTITUTE TECHNOLOGY,125269,thousands (column heading THOUSANDS OF DOLLARS),125.269,125.269,125.269,0.20,61.99,dtic100_fy1979,17,DD350 net prime contract awards
 1979,71,71,SVERDRUP + PARCEL + ASSOCS INC,121947,thousands (column heading THOUSANDS OF DOLLARS),121.947,121.947,121.947,0.19,62.18,dtic100_fy1979,17,DD350 net prime contract awards
 1979,72,72,TRACOR INC,120848,thousands (column heading THOUSANDS OF DOLLARS),120.848,120.848,120.848,0.19,62.37,dtic100_fy1979,17,DD350 net prime contract awards
@@ -2183,7 +2183,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1979,82,82,FELEC SERVICES INC,97072,thousands (column heading THOUSANDS OF DOLLARS),97.072,97.072,97.072,0.15,64.05,dtic100_fy1979,18,DD350 net prime contract awards
 1979,83,83,THIOKOL CORP,96101,thousands (column heading THOUSANDS OF DOLLARS),96.101,96.101,96.101,0.15,64.20,dtic100_fy1979,18,DD350 net prime contract awards
 1979,84,84,TEXACO INC,90729,thousands (column heading THOUSANDS OF DOLLARS),90.729,90.729,90.729,0.14,64.34,dtic100_fy1979,18,DD350 net prime contract awards
-1979,85,85,SANDERS ASSOCIATES INC,7745|1133124,thousands (column heading THOUSANDS OF DOLLARS),,7.745,1133.124,0.14,64.48,dtic100_fy1979,18,DD350 net prime contract awards
+1979,85,85,SANDERS ASSOCIATES INC,86345|88345,thousands (column heading THOUSANDS OF DOLLARS),,86.345,88.345,0.14,64.48,dtic100_fy1979,18,DD350 net prime contract awards
 1979,86,86,CHAMBERLAIN MFG CORP,86055,thousands (column heading THOUSANDS OF DOLLARS),86.055,86.055,86.055,0.14,64.62,dtic100_fy1979,19,DD350 net prime contract awards
 1979,87,87,HEWLETT PACKARD CO,85830,thousands (column heading THOUSANDS OF DOLLARS),85.83,85.83,85.83,0.14,64.76,dtic100_fy1979,19,DD350 net prime contract awards
 1979,88,88,MITRE (THE) CORP (N),84832,thousands (column heading THOUSANDS OF DOLLARS),84.832,84.832,84.832,0.13,64.89,dtic100_fy1979,19,DD350 net prime contract awards
@@ -2195,8 +2195,8 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1979,94,94,XEROX CORP,78471,thousands (column heading THOUSANDS OF DOLLARS),78.471,78.471,78.471,0.12,65.65,dtic100_fy1979,19,DD350 net prime contract awards
 1979,95,95,SWANN L A OIL CO,78458,thousands (column heading THOUSANDS OF DOLLARS),78.458,78.458,78.458,0.12,65.77,dtic100_fy1979,19,DD350 net prime contract awards
 1979,96,96,DYNALECTRON CORP,77459,thousands (column heading THOUSANDS OF DOLLARS),77.459,77.459,77.459,0.12,65.89,dtic100_fy1979,19,DD350 net prime contract awards
-1979,97,97,GULF OIL CORP,7745|77083,thousands (column heading THOUSANDS OF DOLLARS),,7.745,77.083,0.12,66.01,dtic100_fy1979,20,DD350 net prime contract awards
-1979,98,98,BEECH AIRCRAFT CORP,62562|76896,thousands (column heading THOUSANDS OF DOLLARS),,62.562,76.896,0.12,66.13,dtic100_fy1979,20,DD350 net prime contract awards
+1979,97,97,GULF OIL CORP,77063|77083,thousands (column heading THOUSANDS OF DOLLARS),,77.063,77.083,0.12,66.01,dtic100_fy1979,20,DD350 net prime contract awards
+1979,98,98,BEECH AIRCRAFT CORP,76895|76896,thousands (column heading THOUSANDS OF DOLLARS),,76.895,76.896,0.12,66.13,dtic100_fy1979,20,DD350 net prime contract awards
 1979,99,99,EATON CORP,76702,thousands (column heading THOUSANDS OF DOLLARS),76.702,76.702,76.702,0.12,66.25,dtic100_fy1979,20,DD350 net prime contract awards
 1979,100,100,COASTAL DRY DOCK REPAIR,76164,thousands (column heading THOUSANDS OF DOLLARS),76.164,76.164,76.164,0.12,66.37,dtic100_fy1979,20,DD350 net prime contract awards
 1980,1,1,GENERAL DYNAMICS CORP,3517906,thousands (column heading THOUSANDS OF DOLLARS),3517.906,3517.906,3517.906,4.58,4.58,dtic100_fy1980,14,DD350 net prime contract awards
@@ -2361,7 +2361,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1981,60,60,STANDARD OIL OF INDIANA,243109,thousands,243.109,243.109,243.109,0.25,59.17,dtic100_fy1981,21,DD350 net prime contract awards
 1981,61,61,PACIFIC RESOURCES INC,243091,thousands,243.091,243.091,243.091,0.25,59.42,dtic100_fy1981,21,DD350 net prime contract awards
 1981,62,62,PRIDE REFINING CO,242680,thousands,242.68,242.68,242.68,0.25,59.67,dtic100_fy1981,22,DD350 net prime contract awards
-1981,63,63,PAN AMERICAN WORLD AIRWAYS INC,228756|243109,thousands,,228.756,243.109,0.25,59.92,dtic100_fy1981,22,DD350 net prime contract awards
+1981,63,63,PAN AMERICAN WORLD AIRWAYS INC,238829,thousands,238.829,238.829,238.829,0.25,59.92,dtic100_fy1981,22,DD350 net prime contract awards
 1981,64,64,SIGNAL COMPANIES INC (THE),238336,thousands,238.336,238.336,238.336,0.24,60.16,dtic100_fy1981,22,DD350 net prime contract awards
 1981,65,65,EMERSON ELECTRIC CO,237030,thousands,237.03,237.03,237.03,0.24,60.40,dtic100_fy1981,22,DD350 net prime contract awards
 1981,66,66,HOUSTON OIL & REFINING INC,228756,thousands,228.756,228.756,228.756,0.23,60.63,dtic100_fy1981,22,DD350 net prime contract awards
@@ -2454,7 +2454,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1982,53,53,"HERCULES, INC",308955,thousands,308.955,308.955,308.955,0.26,57.51,dtic100_fy1982,21,DD350 net prime contract awards
 1982,54,54,SANDERS ASSOCIATES INC,308541,thousands,308.541,308.541,308.541,0.26,57.77,dtic100_fy1982,21,DD350 net prime contract awards
 1982,55,55,SIGNAL COMPANIES INC (THE),307282,thousands,307.282,307.282,307.282,0.26,58.03,dtic100_fy1982,21,DD350 net prime contract awards
-1982,56,56,NABCO PREFABRICATED BLDG CO,8541|308955,thousands,,8.541,308.955,0.25,58.28,dtic100_fy1982,21,DD350 net prime contract awards
+1982,56,56,NABCO PREFABRICATED BLDG CO,292687,thousands,292.687,292.687,292.687,0.25,58.28,dtic100_fy1982,21,DD350 net prime contract awards
 1982,57,57,MORTON THIOKOL INC,291831,thousands,291.831,291.831,291.831,0.25,58.53,dtic100_fy1982,21,DD350 net prime contract awards
 1982,58,58,MOTOROLA INC,287877,thousands,287.877,287.877,287.877,0.25,58.78,dtic100_fy1982,21,DD350 net prime contract awards
 1982,59,59,REYNOLDS R J INDUSTRIES INC,286170,thousands,286.17,286.17,286.17,0.25,59.03,dtic100_fy1982,22,DD350 net prime contract awards
@@ -2484,7 +2484,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1982,83,83,WILLIAMS INTERNATIONAL CORP,176539,thousands,176.539,176.539,176.539,0.15,63.61,dtic100_fy1982,24,DD350 net prime contract awards
 1982,84,84,CONTROL DATA CORP,175859,thousands,175.859,175.859,175.859,0.15,63.76,dtic100_fy1982,24,DD350 net prime contract awards
 1982,85,85,H B H CO,175675,thousands,175.675,175.675,175.675,0.15,63.91,dtic100_fy1982,24,DD350 net prime contract awards
-1982,86,86,HOSPITAL CORP OF AMERICA,152970|182485,thousands,,152.97,182.485,0.15,64.06,dtic100_fy1982,24,DD350 net prime contract awards
+1982,86,86,HOSPITAL CORP OF AMERICA,174699,thousands,174.699,174.699,174.699,0.15,64.06,dtic100_fy1982,24,DD350 net prime contract awards
 1982,87,87,MITRE (THE) CORP (N),167467,thousands,167.467,167.467,167.467,0.14,64.20,dtic100_fy1982,25,DD350 net prime contract awards
 1982,88,88,TEXACO INC,166257,thousands,166.257,166.257,166.257,0.14,64.34,dtic100_fy1982,25,DD350 net prime contract awards
 1982,89,89,HANIL DEV CO LTD & AL MABANI JV,164487,thousands,164.487,164.487,164.487,0.14,64.48,dtic100_fy1982,25,DD350 net prime contract awards
@@ -2497,7 +2497,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1982,96,96,MI RYUNG CONSTRUCTION CO LTD,141227,thousands,141.227,141.227,141.227,0.12,65.39,dtic100_fy1982,25,DD350 net prime contract awards
 1982,97,97,PETERSON BUILDERS INC,140965,thousands,140.965,140.965,140.965,0.12,65.51,dtic100_fy1982,25,DD350 net prime contract awards
 1982,98,98,SUN CHEMICAL CORP,139664,thousands,139.664,139.664,139.664,0.12,65.63,dtic100_fy1982,26,DD350 net prime contract awards
-1982,99,99,TRANSAMERICA CORP,121651|76841770,thousands,,121.651,76841.77,0.12,65.75,dtic100_fy1982,26,DD350 net prime contract awards
+1982,99,99,TRANSAMERICA CORP,138437,thousands,138.437,138.437,138.437,0.12,65.75,dtic100_fy1982,26,DD350 net prime contract awards
 1982,100,100,NORRIS INDUSTRIES INC,135720,thousands,135.72,135.72,135.72,0.12,65.87,dtic100_fy1982,26,DD350 net prime contract awards
 1983,1,1,GENERAL DYNAMICS CORP,6818307,thousands (column header THOUSANDS OF DOLLARS),6818.307,6818.307,6818.307,5.32,5.32,dtic100_fy1983,13,DD350 net prime contract awards
 1983,2,2,MCDONNELL DOUGLAS CORP,6142716,thousands (column header THOUSANDS OF DOLLARS),6142.716,6142.716,6142.716,4.79,10.11,dtic100_fy1983,13,DD350 net prime contract awards
@@ -2662,7 +2662,7 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1984,61,61,Penn Central Corporation The,273400,thousands (column header THOUSANDS OF DOLLARS),273.4,273.4,273.4,.20,63.27,dtic100_fy1984,17,DD350 net prime contract awards
 1984,62,62,Johns Hopkins University,273218,thousands (column header THOUSANDS OF DOLLARS),273.218,273.218,273.218,.20,63.47,dtic100_fy1984,17,DD350 net prime contract awards
 1984,63,63,Oshkosh Truck Corporation,269818,thousands (column header THOUSANDS OF DOLLARS),269.818,269.818,269.818,.20,63.67,dtic100_fy1984,17,DD350 net prime contract awards
-1984,64,64,Royal Dutch Shell Group,252985|273409,thousands (column header THOUSANDS OF DOLLARS),,252.985,273.409,.20,63.87,dtic100_fy1984,17,DD350 net prime contract awards
+1984,64,64,Royal Dutch Shell Group,269366|269386,thousands (column header THOUSANDS OF DOLLARS),,269.366,269.386,.20,63.87,dtic100_fy1984,17,DD350 net prime contract awards
 1984,65,65,Burroughs Corporation,265250,thousands (column header THOUSANDS OF DOLLARS),265.25,265.25,265.25,.20,64.07,dtic100_fy1984,17,DD350 net prime contract awards
 1984,66,66,Massachusetts Institute Tech,263163,thousands (column header THOUSANDS OF DOLLARS),263.163,263.163,263.163,.20,64.27,dtic100_fy1984,17,DD350 net prime contract awards
 1984,67,67,E-Systems Inc,259189,thousands (column header THOUSANDS OF DOLLARS),259.189,259.189,259.189,.19,64.46,dtic100_fy1984,17,DD350 net prime contract awards
@@ -2699,3 +2699,303 @@ fiscal_year,seq,rank_printed,name,dollars_printed,dollar_unit,dollars_musd,dolla
 1984,98,98,Hewlett-Packard Company,144233,thousands (column header THOUSANDS OF DOLLARS),144.233,144.233,144.233,.11,68.87,dtic100_fy1984,18,DD350 net prime contract awards
 1984,99,99,NI Industries Inc,143067,thousands (column header THOUSANDS OF DOLLARS),143.067,143.067,143.067,.11,68.98,dtic100_fy1984,18,DD350 net prime contract awards
 1984,100,100,Todd Shipyards Corporation,141981,thousands (column header THOUSANDS OF DOLLARS),141.981,141.981,141.981,.11,69.09,dtic100_fy1984,18,DD350 net prime contract awards
+1986,1,1,GENERAL DYNAMICS CORPORATION,8012975,"thousands (from Table 2 column heading, OCR)",8012.975,8012.975,8012.975,5.5,5.5,dtic100_fy1986,12,DD350 net prime contract awards
+1986,2,2,GENERAL ELECTRIC COMPANY,6847079,"thousands (from Table 2 column heading, OCR)",6847.079,6847.079,6847.079,4.7,10.2,dtic100_fy1986,12,DD350 net prime contract awards
+1986,3,3,MC DONNELL DOUGLAS CORPORATION,6586311,"thousands (from Table 2 column heading, OCR)",6586.311,6586.311,6586.311,4.52,14.72,dtic100_fy1986,12,DD350 net prime contract awards
+1986,4,4,ROCKWELL INTERNATIONAL CORP,5589681,"thousands (from Table 2 column heading, OCR)",5589.681,5589.681,5589.681,3.84,18.55,dtic100_fy1986,12,DD350 net prime contract awards
+1986,5,5,| GENERAL MOTORS CORPORATION,5069296,"thousands (from Table 2 column heading, OCR)",5069.296,5069.296,5069.296,3.48,22.03,dtic100_fy1986,13,DD350 net prime contract awards
+1986,6,6,LOCKHEED CORPORATION,4896318,"thousands (from Table 2 column heading, OCR)",4896.318,4896.318,4896.318,3.36,25.39,dtic100_fy1986,13,DD350 net prime contract awards
+1986,7,7,RAYTHEON COMPANY,4051573,"thousands (from Table 2 column heading, OCR)",4051.573,4051.573,4051.573,2.78,28.17,dtic100_fy1986,13,DD350 net prime contract awards
+1986,8,8,BOEING COMPANY THE,3556026,"thousands (from Table 2 column heading, OCR)",3556.026,3556.026,3556.026,2.44,30.61,dtic100_fy1986,14,DD350 net prime contract awards
+1986,9,9,UNITED TECHNOLOGIES CORP,3527014,"thousands (from Table 2 column heading, OCR)",3527.014,3527.014,3527.014,2.42,33.03,dtic100_fy1986,14,DD350 net prime contract awards
+1986,10,10,GRUMMAN CORPORATION,2967495,"thousands (from Table 2 column heading, OCR)",2967.495,2967.495,2967.495,2.04,35.06,dtic100_fy1986,14,DD350 net prime contract awards
+1986,11,11,MARTIN MARIETTA CORPORATION,2935397,"thousands (from Table 2 column heading, OCR)",2935.397,2935.397,2935.397,2.01,37.08,dtic100_fy1986,14,DD350 net prime contract awards
+1986,12,12,| HONEYWELL INC,1846445,"thousands (from Table 2 column heading, OCR)",1846.445,1846.445,1846.445,1.27,38.35,dtic100_fy1986,15,DD350 net prime contract awards
+1986,13,13,| WESTINGHOUSE ELECTRIC CORP,1713190,"thousands (from Table 2 column heading, OCR)",1713.19,1713.19,1713.19,1.18,39.52,dtic100_fy1986,15,DD350 net prime contract awards
+1986,14,14,| WESTINGHOUSE ELECTRIC CORP,1671046,"thousands (from Table 2 column heading, OCR)",1671.046,1671.046,1671.046,1.15,40.67,dtic100_fy1986,15,DD350 net prime contract awards
+1986,15,15,|,1663274,"thousands (from Table 2 column heading, OCR)",1663.274,1663.274,1663.274,1.14,41.81,dtic100_fy1986,15,DD350 net prime contract awards
+1986,16,16,SPERRY CORPORATION,1556731,"thousands (from Table 2 column heading, OCR)",1556.731,1556.731,1556.731,1.07,42.88,dtic100_fy1986,16,DD350 net prime contract awards
+1986,17,17,LTV CORPORATION THE,1444587,"thousands (from Table 2 column heading, OCR)",1444.587,1444.587,1444.587,0.99,43.87,dtic100_fy1986,16,DD350 net prime contract awards
+1986,18,18,TEXAS INSTRUMENTS INCORPORATED,1434886,"thousands (from Table 2 column heading, OCR)",1434.886,1434.886,1434.886,0.98,44.85,dtic100_fy1986,16,DD350 net prime contract awards
+1986,19,19,INTERNATIONAL BUSINESS MCHS,1359218,"thousands (from Table 2 column heading, OCR)",1359.218,1359.218,1359.218,0.93,45.79,dtic100_fy1986,16,DD350 net prime contract awards
+1986,20,20,EATON CORPORATION,1068071,"thousands (from Table 2 column heading, OCR)",1068.071,1068.071,1068.071,0.73,46.52,dtic100_fy1986,16,DD350 net prime contract awards
+1986,21,21,TRW INC,1052560,"thousands (from Table 2 column heading, OCR)",1052.56,1052.56,1052.56,0.72,47.24,dtic100_fy1986,16,DD350 net prime contract awards
+1986,22,22,ALLIED-SIGNAL INC,1042812,"thousands (from Table 2 column heading, OCR)",1042.812,1042.812,1042.812,0.72,47.96,dtic100_fy1986,17,DD350 net prime contract awards
+1986,23,23,GTE CORPORATION,1041218,"thousands (from Table 2 column heading, OCR)",1041.218,1041.218,1041.218,0.71,48.67,dtic100_fy1986,17,DD350 net prime contract awards
+1986,24,24,GTE CORPORATION,985796,"thousands (from Table 2 column heading, OCR)",985.796,985.796,985.796,0.68,49.35,dtic100_fy1986,18,DD350 net prime contract awards
+1986,25,25,| AMERICAN TELEPHONE & TELG CO,913650,"thousands (from Table 2 column heading, OCR)",913.65,913.65,913.65,0.63,49.97,dtic100_fy1986,18,DD350 net prime contract awards
+1986,26,26,SINGER COMPANY THE,870564,"thousands (from Table 2 column heading, OCR)",870.564,870.564,870.564,0.6,50.57,dtic100_fy1986,18,DD350 net prime contract awards
+1986,27,27,FMC CORPORATION,863022,"thousands (from Table 2 column heading, OCR)",863.022,863.022,863.022,0.59,51.16,dtic100_fy1986,18,DD350 net prime contract awards
+1986,28,28,FMC CORPORATION,799376,"thousands (from Table 2 column heading, OCR)",799.376,799.376,799.376,0.55,51.71,dtic100_fy1986,19,DD350 net prime contract awards
+1986,29,29,| CHEVRON CORPORATION,794485,"thousands (from Table 2 column heading, OCR)",794.485,794.485,794.485,0.55,52.26,dtic100_fy1986,19,DD350 net prime contract awards
+1986,30,30,| FORD MOTOR COMPANY,752083,"thousands (from Table 2 column heading, OCR)",752.083,752.083,752.083,0.52,52.77,dtic100_fy1986,19,DD350 net prime contract awards
+1986,31,31,|,742022,"thousands (from Table 2 column heading, OCR)",742.022,742.022,742.022,0.51,53.28,dtic100_fy1986,19,DD350 net prime contract awards
+1986,32,32,FMC CORPORATION,707087,"thousands (from Table 2 column heading, OCR)",707.087,707.087,707.087,0.49,53.77,dtic100_fy1986,19,DD350 net prime contract awards
+1986,33,33,|,643344,"thousands (from Table 2 column heading, OCR)",643.344,643.344,643.344,0.44,54.21,dtic100_fy1986,19,DD350 net prime contract awards
+1986,34,34,ATLANTIC RICHFIELD COMPANY,642079,"thousands (from Table 2 column heading, OCR)",642.079,642.079,642.079,0.44,54.65,dtic100_fy1986,20,DD350 net prime contract awards
+1986,35,35,HARRIS CORPORATION,541587,"thousands (from Table 2 column heading, OCR)",541.587,541.587,541.587,0.37,55.02,dtic100_fy1986,20,DD350 net prime contract awards
+1986,36,36,EXXON CORPORATION,531990,"thousands (from Table 2 column heading, OCR)",531.99,531.99,531.99,0.37,55.39,dtic100_fy1986,20,DD350 net prime contract awards
+1986,37,37,BELL BOEING JV,514908,"thousands (from Table 2 column heading, OCR)",514.908,514.908,514.908,0.35,55.74,dtic100_fy1986,20,DD350 net prime contract awards
+1986,38,38,CFM INTERNATIONAL INC,512272,"thousands (from Table 2 column heading, OCR)",512.272,512.272,512.272,0.35,56.09,dtic100_fy1986,20,DD350 net prime contract awards
+1986,39,39,MOTOROLA INC,510155,"thousands (from Table 2 column heading, OCR)",510.155,510.155,510.155,0.35,56.44,dtic100_fy1986,20,DD350 net prime contract awards
+1986,40,40,GOODYEAR TIRE & RUBBER CO,498896,"thousands (from Table 2 column heading, OCR)",498.896,498.896,498.896,0.34,56.78,dtic100_fy1986,21,DD350 net prime contract awards
+1986,41,41,GOODYEAR TIRE & RUBBER CO,487625,"thousands (from Table 2 column heading, OCR)",487.625,487.625,487.625,0.33,57.12,dtic100_fy1986,21,DD350 net prime contract awards
+1986,42,42,TENNECO INC,477187,"thousands (from Table 2 column heading, OCR)",477.187,477.187,477.187,0.33,57.44,dtic100_fy1986,21,DD350 net prime contract awards
+1986,43,43,PAN AM CORPORATION,476708,"thousands (from Table 2 column heading, OCR)",476.708,476.708,476.708,0.33,57.77,dtic100_fy1986,21,DD350 net prime contract awards
+1986,44,44,UNITED STATES PHILIPS TRUST,474363,"thousands (from Table 2 column heading, OCR)",474.363,474.363,474.363,0.33,58.1,dtic100_fy1986,22,DD350 net prime contract awards
+1986,45,45,BATH IRON WORKS CORPORATION,464928,"thousands (from Table 2 column heading, OCR)",464.928,464.928,464.928,0.32,58.42,dtic100_fy1986,22,DD350 net prime contract awards
+1986,46,46,HERCULES INCORPORATED,423350,"thousands (from Table 2 column heading, OCR)",423.35,423.35,423.35,0.29,58.71,dtic100_fy1986,22,DD350 net prime contract awards
+1986,47,47,| AVONDALE INDUSTRIES INC,394675,"thousands (from Table 2 column heading, OCR)",394.675,394.675,394.675,0.27,58.98,dtic100_fy1986,22,DD350 net prime contract awards
+1986,48,48,MOTOR OILS HELLAS CORINTH REF,380628,"thousands (from Table 2 column heading, OCR)",380.628,380.628,380.628,0.26,59.24,dtic100_fy1986,22,DD350 net prime contract awards
+1986,49,49,LORAL CORPORATION (CONT.,377037,"thousands (from Table 2 column heading, OCR)",377.037,377.037,377.037,0.26,59.5,dtic100_fy1986,23,DD350 net prime contract awards
+1986,50,50,|,371079,"thousands (from Table 2 column heading, OCR)",371.079,371.079,371.079,0.25,59.75,dtic100_fy1986,23,DD350 net prime contract awards
+1986,51,51,|,368010,"thousands (from Table 2 column heading, OCR)",368.01,368.01,368.01,0.25,60.0,dtic100_fy1986,23,DD350 net prime contract awards
+1986,52,52,BURROUGHS CORPORATION,339918,"thousands (from Table 2 column heading, OCR)",339.918,339.918,339.918,0.23,60.24,dtic100_fy1986,23,DD350 net prime contract awards
+1986,53,53,JOHNS HOPKINS UNIVERSITY,317626,"thousands (from Table 2 column heading, OCR)",317.626,317.626,317.626,0.22,60.46,dtic100_fy1986,23,DD350 net prime contract awards
+1986,54,54,|,310011,"thousands (from Table 2 column heading, OCR)",310.011,310.011,310.011,0.21,60.67,dtic100_fy1986,23,DD350 net prime contract awards
+1986,55,55,OLIN CORPORATION (CONT.,306631,"thousands (from Table 2 column heading, OCR)",306.631,306.631,306.631,0.21,60.88,dtic100_fy1986,24,DD350 net prime contract awards
+1986,56,56,MORRISON KNUDSEN CORPORATION,303599,"thousands (from Table 2 column heading, OCR)",303.599,303.599,303.599,0.21,61.09,dtic100_fy1986,24,DD350 net prime contract awards
+1986,57,57,| AEROSPACE CORPORATION THE,301781,"thousands (from Table 2 column heading, OCR)",301.781,301.781,301.781,0.21,61.29,dtic100_fy1986,24,DD350 net prime contract awards
+1986,58,58,GOULD INC,300379,"thousands (from Table 2 column heading, OCR)",300.379,300.379,300.379,0.21,61.5,dtic100_fy1986,24,DD350 net prime contract awards
+1986,59,59,MOBIL CORPORATION,299599,"thousands (from Table 2 column heading, OCR)",299.599,299.599,299.599,0.21,61.71,dtic100_fy1986,24,DD350 net prime contract awards
+1986,60,60,SUN COMPANY INC,294442,"thousands (from Table 2 column heading, OCR)",294.442,294.442,294.442,0.2,61.91,dtic100_fy1986,24,DD350 net prime contract awards
+1986,61,61,PENN CENTRAL CORPORATION THE (CONT.,292101,"thousands (from Table 2 column heading, OCR)",292.101,292.101,292.101,0.2,62.1,dtic100_fy1986,25,DD350 net prime contract awards
+1986,62,62,COMPUTER SCIENCES CORPORATION,288086,"thousands (from Table 2 column heading, OCR)",288.086,288.086,288.086,0.2,62.3,dtic100_fy1986,25,DD350 net prime contract awards
+1986,63,63,BAHRAIN NATIONAL OIL,282720,"thousands (from Table 2 column heading, OCR)",282.72,282.72,282.72,0.19,62.49,dtic100_fy1986,25,DD350 net prime contract awards
+1986,64,64,EMERSON ELECTRIC CO,278543,"thousands (from Table 2 column heading, OCR)",278.543,278.543,278.543,0.19,62.68,dtic100_fy1986,25,DD350 net prime contract awards
+1986,65,65,SOBERBIO INC,275924,"thousands (from Table 2 column heading, OCR)",275.924,275.924,275.924,0.19,62.87,dtic100_fy1986,25,DD350 net prime contract awards
+1986,66,66,DRAPER CHARLES STARK LAB,265983,"thousands (from Table 2 column heading, OCR)",265.983,265.983,265.983,0.18,63.06,dtic100_fy1986,25,DD350 net prime contract awards
+1986,67,67,ROLLS ROYCE INC,262846,"thousands (from Table 2 column heading, OCR)",262.846,262.846,262.846,0.18,63.24,dtic100_fy1986,25,DD350 net prime contract awards
+1986,68,68,CONTROL DATA CORPORATION,255029,"thousands (from Table 2 column heading, OCR)",255.029,255.029,255.029,0.17,63.41,dtic100_fy1986,26,DD350 net prime contract awards
+1986,69,69,COASTAL CORPORATION THE,247962,"thousands (from Table 2 column heading, OCR)",247.962,247.962,247.962,0.17,63.58,dtic100_fy1986,26,DD350 net prime contract awards
+1986,70,70,SANDERS ASSOCIATES INC,246472,"thousands (from Table 2 column heading, OCR)",246.472,246.472,246.472,0.17,63.75,dtic100_fy1986,26,DD350 net prime contract awards
+1986,71,71,ASHLAND OIL INC,242802,"thousands (from Table 2 column heading, OCR)",242.802,242.802,242.802,0.17,63.92,dtic100_fy1986,26,DD350 net prime contract awards
+1986,72,72,OSHKOSH TRUCK CORPORATION,242113,"thousands (from Table 2 column heading, OCR)",242.113,242.113,242.113,0.17,64.08,dtic100_fy1986,27,DD350 net prime contract awards
+1986,73,73,| DYNALECTRON CORPORATION,241240,"thousands (from Table 2 column heading, OCR)",241.24,241.24,241.24,0.17,64.25,dtic100_fy1986,27,DD350 net prime contract awards
+1986,74,74,SCIENCE APPLICATIONS INTL,236319,"thousands (from Table 2 column heading, OCR)",236.319,236.319,236.319,0.16,64.41,dtic100_fy1986,27,DD350 net prime contract awards
+1986,75,75,| SCIENCE APPLICATIONS INTL,235705,"thousands (from Table 2 column heading, OCR)",235.705,235.705,235.705,0.16,64.57,dtic100_fy1986,27,DD350 net prime contract awards
+1986,76,76,FIGGIE INTERNATIONAL HOLDINGS,234484,"thousands (from Table 2 column heading, OCR)",234.484,234.484,234.484,0.16,64.73,dtic100_fy1986,27,DD350 net prime contract awards
+1986,77,77,LEAR SIEGLER INC,232658,"thousands (from Table 2 column heading, OCR)",232.658,232.658,232.658,0.16,64.89,dtic100_fy1986,27,DD350 net prime contract awards
+1986,78,78,GATES CORPORATION THE,232595,"thousands (from Table 2 column heading, OCR)",232.595,232.595,232.595,0.16,65.05,dtic100_fy1986,27,DD350 net prime contract awards
+1986,79,79,HEWLETT PACKARD COMPANY,224163,"thousands (from Table 2 column heading, OCR)",224.163,224.163,224.163,0.15,65.21,dtic100_fy1986,28,DD350 net prime contract awards
+1986,80,80,CHRYSLER CORPORATION,218393,"thousands (from Table 2 column heading, OCR)",218.393,218.393,218.393,0.15,65.36,dtic100_fy1986,28,DD350 net prime contract awards
+1986,81,81,TRACOR INC,193662,"thousands (from Table 2 column heading, OCR)",193.662,193.662,193.662,0.13,65.49,dtic100_fy1986,28,DD350 net prime contract awards
+1986,82,82,E SYSTEMS INC,192146,"thousands (from Table 2 column heading, OCR)",192.146,192.146,192.146,0.13,65.62,dtic100_fy1986,28,DD350 net prime contract awards
+1986,83,83,AMERADA HESS CORPORATION,186191,"thousands (from Table 2 column heading, OCR)",186.191,186.191,186.191,0.13,65.75,dtic100_fy1986,28,DD350 net prime contract awards
+1986,84,84,PACIFIC RESOURCES INC,180969,"thousands (from Table 2 column heading, OCR)",180.969,180.969,180.969,0.12,65.87,dtic100_fy1986,28,DD350 net prime contract awards
+1986,85,85,ZENITH ELECTRONICS CORPORATION,176095,"thousands (from Table 2 column heading, OCR)",176.095,176.095,176.095,0.12,65.99,dtic100_fy1986,29,DD350 net prime contract awards
+1986,86,86,| TODD SHIPYARDS CORPORATION,175776,"thousands (from Table 2 column heading, OCR)",175.776,175.776,175.776,0.12,66.11,dtic100_fy1986,29,DD350 net prime contract awards
+1986,87,87,UNITED INDUSTRIAL CORPORATION,172445,"thousands (from Table 2 column heading, OCR)",172.445,172.445,172.445,0.12,66.23,dtic100_fy1986,29,DD350 net prime contract awards
+1986,88,88,COLT INDUSTRIES INC,170758,"thousands (from Table 2 column heading, OCR)",170.758,170.758,170.758,0.12,66.35,dtic100_fy1986,29,DD350 net prime contract awards
+1986,89,89,| UNITED INDUSTRIAL CORPORATION,170165,"thousands (from Table 2 column heading, OCR)",170.165,170.165,170.165,0.12,66.47,dtic100_fy1986,29,DD350 net prime contract awards
+1986,90,90,SUNDSTRAND CORPORATION,168070,"thousands (from Table 2 column heading, OCR)",168.07,168.07,168.07,0.12,66.58,dtic100_fy1986,29,DD350 net prime contract awards
+1986,91,91,DIGITAL EQUIPMENT CORPORATION,165722,"thousands (from Table 2 column heading, OCR)",165.722,165.722,165.722,0.11,66.7,dtic100_fy1986,29,DD350 net prime contract awards
+1986,92,92,EASTMAN KODAK COMPANY,164921,"thousands (from Table 2 column heading, OCR)",164.921,164.921,164.921,0.11,66.81,dtic100_fy1986,30,DD350 net prime contract awards
+1986,93,93,TEXACO INC,163652,"thousands (from Table 2 column heading, OCR)",163.652,163.652,163.652,0.11,66.92,dtic100_fy1986,30,DD350 net prime contract awards
+1986,94,94,HOLLY CORPORATION,161126,"thousands (from Table 2 column heading, OCR)",161.126,161.126,161.126,0.11,67.03,dtic100_fy1986,30,DD350 net prime contract awards
+1986,95,95,G E C INCORPORATED,160480,"thousands (from Table 2 column heading, OCR)",160.48,160.48,160.48,0.11,67.14,dtic100_fy1986,30,DD350 net prime contract awards
+1986,96,96,G E C INCORPORATED,159031,"thousands (from Table 2 column heading, OCR)",159.031,159.031,159.031,0.11,67.25,dtic100_fy1986,30,DD350 net prime contract awards
+1986,97,97,ELECTROSPACE SYSTEMS INC,153619,"thousands (from Table 2 column heading, OCR)",153.619,153.619,153.619,0.11,67.36,dtic100_fy1986,30,DD350 net prime contract awards
+1986,98,98,| ITT & VARO JOINT VENTURE,152867,"thousands (from Table 2 column heading, OCR)",152.867,152.867,152.867,0.1,67.46,dtic100_fy1986,31,DD350 net prime contract awards
+1986,99,99,| TRANSAMERICA CORPORATION,152803,"thousands (from Table 2 column heading, OCR)",152.803,152.803,152.803,0.1,67.57,dtic100_fy1986,31,DD350 net prime contract awards
+1986,100,100,| BRUNSWICK CORPORATION,148972,"thousands (from Table 2 column heading, OCR)",148.972,148.972,148.972,0.1,67.67,dtic100_fy1986,31,DD350 net prime contract awards
+1991,1,1,,8057307,"thousands (from Table 2 column heading, OCR)",8057.307,8057.307,8057.307,5.89,5.89,dtic100_fy1991,12,DD350 net prime contract awards
+1991,2,2,,7848241,"thousands (from Table 2 column heading, OCR)",7848.241,7848.241,7848.241,5.74,11.64,dtic100_fy1991,12,DD350 net prime contract awards
+1991,3,3,,4866488,"thousands (from Table 2 column heading, OCR)",4866.488,4866.488,4866.488,3.56,15.20,dtic100_fy1991,12,DD350 net prime contract awards
+1991,4,4,,4427169,"thousands (from Table 2 column heading, OCR)",4427.169,4427.169,4427.169,3.24,18.44,dtic100_fy1991,12,DD350 net prime contract awards
+1991,5,5,,4089761,"thousands (from Table 2 column heading, OCR)",4089.761,4089.761,4089.761,2.99,21.43,dtic100_fy1991,13,DD350 net prime contract awards
+1991,6,6,,3319215,"thousands (from Table 2 column heading, OCR)",3319.215,3319.215,3319.215,2.42,23.86,dtic100_fy1991,13,DD350 net prime contract awards
+1991,7,7,,2825134,"thousands (from Table 2 column heading, OCR)",2825.134,2825.134,2825.134,2.06,25.93,dtic100_fy1991,13,DD350 net prime contract awards
+1991,8,8,,2689206,"thousands (from Table 2 column heading, OCR)",2689.206,2689.206,2689.206,1.96,27.89,dtic100_fy1991,13,DD350 net prime contract awards
+1991,9,9,,2666573,"thousands (from Table 2 column heading, OCR)",2666.573,2666.573,2666.573,1.95,29.85,dtic100_fy1991,13,DD350 net prime contract awards
+1991,10,10,,2363479,"thousands (from Table 2 column heading, OCR)",2363.479,2363.479,2363.479,1.72,31.58,dtic100_fy1991,14,DD350 net prime contract awards
+1991,11,11,,1811664,"thousands (from Table 2 column heading, OCR)",1811.664,1811.664,1811.664,1.32,32.90,dtic100_fy1991,14,DD350 net prime contract awards
+1991,12,12,,1707779,"thousands (from Table 2 column heading, OCR)",1707.779,1707.779,1707.779,1.24,34.15,dtic100_fy1991,14,DD350 net prime contract awards
+1991,13,13,,1600954,"thousands (from Table 2 column heading, OCR)",1600.954,1600.954,1600.954,1.17,35.32,dtic100_fy1991,14,DD350 net prime contract awards
+1991,14,14,,1466587,"thousands (from Table 2 column heading, OCR)",1466.587,1466.587,1466.587,1.07,36.40,dtic100_fy1991,14,DD350 net prime contract awards
+1991,15,15,,1378865,"thousands (from Table 2 column heading, OCR)",1378.865,1378.865,1378.865,1.00,37.41,dtic100_fy1991,14,DD350 net prime contract awards
+1991,16,16,,1282918,"thousands (from Table 2 column heading, OCR)",1282.918,1282.918,1282.918,0.93,38.34,dtic100_fy1991,14,DD350 net prime contract awards
+1991,17,17,,1254796,"thousands (from Table 2 column heading, OCR)",1254.796,1254.796,1254.796,0.91,39.26,dtic100_fy1991,15,DD350 net prime contract awards
+1991,18,18,,1166449,"thousands (from Table 2 column heading, OCR)",1166.449,1166.449,1166.449,0.85,40.12,dtic100_fy1991,15,DD350 net prime contract awards
+1991,19,19,,1092363,"thousands (from Table 2 column heading, OCR)",1092.363,1092.363,1092.363,0.79,40.92,dtic100_fy1991,15,DD350 net prime contract awards
+1991,20,20,,996917,"thousands (from Table 2 column heading, OCR)",996.917,996.917,996.917,0.72,41.65,dtic100_fy1991,15,DD350 net prime contract awards
+1991,21,21,,982078,"thousands (from Table 2 column heading, OCR)",982.078,982.078,982.078,0.71,42.36,dtic100_fy1991,15,DD350 net prime contract awards
+1991,22,22,,947522,"thousands (from Table 2 column heading, OCR)",947.522,947.522,947.522,0.69,43.06,dtic100_fy1991,15,DD350 net prime contract awards
+1991,23,23,,872381,"thousands (from Table 2 column heading, OCR)",872.381,872.381,872.381,0.63,43.70,dtic100_fy1991,16,DD350 net prime contract awards
+1991,24,24,,828585,"thousands (from Table 2 column heading, OCR)",828.585,828.585,828.585,0.60,44.30,dtic100_fy1991,16,DD350 net prime contract awards
+1991,25,25,,826640,"thousands (from Table 2 column heading, OCR)",826.64,826.64,826.64,0.60,44.91,dtic100_fy1991,16,DD350 net prime contract awards
+1991,26,26,,801425,"thousands (from Table 2 column heading, OCR)",801.425,801.425,801.425,0.58,45.49,dtic100_fy1991,16,DD350 net prime contract awards
+1991,27,27,,773363,"thousands (from Table 2 column heading, OCR)",773.363,773.363,773.363,0.56,46.06,dtic100_fy1991,16,DD350 net prime contract awards
+1991,28,28,,699063,"thousands (from Table 2 column heading, OCR)",699.063,699.063,699.063,0.51,46.57,dtic100_fy1991,16,DD350 net prime contract awards
+1991,29,29,,688555,"thousands (from Table 2 column heading, OCR)",688.555,688.555,688.555,0.50,47.08,dtic100_fy1991,16,DD350 net prime contract awards
+1991,30,30,,621366,"thousands (from Table 2 column heading, OCR)",621.366,621.366,621.366,0.45,47.53,dtic100_fy1991,17,DD350 net prime contract awards
+1991,31,31,,615691,"thousands (from Table 2 column heading, OCR)",615.691,615.691,615.691,0.45,47.98,dtic100_fy1991,17,DD350 net prime contract awards
+1991,32,32,,603442,"thousands (from Table 2 column heading, OCR)",603.442,603.442,603.442,0.44,48.42,dtic100_fy1991,17,DD350 net prime contract awards
+1991,33,33,,549070,"thousands (from Table 2 column heading, OCR)",549.07,549.07,549.07,0.40,48.82,dtic100_fy1991,17,DD350 net prime contract awards
+1991,34,34,,547351,"thousands (from Table 2 column heading, OCR)",547.351,547.351,547.351,0.40,49.23,dtic100_fy1991,17,DD350 net prime contract awards
+1991,35,35,,513853,"thousands (from Table 2 column heading, OCR)",513.853,513.853,513.853,0.37,49.60,dtic100_fy1991,17,DD350 net prime contract awards
+1991,36,36,,513426,"thousands (from Table 2 column heading, OCR)",513.426,513.426,513.426,0.37,49.98,dtic100_fy1991,17,DD350 net prime contract awards
+1991,37,37,,476718,"thousands (from Table 2 column heading, OCR)",476.718,476.718,476.718,0.34,50.33,dtic100_fy1991,18,DD350 net prime contract awards
+1991,38,38,,460245,"thousands (from Table 2 column heading, OCR)",460.245,460.245,460.245,0.33,50.66,dtic100_fy1991,18,DD350 net prime contract awards
+1991,39,39,,455144,"thousands (from Table 2 column heading, OCR)",455.144,455.144,455.144,0.33,51.00,dtic100_fy1991,18,DD350 net prime contract awards
+1991,40,40,,440107,"thousands (from Table 2 column heading, OCR)",440.107,440.107,440.107,0.32,51.32,dtic100_fy1991,18,DD350 net prime contract awards
+1991,41,41,,436052,"thousands (from Table 2 column heading, OCR)",436.052,436.052,436.052,0.31,51.64,dtic100_fy1991,18,DD350 net prime contract awards
+1991,42,42,,433279,"thousands (from Table 2 column heading, OCR)",433.279,433.279,433.279,0.31,51.95,dtic100_fy1991,18,DD350 net prime contract awards
+1991,43,43,,405875,"thousands (from Table 2 column heading, OCR)",405.875,405.875,405.875,0.29,52.25,dtic100_fy1991,18,DD350 net prime contract awards
+1991,44,44,,404203,"thousands (from Table 2 column heading, OCR)",404.203,404.203,404.203,0.29,52.55,dtic100_fy1991,18,DD350 net prime contract awards
+1991,45,45,,401525,"thousands (from Table 2 column heading, OCR)",401.525,401.525,401.525,0.29,52.84,dtic100_fy1991,18,DD350 net prime contract awards
+1991,46,46,,395136,"thousands (from Table 2 column heading, OCR)",395.136,395.136,395.136,0.28,53.13,dtic100_fy1991,18,DD350 net prime contract awards
+1991,47,47,,388552,"thousands (from Table 2 column heading, OCR)",388.552,388.552,388.552,0.28,53.41,dtic100_fy1991,19,DD350 net prime contract awards
+1991,48,48,,384767,"thousands (from Table 2 column heading, OCR)",384.767,384.767,384.767,0.28,53.70,dtic100_fy1991,19,DD350 net prime contract awards
+1991,49,49,,376754,"thousands (from Table 2 column heading, OCR)",376.754,376.754,376.754,0.27,53.97,dtic100_fy1991,19,DD350 net prime contract awards
+1991,50,50,,365393,"thousands (from Table 2 column heading, OCR)",365.393,365.393,365.393,0.26,54.24,dtic100_fy1991,19,DD350 net prime contract awards
+1991,51,51,,363015,"thousands (from Table 2 column heading, OCR)",363.015,363.015,363.015,0.26,54.50,dtic100_fy1991,19,DD350 net prime contract awards
+1991,52,52,,357547,"thousands (from Table 2 column heading, OCR)",357.547,357.547,357.547,0.26,54.77,dtic100_fy1991,19,DD350 net prime contract awards
+1991,53,53,,343521,"thousands (from Table 2 column heading, OCR)",343.521,343.521,343.521,0.25,55.02,dtic100_fy1991,19,DD350 net prime contract awards
+1991,54,54,,321444,"thousands (from Table 2 column heading, OCR)",321.444,321.444,321.444,0.23,55.25,dtic100_fy1991,20,DD350 net prime contract awards
+1991,55,55,,320009,"thousands (from Table 2 column heading, OCR)",320.009,320.009,320.009,0.23,55.49,dtic100_fy1991,20,DD350 net prime contract awards
+1991,56,56,,316499,"thousands (from Table 2 column heading, OCR)",316.499,316.499,316.499,0.23,55.72,dtic100_fy1991,20,DD350 net prime contract awards
+1991,57,57,,313308,"thousands (from Table 2 column heading, OCR)",313.308,313.308,313.308,0.22,55.95,dtic100_fy1991,20,DD350 net prime contract awards
+1991,58,58,,297791,"thousands (from Table 2 column heading, OCR)",297.791,297.791,297.791,0.21,56.17,dtic100_fy1991,20,DD350 net prime contract awards
+1991,59,59,,297208,"thousands (from Table 2 column heading, OCR)",297.208,297.208,297.208,0.21,56.38,dtic100_fy1991,20,DD350 net prime contract awards
+1991,60,60,,276171,"thousands (from Table 2 column heading, OCR)",276.171,276.171,276.171,0.20,56.59,dtic100_fy1991,20,DD350 net prime contract awards
+1991,61,61,,267026,"thousands (from Table 2 column heading, OCR)",267.026,267.026,267.026,0.19,56.78,dtic100_fy1991,20,DD350 net prime contract awards
+1991,62,62,,265117,"thousands (from Table 2 column heading, OCR)",265.117,265.117,265.117,0.19,56.98,dtic100_fy1991,21,DD350 net prime contract awards
+1991,63,63,,256592,"thousands (from Table 2 column heading, OCR)",256.592,256.592,256.592,0.18,57.16,dtic100_fy1991,21,DD350 net prime contract awards
+1991,64,64,,255275,"thousands (from Table 2 column heading, OCR)",255.275,255.275,255.275,0.18,57.35,dtic100_fy1991,21,DD350 net prime contract awards
+1991,65,65,,237907,"thousands (from Table 2 column heading, OCR)",237.907,237.907,237.907,0.17,57.52,dtic100_fy1991,21,DD350 net prime contract awards
+1991,66,66,,233640,"thousands (from Table 2 column heading, OCR)",233.64,233.64,233.64,0.17,57.70,dtic100_fy1991,21,DD350 net prime contract awards
+1991,67,67,,228402,"thousands (from Table 2 column heading, OCR)",228.402,228.402,228.402,0.16,57.86,dtic100_fy1991,21,DD350 net prime contract awards
+1991,68,68,,221567,"thousands (from Table 2 column heading, OCR)",221.567,221.567,221.567,0.16,58.02,dtic100_fy1991,21,DD350 net prime contract awards
+1991,69,69,,212689,"thousands (from Table 2 column heading, OCR)",212.689,212.689,212.689,0.15,58.18,dtic100_fy1991,21,DD350 net prime contract awards
+1991,70,70,,211512,"thousands (from Table 2 column heading, OCR)",211.512,211.512,211.512,0.15,58.33,dtic100_fy1991,21,DD350 net prime contract awards
+1991,71,71,,210445,"thousands (from Table 2 column heading, OCR)",210.445,210.445,210.445,0.15,58.49,dtic100_fy1991,22,DD350 net prime contract awards
+1991,72,72,,209804,"thousands (from Table 2 column heading, OCR)",209.804,209.804,209.804,0.15,58.64,dtic100_fy1991,22,DD350 net prime contract awards
+1991,73,73,,209781,"thousands (from Table 2 column heading, OCR)",209.781,209.781,209.781,0.15,58.80,dtic100_fy1991,22,DD350 net prime contract awards
+1991,74,74,,209493,"thousands (from Table 2 column heading, OCR)",209.493,209.493,209.493,0.15,58.95,dtic100_fy1991,22,DD350 net prime contract awards
+1991,75,75,,200793,"thousands (from Table 2 column heading, OCR)",200.793,200.793,200.793,0.14,59.10,dtic100_fy1991,22,DD350 net prime contract awards
+1991,76,76,,194431,"thousands (from Table 2 column heading, OCR)",194.431,194.431,194.431,0.14,59.24,dtic100_fy1991,22,DD350 net prime contract awards
+1991,77,77,,190982,"thousands (from Table 2 column heading, OCR)",190.982,190.982,190.982,0.13,59.38,dtic100_fy1991,22,DD350 net prime contract awards
+1991,78,78,,189074,"thousands (from Table 2 column heading, OCR)",189.074,189.074,189.074,0.13,59.52,dtic100_fy1991,23,DD350 net prime contract awards
+1991,79,79,,188598,"thousands (from Table 2 column heading, OCR)",188.598,188.598,188.598,0.13,59.65,dtic100_fy1991,23,DD350 net prime contract awards
+1991,80,80,,185628,"thousands (from Table 2 column heading, OCR)",185.628,185.628,185.628,0.13,59.79,dtic100_fy1991,23,DD350 net prime contract awards
+1991,81,81,,183572,"thousands (from Table 2 column heading, OCR)",183.572,183.572,183.572,0.13,59.92,dtic100_fy1991,23,DD350 net prime contract awards
+1991,82,82,,182297,"thousands (from Table 2 column heading, OCR)",182.297,182.297,182.297,0.13,60.06,dtic100_fy1991,23,DD350 net prime contract awards
+1991,83,83,,181823,"thousands (from Table 2 column heading, OCR)",181.823,181.823,181.823,0.13,60.19,dtic100_fy1991,24,DD350 net prime contract awards
+1991,84,84,,180013,"thousands (from Table 2 column heading, OCR)",180.013,180.013,180.013,0.13,60.32,dtic100_fy1991,24,DD350 net prime contract awards
+1991,85,85,,178184,"thousands (from Table 2 column heading, OCR)",178.184,178.184,178.184,0.13,60.45,dtic100_fy1991,24,DD350 net prime contract awards
+1991,86,86,,178058,"thousands (from Table 2 column heading, OCR)",178.058,178.058,178.058,0.13,60.58,dtic100_fy1991,24,DD350 net prime contract awards
+1991,87,87,,171498,"thousands (from Table 2 column heading, OCR)",171.498,171.498,171.498,0.12,60.71,dtic100_fy1991,24,DD350 net prime contract awards
+1991,88,88,,167756,"thousands (from Table 2 column heading, OCR)",167.756,167.756,167.756,0.12,60.83,dtic100_fy1991,24,DD350 net prime contract awards
+1991,89,89,,163446,"thousands (from Table 2 column heading, OCR)",163.446,163.446,163.446,0.11,60.95,dtic100_fy1991,24,DD350 net prime contract awards
+1991,90,90,,161991,"thousands (from Table 2 column heading, OCR)",161.991,161.991,161.991,0.11,61.07,dtic100_fy1991,24,DD350 net prime contract awards
+1991,91,91,,157499,"thousands (from Table 2 column heading, OCR)",157.499,157.499,157.499,0.11,61.19,dtic100_fy1991,25,DD350 net prime contract awards
+1991,92,92,,156699,"thousands (from Table 2 column heading, OCR)",156.699,156.699,156.699,0.11,61.30,dtic100_fy1991,25,DD350 net prime contract awards
+1991,93,93,,154501,"thousands (from Table 2 column heading, OCR)",154.501,154.501,154.501,0.11,61.41,dtic100_fy1991,25,DD350 net prime contract awards
+1991,94,94,,152032,"thousands (from Table 2 column heading, OCR)",152.032,152.032,152.032,0.11,61.52,dtic100_fy1991,25,DD350 net prime contract awards
+1991,95,95,,151450,"thousands (from Table 2 column heading, OCR)",151.45,151.45,151.45,0.11,61.64,dtic100_fy1991,25,DD350 net prime contract awards
+1991,96,96,,151145,"thousands (from Table 2 column heading, OCR)",151.145,151.145,151.145,0.11,61.75,dtic100_fy1991,25,DD350 net prime contract awards
+1991,97,97,,149174,"thousands (from Table 2 column heading, OCR)",149.174,149.174,149.174,0.10,61.86,dtic100_fy1991,25,DD350 net prime contract awards
+1991,98,98,,149098,"thousands (from Table 2 column heading, OCR)",149.098,149.098,149.098,0.10,61.96,dtic100_fy1991,25,DD350 net prime contract awards
+1991,99,99,,146048,"thousands (from Table 2 column heading, OCR)",146.048,146.048,146.048,0.10,62.07,dtic100_fy1991,26,DD350 net prime contract awards
+1991,100,100,,142320,"thousands (from Table 2 column heading, OCR)",142.32,142.32,142.32,0.10,62.18,dtic100_fy1991,26,DD350 net prime contract awards
+1996,1,1,,11998429,"thousands (from Table 2 column heading, OCR)",11998.429,11998.429,11998.429,10.03,10.03,dtic100_fy1996,13,DD350 net prime contract awards
+1996,2,2,,9938973,"thousands (from Table 2 column heading, OCR)",9938.973,9938.973,9938.973,8.31,18.34,dtic100_fy1996,13,DD350 net prime contract awards
+1996,3,3,,3240326,"thousands (from Table 2 column heading, OCR)",3240.326,3240.326,3240.326,2.71,21.05,dtic100_fy1996,13,DD350 net prime contract awards
+1996,4,4,|,3011906,"thousands (from Table 2 column heading, OCR)",3011.906,3011.906,3011.906,2.51,23.57,dtic100_fy1996,14,DD350 net prime contract awards
+1996,5,5,,2670030,"thousands (from Table 2 column heading, OCR)",2670.03,2670.03,2670.03,2.23,25.81,dtic100_fy1996,14,DD350 net prime contract awards
+1996,6,6,,2604706,"thousands (from Table 2 column heading, OCR)",2604.706,2604.706,2604.706,2.17,27.99,dtic100_fy1996,14,DD350 net prime contract awards
+1996,7,7,,2257696,"thousands (from Table 2 column heading, OCR)",2257.696,2257.696,2257.696,1.88,29.87,dtic100_fy1996,14,DD350 net prime contract awards
+1996,8,8,,1724044,"thousands (from Table 2 column heading, OCR)",1724.044,1724.044,1724.044,1.44,31.32,dtic100_fy1996,14,DD350 net prime contract awards
+1996,9,9,,1709112,"thousands (from Table 2 column heading, OCR)",1709.112,1709.112,1709.112,1.42,32.75,dtic100_fy1996,14,DD350 net prime contract awards
+1996,10,10,,1530029,"thousands (from Table 2 column heading, OCR)",1530.029,1530.029,1530.029,1.27,34.03,dtic100_fy1996,15,DD350 net prime contract awards
+1996,11,11,,1440714,"thousands (from Table 2 column heading, OCR)",1440.714,1440.714,1440.714,1.20,35.23,dtic100_fy1996,15,DD350 net prime contract awards
+1996,12,12,,1287684,"thousands (from Table 2 column heading, OCR)",1287.684,1287.684,1287.684,1.07,36.31,dtic100_fy1996,15,DD350 net prime contract awards
+1996,13,13,,1193763,"thousands (from Table 2 column heading, OCR)",1193.763,1193.763,1193.763,0.99,37.31,dtic100_fy1996,15,DD350 net prime contract awards
+1996,14,14,,1066292,"thousands (from Table 2 column heading, OCR)",1066.292,1066.292,1066.292,0.89,38.20,dtic100_fy1996,15,DD350 net prime contract awards
+1996,15,15,,876615,"thousands (from Table 2 column heading, OCR)",876.615,876.615,876.615,0.73,38.93,dtic100_fy1996,15,DD350 net prime contract awards
+1996,16,16,,786750,"thousands (from Table 2 column heading, OCR)",786.75,786.75,786.75,0.65,39.59,dtic100_fy1996,15,DD350 net prime contract awards
+1996,17,17,,711956,"thousands (from Table 2 column heading, OCR)",711.956,711.956,711.956,0.59,40.18,dtic100_fy1996,16,DD350 net prime contract awards
+1996,18,18,,670970,"thousands (from Table 2 column heading, OCR)",670.97,670.97,670.97,0.56,40.75,dtic100_fy1996,16,DD350 net prime contract awards
+1996,19,19,,599073,"thousands (from Table 2 column heading, OCR)",599.073,599.073,599.073,0.50,41.25,dtic100_fy1996,16,DD350 net prime contract awards
+1996,20,20,,580600,"thousands (from Table 2 column heading, OCR)",580.6,580.6,580.6,0.48,41.73,dtic100_fy1996,16,DD350 net prime contract awards
+1996,21,21,,573635,"thousands (from Table 2 column heading, OCR)",573.635,573.635,573.635,0.48,42.21,dtic100_fy1996,16,DD350 net prime contract awards
+1996,22,22,,529037,"thousands (from Table 2 column heading, OCR)",529.037,529.037,529.037,0.44,42.66,dtic100_fy1996,17,DD350 net prime contract awards
+1996,23,23,,528570,"thousands (from Table 2 column heading, OCR)",528.57,528.57,528.57,0.44,43.11,dtic100_fy1996,17,DD350 net prime contract awards
+1996,24,24,,511805,"thousands (from Table 2 column heading, OCR)",511.805,511.805,511.805,0.42,43.54,dtic100_fy1996,17,DD350 net prime contract awards
+1996,25,25,,462445,"thousands (from Table 2 column heading, OCR)",462.445,462.445,462.445,0.38,43.92,dtic100_fy1996,17,DD350 net prime contract awards
+1996,26,26,,456552,"thousands (from Table 2 column heading, OCR)",456.552,456.552,456.552,0.38,44.30,dtic100_fy1996,17,DD350 net prime contract awards
+1996,27,27,,452589,"thousands (from Table 2 column heading, OCR)",452.589,452.589,452.589,0.37,44.68,dtic100_fy1996,17,DD350 net prime contract awards
+1996,28,28,,451500,"thousands (from Table 2 column heading, OCR)",451.5,451.5,451.5,0.38,45.06,dtic100_fy1996,18,DD350 net prime contract awards
+1996,29,29,,446736,"thousands (from Table 2 column heading, OCR)",446.736,446.736,446.736,0.37,45.43,dtic100_fy1996,18,DD350 net prime contract awards
+1996,30,30,,407468,"thousands (from Table 2 column heading, OCR)",407.468,407.468,407.468,0.34,45.77,dtic100_fy1996,18,DD350 net prime contract awards
+1996,31,31,,398459,"thousands (from Table 2 column heading, OCR)",398.459,398.459,398.459,0.33,46.11,dtic100_fy1996,18,DD350 net prime contract awards
+1996,32,32,,381588,"thousands (from Table 2 column heading, OCR)",381.588,381.588,381.588,0.31,46.43,dtic100_fy1996,18,DD350 net prime contract awards
+1996,33,33,,379994,"thousands (from Table 2 column heading, OCR)",379.994,379.994,379.994,0.31,46.74,dtic100_fy1996,18,DD350 net prime contract awards
+1996,34,34,,374725,"thousands (from Table 2 column heading, OCR)",374.725,374.725,374.725,0.31,47.06,dtic100_fy1996,18,DD350 net prime contract awards
+1996,35,35,,372117,"thousands (from Table 2 column heading, OCR)",372.117,372.117,372.117,0.31,47.37,dtic100_fy1996,18,DD350 net prime contract awards
+1996,36,36,,332440,"thousands (from Table 2 column heading, OCR)",332.44,332.44,332.44,0.27,47.65,dtic100_fy1996,18,DD350 net prime contract awards
+1996,37,37,,328066,"thousands (from Table 2 column heading, OCR)",328.066,328.066,328.066,0.27,47.92,dtic100_fy1996,19,DD350 net prime contract awards
+1996,38,38,,326446,"thousands (from Table 2 column heading, OCR)",326.446,326.446,326.446,0.27,48.19,dtic100_fy1996,19,DD350 net prime contract awards
+1996,39,39,,324550,"thousands (from Table 2 column heading, OCR)",324.55,324.55,324.55,0.27,48.47,dtic100_fy1996,19,DD350 net prime contract awards
+1996,40,40,,319445,"thousands (from Table 2 column heading, OCR)",319.445,319.445,319.445,0.26,48.73,dtic100_fy1996,19,DD350 net prime contract awards
+1996,41,41,,301456,"thousands (from Table 2 column heading, OCR)",301.456,301.456,301.456,0.25,48.99,dtic100_fy1996,19,DD350 net prime contract awards
+1996,42,42,,300080,"thousands (from Table 2 column heading, OCR)",300.08,300.08,300.08,0.25,49.24,dtic100_fy1996,19,DD350 net prime contract awards
+1996,43,43,,290092,"thousands (from Table 2 column heading, OCR)",290.092,290.092,290.092,0.24,49.48,dtic100_fy1996,19,DD350 net prime contract awards
+1996,44,44,,284351,"thousands (from Table 2 column heading, OCR)",284.351,284.351,284.351,0.23,49.72,dtic100_fy1996,19,DD350 net prime contract awards
+1996,45,45,|,280096,"thousands (from Table 2 column heading, OCR)",280.096,280.096,280.096,0.23,49.95,dtic100_fy1996,19,DD350 net prime contract awards
+1996,46,46,,279439,"thousands (from Table 2 column heading, OCR)",279.439,279.439,279.439,0.23,50.19,dtic100_fy1996,20,DD350 net prime contract awards
+1996,47,47,,273787,"thousands (from Table 2 column heading, OCR)",273.787,273.787,273.787,0.22,50.41,dtic100_fy1996,20,DD350 net prime contract awards
+1996,48,48,,270884,"thousands (from Table 2 column heading, OCR)",270.884,270.884,270.884,0.22,50.64,dtic100_fy1996,20,DD350 net prime contract awards
+1996,49,49,,268894,"thousands (from Table 2 column heading, OCR)",268.894,268.894,268.894,0.22,50.87,dtic100_fy1996,20,DD350 net prime contract awards
+1996,50,50,,263610,"thousands (from Table 2 column heading, OCR)",263.61,263.61,263.61,0.22,51.09,dtic100_fy1996,20,DD350 net prime contract awards
+1996,51,51,,258846,"thousands (from Table 2 column heading, OCR)",258.846,258.846,258.846,0.21,51.30,dtic100_fy1996,20,DD350 net prime contract awards
+1996,52,52,,252318,"thousands (from Table 2 column heading, OCR)",252.318,252.318,252.318,0.21,51.51,dtic100_fy1996,20,DD350 net prime contract awards
+1996,53,53,,245618,"thousands (from Table 2 column heading, OCR)",245.618,245.618,245.618,0.20,51.72,dtic100_fy1996,20,DD350 net prime contract awards
+1996,54,54,,245391,"thousands (from Table 2 column heading, OCR)",245.391,245.391,245.391,0.20,51.92,dtic100_fy1996,21,DD350 net prime contract awards
+1996,55,55,,241744,"thousands (from Table 2 column heading, OCR)",241.744,241.744,241.744,0.20,52.13,dtic100_fy1996,21,DD350 net prime contract awards
+1996,56,56,,233611,"thousands (from Table 2 column heading, OCR)",233.611,233.611,233.611,0.19,52.32,dtic100_fy1996,21,DD350 net prime contract awards
+1996,57,57,,231776,"thousands (from Table 2 column heading, OCR)",231.776,231.776,231.776,0.19,52.52,dtic100_fy1996,21,DD350 net prime contract awards
+1996,58,58,,231622,"thousands (from Table 2 column heading, OCR)",231.622,231.622,231.622,0.19,52.71,dtic100_fy1996,21,DD350 net prime contract awards
+1996,59,59,,227003,"thousands (from Table 2 column heading, OCR)",227.003,227.003,227.003,0.18,52.90,dtic100_fy1996,21,DD350 net prime contract awards
+1996,60,60,,225082,"thousands (from Table 2 column heading, OCR)",225.082,225.082,225.082,0.18,53.09,dtic100_fy1996,21,DD350 net prime contract awards
+1996,61,61,,223182,"thousands (from Table 2 column heading, OCR)",223.182,223.182,223.182,0.18,53.27,dtic100_fy1996,21,DD350 net prime contract awards
+1996,62,62,,217711,"thousands (from Table 2 column heading, OCR)",217.711,217.711,217.711,0.18,53.46,dtic100_fy1996,21,DD350 net prime contract awards
+1996,63,63,,214233,"thousands (from Table 2 column heading, OCR)",214.233,214.233,214.233,0.17,53.64,dtic100_fy1996,22,DD350 net prime contract awards
+1996,64,64,,207114,"thousands (from Table 2 column heading, OCR)",207.114,207.114,207.114,0.17,53.81,dtic100_fy1996,22,DD350 net prime contract awards
+1996,65,65,,205410,"thousands (from Table 2 column heading, OCR)",205.41,205.41,205.41,0.17,53.98,dtic100_fy1996,22,DD350 net prime contract awards
+1996,66,66,,194358,"thousands (from Table 2 column heading, OCR)",194.358,194.358,194.358,0.16,54.14,dtic100_fy1996,22,DD350 net prime contract awards
+1996,67,67,,188184,"thousands (from Table 2 column heading, OCR)",188.184,188.184,188.184,0.16,54.30,dtic100_fy1996,22,DD350 net prime contract awards
+1996,68,68,,187789,"thousands (from Table 2 column heading, OCR)",187.789,187.789,187.789,0.15,54.45,dtic100_fy1996,22,DD350 net prime contract awards
+1996,69,69,,184318,"thousands (from Table 2 column heading, OCR)",184.318,184.318,184.318,0.15,54.60,dtic100_fy1996,22,DD350 net prime contract awards
+1996,70,70,,180948,"thousands (from Table 2 column heading, OCR)",180.948,180.948,180.948,0.15,54.75,dtic100_fy1996,23,DD350 net prime contract awards
+1996,71,71,,180234,"thousands (from Table 2 column heading, OCR)",180.234,180.234,180.234,0.15,54.90,dtic100_fy1996,23,DD350 net prime contract awards
+1996,72,72,,179450,"thousands (from Table 2 column heading, OCR)",179.45,179.45,179.45,0.15,55.05,dtic100_fy1996,23,DD350 net prime contract awards
+1996,73,73,,176228,"thousands (from Table 2 column heading, OCR)",176.228,176.228,176.228,0.14,55.20,dtic100_fy1996,23,DD350 net prime contract awards
+1996,74,74,,170970,"thousands (from Table 2 column heading, OCR)",170.97,170.97,170.97,0.14,55.34,dtic100_fy1996,23,DD350 net prime contract awards
+1996,75,75,,170404,"thousands (from Table 2 column heading, OCR)",170.404,170.404,170.404,0.14,55.49,dtic100_fy1996,23,DD350 net prime contract awards
+1996,76,76,,166725,"thousands (from Table 2 column heading, OCR)",166.725,166.725,166.725,0.13,55.63,dtic100_fy1996,23,DD350 net prime contract awards
+1996,77,77,,163545,"thousands (from Table 2 column heading, OCR)",163.545,163.545,163.545,0.13,55.76,dtic100_fy1996,24,DD350 net prime contract awards
+1996,78,78,:,158872,"thousands (from Table 2 column heading, OCR)",158.872,158.872,158.872,0.13,55.90,dtic100_fy1996,24,DD350 net prime contract awards
+1996,79,79,,156047,"thousands (from Table 2 column heading, OCR)",156.047,156.047,156.047,0.13,56.03,dtic100_fy1996,24,DD350 net prime contract awards
+1996,80,80,,155690,"thousands (from Table 2 column heading, OCR)",155.69,155.69,155.69,0.13,56.16,dtic100_fy1996,24,DD350 net prime contract awards
+1996,81,81,,154313,"thousands (from Table 2 column heading, OCR)",154.313,154.313,154.313,0.12,56.29,dtic100_fy1996,24,DD350 net prime contract awards
+1996,82,82,,152031,"thousands (from Table 2 column heading, OCR)",152.031,152.031,152.031,0.13,56.42,dtic100_fy1996,24,DD350 net prime contract awards
+1996,83,83,,150764,"thousands (from Table 2 column heading, OCR)",150.764,150.764,150.764,0.12,56.54,dtic100_fy1996,24,DD350 net prime contract awards
+1996,84,84,,149659,"thousands (from Table 2 column heading, OCR)",149.659,149.659,149.659,0.12,56.67,dtic100_fy1996,24,DD350 net prime contract awards
+1996,85,85,,149231,"thousands (from Table 2 column heading, OCR)",149.231,149.231,149.231,0.12,56.79,dtic100_fy1996,25,DD350 net prime contract awards
+1996,86,86,,147436,"thousands (from Table 2 column heading, OCR)",147.436,147.436,147.436,0.12,56.91,dtic100_fy1996,25,DD350 net prime contract awards
+1996,87,87,,144604,"thousands (from Table 2 column heading, OCR)",144.604,144.604,144.604,0.12,57.03,dtic100_fy1996,25,DD350 net prime contract awards
+1996,88,88,,144575,"thousands (from Table 2 column heading, OCR)",144.575,144.575,144.575,0.12,57.16,dtic100_fy1996,25,DD350 net prime contract awards
+1996,89,89,,139721,"thousands (from Table 2 column heading, OCR)",139.721,139.721,139.721,0.11,57.27,dtic100_fy1996,25,DD350 net prime contract awards
+1996,90,90,,137902,"thousands (from Table 2 column heading, OCR)",137.902,137.902,137.902,0.11,57.39,dtic100_fy1996,25,DD350 net prime contract awards
+1996,91,91,,130494,"thousands (from Table 2 column heading, OCR)",130.494,130.494,130.494,0.10,57.50,dtic100_fy1996,25,DD350 net prime contract awards
+1996,92,92,,129624,"thousands (from Table 2 column heading, OCR)",129.624,129.624,129.624,0.10,57.61,dtic100_fy1996,25,DD350 net prime contract awards
+1996,93,93,,128178,"thousands (from Table 2 column heading, OCR)",128.178,128.178,128.178,0.10,57.71,dtic100_fy1996,25,DD350 net prime contract awards
+1996,94,94,,127629,"thousands (from Table 2 column heading, OCR)",127.629,127.629,127.629,0.10,57.82,dtic100_fy1996,26,DD350 net prime contract awards
+1996,95,95,,124854,"thousands (from Table 2 column heading, OCR)",124.854,124.854,124.854,0.10,57.92,dtic100_fy1996,26,DD350 net prime contract awards
+1996,96,96,,124412,"thousands (from Table 2 column heading, OCR)",124.412,124.412,124.412,0.10,58.03,dtic100_fy1996,26,DD350 net prime contract awards
+1996,97,97,,123268,"thousands (from Table 2 column heading, OCR)",123.268,123.268,123.268,0.10,58.13,dtic100_fy1996,26,DD350 net prime contract awards
+1996,98,98,,122982,"thousands (from Table 2 column heading, OCR)",122.982,122.982,122.982,0.10,58.23,dtic100_fy1996,26,DD350 net prime contract awards
+1996,99,99,,120398,"thousands (from Table 2 column heading, OCR)",120.398,120.398,120.398,0.10,58.33,dtic100_fy1996,26,DD350 net prime contract awards
+1996,100,100,,117534,"thousands (from Table 2 column heading, OCR)",117.534,117.534,117.534,0.10,58.43,dtic100_fy1996,26,DD350 net prime contract awards
