@@ -1,0 +1,104 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1988,6,1,total,2nd,4849,4.7,4.9,ocr_tess
+1988,6,2,total,3rd,4141,4.5,4.2,ocr_tess
+1988,6,3,total,4th,3739,2.8,3.9,ocr_tess
+1988,6,4,total,Sth,3029,3.5,3.6,ocr_tess
+1988,6,5,total,,5214212,22.0,22.5,ocr_tess
+1988,6,6,total,6-,10126127,13.1,12.1,ocr_tess
+1988,6,7,total,11-,25157166,14.9,16.4,ocr_tess
+1988,6,8,total,,25497505,50.0,51.0,ocr_tess
+1988,6,9,total,26-,508593,9.8,11.3,ocr_tess
+1988,6,10,total,51-,754746,4.8,4.7,ocr_tess
+1988,6,11,total,76-,1002925,3.1,3.1,ocr_tess
+1988,12,12,total,"Boeing Co., Inc. The",137049236,100.00,105.09,ocr_tess
+1988,12,13,total,"Boeing Co., Inc. The",8002741,5.83,5.93,ocr_tess
+1988,12,14,total,"Boeing Co., Inc. The",6522124,4.75,10.53,ocr_tess
+1988,12,15,total,"Boeing Co., Inc. The",5700635,4.15,14.75,ocr_tess
+1988,12,16,total,"Boeing Co., Inc. The",5057922,3.69,12.44,ocr_tess
+1988,13,17,total,"Boeing Co., Inc. The",4055346,2.95,21.40,ocr_tess
+1988,13,18,total,"Boeing Co., Inc. The",3715106,2.71,24.11,ocr_tess
+1988,13,19,total,"Boeing Co., Inc. The",3550180,2.59,26.70,ocr_tess
+1988,13,20,total,"Boeing Co., Inc. The",3537658,2.58,29.28,ocr_tess
+1988,13,21,total,"Boeing Co., Inc. The",3508055,2.55,31.84,ocr_tess
+1988,14,22,total,"Boeing Co., Inc. The",3017839,2.20,34.05,ocr_tess
+1988,14,23,total,"Boeing Co., Inc. The",2847711,2.07,36.12,ocr_tess
+1988,14,24,total,"Boeing Co., Inc. The",2661321,1.86,37.99,ocr_tess
+1988,14,25,total,"Boeing Co., Inc. The",2184957,1.59,39.59,ocr_tess
+1988,14,26,total,"Boeing Co., Inc. The",2183875,1.59,41.18,ocr_tess
+1988,14,27,total,"Boeing Co., Inc. The",1379517,1.00,42.19,ocr_tess
+1988,14,28,total,"Boeing Co., Inc. The",1365830,0.99,43.18,ocr_tess
+1988,15,29,total,"Boeing Co., Inc. The",1275992,0.93,44.12,ocr_tess
+1988,15,30,total,"Boeing Co., Inc. The",1250225,0.91,45.03,ocr_tess
+1988,15,31,total,"Boeing Co., Inc. The",1232422,0.89,45.93,ocr_tess
+1988,15,32,total,"Boeing Co., Inc. The",1064658,0.77,46.70,ocr_tess
+1988,15,33,total,"Boeing Co., Inc. The",941595,0.68,47.39,ocr_tess
+1988,15,34,total,"Boeing Co., Inc. The",861952,0.62,48.02,ocr_tess
+1988,16,35,total,"Boeing Co., Inc. The",790553,0.57,48.60,ocr_tess
+1988,16,36,total,"Boeing Co., Inc. The",784616,0.57,49.17,ocr_tess
+1988,16,37,total,"Boeing Co., Inc. The",768784,0.56,49.73,ocr_tess
+1988,16,38,total,"Boeing Co., Inc. The",710700,0.51,50.25,ocr_tess
+1988,16,39,total,"Boeing Co., Inc. The",692002,0.50,50.75,ocr_tess
+1988,16,40,total,"Boeing Co., Inc. The",639445,0.46,51.22,ocr_tess
+1988,17,41,total,"Boeing Co., Inc. The",579797,0.42,51.64,ocr_tess
+1988,17,42,total,"Boeing Co., Inc. The",565414,0.41,52.06,ocr_tess
+1988,17,43,total,"Boeing Co., Inc. The",532707,0.38,52.44,ocr_tess
+1988,17,44,total,"Boeing Co., Inc. The",532638,0.38,52.83,ocr_tess
+1988,17,45,total,"Boeing Co., Inc. The",498937,0.36,53.20,ocr_tess
+1988,17,46,total,"Boeing Co., Inc. The",495916,0.36,53.56,ocr_tess
+1988,17,47,total,"Boeing Co., Inc. The",493589,0.36,53.92,ocr_tess
+1988,18,48,total,"Boeing Co., Inc. The",469497,0.34,54.26,ocr_tess
+1988,18,49,total,"Boeing Co., Inc. The",426674,0.31,54.57,ocr_tess
+1988,18,50,total,"Boeing Co., Inc. The",422544,0.30,54.88,ocr_tess
+1988,18,51,total,.,421440,0.30,55.19,ocr_tess
+1988,18,52,total,"Boeing Co., Inc. The",408471,0.29,55.49,ocr_tess
+1988,19,53,total,"Boeing Co., Inc. The",400620,0.29,55.78,ocr_tess
+1988,19,54,total,"Boeing Co., Inc. The",391500,0.28,56.06,ocr_tess
+1988,19,55,total,"Boeing Co., Inc. The",389859,0.28,56.35,ocr_tess
+1988,19,56,total,"Boeing Co., Inc. The",381280,0.27,56.63,ocr_tess
+1988,19,57,total,"Boeing Co., Inc. The",371452,0.27,56.90,ocr_tess
+1988,19,58,total,"Boeing Co., Inc. The",367700,0.26,57.17,ocr_tess
+1988,19,59,total,"Boeing Co., Inc. The",367000,0.26,57.43,ocr_tess
+1988,19,60,total,"Boeing Co., Inc. The",356840,0.26,57.70,ocr_tess
+1988,20,61,total,"Boeing Co., Inc. The",356681,0.26,57.96,ocr_tess
+1988,20,62,total,"Boeing Co., Inc. The",354830,0.25,58.21,ocr_tess
+1988,20,63,total,"Boeing Co., Inc. The",343542,0.25,58.47,ocr_tess
+1988,20,64,total,"Boeing Co., Inc. The",330789,0.24,58.71,ocr_tess
+1988,20,65,total,"Boeing Co., Inc. The",328570,0.23,58.95,ocr_tess
+1988,20,66,total,"Boeing Co., Inc. The",327768,0.23,59.19,ocr_tess
+1988,21,67,total,"Boeing Co., Inc. The",303207,0.22,59.64,ocr_tess
+1988,21,68,total,"Boeing Co., Inc. The",302333,0.22,59.86,ocr_tess
+1988,21,69,total,"Boeing Co., Inc. The",291302,0.21,60.07,ocr_tess
+1988,21,70,total,"Boeing Co., Inc. The",282145,0.20,60.28,ocr_tess
+1988,21,71,total,"Boeing Co., Inc. The",262682,0.19,60.47,ocr_tess
+1988,22,72,total,"Boeing Co., Inc. The",261223,0.19,60.66,ocr_tess
+1988,22,73,total,"Boeing Co., Inc. The",259932,0.18,60.85,ocr_tess
+1988,22,74,total,"Boeing Co., Inc. The",253105,0.18,61.03,ocr_tess
+1988,22,75,total,"Boeing Co., Inc. The",250817,0.18,61.22,ocr_tess
+1988,23,76,total,"Boeing Co., Inc. The",236788,0.17,61.57,ocr_tess
+1988,23,77,total,"Boeing Co., Inc. The",219606,0.16,61.73,ocr_tess
+1988,23,78,total,"Boeing Co., Inc. The",217926,0.15,61.89,ocr_tess
+1988,23,79,total,"Boeing Co., Inc. The",213368,0.45,62.04,ocr_tess
+1988,23,80,total,"Boeing Co., Inc. The",210864,0.15,62.20,ocr_tess
+1988,23,81,total,"Boeing Co., Inc. The",198016,0.14,62.34,ocr_tess
+1988,23,82,total,"Boeing Co., Inc. The",192922,0.14,62.48,ocr_tess
+1988,24,83,total,|GENERAL ELECTRIC CO P.L.C.,192501,0.14,62.62,ocr_tess
+1988,24,84,total,|GENERAL ELECTRIC CO P.L.C.,191959,0.14,62.76,ocr_tess
+1988,24,85,total,|GENERAL ELECTRIC CO P.L.C.,187826,0.13,62.90,ocr_tess
+1988,24,86,total,",",186154,0.13,63.04,ocr_tess
+1988,24,87,total,|GENERAL ELECTRIC CO P.L.C.,186011,0.13,62.17,ocr_tess
+1988,25,88,total,|GENERAL ELECTRIC CO P.L.C.,184847,0.13,63.31,ocr_tess
+1988,25,89,total,|GENERAL ELECTRIC CO P.L.C.,183767,0.13,63.44,ocr_tess
+1988,25,90,total,|GENERAL ELECTRIC CO P.L.C.,180996,0.13,63.57,ocr_tess
+1988,25,91,total,|GENERAL ELECTRIC CO P.L.C.,175256,0.12,63.70,ocr_tess
+1988,25,92,total,|GENERAL ELECTRIC CO P.L.C.,170238,0.12,63.83,ocr_tess
+1988,25,93,total,|GENERAL ELECTRIC CO P.L.C.,168779,0.12,63.95,ocr_tess
+1988,26,94,total,|,166201,6.12,64.07,ocr_tess
+1988,26,95,total,|GENERAL ELECTRIC CO P.L.C.,165299,0.12,64.19,ocr_tess
+1988,26,96,total,|,160928,0.11,64.43,ocr_tess
+1988,27,97,total,|GENERAL ELECTRIC CO P.L.C.,144765,0.10,65.08,ocr_tess
+1988,27,98,total,|GENERAL ELECTRIC CO P.L.C.,141036,0.10,65.18,ocr_tess
+1988,27,99,total,|GENERAL ELECTRIC CO P.L.C.,139277,0.10,65.28,ocr_tess
+1988,27,100,total,|GENERAL ELECTRIC CO P.L.C.,133527,0.09,65.38,ocr_tess
+1988,27,101,total,|GENERAL ELECTRIC CO P.L.C.,131840,0.09,65.48,ocr_tess
+1988,27,102,total,|GENERAL ELECTRIC CO P.L.C.,130937,0.09,65.57,ocr_tess
+1988,27,103,total,|GENERAL ELECTRIC CO P.L.C.,129607,0.09,65.67,ocr_tess

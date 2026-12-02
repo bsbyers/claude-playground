@@ -1,0 +1,94 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1987,14,1,total,ms,7715243,5.41,5.41,ocr_tess
+1987,14,2,total,RS,7040956,4.94,10.35,ocr_tess
+1987,14,3,total,",",6801795,4.07,14.42,ocr_tess
+1987,14,4,total,’,5573547,3.91,18.34,ocr_tess
+1987,15,5,total,r,4081723,2.86,21.20,ocr_tess
+1987,15,6,total,2,3726483,2.61,26.50,ocr_tess
+1987,15,7,total,int,3587022,2.51,29.01,ocr_tess
+1987,16,8,total,oe,3547343,2.48,31.50,ocr_tess
+1987,16,9,total,A fs,3392714,2.38,33.88,ocr_tess
+1987,16,10,total,‘,2267911,1.59,35.48,ocr_tess
+1987,16,11,total,are,2237847,1.57,37.05,ocr_tess
+1987,16,12,total,s,2052941,1.44,38.49,ocr_tess
+1987,16,13,total,as!,2038397,1.42,39.92,ocr_tess
+1987,17,14,total,/,2007993,1.40,41.33,ocr_tess
+1987,17,15,total,:,1821625,1.27,42.60,ocr_tess
+1987,17,16,total,‘s,1684123,1.18,43.79,ocr_tess
+1987,17,17,total,"""",1546349,1.08,44.87,ocr_tess
+1987,18,18,total,.,1476078,1.03,45.91,ocr_tess
+1987,18,19,total,i“,1307673,0.91,46.82,ocr_tess
+1987,18,20,total,A,1138038,0.79,47.62,ocr_tess
+1987,18,21,total,net,1109377,0.77,48.40,ocr_tess
+1987,18,22,total,*s,1068222,0.74,49.15,ocr_tess
+1987,19,23,total,“a,995127,0.69,49.85,ocr_tess
+1987,19,24,total,""",",943001,0.66,50.51,ocr_tess
+1987,19,25,total,ay,873780,0.61,51.12,ocr_tess
+1987,19,26,total,"oh,",814348,0.57,51.69,ocr_tess
+1987,19,27,total,*y,743691,0.52,52.22,ocr_tess
+1987,20,28,total,vis,721027,0.50,62.72,ocr_tess
+1987,20,29,total,"""",705041,0.49,53.22,ocr_tess
+1987,20,30,total,a,693593,0.48,53.70,ocr_tess
+1987,20,31,total,a,640636,0.44,54.64,ocr_tess
+1987,20,32,total,A,637274,0.44,55.09,ocr_tess
+1987,21,33,total,os,664741,0.39,55.91,ocr_tess
+1987,21,34,total,a,608878,0.35,56.26,ocr_tess
+1987,21,35,total,HUGHES AIRCRAFT COMPANY,499608,0.35,56.61,ocr_tess
+1987,21,36,total,HUGHES AIRCRAFT COMPANY,434979,0.30,56.92,ocr_tess
+1987,22,37,total,|,309060,0.27,57.78,ocr_tess
+1987,22,38,total,‘,378273,0.26,58.30,ocr_tess
+1987,22,39,total,HUGHES AIRCRAFT COMPANY,3684186,0.28,568.56,ocr_tess
+1987,23,40,total,.,389364,0.25,58.81,ocr_tess
+1987,23,41,total,;,66007,0.24,59.06,ocr_tess
+1987,23,42,total,HUGHES AIRCRAFT COMPANY,383360,0.24,59.31,ocr_tess
+1987,23,43,total,HUGHES AIRCRAFT COMPANY,362728,0.24,59.56,ocr_tess
+1987,23,44,total,HUGHES AIRCRAFT COMPANY,382087,0.24,59.80,ocr_tess
+1987,23,45,total,HUGHES AIRCRAFT COMPANY,338026,0.23,60.04,ocr_tess
+1987,23,46,total,HUGHES AIRCRAFT COMPANY,336990,0.23,60.28,ocr_tess
+1987,24,47,total,nie,336909,0.23,60.52,ocr_tess
+1987,24,48,total,1,316332,0.22,60.74,ocr_tess
+1987,24,49,total,th,316728,0.22,60.96,ocr_tess
+1987,24,50,total,a,312164,0.21,61.18,ocr_tess
+1987,24,51,total,wy,302624,0.21,61.39,ocr_tess
+1987,24,52,total,wy,299126,0.20,61.60,ocr_tess
+1987,24,53,total,.,298420,0.20,61.01,ocr_tess
+1987,25,54,total,RAY,279881,0.19,62.01,ocr_tess
+1987,25,55,total,wae,272016,0.19,62.20,ocr_tess
+1987,25,56,total,fad,269748,0.18,62.39,ocr_tess
+1987,25,57,total,Pe,268081,0.18,62.57,ocr_tess
+1987,25,58,total,F,260613,0.18,62.76,ocr_tess
+1987,25,59,total,DX,283248,0.17,62.94,ocr_tess
+1987,25,60,total,aye,229617,0.16,63.10,ocr_tess
+1987,26,61,total,im,221488,0.15,63.25,ocr_tess
+1987,26,62,total,4,218462,0.15,63.40,ocr_tess
+1987,26,63,total,"""’",208234,0.14,63.55,ocr_tess
+1987,26,64,total,55 |PENN CENTRAL CORPORATION,199395,0.13,63.69,ocr_tess
+1987,26,65,total,i,196249,0.13,63.83,ocr_tess
+1987,26,66,total,.,196999,0.13,63.97,ocr_tess
+1987,26,67,total,’,186262,0.13,64.10,ocr_tess
+1987,27,68,total,a,185254,0.13,64.23,ocr_tess
+1987,27,69,total,“ay,178211,0.12,64.36,ocr_tess
+1987,27,70,total,my,178697,0.12,64.48,ocr_tess
+1987,27,71,total,we,178350,0.12,64.60,ocr_tess
+1987,27,72,total,),173866,0.12,64.72,ocr_tess
+1987,27,73,total,any,183109,0.12,64.84,ocr_tess
+1987,27,74,total,Wet,161162,0.11,64.95,ocr_tess
+1987,28,75,total,Pa,156768,0.12,65.06,ocr_tess
+1987,28,76,total,“4,155245,0.10,65.17,ocr_tess
+1987,28,77,total,F,152975,0.10,65.28,ocr_tess
+1987,28,78,total,“4,150668,0.10,65.38,ocr_tess
+1987,28,79,total,7,146899,0.10,65.49,ocr_tess
+1987,28,80,total,\,146471,0.10,65.59,ocr_tess
+1987,28,81,total,55 |PENN CENTRAL CORPORATION,142749,0.10,65.79,ocr_tess
+1987,29,82,total,b,142298,0.09,65.89,ocr_tess
+1987,29,83,total,{,140625,0.09,65.99,ocr_tess
+1987,29,84,total,a,139827,0.09,66.09,ocr_tess
+1987,29,85,total,|,139009,0.09,66.19,ocr_tess
+1987,29,86,total,.,138704,0.09,66.28,ocr_tess
+1987,30,87,total,q,138078,0.09,66.38,ocr_tess
+1987,30,88,total,55 |PENN CENTRAL CORPORATION,136563,0.09,66.48,ocr_tess
+1987,30,89,total,55 |PENN CENTRAL CORPORATION,130924,0.09,66.57,ocr_tess
+1987,30,90,total,55 |PENN CENTRAL CORPORATION,130898,0.09,66.66,ocr_tess
+1987,30,91,total,55 |PENN CENTRAL CORPORATION,124086,0.08,66.75,ocr_tess
+1987,30,92,total,.,122983,0.08,66.83,ocr_tess
+1987,30,93,total,55 |PENN CENTRAL CORPORATION,122390,0.08,66.92,ocr_tess

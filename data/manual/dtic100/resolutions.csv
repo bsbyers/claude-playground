@@ -49,3 +49,10 @@ fiscal_year,seq,row_type,field,value,method,evidence
 1977,40,total,name,GENERAL TELEPHONE + ELECTRONICS CORP,pass_b_reading,abbreviation differences; name only
 1977,100,total,dollars,61000|61999,candidate_range,"total line mostly illegible; pass A blank, pass B sees leading 61 of a five-digit thousands value; carried as the range the visible digits allow, not solved from the top-100 total"
 1976,84,total,name,"A T O, INC",pass_a_reading,"dot-matrix C/O confusion noted by both transcribers in this run; name only, dollars agree at 60609"
+1978,33,total,dollars,310859,pass_b_reading+pct,"cum column cut off at page edge in scan; 310859/59581864=0.522% matches printed 0.52; OCR keys did not read this page"
+1978,34,total,dollars,282275,pass_b_reading+pct,"cum column cut off; 0.474% matches printed 0.47"
+1978,35,total,dollars,281744,pass_b_reading+pct,"cum column cut off; 0.473% matches printed 0.47"
+1978,36,total,dollars,272281,pass_b_reading+pct,"cum column cut off; 0.457% matches printed 0.46"
+1984,21,total,dollars,1116551,pass_b_reading+pct,"pct printed without decimal point as 84; 0.836% matches .84"
+1984,22,total,dollars,1116193,pass_b_reading+pct,"pct printed without decimal point as 84; 0.836% matches .84"
+1984,23,total,dollars,1018695,pass_b_reading+pct,"pct printed without decimal point as 76; 0.763% matches .76"

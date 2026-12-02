@@ -1,0 +1,101 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1984,15,1,total,McDonnell Douglas Corporation,7684237,5.75,5.75,confirmed
+1984,15,2,total,Rockwell International Corp,6219340,4.66,10.41,confirmed
+1984,15,3,total,General Dynamics Corporation,5951538,4.46,14.87,confirmed
+1984,15,4,total,Lockheed Corporation,4967480,3.72,18.59,confirmed
+1984,15,5,total,Boeing Company Inc The,4563815,3.42,22.01,confirmed
+1984,15,6,total,General Electric Company,4514470,3.38,25.39,confirmed
+1984,15,7,total,Hughes Howard Medical Inst,3230506,2.42,27.81,confirmed
+1984,15,8,total,United Technologies Corp,3206804,2.40,30.21,confirmed
+1984,15,9,total,Raytheon Company,3093033,2.32,32.53,confirmed
+1984,15,10,total,Litton Industries Inc,2440745,1.83,34.36,confirmed
+1984,15,11,total,Grumman Corporation,2419039,1.81,36.17,confirmed
+1984,15,12,total,Martin Marietta Corporation,2260736,1.69,37.86,confirmed
+1984,15,13,total,Westinghouse Electric Corp,1943526,1.46,39.32,arith
+1984,15,14,total,LTV Corporation The,1655268,1.24,40.56,arith
+1984,15,15,total,Sperry Corporation,1615182,1.21,41.77,confirmed
+1984,15,16,total,International Business Mchs,1571645,1.18,42.95,confirmed
+1984,15,17,total,Honeywell Inc,1354429,1.01,43.96,confirmed
+1984,15,18,total,FMC Corporation,1156753,.87,44.83,confirmed
+1984,15,19,total,ITT Corporation,1139695,.85,45.68,arith
+1984,15,20,total,Ford Motor Company,1124090,.84,46.52,arith
+1984,15,21,total,Eaton Corporation,?,84,47.36,cands=1116551
+1984,15,22,total,RCA Corporation,?,84,48.20,cands=1116193
+1984,15,23,total,General Motors Corporation,?,76,48.96,cands=1018695
+1984,15,24,total,TRW Inc,982566,.74,49.70,arith
+1984,15,25,total,Texas Instruments Incorporated,955564,.72,50.42,arith
+1984,16,26,total,Northrop Corporation,882080,.66,51.08,confirmed
+1984,16,27,total,Avco Corporation,872796,.65,51.73,confirmed
+1984,16,28,total,Textron Inc,805078,.60,52.33,confirmed
+1984,16,29,total,American Telephone & Tel Co,768139,.58,52.91,confirmed
+1984,16,30,total,Allied Corporation,758860,.57,53.48,confirmed
+1984,16,31,total,Tenneco Inc,748905,.56,54.04,confirmed
+1984,16,32,total,GTE Corporation,707745,.53,54.57,confirmed
+1984,16,33,total,Gencorp Inc,697423,.52,55.09,confirmed
+1984,16,34,total,Ogden Corporation,586681,.44,55.53,confirmed
+1984,16,35,total,Exxon Corporation,586510,.44,55.97,arith
+1984,16,36,total,Singer Company The,560612,.42,56.39,arith
+1984,16,37,total,British Petroleum Co PLC,551504,.41,56.80,arith
+1984,16,38,total,Morton Thiokol Inc,468955,.35,57.15,confirmed
+1984,16,39,total,Pan American World Airways Inc,458882,.34,57.49,confirmed
+1984,16,40,total,United States Philips Trust,456093,.34,57.83,confirmed
+1984,16,41,total,Hercules Incorporated,437806,.33,58.16,confirmed
+1984,16,42,total,Sanders Associates Inc,436636,.33,58.49,confirmed
+1984,16,43,total,Chevron Corp,432089,.32,58.81,confirmed
+1984,16,44,total,Teledyne Inc,425850,.32,59.13,confirmed
+1984,16,45,total,Signal Companies Inc The,415711,.31,59.44,confirmed
+1984,16,46,total,Goodyear Tire & Rubber Co,414034,.31,59.75,confirmed
+1984,16,47,total,Motorola Inc,399897,.30,60.05,confirmed
+1984,16,48,total,Atlantic Richfield Company,380896,.29,60.34,confirmed
+1984,16,49,total,Congoleum Corp,351411,.26,60.60,confirmed
+1984,16,50,total,Coastal Corporation The,344087,.26,60.86,confirmed
+1984,16,51,total,Du Pont El De Nemours and Co,322156,.24,61.10,confirmed
+1984,16,52,total,Phibro-Salomon Inc,317063,.24,61.34,confirmed
+1984,17,53,total,Motor Oil Hellas Corinth Refin,301504,.23,61.57,confirmed
+1984,17,54,total,Harris Corporation,294064,.22,61.79,confirmed
+1984,17,55,total,Gould Inc,293837,.22,62.01,confirmed
+1984,17,56,total,Texaco Inc,291108,.22,62.23,confirmed
+1984,17,57,total,Charles Stark Draper Labs,288579,.22,62.45,confirmed
+1984,17,58,total,Emerson Electric Co,281831,.21,62.66,confirmed
+1984,17,59,total,Morrison-Knudsen Company Inc,277350,.21,62.87,confirmed
+1984,17,60,total,Aerospace Corporation The,273409,.20,63.07,confirmed
+1984,17,61,total,Penn Central Corporation The,273400,.20,63.27,confirmed
+1984,17,62,total,Johns Hopkins University,273218,.20,63.47,confirmed
+1984,17,63,total,Oshkosh Truck Corporation,269818,.20,63.67,confirmed
+1984,17,64,total,Royal Dutch Shell Group,?,.20,63.87,cands=252985|254432|259189|263163|265250|269366|269386|269818|273218|273400|273409
+1984,17,65,total,Burroughs Corporation,265250,.20,64.07,confirmed
+1984,17,66,total,Massachusetts Institute Tech,263163,.20,64.27,confirmed
+1984,17,67,total,E-Systems Inc,259189,.19,64.46,confirmed
+1984,17,68,total,Caltex Petroleum Corporation,254432,.19,64.65,confirmed
+1984,17,69,total,Tracor Inc,252985,.19,64.84,confirmed
+1984,17,70,total,Caterpillar Tractor Co,252078,.19,65.03,confirmed
+1984,17,71,total,Reynolds R J Industries Inc,243338,.18,65.21,confirmed
+1984,17,72,total,Control Data Corporation,243175,.18,65.39,confirmed
+1984,17,73,total,Mitre Corporation The,239203,.18,65.57,confirmed
+1984,17,74,total,Soberbio Inc,237205,.18,65.75,confirmed
+1984,17,75,total,Harsco Corporation,232886,.17,65.92,confirmed
+1984,17,76,total,Computer Sciences Corporation,225698,.17,66.09,confirmed
+1984,17,77,total,Ashland Oil Inc,217563,.16,66.25,confirmed
+1984,17,78,total,Williams International Corp,212718,.16,66.41,confirmed
+1984,17,79,total,Loral Corporation,200992,.15,66.56,confirmed
+1984,18,80,total,Mobil Corporation,195069,.15,66.71,confirmed
+1984,18,81,total,Figgie International Holdings,192263,.14,66.85,confirmed
+1984,18,82,total,Kaman Corporation,179272,.13,66.98,confirmed
+1984,18,83,total,Amerada Hess Corporation,178828,.13,67.11,confirmed
+1984,18,84,total,Science Appictn Itl Corp,175501,.13,67.24,confirmed
+1984,18,85,total,Duchossois Industries Inc,172160,.13,67.37,confirmed
+1984,18,86,total,Eastman Kodak Company,166263,.12,67.49,confirmed
+1984,18,87,total,Sam Whan Corporation,165856,.12,67.61,confirmed
+1984,18,88,total,Sun Company Inc,165844,.12,67.73,confirmed
+1984,18,89,total,Lear Siegler Inc,164507,.12,67.85,confirmed
+1984,18,90,total,Fairchild Industries Inc,163216,.12,67.97,confirmed
+1984,18,91,total,McLean Industries Inc,161240,.12,68.09,confirmed
+1984,18,92,total,Kuwait National Petroleum Co,155806,.12,68.21,confirmed
+1984,18,93,total,Raymond Brown Root-Mowlin,151035,.11,68.32,confirmed
+1984,18,94,total,Brunswick Corporation,150728,.11,68.43,confirmed
+1984,18,95,total,Guam Oil & Refining Co,147065,.11,68.54,confirmed
+1984,18,96,total,Dynalectron Corporation,146469,.11,68.65,confirmed
+1984,18,97,total,Mason & Hngr-Sls Msn Co Inc,146285,.11,68.76,confirmed
+1984,18,98,total,Hewlett-Packard Company,144233,.11,68.87,confirmed
+1984,18,99,total,NI Industries Inc,143067,.11,68.98,confirmed
+1984,18,100,total,Todd Shipyards Corporation,141981,.11,69.09,confirmed

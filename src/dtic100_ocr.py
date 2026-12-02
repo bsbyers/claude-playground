@@ -12,6 +12,7 @@ No value is altered. Lines the regex cannot parse are dropped and counted.
 Two engines, written to separate folders so they can serve as two keys:
   tess   local Tesseract on 400 dpi renders, folder pass_tess
   layer  the PDF's own text layer, IA's ABBYY OCR, folder pass_layer
+  tess4  Tesseract in page-segmentation mode 4, a third read, folder pass_tess4
 Usage: python3 -I src/dtic100_ocr.py <file_key> <tess|layer> <first_page> <last_page> [pdf_path]
 """
 import csv
@@ -33,11 +34,14 @@ def clean_num(s):
     return re.sub(r"[^\d]", "", s)
 
 
+PSM = "6"
+
+
 def ocr_page(pdf, page, tmp):
     png = f"{tmp}/p"
     subprocess.run(["pdftoppm", "-r", "400", "-gray", "-png", "-f", str(page), "-l", str(page), pdf, png], check=True)
     img = sorted(pathlib.Path(tmp).glob("p-*.png"))[-1]
-    txt = subprocess.run(["tesseract", str(img), "-", "--psm", "6", "-c", "preserve_interword_spaces=1"],
+    txt = subprocess.run(["tesseract", str(img), "-", "--psm", PSM, "-c", "preserve_interword_spaces=1"],
                          capture_output=True, text=True).stdout
     img.unlink()
     return txt
@@ -52,12 +56,16 @@ def main(key, mode, first, last, pdf=None):
     pm = json.loads(PAGEMAP.read_text())[key.removeprefix("file_")]
     pdf = pdf or pm["file"]
     pages = range(int(first), int(last) + 1)
-    OUT = BASE / ("pass_tess" if mode == "tess" else "pass_layer")
+    global PSM
+    if mode == "tess4":
+        PSM = "4"
+    OUT = BASE / {"tess": "pass_tess", "tess4": "pass_tess4", "layer": "pass_layer"}[mode]
+    mode_engine = "tess" if mode.startswith("tess") else "layer"
     rows, header, dropped = [], {}, 0
     name = ""
     with tempfile.TemporaryDirectory() as tmp:
         for pg in pages:
-            text = ocr_page(pdf, pg, tmp) if mode == "tess" else layer_page(pdf, pg)
+            text = ocr_page(pdf, pg, tmp) if mode_engine == "tess" else layer_page(pdf, pg)
             for line in text.splitlines():
                 m = RANK.match(line)
                 if m:

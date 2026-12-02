@@ -1,0 +1,58 @@
+fiscal_year,pdf_page,rank,row_type,name,dollars,pct,cum_pct,note
+1984,15,1,total,McDonnell Douglas Corporation,7684237,5.75,5.75,ocr_tess
+1984,15,2,total,,6219340,4.66,10.41,ocr_tess
+1984,15,3,total,General Dynamics Corporation,5951538,4.46,14.87,ocr_tess
+1984,15,4,total,Lockheed Corporation,4967480,3.72,18.59,ocr_tess
+1984,15,5,total,,4563815,3.42,22.01,ocr_tess
+1984,15,6,total,,4514470,3.38,25.39,ocr_tess
+1984,15,7,total,Hughes Howard Medical Inst,3230506,2.42,27.81,ocr_tess
+1984,15,8,total,,3206804,2.40,30.21,ocr_tess
+1984,15,9,total,9,3093033,2.32,32.53,ocr_tess
+1984,15,10,total,Litton Industries Inc,2440745,1.83,34.36,ocr_tess
+1984,15,11,total,11,2419039,1.81,36.17,ocr_tess
+1984,15,12,total,Martin Marietta Corporation,2260736,1.69,37.86,ocr_tess
+1984,15,13,total,15,1615182,1.21,41.77,ocr_tess
+1984,15,14,total,16,1571645,1.18,42.95,ocr_tess
+1984,15,15,total,Honeywell Inc,1354429,1.01,43.96,ocr_tess
+1984,15,16,total,18,1156753,.87,44.83,ocr_tess
+1984,16,17,total,,872796,.65,51.73,ocr_tess
+1984,16,18,total,Allied Corporation,758860,.57,53.48,ocr_tess
+1984,16,19,total,,748905,.56,54.04,ocr_tess
+1984,16,20,total,GTE Corporation,707745,.53,54.57,ocr_tess
+1984,16,21,total,Exxon Corporation,86510,.44,55.97,ocr_tess
+1984,16,22,total,Morton Thiokol Inc,468955,.35,57.15,ocr_tess
+1984,16,23,total,,458882,.34,57.49,ocr_tess
+1984,16,24,total,Sanders Associates Inc,436636,.33,58.49,ocr_tess
+1984,16,25,total,Motorola Inc,399897,.30,60.05,ocr_tess
+1984,16,26,total,Atlantic Richfield Company,380896,.29,60.34,ocr_tess
+1984,16,27,total,Congoleum Corp,351411,.26,60.60,ocr_tess
+1984,16,28,total,Coastal Corporation The,344087,.26,60.86,ocr_tess
+1984,16,29,total,§1. Ou Pont El De Nemours and Co,322156,.24,61.10,ocr_tess
+1984,17,30,total,:,301504,.23,61.57,ocr_tess
+1984,17,31,total,.,294064,.22,61.79,ocr_tess
+1984,17,32,total,Gould inc,293837,.22,62.01,ocr_tess
+1984,17,33,total,Chartes Stark Draper Labs,288579,.22,62.45,ocr_tess
+1984,17,34,total,,273409,.20,63.07,ocr_tess
+1984,17,35,total,Penn Central Corporation The,273400,.20,63.27,ocr_tess
+1984,17,36,total,Johns Hopkins University,273218,.20,63.47,ocr_tess
+1984,17,37,total,Oshkosh Truck Corporation,269818,.20,63.67,ocr_tess
+1984,17,38,total,Royal Dutch Shell Group,269386,.20,63.87,ocr_tess
+1984,17,39,total,Burroughs Corporation,265250,.20,64.07,ocr_tess
+1984,17,40,total,Massachusetts Institute Tech,263163,.20,64.27,ocr_tess
+1984,17,41,total,E-Systems Inc,259189,.19,64.46,ocr_tess
+1984,17,42,total,Caltex Petroleum Corporation,254432,.19,64.65,ocr_tess
+1984,17,43,total,,252985,.19,64.84,ocr_tess
+1984,17,44,total,Caterpillar Tractor Co,252078,.19,65.03,ocr_tess
+1984,17,45,total,Reynolds R J Industries inc,243338,.18,65.21,ocr_tess
+1984,17,46,total,Mitre Corporation The,239203,.18,65.57,ocr_tess
+1984,17,47,total,,237205,.18,65.75,ocr_tess
+1984,17,48,total,|,225698,.17,66.09,ocr_tess
+1984,17,49,total,Ashland Oil inc,217563,.16,66.25,ocr_tess
+1984,17,50,total,,212718,.16,66.41,ocr_tess
+1984,17,51,total,!,200992,.15,66.56,ocr_tess
+1984,18,52,total,Mobil Corporation,195069,.15,66.71,ocr_tess
+1984,18,53,total,,192263,.14,66.85,ocr_tess
+1984,18,54,total,Kaman Corporation,179272,.13,66.98,ocr_tess
+1984,18,55,total,Amerada Hess Corporation,178828,.13,67.11,ocr_tess
+1984,18,56,total,,165844,.12,67.73,ocr_tess
+1984,18,57,total,Fairchild Industries Inc,163216,.12,67.97,ocr_tess

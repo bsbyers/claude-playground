@@ -23,7 +23,7 @@ BASE = ROOT / "data" / "manual" / "dtic100"
 
 
 def num(s):
-    s = (s or "").replace(",", "").strip()
+    s = (s or "").replace(",", "").replace("$", "").strip()
     try:
         return float(s)
     except ValueError:
@@ -65,6 +65,7 @@ def main(years):
         b, hb = load("pass_b", fy)
         lay, hl = load("pass_layer", fy)
         tes, ht = load("pass_tess", fy)
+        te4, h4 = load("pass_tess4", fy)
         cands = {"pass_layer": (lay, hl), "pass_tess": (tes, ht)}
         if b and len(b) == 100:
             base_name, base, hdr, others = "pass_b", b, hb, [x for x in (lay, tes) if x]
@@ -77,12 +78,60 @@ def main(years):
                     if len(ch) == 100:
                         base_name, base, hdr = k, ch, h
                         break
+            if not base_name and lay and tes:
+                hdr0 = dict(hl)
+                hdr0.update({k: v for k, v in ht.items() if not hdr0.get(k)})
+                hdr0.update({k: v for k, v in h4.items() if not hdr0.get(k)})
+                lim = (num(hdr0.get("top100_pct")) or 100) + 0.6
+                clusters = []
+                for k, rows in (("pass_layer", lay), ("pass_tess", tes), ("pass_tess4", te4 or [])):
+                    for r in rows:
+                        c, pc, dv = num(r["cum_pct"]), num(r["pct"]), num(r["dollars"].replace(",", ""))
+                        if c is None or pc is None or dv is None or pc > 15 or c >= lim:
+                            continue
+                        hit = None
+                        for cl in clusters:
+                            if k in cl:
+                                continue
+                            o = next(iter(cl.values()))
+                            if o["dollars"].replace(",", "") == r["dollars"].replace(",", "") or (
+                                    abs(num(o["cum_pct"]) - c) < 0.006 and abs(num(o["pct"]) - pc) < 0.006):
+                                hit = cl
+                                break
+                        if hit is not None:
+                            hit[k] = r
+                        else:
+                            clusters.append({k: r})
+                def key(cl):
+                    return max(num(x["dollars"].replace(",", "")) for x in cl.values())
+                clusters.sort(key=key, reverse=True)
+                # validation gate: a merged base must form a clean cumulative chain
+                steps_ok = 0
+                if len(clusters) == 100:
+                    seq = [max(cl.values(), key=lambda x: num(x["dollars"].replace(",", ""))) for cl in clusters]
+                    prev = 0.0
+                    for x in seq:
+                        if abs(prev + num(x["pct"]) - num(x["cum_pct"])) <= 0.03:
+                            steps_ok += 1
+                        prev = num(x["cum_pct"])
+                mono = len(clusters) == 100 and all(num(seq[j]["cum_pct"]) >= num(seq[j - 1]["cum_pct"]) for j in range(1, 100))
+                tp = num(hdr0.get("top100_pct"))
+                end_ok = len(clusters) == 100 and tp is not None and abs(num(seq[-1]["cum_pct"]) - tp) <= 0.05
+                if len(clusters) == 100 and steps_ok >= 99 and mono and end_ok:
+                    base_name, hdr = "merged_ocr", hdr0
+                    base = [cl.get("pass_layer") or cl.get("pass_tess") for cl in clusters]
+                    merged_clusters = clusters
+                else:
+                    summ.append([fy, "merge_rejected", len(clusters), steps_ok, "", ""])
+                    print(fy, "merged clusters", len(clusters), "chain steps ok", steps_ok)
             if not base_name:
                 n = {k: len(chain(v[0], v[1].get("top100_pct"))) if v[0] else 0 for k, v in cands.items()}
                 summ.append([fy, "no_clean_base", n, "", "", ""])
                 print(fy, "no clean 100-row base", n)
                 continue
             others = [v[0] for k, v in cands.items() if k != base_name and v[0]]
+            if base_name == "merged_ocr":
+                others = [v[0] for v in cands.values() if v[0]]
             (BASE / "pass_base").mkdir(exist_ok=True)
             with (BASE / "pass_base" / f"firms_file_{fy}.csv").open("w", newline="") as f:
                 w = csv.writer(f)
@@ -95,16 +144,27 @@ def main(years):
                 for k, v in hdr.items():
                     w.writerow([fy, k, v])
         grand = num(hdr.get("grand_total_dollars"))
-        other_vals = [[(r["dollars"].replace(",", ""), num(r["cum_pct"])) for r in o] for o in others]
+        other_vals = [[(r["dollars"].replace(",", ""), num(r["cum_pct"]), r.get("note", "")) for r in o] for o in others]
         out, stats = [], {"confirmed": 0, "arith": 0, "?": 0}
         prev_cum = 0.0
         for i, r in enumerate(base, 1):
+            if base_name == "merged_ocr":
+                cl = merged_clusters[i - 1]
+                vals = [x["dollars"].replace(",", "") for x in cl.values()]
+                from collections import Counter
+                top, cnt = Counter(vals).most_common(1)[0]
+                r = next(x for x in cl.values() if x["dollars"].replace(",", "") == top)
+                base[i - 1] = r
+                if cnt >= 2:
+                    other_vals = [[(top, num(r["cum_pct"]), "x")]]  # two engines agree
+                else:
+                    other_vals = [[(v, num(r["cum_pct"]), "x") for v in vals if v != top]]
             d = r["dollars"].replace(",", "").strip()
             c, p = num(r["cum_pct"]), num(r["pct"])
             seen = set()
             ok = False
             for ov in other_vals:
-                for od, oc in ov:
+                for od, oc, onote in ov:
                     near = oc is not None and c is not None and abs(oc - c) < 1.0
                     if near:
                         seen.add(od)

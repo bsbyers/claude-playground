@@ -1,0 +1,11 @@
+fiscal_year,field,value
+1981,period_label,FISCAL YEAR 1981 ( 1 OCT 1980 - 30 SEP 1981)
+1981,dollar_unit,thousands
+1981,grand_total_label,T O T A L
+1981,grand_total_dollars,97388528
+1981,grand_total_pct,100.00
+1981,top100_dollars,64659865
+1981,top100_pct,66.39
+1981,footnote_total_definition,"Data in this report reflect the net value of both debit and credit procurement actions over $10,000, e.g., the value of a terminated contract or other downward adjustment to a contract is deducted from a firm's total award amount, while modifications and other positive adjustments are treated as increases. Procurement actions include definitive contracts, the obligated portions of letter contracts, job orders, task orders, delivery orders, and any other orders against existing contracts. Research and development, services, construction, and supply and equipment contracts, worldwide, are included. The report does not include those parts of indefinite quantity contracts that have not been translated into specific orders to business firms, or those contracts that have not yet become mutually binding agreements between the government and the company. The company totals do not include contracts made by other U.S. Government agencies and financed with Department of Defense funds or contracts awarded in foreign nations through their respective governments. (pdf page 6, Notes on Coverage; no footnote on the ranked table itself)"
+1981,footnote_other,"Only one ranked table (Table 2, parents with subsidiaries, rank order) on pdf pages 13-25 (printed pp 9-21); pdf page 12 is Table 1, alphabetical index of the 100 parents (not transcribed); pdf pages 1-11 cover, foreword, narrative and Tables A-E. Footnote 1/ on Caltex appears on pdf pages 15 and 20. Parent lines printed with a name but no amount are recorded as component rows with empty dollars."
+1981,coverage_threshold,"procurement actions over $10,000"
