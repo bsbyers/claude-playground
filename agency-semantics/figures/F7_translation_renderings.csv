@@ -99,6 +99,28 @@ europarl,en,emancipation,fr,émancipation,133,146,0.910958904109589
 europarl,en,emancipation,fr,libération,3,146,0.0205479452054794
 europarl,en,emancipation,fr,autonomisation,1,146,0.0068493150684931
 europarl,en,emancipation,fr,other / paraphrase,9,146,0.0616438356164383
+europarl,de,Souveränität,en,sovereignty,1933,2045,0.9452322738386308
+europarl,de,Souveränität,en,sovereign,61,2045,0.0298288508557457
+europarl,de,Souveränität,en,independence,6,2045,0.0029339853300733
+europarl,de,Souveränität,en,self-determination,1,2045,0.0004889975550122
+europarl,de,Souveränität,en,autonomy,0,2045,0.0
+europarl,de,Souveränität,en,other / paraphrase,44,2045,0.0215158924205378
+europarl,de,Souveränität,fr,souveraineté,1942,2045,0.9496332518337408
+europarl,de,Souveränität,fr,souverain,55,2045,0.0268948655256723
+europarl,de,Souveränität,fr,indépendance,7,2045,0.0034229828850855
+europarl,de,Souveränität,fr,autonomie,0,2045,0.0
+europarl,de,Souveränität,fr,other / paraphrase,41,2045,0.0200488997555012
+europarl,de,Autonomie,en,autonomy,841,1500,0.5606666666666666
+europarl,de,Autonomie,en,independence,60,1500,0.04
+europarl,de,Autonomie,en,self-government,2,1500,0.0013333333333333
+europarl,de,Autonomie,en,self-determination,2,1500,0.0013333333333333
+europarl,de,Autonomie,en,freedom,3,1500,0.002
+europarl,de,Autonomie,en,other / paraphrase,592,1500,0.3946666666666666
+europarl,de,Autonomie,fr,autonomie,884,1500,0.5893333333333334
+europarl,de,Autonomie,fr,indépendance,20,1500,0.0133333333333333
+europarl,de,Autonomie,fr,autodétermination,1,1500,0.0006666666666666
+europarl,de,Autonomie,fr,liberté,5,1500,0.0033333333333333
+europarl,de,Autonomie,fr,other / paraphrase,590,1500,0.3933333333333333
 europarl,de,Selbstbestimmung,en,self-determination,560,702,0.7977207977207977
 europarl,de,Selbstbestimmung,en,autonomy,15,702,0.0213675213675213
 europarl,de,Selbstbestimmung,en,self-government,4,702,0.0056980056980056

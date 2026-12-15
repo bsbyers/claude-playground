@@ -1,6 +1,8 @@
+"""Google Trends (web endpoints; pytrends was refused with HTTP 429): one request per comparison, monthly 2018-01 → 2026-12.
+Raw JSON → data/raw/trends/<name>.json; clean with clean_trends.py → data/clean/trends.csv. Generic User-Agent, no personal data."""
 import sys, os, json, time, csv, re
 import requests
-BASE = '/home/user/claude-playground/agency-semantics'
+BASE = str(__import__('pathlib').Path(__file__).resolve().parents[1])
 RAW = BASE + '/data/raw/trends'
 CA = '/root/.ccr/ca-bundle.crt'
 UA = 'Mozilla/5.0 (X11; Linux x86_64) research-client/0.1'

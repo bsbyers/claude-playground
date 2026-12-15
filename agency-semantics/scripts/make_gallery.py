@@ -20,6 +20,8 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "Rows = language, columns = source (papers, online, English news, Swiss parliament); agent family vs tech-sovereignty family, log scales.", "RQ2 · RQ3", "main"),
     ("U1_whose_sovereignty", "U1 · usage", "Whose sovereignty? The state's in Swiss parliament, Indigenous nations' in US federal text, Europe's or the customer's on Hacker News",
      "Holder, counterpart and goal-vs-product framing of every tech-sovereignty sentence, by venue and language. Hand-audited.", "beyond frequency", "main"),
+    ("T1_public_search", "T1 · public search", "Of five regions, Germany is the only one where people still search 'digital sovereignty' more than 'AI agents'",
+     "Google Trends, monthly 2024–2026, agent terms vs sovereignty terms compared within one request per region (US, worldwide, FR, CH, DE).", "social layer", "main"),
     ("F10_sustainability_template", "F10", "The word's home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English",
      "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9", "main"),
     ("F14_genealogy", "F14 · beyond AI", "AI is the newest branch, not the root: food, Indigenous and energy sovereignty came first, and machine 'agents' had their first boom around 2003",

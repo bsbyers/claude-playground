@@ -21,6 +21,8 @@
 
 11. **Check on our own AI lens: AI is the newest branch of both words, not the root.** In books to 2022, "food sovereignty" (credited to La Vía Campesina, 1996) built the "sovereignty over a sector" template. French *souveraineté alimentaire* was still 3× *souveraineté numérique* in 2022. Machine "agents" had a first boom around 2003, and human-agency vocabulary (*sense of agency*, *Selbstwirksamkeit*, *agentivité*) grew for 30 years without AI. In 2022–26 papers, data, digital and tech/AI compounds account for about a quarter of the rise in English "sovereign(ty)". The word rose together with *resilience*, *dependency*, *autonomy* and *strategic autonomy*, while *democracy* fell: a vocabulary of dependence, not just of AI. *(§11d, F14)*
 
+12. **Public search agrees with the papers on Germany, and adds a sense we had missed.** Of five regions, Germany is the only one where *digitale Souveränität* still outsearches *KI-Agent* (2026: 26 vs 18 within one Trends request; the US leans to agents ×29). Worldwide the most-searched sovereignty is the US "sovereign citizen" movement, not crypto or AI, and German *Souveränität* peaked when Russia invaded Ukraine (Feb 2022). *(§11e, T1)*
+
 **What surprised us** (details §11): the reversed direction (1); that agentic's AI takeover is a 2025 event; that the Europarl "agency" null is total; that German *souverän* mostly means "confident"; that "sovereignty-washing" is already a term of art (CISPE, Mar 2026); that German policy now *defines* digital sovereignty as *Handlungsfähigkeit*, so the top rung is defined by the bottom one.
 
 ---
@@ -40,7 +42,7 @@
 | arXiv API | — | ❌ internal server errors on date-range queries | dropped; OpenAlex covers CS preprints |
 | Sentence-transformers (HF) | `paraphrase-multilingual-mpnet-base-v2` | ✅ | F1 |
 | Crypto-sovereignty probe (HN Algolia, OpenAlex) | 2010–2026 yearly: "self-sovereign", "sovereign individual", sovereignty AND crypto/bitcoin/blockchain, vs the AI/cloud/digital/data family | ✅ (added after review) | §11c, F13 inset |
-| Google Trends | — | ❌ the unofficial API (pytrends) returned HTTP 429 twice from this IP. Manual export steps are in `social/GOOGLE_TRENDS.md`; `scripts/load_social.py` reads the files | social layer (pending) |
+| Google Trends | 11 requests, monthly 2018-01 → 2026-11, US / worldwide / DE / FR / CH; via the Trends web endpoints (pytrends was refused with HTTP 429) | ✅ | §11e, T1 |
 | X / Twitter via Grok | — | ⏳ no API access here. Prompt for a Grok pull is in `social/GROK_PROMPT.md`; results go in `social/x/` and `scripts/load_social.py` reads them | social layer (pending) |
 
 ---
@@ -326,6 +328,25 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 
 **What this changes in the argument:** the post should not say the sovereignty wave *is* about AI. It is a wider vocabulary of dependence (pandemic supply chains, energy after 2022, strategic autonomy, tariffs) that AI joined late and now leads. The European "sovereign first" finding (§3–4) still holds, but its roots are food, energy and strategic-autonomy talk as much as data. Likewise "agency": the human sense was growing on its own, and the AI sense overtook it only in 2025.
 
+## 11e. Public search: Google Trends (T1)
+
+Trends values are 0–100 **within one request**, so only terms pulled together are compared. Yearly means of monthly values, December 2026 dropped (partial); values below 1 set to 0.5. `scripts/pull_trends.py`, `data/clean/trends.csv`.
+
+| Region (one request each) | agent terms, 2026 | sovereignty terms, 2026 | ratio |
+|---|---|---|---|
+| United States: AI agent + agentic AI vs sovereign AI + digital sovereignty | 75.5 | 2.6 | agents ×29 |
+| Worldwide: same terms | 77.7 | 3.0 | agents ×26 |
+| France: agent IA + IA agentique vs souveraineté numérique + IA souveraine | 75.6 | 8.9 | agents ×8.5 |
+| Switzerland: KI-Agent + agent IA vs digitale Souveränität + souveraineté numérique | 27.0 | 10.9 | agents ×2.5 |
+| **Germany: KI-Agent + agentische KI vs digitale Souveränität + souveräne KI** | 17.8 | **26.4** | **sovereignty ×1.5** |
+
+- **Germany is the exception in public search, as in papers.** *Digitale Souveränität* led *KI-Agent* in German searches in 2024 and 2025 (11.8 vs 1.0 in 2025) and still leads in 2026, though the gap is closing. In the other four regions agents led clearly from 2025 (in 2024 both sides were near the floor).
+- **"Sovereign AI" is a small public term.** In the US it averages 1.9 against 56.9 for "AI agent" (2026). In a separate US request it outsearches "sovereign cloud" (55 vs 20) and "sovereign individual" (9.7), and "self-sovereign identity" is at the floor (1.0).
+- **Outside AI, the most-searched sovereignty worldwide is the "sovereign citizen" movement** (a US pseudo-legal movement): 39.6 in 2026, against sovereign debt 34.7, digital sovereignty 24.4, food sovereignty 21.0 and energy sovereignty 9.0. Digital sovereignty passed food sovereignty only in 2025. For the public, the *individual* pole of sovereignty is the sovereign-citizen movement more than crypto.
+- **The plain words peak on geopolitics, not AI.** German *Souveränität* peaked in Feb–Mar 2022 (100 and 97, the months of Russia's full-scale invasion of Ukraine) and was nearly as high again in Feb–Apr 2026. French *souveraineté* peaks every October (2021–2024; cause not checked).
+- **The human-agency echo:** worldwide searches for "human agency" rose from 2.0–2.6 (2018–24) to 12.7 (2026), in the same request where "agentic AI" went from 0 to 65. US searches for "high agency" rose from 1.0 to 6.7 over the same years. Both coincide with the agent wave (consistent with RQ6b).
+- **Caveats:** Trends is a relative, sampled index; low values sit near Google's floor; "agency" and *Selbstbestimmung* are ambiguous plain words; *Energiesouveränität* and *Ernährungssouveränität* are at zero in German searches.
+
 ## 12. Not done / partial
 
 - **GDELT news series:** blocked by HTTP 429 from the shared egress IP for ~90 minutes, then only the three English family series came through before the session ended. Missing: German / French / Swiss news slices, news rung shares (F11 news panels), headline collocations (F5 news panel) and monthly news lead–lag (F6). The puller (`pull_gdelt.py`) resumes from cache. BigQuery (the spec's fallback) needs a GCP project, which only Brandon can decide.
@@ -333,7 +354,7 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 - **arXiv cross-check:** API returned internal errors; OpenAlex covers CS preprints.
 - **Wikipedia (fr / en / it):** MediaWiki title resolution was throttled, so non-German titles were fetched as exact titles without redirect-following; *Agentivité* and *Sovranità digitale* returned no pageviews.
 - **Italian:** only via Swiss business items (alignment DE→IT computed in `swiss_alignment.csv`, not discussed).
-- **Social layer (Google Trends, X):** Trends blocked (HTTP 429); X needs a pull outside this environment. Both have hand-off files in `social/` and a loader (`scripts/load_social.py`), but no results are in this document yet.
+- **Social layer (X):** needs a pull outside this environment (Grok prompt in `social/GROK_PROMPT.md`; loader `scripts/load_social.py`). Google Trends is done (§11e).
 - **LLM-assisted sense classification:** done as rules plus hand audits by the analyst (samples saved), not a separate model pass.
 
 ## 13. Verification of anecdotes (§9) and events (§7)

@@ -21,7 +21,7 @@ from make_gallery import ITEMS
 ROOT = Path(__file__).parents[1]
 FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
-PLACE = {"1.": ["F1"], "2.": ["F3", "U2"], "3.": ["F12", "F8"], "4.": ["F4", "U1"], "5.": ["F10", "F14"], "6.": ["F13"]}
+PLACE = {"1.": ["F1"], "2.": ["F3", "U2"], "3.": ["F12", "F8"], "4.": ["F4", "U1", "T1"], "5.": ["F10", "F14"], "6.": ["F13"]}
 APPENDIX = ["F7", "U3", "F4b", "F5", "F6", "F11", "F2"]
 TOKEN = re.compile(r"(\*\*.+?\*\*|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*])|`[^`]+`|https?://(?:[^\s()·]|\([^\s()]*\))+)")  # URLs may contain balanced parentheses
 

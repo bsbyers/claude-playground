@@ -1,5 +1,6 @@
+"""Raw Trends JSON (data/raw/trends) → data/clean/trends.csv (source, file, term, geo, period, interest). Offline."""
 import json, glob, csv, os, datetime as dt
-B='/home/user/claude-playground/agency-semantics'
+B=str(__import__('pathlib').Path(__file__).resolve().parents[1])
 import importlib.util
 spec=importlib.util.spec_from_file_location('p',B+'/scripts/pull_trends.py'); p=importlib.util.module_from_spec(spec); spec.loader.exec_module(p)
 rows=[]; summ=[]
