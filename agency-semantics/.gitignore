@@ -6,3 +6,4 @@ data/raw/swiss/business_FR.jsonl
 data/raw/swiss/business_IT.jsonl
 __pycache__/
 *.pyc
+data/raw/embed_cache.npz
