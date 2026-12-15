@@ -1,0 +1,705 @@
+source,lang,country,term,period,count,total,rate
+openalex,any,US,sovereign_tech,2005,0,607685,0.0
+openalex,any,US,sovereign_tech,2006,0,644191,0.0
+openalex,any,US,sovereign_tech,2007,0,651005,0.0
+openalex,any,US,sovereign_tech,2008,0,708617,0.0
+openalex,any,US,sovereign_tech,2009,1,731769,0.01366551466378051
+openalex,any,US,sovereign_tech,2010,0,773748,0.0
+openalex,any,US,sovereign_tech,2011,2,805235,0.024837469806950768
+openalex,any,US,sovereign_tech,2012,1,844319,0.011843864700427208
+openalex,any,US,sovereign_tech,2013,0,884778,0.0
+openalex,any,US,sovereign_tech,2014,0,918564,0.0
+openalex,any,US,sovereign_tech,2015,4,946738,0.04225033747457058
+openalex,any,US,sovereign_tech,2016,5,980181,0.051010986746325426
+openalex,any,US,sovereign_tech,2017,2,1003445,0.019931336545600406
+openalex,any,US,sovereign_tech,2018,8,1033631,0.07739705949221724
+openalex,any,US,sovereign_tech,2019,12,1214012,0.09884581042032532
+openalex,any,US,sovereign_tech,2020,20,1352371,0.1478884122774002
+openalex,any,US,sovereign_tech,2021,35,1341306,0.26093971099808694
+openalex,any,US,sovereign_tech,2022,46,1703792,0.26998600768168884
+openalex,any,US,sovereign_tech,2023,66,1234848,0.5344787374640442
+openalex,any,US,sovereign_tech,2024,90,1307526,0.6883228325861206
+openalex,any,US,sovereign_tech,2025,193,1310175,1.4730856564962695
+openalex,any,US,sovereign_tech,2026,436,1234078,3.533001965840085
+openalex,any,US,sovereign AI,2005,0,607685,0.0
+openalex,any,US,sovereign AI,2006,0,644191,0.0
+openalex,any,US,sovereign AI,2007,0,651005,0.0
+openalex,any,US,sovereign AI,2008,0,708617,0.0
+openalex,any,US,sovereign AI,2009,0,731769,0.0
+openalex,any,US,sovereign AI,2010,0,773748,0.0
+openalex,any,US,sovereign AI,2011,0,805235,0.0
+openalex,any,US,sovereign AI,2012,0,844319,0.0
+openalex,any,US,sovereign AI,2013,0,884778,0.0
+openalex,any,US,sovereign AI,2014,0,918564,0.0
+openalex,any,US,sovereign AI,2015,0,946738,0.0
+openalex,any,US,sovereign AI,2016,0,980181,0.0
+openalex,any,US,sovereign AI,2017,0,1003445,0.0
+openalex,any,US,sovereign AI,2018,0,1033631,0.0
+openalex,any,US,sovereign AI,2019,2,1214012,0.01647430173672089
+openalex,any,US,sovereign AI,2020,1,1352371,0.007394420613870011
+openalex,any,US,sovereign AI,2021,0,1341306,0.0
+openalex,any,US,sovereign AI,2022,0,1703792,0.0
+openalex,any,US,sovereign AI,2023,0,1234848,0.0
+openalex,any,US,sovereign AI,2024,2,1307526,0.015296062946358237
+openalex,any,US,sovereign AI,2025,9,1310175,0.06869311351537008
+openalex,any,US,sovereign AI,2026,28,1234078,0.22689003450349166
+openalex,any,US,data/digital sovereignty,2005,0,607685,0.0
+openalex,any,US,data/digital sovereignty,2006,0,644191,0.0
+openalex,any,US,data/digital sovereignty,2007,0,651005,0.0
+openalex,any,US,data/digital sovereignty,2008,0,708617,0.0
+openalex,any,US,data/digital sovereignty,2009,1,731769,0.01366551466378051
+openalex,any,US,data/digital sovereignty,2010,0,773748,0.0
+openalex,any,US,data/digital sovereignty,2011,1,805235,0.012418734903475384
+openalex,any,US,data/digital sovereignty,2012,1,844319,0.011843864700427208
+openalex,any,US,data/digital sovereignty,2013,0,884778,0.0
+openalex,any,US,data/digital sovereignty,2014,0,918564,0.0
+openalex,any,US,data/digital sovereignty,2015,2,946738,0.02112516873728529
+openalex,any,US,data/digital sovereignty,2016,5,980181,0.051010986746325426
+openalex,any,US,data/digital sovereignty,2017,2,1003445,0.019931336545600406
+openalex,any,US,data/digital sovereignty,2018,8,1033631,0.07739705949221724
+openalex,any,US,data/digital sovereignty,2019,8,1214012,0.06589720694688356
+openalex,any,US,data/digital sovereignty,2020,18,1352371,0.1330995710496602
+openalex,any,US,data/digital sovereignty,2021,35,1341306,0.26093971099808694
+openalex,any,US,data/digital sovereignty,2022,44,1703792,0.2582474856085719
+openalex,any,US,data/digital sovereignty,2023,66,1234848,0.5344787374640442
+openalex,any,US,data/digital sovereignty,2024,85,1307526,0.650082675220225
+openalex,any,US,data/digital sovereignty,2025,174,1310175,1.3280668612971551
+openalex,any,US,data/digital sovereignty,2026,377,1234078,3.054912250279156
+openalex,any,US,agent,2005,23,607685,0.37848556406690964
+openalex,any,US,agent,2006,33,644191,0.5122704291118628
+openalex,any,US,agent,2007,26,651005,0.39938249322201824
+openalex,any,US,agent,2008,41,708617,0.5785918204050989
+openalex,any,US,agent,2009,36,731769,0.49195852789609834
+openalex,any,US,agent,2010,51,773748,0.6591293289287985
+openalex,any,US,agent,2011,53,805235,0.6581929498841953
+openalex,any,US,agent,2012,66,844319,0.7816950702281958
+openalex,any,US,agent,2013,73,884778,0.8250657227010618
+openalex,any,US,agent,2014,90,918564,0.9797901942597358
+openalex,any,US,agent,2015,110,946738,1.1618842805506908
+openalex,any,US,agent,2016,139,980181,1.4181054315478467
+openalex,any,US,agent,2017,140,1003445,1.3951935581920285
+openalex,any,US,agent,2018,188,1033631,1.8188308980671053
+openalex,any,US,agent,2019,232,1214012,1.9110190014596233
+openalex,any,US,agent,2020,270,1352371,1.996493565744903
+openalex,any,US,agent,2021,290,1341306,2.162071891127006
+openalex,any,US,agent,2022,321,1703792,1.8840327927352634
+openalex,any,US,agent,2023,388,1234848,3.142087123273472
+openalex,any,US,agent,2024,668,1307526,5.108885024083651
+openalex,any,US,agent,2025,2615,1310175,19.9591657602992
+openalex,any,US,agent,2026,9202,1234078,74.56578919646894
+openalex,any,EU27,sovereign_tech,2005,0,579155,0.0
+openalex,any,EU27,sovereign_tech,2006,1,660791,0.015133378027243106
+openalex,any,EU27,sovereign_tech,2007,0,696409,0.0
+openalex,any,EU27,sovereign_tech,2008,0,773085,0.0
+openalex,any,EU27,sovereign_tech,2009,1,833560,0.011996736887566582
+openalex,any,EU27,sovereign_tech,2010,0,895584,0.0
+openalex,any,EU27,sovereign_tech,2011,4,978428,0.040881904442636556
+openalex,any,EU27,sovereign_tech,2012,6,1054980,0.05687311607802992
+openalex,any,EU27,sovereign_tech,2013,1,1112643,0.008987608783769818
+openalex,any,EU27,sovereign_tech,2014,4,1179169,0.03392219435890869
+openalex,any,EU27,sovereign_tech,2015,7,1224200,0.05718019931383761
+openalex,any,EU27,sovereign_tech,2016,9,1283512,0.07012010795380176
+openalex,any,EU27,sovereign_tech,2017,21,1303453,0.16111052719200464
+openalex,any,EU27,sovereign_tech,2018,21,1332688,0.157576266913186
+openalex,any,EU27,sovereign_tech,2019,34,1385542,0.24539133422155374
+openalex,any,EU27,sovereign_tech,2020,92,1392744,0.6605664788360245
+openalex,any,EU27,sovereign_tech,2021,101,1407927,0.7173667384743669
+openalex,any,EU27,sovereign_tech,2022,149,1364369,1.0920799285237353
+openalex,any,EU27,sovereign_tech,2023,169,1396653,1.2100357067933123
+openalex,any,EU27,sovereign_tech,2024,224,1384993,1.6173366941204759
+openalex,any,EU27,sovereign_tech,2025,536,1564252,3.4265578691924317
+openalex,any,EU27,sovereign_tech,2026,968,1796320,5.388794869511
+openalex,any,EU27,sovereign AI,2005,0,579155,0.0
+openalex,any,EU27,sovereign AI,2006,0,660791,0.0
+openalex,any,EU27,sovereign AI,2007,0,696409,0.0
+openalex,any,EU27,sovereign AI,2008,0,773085,0.0
+openalex,any,EU27,sovereign AI,2009,0,833560,0.0
+openalex,any,EU27,sovereign AI,2010,0,895584,0.0
+openalex,any,EU27,sovereign AI,2011,0,978428,0.0
+openalex,any,EU27,sovereign AI,2012,0,1054980,0.0
+openalex,any,EU27,sovereign AI,2013,0,1112643,0.0
+openalex,any,EU27,sovereign AI,2014,0,1179169,0.0
+openalex,any,EU27,sovereign AI,2015,0,1224200,0.0
+openalex,any,EU27,sovereign AI,2016,0,1283512,0.0
+openalex,any,EU27,sovereign AI,2017,0,1303453,0.0
+openalex,any,EU27,sovereign AI,2018,0,1332688,0.0
+openalex,any,EU27,sovereign AI,2019,0,1385542,0.0
+openalex,any,EU27,sovereign AI,2020,0,1392744,0.0
+openalex,any,EU27,sovereign AI,2021,1,1407927,0.007102640974993733
+openalex,any,EU27,sovereign AI,2022,1,1364369,0.0073293954934478866
+openalex,any,EU27,sovereign AI,2023,0,1396653,0.0
+openalex,any,EU27,sovereign AI,2024,4,1384993,0.028881012395008496
+openalex,any,EU27,sovereign AI,2025,9,1564252,0.05753548660957442
+openalex,any,EU27,sovereign AI,2026,27,1796320,0.15030729491404649
+openalex,any,EU27,data/digital sovereignty,2005,0,579155,0.0
+openalex,any,EU27,data/digital sovereignty,2006,1,660791,0.015133378027243106
+openalex,any,EU27,data/digital sovereignty,2007,0,696409,0.0
+openalex,any,EU27,data/digital sovereignty,2008,0,773085,0.0
+openalex,any,EU27,data/digital sovereignty,2009,1,833560,0.011996736887566582
+openalex,any,EU27,data/digital sovereignty,2010,0,895584,0.0
+openalex,any,EU27,data/digital sovereignty,2011,3,978428,0.030661428331977415
+openalex,any,EU27,data/digital sovereignty,2012,5,1054980,0.04739426339835826
+openalex,any,EU27,data/digital sovereignty,2013,1,1112643,0.008987608783769818
+openalex,any,EU27,data/digital sovereignty,2014,3,1179169,0.025441645769181516
+openalex,any,EU27,data/digital sovereignty,2015,6,1224200,0.049011599411860805
+openalex,any,EU27,data/digital sovereignty,2016,9,1283512,0.07012010795380176
+openalex,any,EU27,data/digital sovereignty,2017,20,1303453,0.15343859732571868
+openalex,any,EU27,data/digital sovereignty,2018,20,1332688,0.15007263515541522
+openalex,any,EU27,data/digital sovereignty,2019,33,1385542,0.23817394203856687
+openalex,any,EU27,data/digital sovereignty,2020,80,1392744,0.5744056337704561
+openalex,any,EU27,data/digital sovereignty,2021,94,1407927,0.6676482516494108
+openalex,any,EU27,data/digital sovereignty,2022,136,1364369,0.9967977871089126
+openalex,any,EU27,data/digital sovereignty,2023,154,1396653,1.1026360878471604
+openalex,any,EU27,data/digital sovereignty,2024,195,1384993,1.4079493542566641
+openalex,any,EU27,data/digital sovereignty,2025,463,1564252,2.959881144470328
+openalex,any,EU27,data/digital sovereignty,2026,799,1796320,4.447982542086042
+openalex,any,EU27,agent,2005,9,579155,0.15539881378905476
+openalex,any,EU27,agent,2006,10,660791,0.15133378027243108
+openalex,any,EU27,agent,2007,7,696409,0.10051564526018475
+openalex,any,EU27,agent,2008,19,773085,0.24576857654721018
+openalex,any,EU27,agent,2009,14,833560,0.16795431642593214
+openalex,any,EU27,agent,2010,19,895584,0.2121520706042091
+openalex,any,EU27,agent,2011,28,978428,0.2861733310984559
+openalex,any,EU27,agent,2012,34,1054980,0.32228099110883623
+openalex,any,EU27,agent,2013,57,1112643,0.5122937006748796
+openalex,any,EU27,agent,2014,64,1179169,0.542755109742539
+openalex,any,EU27,agent,2015,47,1224200,0.3839241953929096
+openalex,any,EU27,agent,2016,65,1283512,0.5064230018885683
+openalex,any,EU27,agent,2017,97,1303453,0.7441771970297356
+openalex,any,EU27,agent,2018,127,1332688,0.9529612332368866
+openalex,any,EU27,agent,2019,131,1385542,0.9454783759712805
+openalex,any,EU27,agent,2020,145,1392744,1.0411102112089516
+openalex,any,EU27,agent,2021,215,1407927,1.5270678096236523
+openalex,any,EU27,agent,2022,231,1364369,1.693090358986462
+openalex,any,EU27,agent,2023,285,1396653,2.040592759976888
+openalex,any,EU27,agent,2024,365,1384993,2.6353923810445252
+openalex,any,EU27,agent,2025,1327,1564252,8.483287858989472
+openalex,any,EU27,agent,2026,5091,1796320,28.34127549657077
+openalex,any,DE,sovereign_tech,2005,0,135493,0.0
+openalex,any,DE,sovereign_tech,2006,0,152625,0.0
+openalex,any,DE,sovereign_tech,2007,0,155695,0.0
+openalex,any,DE,sovereign_tech,2008,0,175141,0.0
+openalex,any,DE,sovereign_tech,2009,0,181118,0.0
+openalex,any,DE,sovereign_tech,2010,0,195675,0.0
+openalex,any,DE,sovereign_tech,2011,3,198496,0.15113654683217798
+openalex,any,DE,sovereign_tech,2012,2,209197,0.09560366544453315
+openalex,any,DE,sovereign_tech,2013,0,218179,0.0
+openalex,any,DE,sovereign_tech,2014,3,229493,0.13072294144047966
+openalex,any,DE,sovereign_tech,2015,2,235699,0.08485398750100764
+openalex,any,DE,sovereign_tech,2016,1,250260,0.03995844321905218
+openalex,any,DE,sovereign_tech,2017,12,253791,0.47283000579216755
+openalex,any,DE,sovereign_tech,2018,8,262237,0.3050675533963552
+openalex,any,DE,sovereign_tech,2019,18,271428,0.663159290861665
+openalex,any,DE,sovereign_tech,2020,37,275571,1.342666681181982
+openalex,any,DE,sovereign_tech,2021,48,288218,1.6654060468117884
+openalex,any,DE,sovereign_tech,2022,63,272058,2.31568268530975
+openalex,any,DE,sovereign_tech,2023,64,281821,2.2709450324851588
+openalex,any,DE,sovereign_tech,2024,80,269902,2.9640387992678825
+openalex,any,DE,sovereign_tech,2025,145,305540,4.745696144530995
+openalex,any,DE,sovereign_tech,2026,252,425213,5.926441571635862
+openalex,any,DE,sovereign AI,2005,0,135493,0.0
+openalex,any,DE,sovereign AI,2006,0,152625,0.0
+openalex,any,DE,sovereign AI,2007,0,155695,0.0
+openalex,any,DE,sovereign AI,2008,0,175141,0.0
+openalex,any,DE,sovereign AI,2009,0,181118,0.0
+openalex,any,DE,sovereign AI,2010,0,195675,0.0
+openalex,any,DE,sovereign AI,2011,0,198496,0.0
+openalex,any,DE,sovereign AI,2012,0,209197,0.0
+openalex,any,DE,sovereign AI,2013,0,218179,0.0
+openalex,any,DE,sovereign AI,2014,0,229493,0.0
+openalex,any,DE,sovereign AI,2015,0,235699,0.0
+openalex,any,DE,sovereign AI,2016,0,250260,0.0
+openalex,any,DE,sovereign AI,2017,0,253791,0.0
+openalex,any,DE,sovereign AI,2018,0,262237,0.0
+openalex,any,DE,sovereign AI,2019,0,271428,0.0
+openalex,any,DE,sovereign AI,2020,0,275571,0.0
+openalex,any,DE,sovereign AI,2021,0,288218,0.0
+openalex,any,DE,sovereign AI,2022,1,272058,0.03675686802078969
+openalex,any,DE,sovereign AI,2023,0,281821,0.0
+openalex,any,DE,sovereign AI,2024,1,269902,0.03705048499084853
+openalex,any,DE,sovereign AI,2025,2,305540,0.06545787785559992
+openalex,any,DE,sovereign AI,2026,6,425213,0.1411057517056158
+openalex,any,DE,data/digital sovereignty,2005,0,135493,0.0
+openalex,any,DE,data/digital sovereignty,2006,0,152625,0.0
+openalex,any,DE,data/digital sovereignty,2007,0,155695,0.0
+openalex,any,DE,data/digital sovereignty,2008,0,175141,0.0
+openalex,any,DE,data/digital sovereignty,2009,0,181118,0.0
+openalex,any,DE,data/digital sovereignty,2010,0,195675,0.0
+openalex,any,DE,data/digital sovereignty,2011,3,198496,0.15113654683217798
+openalex,any,DE,data/digital sovereignty,2012,2,209197,0.09560366544453315
+openalex,any,DE,data/digital sovereignty,2013,0,218179,0.0
+openalex,any,DE,data/digital sovereignty,2014,3,229493,0.13072294144047966
+openalex,any,DE,data/digital sovereignty,2015,1,235699,0.04242699375050382
+openalex,any,DE,data/digital sovereignty,2016,1,250260,0.03995844321905218
+openalex,any,DE,data/digital sovereignty,2017,12,253791,0.47283000579216755
+openalex,any,DE,data/digital sovereignty,2018,8,262237,0.3050675533963552
+openalex,any,DE,data/digital sovereignty,2019,18,271428,0.663159290861665
+openalex,any,DE,data/digital sovereignty,2020,32,275571,1.1612252377790115
+openalex,any,DE,data/digital sovereignty,2021,45,288218,1.5613181688860516
+openalex,any,DE,data/digital sovereignty,2022,60,272058,2.205412081247381
+openalex,any,DE,data/digital sovereignty,2023,61,281821,2.164494484087417
+openalex,any,DE,data/digital sovereignty,2024,69,269902,2.5564834643685486
+openalex,any,DE,data/digital sovereignty,2025,140,305540,4.582051449891995
+openalex,any,DE,data/digital sovereignty,2026,222,425213,5.220912813107784
+openalex,any,DE,agent,2005,3,135493,0.22141365236580487
+openalex,any,DE,agent,2006,2,152625,0.13104013104013104
+openalex,any,DE,agent,2007,1,155695,0.06422813834741001
+openalex,any,DE,agent,2008,6,175141,0.3425811203544573
+openalex,any,DE,agent,2009,4,181118,0.22085049525723563
+openalex,any,DE,agent,2010,9,195675,0.4599463395937141
+openalex,any,DE,agent,2011,8,198496,0.40303079155247457
+openalex,any,DE,agent,2012,10,209197,0.47801832722266574
+openalex,any,DE,agent,2013,15,218179,0.6875088803230376
+openalex,any,DE,agent,2014,15,229493,0.6536147072023983
+openalex,any,DE,agent,2015,5,235699,0.21213496875251908
+openalex,any,DE,agent,2016,11,250260,0.43954287540957404
+openalex,any,DE,agent,2017,20,253791,0.7880500096536126
+openalex,any,DE,agent,2018,26,262237,0.9914695485381544
+openalex,any,DE,agent,2019,30,271428,1.1052654847694416
+openalex,any,DE,agent,2020,25,275571,0.9072072170148527
+openalex,any,DE,agent,2021,49,288218,1.7001020061203673
+openalex,any,DE,agent,2022,47,272058,1.7275727969771153
+openalex,any,DE,agent,2023,61,281821,2.164494484087417
+openalex,any,DE,agent,2024,77,269902,2.852887344295337
+openalex,any,DE,agent,2025,340,305540,11.127839235451987
+openalex,any,DE,agent,2026,1390,425213,32.68949914513432
+openalex,any,FR,sovereign_tech,2005,0,125105,0.0
+openalex,any,FR,sovereign_tech,2006,1,144365,0.06926886710767846
+openalex,any,FR,sovereign_tech,2007,0,153032,0.0
+openalex,any,FR,sovereign_tech,2008,0,164638,0.0
+openalex,any,FR,sovereign_tech,2009,0,176461,0.0
+openalex,any,FR,sovereign_tech,2010,0,184485,0.0
+openalex,any,FR,sovereign_tech,2011,0,199804,0.0
+openalex,any,FR,sovereign_tech,2012,2,217541,0.09193669239361775
+openalex,any,FR,sovereign_tech,2013,1,225731,0.04430051698703324
+openalex,any,FR,sovereign_tech,2014,1,236383,0.04230422661528113
+openalex,any,FR,sovereign_tech,2015,4,242579,0.16489473532333795
+openalex,any,FR,sovereign_tech,2016,5,255345,0.19581350721572774
+openalex,any,FR,sovereign_tech,2017,7,259557,0.2696902799770378
+openalex,any,FR,sovereign_tech,2018,7,270860,0.2584360924462822
+openalex,any,FR,sovereign_tech,2019,9,276912,0.32501300052002086
+openalex,any,FR,sovereign_tech,2020,31,254663,1.2172950134098788
+openalex,any,FR,sovereign_tech,2021,25,273116,0.9153619707377085
+openalex,any,FR,sovereign_tech,2022,33,274341,1.2028825439872277
+openalex,any,FR,sovereign_tech,2023,31,273212,1.1346500153726775
+openalex,any,FR,sovereign_tech,2024,31,258143,1.200884780916004
+openalex,any,FR,sovereign_tech,2025,75,264291,2.837781082216194
+openalex,any,FR,sovereign_tech,2026,127,291972,4.349732166098119
+openalex,any,FR,sovereign AI,2005,0,125105,0.0
+openalex,any,FR,sovereign AI,2006,0,144365,0.0
+openalex,any,FR,sovereign AI,2007,0,153032,0.0
+openalex,any,FR,sovereign AI,2008,0,164638,0.0
+openalex,any,FR,sovereign AI,2009,0,176461,0.0
+openalex,any,FR,sovereign AI,2010,0,184485,0.0
+openalex,any,FR,sovereign AI,2011,0,199804,0.0
+openalex,any,FR,sovereign AI,2012,0,217541,0.0
+openalex,any,FR,sovereign AI,2013,0,225731,0.0
+openalex,any,FR,sovereign AI,2014,0,236383,0.0
+openalex,any,FR,sovereign AI,2015,0,242579,0.0
+openalex,any,FR,sovereign AI,2016,0,255345,0.0
+openalex,any,FR,sovereign AI,2017,0,259557,0.0
+openalex,any,FR,sovereign AI,2018,0,270860,0.0
+openalex,any,FR,sovereign AI,2019,0,276912,0.0
+openalex,any,FR,sovereign AI,2020,0,254663,0.0
+openalex,any,FR,sovereign AI,2021,1,273116,0.036614478829508336
+openalex,any,FR,sovereign AI,2022,0,274341,0.0
+openalex,any,FR,sovereign AI,2023,0,273212,0.0
+openalex,any,FR,sovereign AI,2024,3,258143,0.1162146562176778
+openalex,any,FR,sovereign AI,2025,1,264291,0.03783708109621591
+openalex,any,FR,sovereign AI,2026,3,291972,0.10274957872672723
+openalex,any,FR,data/digital sovereignty,2005,0,125105,0.0
+openalex,any,FR,data/digital sovereignty,2006,1,144365,0.06926886710767846
+openalex,any,FR,data/digital sovereignty,2007,0,153032,0.0
+openalex,any,FR,data/digital sovereignty,2008,0,164638,0.0
+openalex,any,FR,data/digital sovereignty,2009,0,176461,0.0
+openalex,any,FR,data/digital sovereignty,2010,0,184485,0.0
+openalex,any,FR,data/digital sovereignty,2011,0,199804,0.0
+openalex,any,FR,data/digital sovereignty,2012,2,217541,0.09193669239361775
+openalex,any,FR,data/digital sovereignty,2013,1,225731,0.04430051698703324
+openalex,any,FR,data/digital sovereignty,2014,0,236383,0.0
+openalex,any,FR,data/digital sovereignty,2015,4,242579,0.16489473532333795
+openalex,any,FR,data/digital sovereignty,2016,5,255345,0.19581350721572774
+openalex,any,FR,data/digital sovereignty,2017,6,259557,0.23116309712317526
+openalex,any,FR,data/digital sovereignty,2018,6,270860,0.2215166506682419
+openalex,any,FR,data/digital sovereignty,2019,9,276912,0.32501300052002086
+openalex,any,FR,data/digital sovereignty,2020,28,254663,1.0994922701766647
+openalex,any,FR,data/digital sovereignty,2021,24,273116,0.8787474919082002
+openalex,any,FR,data/digital sovereignty,2022,31,274341,1.1299805716243654
+openalex,any,FR,data/digital sovereignty,2023,27,273212,0.988243561776203
+openalex,any,FR,data/digital sovereignty,2024,26,258143,1.0071936872198743
+openalex,any,FR,data/digital sovereignty,2025,64,264291,2.4215731901578184
+openalex,any,FR,data/digital sovereignty,2026,107,291972,3.6647349745866045
+openalex,any,FR,agent,2005,1,125105,0.07993285640062348
+openalex,any,FR,agent,2006,1,144365,0.06926886710767846
+openalex,any,FR,agent,2007,0,153032,0.0
+openalex,any,FR,agent,2008,4,164638,0.2429572759630219
+openalex,any,FR,agent,2009,1,176461,0.05666974572285094
+openalex,any,FR,agent,2010,1,184485,0.05420494891183565
+openalex,any,FR,agent,2011,4,199804,0.20019619226842308
+openalex,any,FR,agent,2012,1,217541,0.045968346196808875
+openalex,any,FR,agent,2013,4,225731,0.17720206794813295
+openalex,any,FR,agent,2014,3,236383,0.1269126798458434
+openalex,any,FR,agent,2015,4,242579,0.16489473532333795
+openalex,any,FR,agent,2016,11,255345,0.430789715874601
+openalex,any,FR,agent,2017,8,259557,0.30821746283090035
+openalex,any,FR,agent,2018,8,270860,0.29535553422432254
+openalex,any,FR,agent,2019,11,276912,0.3972381117466921
+openalex,any,FR,agent,2020,10,254663,0.39267581077738034
+openalex,any,FR,agent,2021,21,273116,0.7689040554196751
+openalex,any,FR,agent,2022,17,274341,0.6196667650843294
+openalex,any,FR,agent,2023,26,273212,0.9516419483770845
+openalex,any,FR,agent,2024,48,258143,1.859434499482845
+openalex,any,FR,agent,2025,125,264291,4.72963513702699
+openalex,any,FR,agent,2026,510,291972,17.467428383543627
+openalex,any,CH,sovereign_tech,2005,0,29440,0.0
+openalex,any,CH,sovereign_tech,2006,0,36622,0.0
+openalex,any,CH,sovereign_tech,2007,0,36740,0.0
+openalex,any,CH,sovereign_tech,2008,0,40676,0.0
+openalex,any,CH,sovereign_tech,2009,0,43146,0.0
+openalex,any,CH,sovereign_tech,2010,0,47270,0.0
+openalex,any,CH,sovereign_tech,2011,0,48250,0.0
+openalex,any,CH,sovereign_tech,2012,0,52120,0.0
+openalex,any,CH,sovereign_tech,2013,0,54589,0.0
+openalex,any,CH,sovereign_tech,2014,0,58612,0.0
+openalex,any,CH,sovereign_tech,2015,0,63208,0.0
+openalex,any,CH,sovereign_tech,2016,0,65845,0.0
+openalex,any,CH,sovereign_tech,2017,0,68478,0.0
+openalex,any,CH,sovereign_tech,2018,0,69659,0.0
+openalex,any,CH,sovereign_tech,2019,2,71826,0.27845070030351127
+openalex,any,CH,sovereign_tech,2020,2,80465,0.24855527247871745
+openalex,any,CH,sovereign_tech,2021,3,85248,0.3519144144144144
+openalex,any,CH,sovereign_tech,2022,6,84311,0.7116509115062092
+openalex,any,CH,sovereign_tech,2023,5,83820,0.5965163445478406
+openalex,any,CH,sovereign_tech,2024,16,78303,2.043344444018748
+openalex,any,CH,sovereign_tech,2025,20,86999,2.2988769985861905
+openalex,any,CH,sovereign_tech,2026,50,98483,5.077018368652458
+openalex,any,CH,sovereign AI,2005,0,29440,0.0
+openalex,any,CH,sovereign AI,2006,0,36622,0.0
+openalex,any,CH,sovereign AI,2007,0,36740,0.0
+openalex,any,CH,sovereign AI,2008,0,40676,0.0
+openalex,any,CH,sovereign AI,2009,0,43146,0.0
+openalex,any,CH,sovereign AI,2010,0,47270,0.0
+openalex,any,CH,sovereign AI,2011,0,48250,0.0
+openalex,any,CH,sovereign AI,2012,0,52120,0.0
+openalex,any,CH,sovereign AI,2013,0,54589,0.0
+openalex,any,CH,sovereign AI,2014,0,58612,0.0
+openalex,any,CH,sovereign AI,2015,0,63208,0.0
+openalex,any,CH,sovereign AI,2016,0,65845,0.0
+openalex,any,CH,sovereign AI,2017,0,68478,0.0
+openalex,any,CH,sovereign AI,2018,0,69659,0.0
+openalex,any,CH,sovereign AI,2019,0,71826,0.0
+openalex,any,CH,sovereign AI,2020,0,80465,0.0
+openalex,any,CH,sovereign AI,2021,0,85248,0.0
+openalex,any,CH,sovereign AI,2022,0,84311,0.0
+openalex,any,CH,sovereign AI,2023,0,83820,0.0
+openalex,any,CH,sovereign AI,2024,0,78303,0.0
+openalex,any,CH,sovereign AI,2025,1,86999,0.11494384992930953
+openalex,any,CH,sovereign AI,2026,3,98483,0.30462110211914745
+openalex,any,CH,data/digital sovereignty,2005,0,29440,0.0
+openalex,any,CH,data/digital sovereignty,2006,0,36622,0.0
+openalex,any,CH,data/digital sovereignty,2007,0,36740,0.0
+openalex,any,CH,data/digital sovereignty,2008,0,40676,0.0
+openalex,any,CH,data/digital sovereignty,2009,0,43146,0.0
+openalex,any,CH,data/digital sovereignty,2010,0,47270,0.0
+openalex,any,CH,data/digital sovereignty,2011,0,48250,0.0
+openalex,any,CH,data/digital sovereignty,2012,0,52120,0.0
+openalex,any,CH,data/digital sovereignty,2013,0,54589,0.0
+openalex,any,CH,data/digital sovereignty,2014,0,58612,0.0
+openalex,any,CH,data/digital sovereignty,2015,0,63208,0.0
+openalex,any,CH,data/digital sovereignty,2016,0,65845,0.0
+openalex,any,CH,data/digital sovereignty,2017,0,68478,0.0
+openalex,any,CH,data/digital sovereignty,2018,0,69659,0.0
+openalex,any,CH,data/digital sovereignty,2019,2,71826,0.27845070030351127
+openalex,any,CH,data/digital sovereignty,2020,1,80465,0.12427763623935872
+openalex,any,CH,data/digital sovereignty,2021,3,85248,0.3519144144144144
+openalex,any,CH,data/digital sovereignty,2022,6,84311,0.7116509115062092
+openalex,any,CH,data/digital sovereignty,2023,4,83820,0.4772130756382725
+openalex,any,CH,data/digital sovereignty,2024,16,78303,2.043344444018748
+openalex,any,CH,data/digital sovereignty,2025,19,86999,2.183933148656881
+openalex,any,CH,data/digital sovereignty,2026,42,98483,4.264695429668064
+openalex,any,CH,agent,2005,0,29440,0.0
+openalex,any,CH,agent,2006,0,36622,0.0
+openalex,any,CH,agent,2007,1,36740,0.2721829069134458
+openalex,any,CH,agent,2008,1,40676,0.24584521585209954
+openalex,any,CH,agent,2009,2,43146,0.46354239095165256
+openalex,any,CH,agent,2010,0,47270,0.0
+openalex,any,CH,agent,2011,2,48250,0.4145077720207254
+openalex,any,CH,agent,2012,3,52120,0.5755947812739831
+openalex,any,CH,agent,2013,2,54589,0.36637417794793825
+openalex,any,CH,agent,2014,3,58612,0.511840578721081
+openalex,any,CH,agent,2015,2,63208,0.3164156435894191
+openalex,any,CH,agent,2016,3,65845,0.4556154605512947
+openalex,any,CH,agent,2017,7,68478,1.0222261164169515
+openalex,any,CH,agent,2018,7,69659,1.0048952755566403
+openalex,any,CH,agent,2019,12,71826,1.6707042018210676
+openalex,any,CH,agent,2020,13,80465,1.6156092711116634
+openalex,any,CH,agent,2021,7,85248,0.8211336336336337
+openalex,any,CH,agent,2022,13,84311,1.5419103082634533
+openalex,any,CH,agent,2023,18,83820,2.1474588403722263
+openalex,any,CH,agent,2024,30,78303,3.831270832535152
+openalex,any,CH,agent,2025,109,86999,12.528879642294738
+openalex,any,CH,agent,2026,452,98483,45.89624605261822
+openalex,any,GB,sovereign_tech,2005,0,155965,0.0
+openalex,any,GB,sovereign_tech,2006,0,173138,0.0
+openalex,any,GB,sovereign_tech,2007,0,180303,0.0
+openalex,any,GB,sovereign_tech,2008,0,187101,0.0
+openalex,any,GB,sovereign_tech,2009,0,199684,0.0
+openalex,any,GB,sovereign_tech,2010,0,215016,0.0
+openalex,any,GB,sovereign_tech,2011,0,226161,0.0
+openalex,any,GB,sovereign_tech,2012,1,238899,0.0418586934227435
+openalex,any,GB,sovereign_tech,2013,2,252677,0.07915243571832814
+openalex,any,GB,sovereign_tech,2014,1,262340,0.03811847221163376
+openalex,any,GB,sovereign_tech,2015,4,277374,0.14420962310815
+openalex,any,GB,sovereign_tech,2016,2,294659,0.06787506914772669
+openalex,any,GB,sovereign_tech,2017,0,299109,0.0
+openalex,any,GB,sovereign_tech,2018,2,319595,0.06257920180228102
+openalex,any,GB,sovereign_tech,2019,5,309401,0.16160258047000492
+openalex,any,GB,sovereign_tech,2020,15,328726,0.456307076410141
+openalex,any,GB,sovereign_tech,2021,14,328440,0.42625745950554134
+openalex,any,GB,sovereign_tech,2022,25,311277,0.8031431811537635
+openalex,any,GB,sovereign_tech,2023,41,321425,1.2755697285525396
+openalex,any,GB,sovereign_tech,2024,48,323252,1.484909606127727
+openalex,any,GB,sovereign_tech,2025,94,355885,2.6413026679966842
+openalex,any,GB,sovereign_tech,2026,189,414032,4.564864551532248
+openalex,any,GB,sovereign AI,2005,0,155965,0.0
+openalex,any,GB,sovereign AI,2006,0,173138,0.0
+openalex,any,GB,sovereign AI,2007,0,180303,0.0
+openalex,any,GB,sovereign AI,2008,0,187101,0.0
+openalex,any,GB,sovereign AI,2009,0,199684,0.0
+openalex,any,GB,sovereign AI,2010,0,215016,0.0
+openalex,any,GB,sovereign AI,2011,0,226161,0.0
+openalex,any,GB,sovereign AI,2012,0,238899,0.0
+openalex,any,GB,sovereign AI,2013,0,252677,0.0
+openalex,any,GB,sovereign AI,2014,0,262340,0.0
+openalex,any,GB,sovereign AI,2015,0,277374,0.0
+openalex,any,GB,sovereign AI,2016,0,294659,0.0
+openalex,any,GB,sovereign AI,2017,0,299109,0.0
+openalex,any,GB,sovereign AI,2018,0,319595,0.0
+openalex,any,GB,sovereign AI,2019,0,309401,0.0
+openalex,any,GB,sovereign AI,2020,0,328726,0.0
+openalex,any,GB,sovereign AI,2021,0,328440,0.0
+openalex,any,GB,sovereign AI,2022,0,311277,0.0
+openalex,any,GB,sovereign AI,2023,0,321425,0.0
+openalex,any,GB,sovereign AI,2024,0,323252,0.0
+openalex,any,GB,sovereign AI,2025,4,355885,0.11239585821262488
+openalex,any,GB,sovereign AI,2026,13,414032,0.3139853924334351
+openalex,any,GB,data/digital sovereignty,2005,0,155965,0.0
+openalex,any,GB,data/digital sovereignty,2006,0,173138,0.0
+openalex,any,GB,data/digital sovereignty,2007,0,180303,0.0
+openalex,any,GB,data/digital sovereignty,2008,0,187101,0.0
+openalex,any,GB,data/digital sovereignty,2009,0,199684,0.0
+openalex,any,GB,data/digital sovereignty,2010,0,215016,0.0
+openalex,any,GB,data/digital sovereignty,2011,0,226161,0.0
+openalex,any,GB,data/digital sovereignty,2012,1,238899,0.0418586934227435
+openalex,any,GB,data/digital sovereignty,2013,2,252677,0.07915243571832814
+openalex,any,GB,data/digital sovereignty,2014,1,262340,0.03811847221163376
+openalex,any,GB,data/digital sovereignty,2015,3,277374,0.10815721733111251
+openalex,any,GB,data/digital sovereignty,2016,2,294659,0.06787506914772669
+openalex,any,GB,data/digital sovereignty,2017,0,299109,0.0
+openalex,any,GB,data/digital sovereignty,2018,2,319595,0.06257920180228102
+openalex,any,GB,data/digital sovereignty,2019,2,309401,0.06464103218800198
+openalex,any,GB,data/digital sovereignty,2020,10,328726,0.30420471760676066
+openalex,any,GB,data/digital sovereignty,2021,12,328440,0.36536353671903543
+openalex,any,GB,data/digital sovereignty,2022,21,311277,0.6746402721691613
+openalex,any,GB,data/digital sovereignty,2023,39,321425,1.2133468149646107
+openalex,any,GB,data/digital sovereignty,2024,46,323252,1.4230383725390716
+openalex,any,GB,data/digital sovereignty,2025,82,355885,2.30411509335881
+openalex,any,GB,data/digital sovereignty,2026,163,414032,3.9368937666653787
+openalex,any,GB,agent,2005,7,155965,0.448818645208861
+openalex,any,GB,agent,2006,5,173138,0.2887869791726831
+openalex,any,GB,agent,2007,9,180303,0.4991597477579408
+openalex,any,GB,agent,2008,10,187101,0.534470686955174
+openalex,any,GB,agent,2009,18,199684,0.9014242503154986
+openalex,any,GB,agent,2010,19,215016,0.8836551698478252
+openalex,any,GB,agent,2011,25,226161,1.105407209907986
+openalex,any,GB,agent,2012,27,238899,1.1301847224140746
+openalex,any,GB,agent,2013,43,252677,1.7017773679440549
+openalex,any,GB,agent,2014,34,262340,1.2960280551955476
+openalex,any,GB,agent,2015,40,277374,1.4420962310815
+openalex,any,GB,agent,2016,58,294659,1.968377005284074
+openalex,any,GB,agent,2017,73,299109,2.440581861461875
+openalex,any,GB,agent,2018,91,319595,2.847353682003786
+openalex,any,GB,agent,2019,95,309401,3.070449028930094
+openalex,any,GB,agent,2020,110,328726,3.3462518936743675
+openalex,any,GB,agent,2021,93,328440,2.831567409572525
+openalex,any,GB,agent,2022,123,311277,3.951464451276516
+openalex,any,GB,agent,2023,156,321425,4.853387259858443
+openalex,any,GB,agent,2024,199,323252,6.156187742071201
+openalex,any,GB,agent,2025,590,355885,16.57838908636217
+openalex,any,GB,agent,2026,1973,414032,47.653321482397494
+openalex,any,CN,sovereign_tech,2005,0,251321,0.0
+openalex,any,CN,sovereign_tech,2006,0,333255,0.0
+openalex,any,CN,sovereign_tech,2007,0,409716,0.0
+openalex,any,CN,sovereign_tech,2008,0,461776,0.0
+openalex,any,CN,sovereign_tech,2009,0,518815,0.0
+openalex,any,CN,sovereign_tech,2010,0,572732,0.0
+openalex,any,CN,sovereign_tech,2011,0,630394,0.0
+openalex,any,CN,sovereign_tech,2012,0,585312,0.0
+openalex,any,CN,sovereign_tech,2013,0,606660,0.0
+openalex,any,CN,sovereign_tech,2014,0,590662,0.0
+openalex,any,CN,sovereign_tech,2015,0,529053,0.0
+openalex,any,CN,sovereign_tech,2016,0,471686,0.0
+openalex,any,CN,sovereign_tech,2017,0,520779,0.0
+openalex,any,CN,sovereign_tech,2018,2,606770,0.032961418659459105
+openalex,any,CN,sovereign_tech,2019,1,697780,0.014331164550431368
+openalex,any,CN,sovereign_tech,2020,3,772143,0.03885290678022076
+openalex,any,CN,sovereign_tech,2021,5,867762,0.05761948552713762
+openalex,any,CN,sovereign_tech,2022,9,1001604,0.08985587118262307
+openalex,any,CN,sovereign_tech,2023,13,1071028,0.1213787127880877
+openalex,any,CN,sovereign_tech,2024,33,1251027,0.26378327566071713
+openalex,any,CN,sovereign_tech,2025,133,1433474,0.9278159213212098
+openalex,any,CN,sovereign_tech,2026,213,1541221,1.3820211377862097
+openalex,any,CN,sovereign AI,2005,0,251321,0.0
+openalex,any,CN,sovereign AI,2006,0,333255,0.0
+openalex,any,CN,sovereign AI,2007,0,409716,0.0
+openalex,any,CN,sovereign AI,2008,0,461776,0.0
+openalex,any,CN,sovereign AI,2009,0,518815,0.0
+openalex,any,CN,sovereign AI,2010,0,572732,0.0
+openalex,any,CN,sovereign AI,2011,0,630394,0.0
+openalex,any,CN,sovereign AI,2012,0,585312,0.0
+openalex,any,CN,sovereign AI,2013,0,606660,0.0
+openalex,any,CN,sovereign AI,2014,0,590662,0.0
+openalex,any,CN,sovereign AI,2015,0,529053,0.0
+openalex,any,CN,sovereign AI,2016,0,471686,0.0
+openalex,any,CN,sovereign AI,2017,0,520779,0.0
+openalex,any,CN,sovereign AI,2018,0,606770,0.0
+openalex,any,CN,sovereign AI,2019,0,697780,0.0
+openalex,any,CN,sovereign AI,2020,0,772143,0.0
+openalex,any,CN,sovereign AI,2021,0,867762,0.0
+openalex,any,CN,sovereign AI,2022,0,1001604,0.0
+openalex,any,CN,sovereign AI,2023,0,1071028,0.0
+openalex,any,CN,sovereign AI,2024,1,1251027,0.007993432595779308
+openalex,any,CN,sovereign AI,2025,3,1433474,0.020928178676418267
+openalex,any,CN,sovereign AI,2026,3,1541221,0.019465086447693094
+openalex,any,CN,data/digital sovereignty,2005,0,251321,0.0
+openalex,any,CN,data/digital sovereignty,2006,0,333255,0.0
+openalex,any,CN,data/digital sovereignty,2007,0,409716,0.0
+openalex,any,CN,data/digital sovereignty,2008,0,461776,0.0
+openalex,any,CN,data/digital sovereignty,2009,0,518815,0.0
+openalex,any,CN,data/digital sovereignty,2010,0,572732,0.0
+openalex,any,CN,data/digital sovereignty,2011,0,630394,0.0
+openalex,any,CN,data/digital sovereignty,2012,0,585312,0.0
+openalex,any,CN,data/digital sovereignty,2013,0,606660,0.0
+openalex,any,CN,data/digital sovereignty,2014,0,590662,0.0
+openalex,any,CN,data/digital sovereignty,2015,0,529053,0.0
+openalex,any,CN,data/digital sovereignty,2016,0,471686,0.0
+openalex,any,CN,data/digital sovereignty,2017,0,520779,0.0
+openalex,any,CN,data/digital sovereignty,2018,2,606770,0.032961418659459105
+openalex,any,CN,data/digital sovereignty,2019,1,697780,0.014331164550431368
+openalex,any,CN,data/digital sovereignty,2020,3,772143,0.03885290678022076
+openalex,any,CN,data/digital sovereignty,2021,5,867762,0.05761948552713762
+openalex,any,CN,data/digital sovereignty,2022,9,1001604,0.08985587118262307
+openalex,any,CN,data/digital sovereignty,2023,13,1071028,0.1213787127880877
+openalex,any,CN,data/digital sovereignty,2024,28,1251027,0.2238161126818206
+openalex,any,CN,data/digital sovereignty,2025,114,1433474,0.7952707897038942
+openalex,any,CN,data/digital sovereignty,2026,185,1541221,1.200346997607741
+openalex,any,CN,agent,2005,0,251321,0.0
+openalex,any,CN,agent,2006,0,333255,0.0
+openalex,any,CN,agent,2007,1,409716,0.024407150318757384
+openalex,any,CN,agent,2008,2,461776,0.043311042583417066
+openalex,any,CN,agent,2009,5,518815,0.096373466457215
+openalex,any,CN,agent,2010,0,572732,0.0
+openalex,any,CN,agent,2011,1,630394,0.015863095143672054
+openalex,any,CN,agent,2012,0,585312,0.0
+openalex,any,CN,agent,2013,2,606660,0.03296739524610161
+openalex,any,CN,agent,2014,5,590662,0.08465078166531789
+openalex,any,CN,agent,2015,9,529053,0.17011528145573315
+openalex,any,CN,agent,2016,5,471686,0.10600272214990482
+openalex,any,CN,agent,2017,14,520779,0.26882804414156486
+openalex,any,CN,agent,2018,10,606770,0.1648070932972955
+openalex,any,CN,agent,2019,23,697780,0.32961678465992145
+openalex,any,CN,agent,2020,33,772143,0.42738197458242844
+openalex,any,CN,agent,2021,36,867762,0.4148602957953909
+openalex,any,CN,agent,2022,69,1001604,0.6888950124001103
+openalex,any,CN,agent,2023,93,1071028,0.8683246376378582
+openalex,any,CN,agent,2024,220,1251027,1.7585551710714478
+openalex,any,CN,agent,2025,1015,1433474,7.0807004521881804
+openalex,any,CN,agent,2026,5128,1541221,33.27232110125673
+openalex,any,IN,sovereign_tech,2005,0,37238,0.0
+openalex,any,IN,sovereign_tech,2006,0,46811,0.0
+openalex,any,IN,sovereign_tech,2007,0,53845,0.0
+openalex,any,IN,sovereign_tech,2008,0,58143,0.0
+openalex,any,IN,sovereign_tech,2009,0,66281,0.0
+openalex,any,IN,sovereign_tech,2010,0,84502,0.0
+openalex,any,IN,sovereign_tech,2011,0,95791,0.0
+openalex,any,IN,sovereign_tech,2012,0,118800,0.0
+openalex,any,IN,sovereign_tech,2013,0,137063,0.0
+openalex,any,IN,sovereign_tech,2014,0,158510,0.0
+openalex,any,IN,sovereign_tech,2015,0,167127,0.0
+openalex,any,IN,sovereign_tech,2016,0,192184,0.0
+openalex,any,IN,sovereign_tech,2017,0,216734,0.0
+openalex,any,IN,sovereign_tech,2018,1,229111,0.04364696588116677
+openalex,any,IN,sovereign_tech,2019,0,238140,0.0
+openalex,any,IN,sovereign_tech,2020,3,291331,0.10297565312307994
+openalex,any,IN,sovereign_tech,2021,4,327467,0.12214971279548778
+openalex,any,IN,sovereign_tech,2022,2,356742,0.05606292502705036
+openalex,any,IN,sovereign_tech,2023,11,394008,0.2791821485858155
+openalex,any,IN,sovereign_tech,2024,32,465873,0.6868824765547693
+openalex,any,IN,sovereign_tech,2025,120,527929,2.2730329267761387
+openalex,any,IN,sovereign_tech,2026,345,565267,6.10331047098097
+openalex,any,IN,sovereign AI,2005,0,37238,0.0
+openalex,any,IN,sovereign AI,2006,0,46811,0.0
+openalex,any,IN,sovereign AI,2007,0,53845,0.0
+openalex,any,IN,sovereign AI,2008,0,58143,0.0
+openalex,any,IN,sovereign AI,2009,0,66281,0.0
+openalex,any,IN,sovereign AI,2010,0,84502,0.0
+openalex,any,IN,sovereign AI,2011,0,95791,0.0
+openalex,any,IN,sovereign AI,2012,0,118800,0.0
+openalex,any,IN,sovereign AI,2013,0,137063,0.0
+openalex,any,IN,sovereign AI,2014,0,158510,0.0
+openalex,any,IN,sovereign AI,2015,0,167127,0.0
+openalex,any,IN,sovereign AI,2016,0,192184,0.0
+openalex,any,IN,sovereign AI,2017,0,216734,0.0
+openalex,any,IN,sovereign AI,2018,0,229111,0.0
+openalex,any,IN,sovereign AI,2019,0,238140,0.0
+openalex,any,IN,sovereign AI,2020,0,291331,0.0
+openalex,any,IN,sovereign AI,2021,0,327467,0.0
+openalex,any,IN,sovereign AI,2022,0,356742,0.0
+openalex,any,IN,sovereign AI,2023,0,394008,0.0
+openalex,any,IN,sovereign AI,2024,0,465873,0.0
+openalex,any,IN,sovereign AI,2025,1,527929,0.01894194105646782
+openalex,any,IN,sovereign AI,2026,22,565267,0.38919660974371406
+openalex,any,IN,data/digital sovereignty,2005,0,37238,0.0
+openalex,any,IN,data/digital sovereignty,2006,0,46811,0.0
+openalex,any,IN,data/digital sovereignty,2007,0,53845,0.0
+openalex,any,IN,data/digital sovereignty,2008,0,58143,0.0
+openalex,any,IN,data/digital sovereignty,2009,0,66281,0.0
+openalex,any,IN,data/digital sovereignty,2010,0,84502,0.0
+openalex,any,IN,data/digital sovereignty,2011,0,95791,0.0
+openalex,any,IN,data/digital sovereignty,2012,0,118800,0.0
+openalex,any,IN,data/digital sovereignty,2013,0,137063,0.0
+openalex,any,IN,data/digital sovereignty,2014,0,158510,0.0
+openalex,any,IN,data/digital sovereignty,2015,0,167127,0.0
+openalex,any,IN,data/digital sovereignty,2016,0,192184,0.0
+openalex,any,IN,data/digital sovereignty,2017,0,216734,0.0
+openalex,any,IN,data/digital sovereignty,2018,1,229111,0.04364696588116677
+openalex,any,IN,data/digital sovereignty,2019,0,238140,0.0
+openalex,any,IN,data/digital sovereignty,2020,3,291331,0.10297565312307994
+openalex,any,IN,data/digital sovereignty,2021,4,327467,0.12214971279548778
+openalex,any,IN,data/digital sovereignty,2022,2,356742,0.05606292502705036
+openalex,any,IN,data/digital sovereignty,2023,11,394008,0.2791821485858155
+openalex,any,IN,data/digital sovereignty,2024,31,465873,0.6654173991624326
+openalex,any,IN,data/digital sovereignty,2025,115,527929,2.178323221493799
+openalex,any,IN,data/digital sovereignty,2026,298,565267,5.271844986528491
+openalex,any,IN,agent,2005,0,37238,0.0
+openalex,any,IN,agent,2006,0,46811,0.0
+openalex,any,IN,agent,2007,0,53845,0.0
+openalex,any,IN,agent,2008,0,58143,0.0
+openalex,any,IN,agent,2009,0,66281,0.0
+openalex,any,IN,agent,2010,0,84502,0.0
+openalex,any,IN,agent,2011,0,95791,0.0
+openalex,any,IN,agent,2012,4,118800,0.33670033670033667
+openalex,any,IN,agent,2013,1,137063,0.0729591501718188
+openalex,any,IN,agent,2014,0,158510,0.0
+openalex,any,IN,agent,2015,1,167127,0.05983473645790327
+openalex,any,IN,agent,2016,3,192184,0.1561004037797111
+openalex,any,IN,agent,2017,5,216734,0.2306975370730942
+openalex,any,IN,agent,2018,7,229111,0.30552876116816735
+openalex,any,IN,agent,2019,6,238140,0.25195263290501385
+openalex,any,IN,agent,2020,6,291331,0.20595130624615987
+openalex,any,IN,agent,2021,12,327467,0.36644913838646337
+openalex,any,IN,agent,2022,22,356742,0.6166921752975539
+openalex,any,IN,agent,2023,47,394008,1.1928691803212117
+openalex,any,IN,agent,2024,106,465873,2.2752982035876728
+openalex,any,IN,agent,2025,526,527929,9.963460995702073
+openalex,any,IN,agent,2026,1897,565267,33.559362212901156

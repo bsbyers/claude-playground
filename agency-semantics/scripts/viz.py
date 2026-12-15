@@ -31,16 +31,26 @@ plt.rcParams.update({
 })
 
 
-def frame(fig, headline, sub=None, source=None, top=0.86, bottom=0.11):
+def frame(fig, headline, sub=None, source=None, top=0.86, bottom=0.11, extra_bottom_pt=0):
+    """Headline (states the finding), optional subtitle, source line. Reserves plot space from real line counts."""
+    import textwrap
     h_pt = fig.get_figheight() * 72
+    width_chars = lambda fs: int(fig.get_figwidth() * 72 * 0.97 / (fs * 0.56))
+    wrap = lambda t, fs: "\n".join(textwrap.fill(par, width=width_chars(fs)) for par in t.split("\n"))
     fig.text(0.012, 0.985, headline, ha="left", va="top", fontsize=13, fontweight="bold", color=TEXT, linespacing=1.25)
+    used = 0.015 * h_pt + (headline.count("\n") + 1) * 13 * 1.3
     if sub:
-        n = headline.count("\n") + 1
-        y = 0.985 - (n * 13 * 1.3 + 6) / h_pt
-        fig.text(0.012, y, sub, ha="left", va="top", fontsize=9.5, color=TEXT2, linespacing=1.3)
+        sub = wrap(sub, 9.5)
+        fig.text(0.012, 1 - (used + 6) / h_pt, sub, ha="left", va="top", fontsize=9.5, color=TEXT2, linespacing=1.3)
+        used += 6 + (sub.count("\n") + 1) * 9.5 * 1.3
+    used += 30  # room for panel titles
+    foot = 8
     if source:
-        fig.text(0.012, 0.012, source, ha="left", va="bottom", fontsize=7.5, color=TEXT2)
-    fig.subplots_adjust(top=top, bottom=bottom)
+        source = wrap(source, 7.5)
+        fig.text(0.012, 0.012, source, ha="left", va="bottom", fontsize=7.5, color=TEXT2, linespacing=1.3)
+        foot += (source.count("\n") + 1) * 7.5 * 1.3
+    foot += 28 + extra_bottom_pt  # tick labels
+    fig.subplots_adjust(top=min(top, 1 - used / h_pt), bottom=max(bottom, foot / h_pt))
 
 
 def save(fig, fid, data=None, meta=None):

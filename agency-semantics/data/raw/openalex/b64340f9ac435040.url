@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentic"%7C"AI+agent"%7C"AI+agents"%7C"agentique"%7C"KI-Agent"%7C"KI-Agenten",authorships.institutions.country_code:GB&group_by=publication_year&mailto=research-client%40example.org

@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"sovereign+AI"%7C"IA+souveraine"%7C"souver%C3%A4ne+KI",authorships.institutions.country_code:AT%7CBE%7CBG%7CHR%7CCY%7CCZ%7CDK%7CEE%7CFI%7CFR%7CDE%7CGR%7CHU%7CIE%7CIT%7CLV%7CLT%7CLU%7CMT%7CNL%7CPL%7CPT%7CRO%7CSK%7CSI%7CES%7CSE&group_by=publication_year&mailto=research-client%40example.org

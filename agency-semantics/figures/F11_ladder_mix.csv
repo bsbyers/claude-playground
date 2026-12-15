@@ -1,0 +1,1407 @@
+source,lang,group,period,count,share
+openalex,en,capacity,1900,2,0.048780487804878
+openalex,en,capacity,1902,1,0.0666666666666666
+openalex,en,capacity,1905,1,0.0526315789473684
+openalex,en,capacity,1911,2,0.064516129032258
+openalex,en,capacity,1913,1,0.0357142857142857
+openalex,en,capacity,1915,2,0.1111111111111111
+openalex,en,capacity,1916,2,0.1
+openalex,en,capacity,1917,2,0.0769230769230769
+openalex,en,capacity,1918,2,0.0689655172413793
+openalex,en,capacity,1919,2,0.0476190476190476
+openalex,en,capacity,1920,1,0.0212765957446808
+openalex,en,capacity,1921,1,0.0303030303030303
+openalex,en,capacity,1922,2,0.0909090909090909
+openalex,en,capacity,1923,2,0.08
+openalex,en,capacity,1924,2,0.08
+openalex,en,capacity,1926,1,0.0833333333333333
+openalex,en,capacity,1927,1,0.0344827586206896
+openalex,en,capacity,1928,1,0.027027027027027
+openalex,en,capacity,1929,3,0.0357142857142857
+openalex,en,capacity,1932,3,0.0405405405405405
+openalex,en,capacity,1933,3,0.0555555555555555
+openalex,en,capacity,1934,1,0.0357142857142857
+openalex,en,capacity,1935,3,0.1111111111111111
+openalex,en,capacity,1938,1,0.0222222222222222
+openalex,en,capacity,1939,1,0.0192307692307692
+openalex,en,capacity,1944,2,0.0434782608695652
+openalex,en,capacity,1947,1,0.0158730158730158
+openalex,en,capacity,1949,1,0.0169491525423728
+openalex,en,capacity,1953,1,0.0099009900990099
+openalex,en,capacity,1954,1,0.0153846153846153
+openalex,en,capacity,1955,2,0.0176991150442477
+openalex,en,capacity,1957,1,0.0070921985815602
+openalex,en,capacity,1958,3,0.0211267605633802
+openalex,en,capacity,1959,1,0.0082644628099173
+openalex,en,capacity,1961,3,0.0169491525423728
+openalex,en,capacity,1962,5,0.0347222222222222
+openalex,en,capacity,1963,2,0.0112359550561797
+openalex,en,capacity,1964,4,0.0245398773006134
+openalex,en,capacity,1965,5,0.0261780104712041
+openalex,en,capacity,1966,4,0.0177777777777777
+openalex,en,capacity,1968,1,0.0038022813688212
+openalex,en,capacity,1969,1,0.0037878787878787
+openalex,en,capacity,1970,18,0.0444444444444444
+openalex,en,capacity,1971,3,0.0082417582417582
+openalex,en,capacity,1972,6,0.0137299771167048
+openalex,en,capacity,1973,7,0.0153508771929824
+openalex,en,capacity,1974,5,0.0097465886939571
+openalex,en,capacity,1975,6,0.0106382978723404
+openalex,en,capacity,1976,7,0.0120068610634648
+openalex,en,capacity,1977,7,0.0111287758346581
+openalex,en,capacity,1978,13,0.0205047318611987
+openalex,en,capacity,1979,5,0.0063371356147021
+openalex,en,capacity,1980,12,0.0149253731343283
+openalex,en,capacity,1981,24,0.0269058295964125
+openalex,en,capacity,1982,29,0.0306878306878306
+openalex,en,capacity,1983,41,0.0404339250493096
+openalex,en,capacity,1984,56,0.0510948905109489
+openalex,en,capacity,1985,64,0.0536462699077954
+openalex,en,capacity,1986,82,0.0602941176470588
+openalex,en,capacity,1987,117,0.0745222929936305
+openalex,en,capacity,1988,187,0.1058890147225368
+openalex,en,capacity,1989,267,0.1337005508262393
+openalex,en,capacity,1990,364,0.1501650165016501
+openalex,en,capacity,1991,463,0.1734732109404271
+openalex,en,capacity,1992,644,0.1991957933807609
+openalex,en,capacity,1993,794,0.2279643985070341
+openalex,en,capacity,1994,969,0.2558078141499472
+openalex,en,capacity,1995,1105,0.2613528855250709
+openalex,en,capacity,1996,1209,0.2544191919191919
+openalex,en,capacity,1997,1192,0.2426710097719869
+openalex,en,capacity,1998,1298,0.2325331422429236
+openalex,en,capacity,1999,1373,0.2406239046617595
+openalex,en,capacity,2000,1611,0.2391272079560635
+openalex,en,capacity,2001,1663,0.2367933931368361
+openalex,en,capacity,2002,1739,0.2183027868440873
+openalex,en,capacity,2003,2023,0.2378041612789467
+openalex,en,capacity,2004,2119,0.2349223946784922
+openalex,en,capacity,2005,2455,0.2404740914879028
+openalex,en,capacity,2006,2747,0.2445037828215398
+openalex,en,capacity,2007,3057,0.2400659651327155
+openalex,en,capacity,2008,3433,0.2503829042374735
+openalex,en,capacity,2009,4058,0.2567054655870445
+openalex,en,capacity,2010,4642,0.2552793664760229
+openalex,en,capacity,2011,5263,0.266305722815362
+openalex,en,capacity,2012,6340,0.2751497265862338
+openalex,en,capacity,2013,7192,0.2787704949804256
+openalex,en,capacity,2014,8028,0.2878038287803828
+openalex,en,capacity,2015,8601,0.2867
+openalex,en,capacity,2016,9259,0.2746499762695776
+openalex,en,capacity,2017,10519,0.2756551362683438
+openalex,en,capacity,2018,11592,0.284857718582592
+openalex,en,capacity,2019,12933,0.2919215403020112
+openalex,en,capacity,2020,13805,0.2874664223392957
+openalex,en,capacity,2021,13864,0.2877721734437595
+openalex,en,capacity,2022,14701,0.3000020406913862
+openalex,en,capacity,2023,18835,0.3262375723144075
+openalex,en,capacity,2024,25123,0.3479158011355768
+openalex,en,capacity,2025,40991,0.3402900571978847
+openalex,en,capacity,2026,46785,0.268144225313365
+openalex,en,choice & maturity,1900,26,0.6341463414634146
+openalex,en,choice & maturity,1901,2,0.2
+openalex,en,choice & maturity,1902,9,0.6
+openalex,en,choice & maturity,1903,7,0.4375
+openalex,en,choice & maturity,1904,4,0.2857142857142857
+openalex,en,choice & maturity,1905,9,0.4736842105263157
+openalex,en,choice & maturity,1906,7,0.5833333333333334
+openalex,en,choice & maturity,1907,5,0.3333333333333333
+openalex,en,choice & maturity,1908,5,0.3571428571428571
+openalex,en,choice & maturity,1909,6,0.2857142857142857
+openalex,en,choice & maturity,1910,15,0.5555555555555556
+openalex,en,choice & maturity,1911,10,0.3225806451612903
+openalex,en,choice & maturity,1912,9,0.45
+openalex,en,choice & maturity,1913,12,0.4285714285714285
+openalex,en,choice & maturity,1914,4,0.2105263157894736
+openalex,en,choice & maturity,1915,2,0.1111111111111111
+openalex,en,choice & maturity,1916,8,0.4
+openalex,en,choice & maturity,1917,9,0.3461538461538461
+openalex,en,choice & maturity,1918,6,0.2068965517241379
+openalex,en,choice & maturity,1919,6,0.1428571428571428
+openalex,en,choice & maturity,1920,7,0.1489361702127659
+openalex,en,choice & maturity,1921,5,0.1515151515151515
+openalex,en,choice & maturity,1922,3,0.1363636363636363
+openalex,en,choice & maturity,1923,3,0.12
+openalex,en,choice & maturity,1924,8,0.32
+openalex,en,choice & maturity,1925,6,0.2608695652173913
+openalex,en,choice & maturity,1926,3,0.25
+openalex,en,choice & maturity,1927,5,0.1724137931034483
+openalex,en,choice & maturity,1928,13,0.3513513513513513
+openalex,en,choice & maturity,1929,27,0.3214285714285714
+openalex,en,choice & maturity,1930,6,0.1132075471698113
+openalex,en,choice & maturity,1931,6,0.2
+openalex,en,choice & maturity,1932,11,0.1486486486486486
+openalex,en,choice & maturity,1933,14,0.2592592592592592
+openalex,en,choice & maturity,1934,9,0.3214285714285714
+openalex,en,choice & maturity,1935,5,0.1851851851851851
+openalex,en,choice & maturity,1936,4,0.0888888888888888
+openalex,en,choice & maturity,1937,11,0.34375
+openalex,en,choice & maturity,1938,15,0.3333333333333333
+openalex,en,choice & maturity,1939,12,0.2307692307692307
+openalex,en,choice & maturity,1940,13,0.2203389830508474
+openalex,en,choice & maturity,1941,9,0.28125
+openalex,en,choice & maturity,1942,14,0.2413793103448276
+openalex,en,choice & maturity,1943,10,0.2857142857142857
+openalex,en,choice & maturity,1944,12,0.2608695652173913
+openalex,en,choice & maturity,1945,8,0.1038961038961039
+openalex,en,choice & maturity,1946,13,0.26
+openalex,en,choice & maturity,1947,12,0.1904761904761904
+openalex,en,choice & maturity,1948,17,0.2394366197183098
+openalex,en,choice & maturity,1949,8,0.135593220338983
+openalex,en,choice & maturity,1950,20,0.2985074626865671
+openalex,en,choice & maturity,1951,11,0.1294117647058823
+openalex,en,choice & maturity,1952,16,0.2352941176470588
+openalex,en,choice & maturity,1953,16,0.1584158415841584
+openalex,en,choice & maturity,1954,6,0.0923076923076923
+openalex,en,choice & maturity,1955,24,0.2123893805309734
+openalex,en,choice & maturity,1956,19,0.1711711711711711
+openalex,en,choice & maturity,1957,22,0.1560283687943262
+openalex,en,choice & maturity,1958,25,0.176056338028169
+openalex,en,choice & maturity,1959,24,0.1983471074380165
+openalex,en,choice & maturity,1960,37,0.2402597402597402
+openalex,en,choice & maturity,1961,37,0.2090395480225988
+openalex,en,choice & maturity,1962,25,0.1736111111111111
+openalex,en,choice & maturity,1963,47,0.2640449438202247
+openalex,en,choice & maturity,1964,36,0.2208588957055214
+openalex,en,choice & maturity,1965,44,0.2303664921465968
+openalex,en,choice & maturity,1966,44,0.1955555555555555
+openalex,en,choice & maturity,1967,47,0.2155963302752293
+openalex,en,choice & maturity,1968,46,0.1749049429657794
+openalex,en,choice & maturity,1969,47,0.178030303030303
+openalex,en,choice & maturity,1970,72,0.1777777777777777
+openalex,en,choice & maturity,1971,77,0.2115384615384615
+openalex,en,choice & maturity,1972,71,0.1624713958810068
+openalex,en,choice & maturity,1973,91,0.1995614035087719
+openalex,en,choice & maturity,1974,94,0.1832358674463937
+openalex,en,choice & maturity,1975,110,0.1950354609929078
+openalex,en,choice & maturity,1976,92,0.1578044596912521
+openalex,en,choice & maturity,1977,95,0.151033386327504
+openalex,en,choice & maturity,1978,116,0.1829652996845426
+openalex,en,choice & maturity,1979,122,0.1546261089987325
+openalex,en,choice & maturity,1980,99,0.1231343283582089
+openalex,en,choice & maturity,1981,128,0.1434977578475336
+openalex,en,choice & maturity,1982,127,0.1343915343915344
+openalex,en,choice & maturity,1983,127,0.1252465483234714
+openalex,en,choice & maturity,1984,144,0.1313868613138686
+openalex,en,choice & maturity,1985,136,0.1139983235540653
+openalex,en,choice & maturity,1986,155,0.1139705882352941
+openalex,en,choice & maturity,1987,162,0.1031847133757961
+openalex,en,choice & maturity,1988,163,0.0922989807474518
+openalex,en,choice & maturity,1989,173,0.086629944917376
+openalex,en,choice & maturity,1990,221,0.0911716171617161
+openalex,en,choice & maturity,1991,241,0.0902959910078681
+openalex,en,choice & maturity,1992,287,0.0887720383544695
+openalex,en,choice & maturity,1993,297,0.0852713178294573
+openalex,en,choice & maturity,1994,275,0.07259767687434
+openalex,en,choice & maturity,1995,337,0.0797067171239356
+openalex,en,choice & maturity,1996,334,0.0702861952861952
+openalex,en,choice & maturity,1997,356,0.0724755700325733
+openalex,en,choice & maturity,1998,378,0.067717663919742
+openalex,en,choice & maturity,1999,360,0.0630914826498422
+openalex,en,choice & maturity,2000,498,0.0739201424966602
+openalex,en,choice & maturity,2001,505,0.0719065926242346
+openalex,en,choice & maturity,2002,479,0.0601305548581471
+openalex,en,choice & maturity,2003,540,0.0634771364758434
+openalex,en,choice & maturity,2004,616,0.0682926829268292
+openalex,en,choice & maturity,2005,679,0.0665099422078558
+openalex,en,choice & maturity,2006,703,0.062572318647085
+openalex,en,choice & maturity,2007,864,0.0678498507931521
+openalex,en,choice & maturity,2008,877,0.0639632411932025
+openalex,en,choice & maturity,2009,977,0.0618041497975708
+openalex,en,choice & maturity,2010,1146,0.063022437307523
+openalex,en,choice & maturity,2011,1292,0.0653746900774173
+openalex,en,choice & maturity,2012,1477,0.0641003385122819
+openalex,en,choice & maturity,2013,1728,0.0669793402845071
+openalex,en,choice & maturity,2014,1690,0.0605865060586506
+openalex,en,choice & maturity,2015,1709,0.0569666666666666
+openalex,en,choice & maturity,2016,1993,0.0591184148077835
+openalex,en,choice & maturity,2017,2284,0.0598532494758909
+openalex,en,choice & maturity,2018,2318,0.0569617142576301
+openalex,en,choice & maturity,2019,2459,0.0555041419316976
+openalex,en,choice & maturity,2020,2663,0.05545259563126
+openalex,en,choice & maturity,2021,2545,0.0528260373207132
+openalex,en,choice & maturity,2022,2609,0.0532416382670448
+openalex,en,choice & maturity,2023,2677,0.046367824851907
+openalex,en,choice & maturity,2024,2778,0.0384711258828417
+openalex,en,choice & maturity,2025,2957,0.0245477714409052
+openalex,en,choice & maturity,2026,3483,0.0199625165494592
+openalex,en,self-government,1900,1,0.024390243902439
+openalex,en,self-government,1901,2,0.2
+openalex,en,self-government,1902,1,0.0666666666666666
+openalex,en,self-government,1903,2,0.125
+openalex,en,self-government,1904,1,0.0714285714285714
+openalex,en,self-government,1905,4,0.2105263157894736
+openalex,en,self-government,1906,1,0.0833333333333333
+openalex,en,self-government,1907,1,0.0666666666666666
+openalex,en,self-government,1908,1,0.0714285714285714
+openalex,en,self-government,1909,5,0.238095238095238
+openalex,en,self-government,1910,4,0.1481481481481481
+openalex,en,self-government,1911,7,0.2258064516129032
+openalex,en,self-government,1912,4,0.2
+openalex,en,self-government,1913,5,0.1785714285714285
+openalex,en,self-government,1914,5,0.2631578947368421
+openalex,en,self-government,1915,2,0.1111111111111111
+openalex,en,self-government,1916,1,0.05
+openalex,en,self-government,1917,3,0.1153846153846153
+openalex,en,self-government,1918,7,0.2413793103448276
+openalex,en,self-government,1919,20,0.4761904761904761
+openalex,en,self-government,1920,23,0.4893617021276595
+openalex,en,self-government,1921,12,0.3636363636363636
+openalex,en,self-government,1922,9,0.4090909090909091
+openalex,en,self-government,1923,6,0.24
+openalex,en,self-government,1924,5,0.2
+openalex,en,self-government,1925,4,0.1739130434782608
+openalex,en,self-government,1926,1,0.0833333333333333
+openalex,en,self-government,1927,10,0.3448275862068966
+openalex,en,self-government,1928,4,0.1081081081081081
+openalex,en,self-government,1929,10,0.119047619047619
+openalex,en,self-government,1930,15,0.2830188679245283
+openalex,en,self-government,1931,5,0.1666666666666666
+openalex,en,self-government,1932,14,0.1891891891891892
+openalex,en,self-government,1933,11,0.2037037037037037
+openalex,en,self-government,1934,6,0.2142857142857142
+openalex,en,self-government,1935,2,0.074074074074074
+openalex,en,self-government,1936,10,0.2222222222222222
+openalex,en,self-government,1937,8,0.25
+openalex,en,self-government,1938,13,0.2888888888888888
+openalex,en,self-government,1939,12,0.2307692307692307
+openalex,en,self-government,1940,23,0.3898305084745763
+openalex,en,self-government,1941,6,0.1875
+openalex,en,self-government,1942,18,0.3103448275862069
+openalex,en,self-government,1943,10,0.2857142857142857
+openalex,en,self-government,1944,18,0.391304347826087
+openalex,en,self-government,1945,14,0.1818181818181818
+openalex,en,self-government,1946,17,0.34
+openalex,en,self-government,1947,16,0.2539682539682539
+openalex,en,self-government,1948,24,0.3380281690140845
+openalex,en,self-government,1949,20,0.3389830508474576
+openalex,en,self-government,1950,15,0.2238805970149253
+openalex,en,self-government,1951,27,0.3176470588235294
+openalex,en,self-government,1952,20,0.2941176470588235
+openalex,en,self-government,1953,31,0.3069306930693069
+openalex,en,self-government,1954,30,0.4615384615384615
+openalex,en,self-government,1955,41,0.3628318584070796
+openalex,en,self-government,1956,41,0.3693693693693693
+openalex,en,self-government,1957,38,0.2695035460992908
+openalex,en,self-government,1958,49,0.3450704225352112
+openalex,en,self-government,1959,39,0.3223140495867768
+openalex,en,self-government,1960,71,0.461038961038961
+openalex,en,self-government,1961,72,0.4067796610169492
+openalex,en,self-government,1962,71,0.4930555555555556
+openalex,en,self-government,1963,68,0.3820224719101123
+openalex,en,self-government,1964,82,0.5030674846625767
+openalex,en,self-government,1965,89,0.4659685863874345
+openalex,en,self-government,1966,103,0.4577777777777778
+openalex,en,self-government,1967,102,0.4678899082568807
+openalex,en,self-government,1968,140,0.532319391634981
+openalex,en,self-government,1969,137,0.5189393939393939
+openalex,en,self-government,1970,202,0.4987654320987654
+openalex,en,self-government,1971,198,0.5439560439560439
+openalex,en,self-government,1972,246,0.562929061784897
+openalex,en,self-government,1973,247,0.5416666666666666
+openalex,en,self-government,1974,301,0.5867446393762183
+openalex,en,self-government,1975,328,0.5815602836879432
+openalex,en,self-government,1976,359,0.6157804459691252
+openalex,en,self-government,1977,390,0.6200317965023847
+openalex,en,self-government,1978,374,0.5899053627760252
+openalex,en,self-government,1979,474,0.6007604562737643
+openalex,en,self-government,1980,528,0.6567164179104478
+openalex,en,self-government,1981,536,0.600896860986547
+openalex,en,self-government,1982,631,0.6677248677248677
+openalex,en,self-government,1983,659,0.6499013806706114
+openalex,en,self-government,1984,712,0.6496350364963503
+openalex,en,self-government,1985,774,0.6487845766974015
+openalex,en,self-government,1986,879,0.6463235294117647
+openalex,en,self-government,1987,962,0.6127388535031847
+openalex,en,self-government,1988,1140,0.6455266138165345
+openalex,en,self-government,1989,1253,0.6274411617426139
+openalex,en,self-government,1990,1452,0.599009900990099
+openalex,en,self-government,1991,1585,0.5938553765455227
+openalex,en,self-government,1992,1815,0.5613980822765233
+openalex,en,self-government,1993,1890,0.5426356589147286
+openalex,en,self-government,1994,1954,0.5158394931362197
+openalex,en,self-government,1995,2093,0.4950331125827814
+openalex,en,self-government,1996,2442,0.5138888888888888
+openalex,en,self-government,1997,2478,0.5044788273615635
+openalex,en,self-government,1998,2853,0.51110713006091
+openalex,en,self-government,1999,2974,0.5212057483350859
+openalex,en,self-government,2000,3467,0.5146207510761467
+openalex,en,self-government,2001,3640,0.5182970240637904
+openalex,en,self-government,2002,4433,0.5564900828521215
+openalex,en,self-government,2003,4569,0.5370871047372752
+openalex,en,self-government,2004,4682,0.5190687361419069
+openalex,en,self-government,2005,5395,0.5284552845528455
+openalex,en,self-government,2006,5953,0.5298620382732532
+openalex,en,self-government,2007,6805,0.534396104915973
+openalex,en,self-government,2008,7092,0.5172489242214281
+openalex,en,self-government,2009,8047,0.509046052631579
+openalex,en,self-government,2010,9196,0.5057193136823581
+openalex,en,self-government,2011,9877,0.4997723017760461
+openalex,en,self-government,2012,11490,0.4986546306744206
+openalex,en,self-government,2013,12599,0.4883522617155704
+openalex,en,self-government,2014,13700,0.4911450491145049
+openalex,en,self-government,2015,14794,0.4931333333333333
+openalex,en,self-government,2016,16964,0.5032036070242051
+openalex,en,self-government,2017,18806,0.4928197064989518
+openalex,en,self-government,2018,20270,0.4981078291640045
+openalex,en,self-government,2019,22226,0.501681601697402
+openalex,en,self-government,2020,23858,0.4968036149345105
+openalex,en,self-government,2021,24204,0.502397409552276
+openalex,en,self-government,2022,24402,0.4979695120706895
+openalex,en,self-government,2023,27537,0.4769633145113798
+openalex,en,self-government,2024,34359,0.4758205234732031
+openalex,en,self-government,2025,59497,0.4939190928033605
+openalex,en,self-government,2026,92857,0.5322019521197636
+openalex,en,co-decision & power,1937,1,0.03125
+openalex,en,co-decision & power,1949,1,0.0169491525423728
+openalex,en,co-decision & power,1950,3,0.044776119402985
+openalex,en,co-decision & power,1951,3,0.0352941176470588
+openalex,en,co-decision & power,1952,3,0.0441176470588235
+openalex,en,co-decision & power,1953,4,0.0396039603960396
+openalex,en,co-decision & power,1954,4,0.0615384615384615
+openalex,en,co-decision & power,1955,4,0.0353982300884955
+openalex,en,co-decision & power,1956,4,0.036036036036036
+openalex,en,co-decision & power,1957,6,0.0425531914893617
+openalex,en,co-decision & power,1958,8,0.056338028169014
+openalex,en,co-decision & power,1959,7,0.0578512396694214
+openalex,en,co-decision & power,1960,2,0.0129870129870129
+openalex,en,co-decision & power,1961,4,0.0225988700564971
+openalex,en,co-decision & power,1962,3,0.0208333333333333
+openalex,en,co-decision & power,1963,3,0.0168539325842696
+openalex,en,co-decision & power,1964,3,0.0184049079754601
+openalex,en,co-decision & power,1965,3,0.0157068062827225
+openalex,en,co-decision & power,1966,1,0.0044444444444444
+openalex,en,co-decision & power,1967,1,0.0045871559633027
+openalex,en,co-decision & power,1968,3,0.0114068441064638
+openalex,en,co-decision & power,1969,3,0.0113636363636363
+openalex,en,co-decision & power,1970,18,0.0444444444444444
+openalex,en,co-decision & power,1971,6,0.0164835164835164
+openalex,en,co-decision & power,1972,10,0.022883295194508
+openalex,en,co-decision & power,1973,16,0.0350877192982456
+openalex,en,co-decision & power,1974,16,0.0311890838206627
+openalex,en,co-decision & power,1975,11,0.0195035460992907
+openalex,en,co-decision & power,1976,25,0.0428816466552315
+openalex,en,co-decision & power,1977,24,0.0381558028616852
+openalex,en,co-decision & power,1978,21,0.0331230283911671
+openalex,en,co-decision & power,1979,23,0.0291508238276299
+openalex,en,co-decision & power,1980,30,0.0373134328358208
+openalex,en,co-decision & power,1981,45,0.0504484304932735
+openalex,en,co-decision & power,1982,24,0.0253968253968253
+openalex,en,co-decision & power,1983,29,0.0285996055226824
+openalex,en,co-decision & power,1984,31,0.0282846715328467
+openalex,en,co-decision & power,1985,40,0.0335289186923721
+openalex,en,co-decision & power,1986,45,0.0330882352941176
+openalex,en,co-decision & power,1987,47,0.029936305732484
+openalex,en,co-decision & power,1988,30,0.0169875424688561
+openalex,en,co-decision & power,1989,51,0.0255383074611917
+openalex,en,co-decision & power,1990,54,0.0222772277227722
+openalex,en,co-decision & power,1991,36,0.0134881978269014
+openalex,en,co-decision & power,1992,42,0.0129910300030931
+openalex,en,co-decision & power,1993,63,0.0180878552971576
+openalex,en,co-decision & power,1994,69,0.0182154171066525
+openalex,en,co-decision & power,1995,80,0.0189214758751182
+openalex,en,co-decision & power,1996,74,0.0155723905723905
+openalex,en,co-decision & power,1997,86,0.0175081433224755
+openalex,en,co-decision & power,1998,102,0.0182730204227875
+openalex,en,co-decision & power,1999,87,0.0152471083070452
+openalex,en,co-decision & power,2000,116,0.0172183464450051
+openalex,en,co-decision & power,2001,113,0.0160899900327495
+openalex,en,co-decision & power,2002,120,0.015064022093899
+openalex,en,co-decision & power,2003,126,0.0148113318443634
+openalex,en,co-decision & power,2004,141,0.0156319290465631
+openalex,en,co-decision & power,2005,146,0.0143011068664903
+openalex,en,co-decision & power,2006,161,0.0143302180685358
+openalex,en,co-decision & power,2007,179,0.0140568556620072
+openalex,en,co-decision & power,2008,192,0.0140033549704616
+openalex,en,co-decision & power,2009,237,0.0149924089068825
+openalex,en,co-decision & power,2010,221,0.012153541575011
+openalex,en,co-decision & power,2011,264,0.0133582958052927
+openalex,en,co-decision & power,2012,307,0.013323496224286
+openalex,en,co-decision & power,2013,357,0.0138377456490561
+openalex,en,co-decision & power,2014,383,0.0137305513730551
+openalex,en,co-decision & power,2015,386,0.0128666666666666
+openalex,en,co-decision & power,2016,395,0.0117168960607498
+openalex,en,co-decision & power,2017,505,0.013233752620545
+openalex,en,co-decision & power,2018,548,0.0134663586769548
+openalex,en,co-decision & power,2019,585,0.0132045233957068
+openalex,en,co-decision & power,2020,613,0.0127647169064823
+openalex,en,co-decision & power,2021,639,0.0132635905099943
+openalex,en,co-decision & power,2022,625,0.0127543211640103
+openalex,en,co-decision & power,2023,735,0.0127307998752901
+openalex,en,co-decision & power,2024,933,0.0129206481096801
+openalex,en,co-decision & power,2025,1440,0.0119542748985131
+openalex,en,co-decision & power,2026,2896,0.0165981762639201
+openalex,en,sovereignty,1900,12,0.2926829268292683
+openalex,en,sovereignty,1901,6,0.6
+openalex,en,sovereignty,1902,4,0.2666666666666666
+openalex,en,sovereignty,1903,7,0.4375
+openalex,en,sovereignty,1904,9,0.6428571428571429
+openalex,en,sovereignty,1905,5,0.2631578947368421
+openalex,en,sovereignty,1906,4,0.3333333333333333
+openalex,en,sovereignty,1907,9,0.6
+openalex,en,sovereignty,1908,8,0.5714285714285714
+openalex,en,sovereignty,1909,10,0.4761904761904761
+openalex,en,sovereignty,1910,8,0.2962962962962963
+openalex,en,sovereignty,1911,12,0.3870967741935484
+openalex,en,sovereignty,1912,7,0.35
+openalex,en,sovereignty,1913,10,0.3571428571428571
+openalex,en,sovereignty,1914,10,0.5263157894736842
+openalex,en,sovereignty,1915,12,0.6666666666666666
+openalex,en,sovereignty,1916,9,0.45
+openalex,en,sovereignty,1917,12,0.4615384615384615
+openalex,en,sovereignty,1918,14,0.4827586206896552
+openalex,en,sovereignty,1919,14,0.3333333333333333
+openalex,en,sovereignty,1920,16,0.3404255319148936
+openalex,en,sovereignty,1921,15,0.4545454545454545
+openalex,en,sovereignty,1922,8,0.3636363636363636
+openalex,en,sovereignty,1923,14,0.56
+openalex,en,sovereignty,1924,10,0.4
+openalex,en,sovereignty,1925,13,0.5652173913043478
+openalex,en,sovereignty,1926,7,0.5833333333333334
+openalex,en,sovereignty,1927,13,0.4482758620689655
+openalex,en,sovereignty,1928,19,0.5135135135135135
+openalex,en,sovereignty,1929,44,0.5238095238095238
+openalex,en,sovereignty,1930,32,0.6037735849056604
+openalex,en,sovereignty,1931,19,0.6333333333333333
+openalex,en,sovereignty,1932,46,0.6216216216216216
+openalex,en,sovereignty,1933,26,0.4814814814814814
+openalex,en,sovereignty,1934,12,0.4285714285714285
+openalex,en,sovereignty,1935,17,0.6296296296296297
+openalex,en,sovereignty,1936,31,0.6888888888888889
+openalex,en,sovereignty,1937,12,0.375
+openalex,en,sovereignty,1938,16,0.3555555555555555
+openalex,en,sovereignty,1939,27,0.5192307692307693
+openalex,en,sovereignty,1940,23,0.3898305084745763
+openalex,en,sovereignty,1941,17,0.53125
+openalex,en,sovereignty,1942,26,0.4482758620689655
+openalex,en,sovereignty,1943,15,0.4285714285714285
+openalex,en,sovereignty,1944,14,0.3043478260869565
+openalex,en,sovereignty,1945,55,0.7142857142857143
+openalex,en,sovereignty,1946,20,0.4
+openalex,en,sovereignty,1947,34,0.5396825396825397
+openalex,en,sovereignty,1948,30,0.4225352112676056
+openalex,en,sovereignty,1949,29,0.4915254237288136
+openalex,en,sovereignty,1950,29,0.4328358208955223
+openalex,en,sovereignty,1951,44,0.5176470588235295
+openalex,en,sovereignty,1952,29,0.4264705882352941
+openalex,en,sovereignty,1953,49,0.4851485148514851
+openalex,en,sovereignty,1954,24,0.3692307692307692
+openalex,en,sovereignty,1955,42,0.3716814159292035
+openalex,en,sovereignty,1956,47,0.4234234234234234
+openalex,en,sovereignty,1957,74,0.524822695035461
+openalex,en,sovereignty,1958,57,0.4014084507042254
+openalex,en,sovereignty,1959,50,0.4132231404958678
+openalex,en,sovereignty,1960,44,0.2857142857142857
+openalex,en,sovereignty,1961,61,0.3446327683615819
+openalex,en,sovereignty,1962,40,0.2777777777777778
+openalex,en,sovereignty,1963,58,0.3258426966292135
+openalex,en,sovereignty,1964,38,0.2331288343558282
+openalex,en,sovereignty,1965,50,0.2617801047120419
+openalex,en,sovereignty,1966,73,0.3244444444444444
+openalex,en,sovereignty,1967,68,0.3119266055045872
+openalex,en,sovereignty,1968,73,0.2775665399239543
+openalex,en,sovereignty,1969,76,0.2878787878787879
+openalex,en,sovereignty,1970,95,0.2345679012345679
+openalex,en,sovereignty,1971,80,0.2197802197802197
+openalex,en,sovereignty,1972,104,0.2379862700228833
+openalex,en,sovereignty,1973,95,0.2083333333333333
+openalex,en,sovereignty,1974,97,0.189083820662768
+openalex,en,sovereignty,1975,109,0.1932624113475177
+openalex,en,sovereignty,1976,100,0.1715265866209262
+openalex,en,sovereignty,1977,113,0.1796502384737678
+openalex,en,sovereignty,1978,110,0.1735015772870662
+openalex,en,sovereignty,1979,165,0.2091254752851711
+openalex,en,sovereignty,1980,135,0.167910447761194
+openalex,en,sovereignty,1981,159,0.1782511210762331
+openalex,en,sovereignty,1982,134,0.1417989417989417
+openalex,en,sovereignty,1983,158,0.155818540433925
+openalex,en,sovereignty,1984,153,0.1395985401459854
+openalex,en,sovereignty,1985,179,0.1500419111483654
+openalex,en,sovereignty,1986,199,0.1463235294117647
+openalex,en,sovereignty,1987,282,0.1796178343949044
+openalex,en,sovereignty,1988,246,0.1392978482446206
+openalex,en,sovereignty,1989,253,0.1266900350525788
+openalex,en,sovereignty,1990,333,0.1373762376237624
+openalex,en,sovereignty,1991,344,0.1288872236792806
+openalex,en,sovereignty,1992,445,0.1376430559851531
+openalex,en,sovereignty,1993,439,0.1260407694516221
+openalex,en,sovereignty,1994,521,0.1375395987328405
+openalex,en,sovereignty,1995,613,0.1449858088930936
+openalex,en,sovereignty,1996,693,0.1458333333333333
+openalex,en,sovereignty,1997,800,0.1628664495114006
+openalex,en,sovereignty,1998,951,0.1703690433536367
+openalex,en,sovereignty,1999,912,0.1598317560462671
+openalex,en,sovereignty,2000,1045,0.1551135520261244
+openalex,en,sovereignty,2001,1102,0.1569130001423893
+openalex,en,sovereignty,2002,1195,0.1500125533517449
+openalex,en,sovereignty,2003,1249,0.1468202656635711
+openalex,en,sovereignty,2004,1462,0.1620842572062084
+openalex,en,sovereignty,2005,1534,0.1502595748849055
+openalex,en,sovereignty,2006,1671,0.1487316421895861
+openalex,en,sovereignty,2007,1829,0.143631223496152
+openalex,en,sovereignty,2008,2117,0.1544015753774341
+openalex,en,sovereignty,2009,2489,0.157451923076923
+openalex,en,sovereignty,2010,2979,0.1638253409590849
+openalex,en,sovereignty,2011,3067,0.1551889895258817
+openalex,en,sovereignty,2012,3428,0.1487718080027775
+openalex,en,sovereignty,2013,3923,0.1520601573704407
+openalex,en,sovereignty,2014,4093,0.1467340646734064
+openalex,en,sovereignty,2015,4510,0.1503333333333333
+openalex,en,sovereignty,2016,5101,0.1513111058376839
+openalex,en,sovereignty,2017,6046,0.1584381551362683
+openalex,en,sovereignty,2018,5966,0.1466063793188185
+openalex,en,sovereignty,2019,6100,0.1376881926731824
+openalex,en,sovereignty,2020,7084,0.1475126501884513
+openalex,en,sovereignty,2021,6925,0.1437407891732569
+openalex,en,sovereignty,2022,6666,0.1360324878068689
+openalex,en,sovereignty,2023,7950,0.1377004884470156
+openalex,en,sovereignty,2024,9017,0.1248719013986982
+openalex,en,sovereignty,2025,15574,0.1292888036593363
+openalex,en,sovereignty,2026,28456,0.1630931297534918
+openalex,de,capacity,1903,1,1.0
+openalex,de,capacity,1908,2,0.5
+openalex,de,capacity,1914,2,1.0
+openalex,de,capacity,1924,1,0.25
+openalex,de,capacity,1925,3,0.75
+openalex,de,capacity,1927,2,0.3333333333333333
+openalex,de,capacity,1928,1,0.1666666666666666
+openalex,de,capacity,1930,1,0.1428571428571428
+openalex,de,capacity,1933,1,0.3333333333333333
+openalex,de,capacity,1934,2,0.6666666666666666
+openalex,de,capacity,1935,2,0.2
+openalex,de,capacity,1938,2,0.2857142857142857
+openalex,de,capacity,1943,1,1.0
+openalex,de,capacity,1951,2,0.2222222222222222
+openalex,de,capacity,1952,1,0.0666666666666666
+openalex,de,capacity,1955,1,0.0769230769230769
+openalex,de,capacity,1960,3,0.2727272727272727
+openalex,de,capacity,1962,1,0.0769230769230769
+openalex,de,capacity,1963,1,0.0555555555555555
+openalex,de,capacity,1965,2,0.0769230769230769
+openalex,de,capacity,1966,3,0.0967741935483871
+openalex,de,capacity,1967,2,0.064516129032258
+openalex,de,capacity,1969,1,0.0256410256410256
+openalex,de,capacity,1970,1,0.0166666666666666
+openalex,de,capacity,1971,1,0.0208333333333333
+openalex,de,capacity,1972,3,0.0612244897959183
+openalex,de,capacity,1973,4,0.0547945205479452
+openalex,de,capacity,1975,5,0.0769230769230769
+openalex,de,capacity,1976,6,0.12
+openalex,de,capacity,1977,3,0.046875
+openalex,de,capacity,1978,2,0.0298507462686567
+openalex,de,capacity,1979,3,0.0394736842105263
+openalex,de,capacity,1980,7,0.07
+openalex,de,capacity,1981,4,0.0444444444444444
+openalex,de,capacity,1982,5,0.0555555555555555
+openalex,de,capacity,1983,4,0.0533333333333333
+openalex,de,capacity,1984,5,0.0632911392405063
+openalex,de,capacity,1985,6,0.0681818181818181
+openalex,de,capacity,1986,10,0.0943396226415094
+openalex,de,capacity,1987,9,0.0818181818181818
+openalex,de,capacity,1988,4,0.0350877192982456
+openalex,de,capacity,1989,5,0.0396825396825396
+openalex,de,capacity,1990,11,0.0846153846153846
+openalex,de,capacity,1991,12,0.0670391061452514
+openalex,de,capacity,1992,9,0.0476190476190476
+openalex,de,capacity,1993,8,0.050314465408805
+openalex,de,capacity,1994,10,0.0546448087431694
+openalex,de,capacity,1995,17,0.0755555555555555
+openalex,de,capacity,1996,13,0.048689138576779
+openalex,de,capacity,1997,19,0.0669014084507042
+openalex,de,capacity,1998,23,0.0798611111111111
+openalex,de,capacity,1999,35,0.1044776119402985
+openalex,de,capacity,2000,37,0.0887290167865707
+openalex,de,capacity,2001,22,0.0617977528089887
+openalex,de,capacity,2002,54,0.125
+openalex,de,capacity,2003,48,0.0954274353876739
+openalex,de,capacity,2004,63,0.1086206896551724
+openalex,de,capacity,2005,50,0.0833333333333333
+openalex,de,capacity,2006,47,0.086080586080586
+openalex,de,capacity,2007,85,0.1098191214470284
+openalex,de,capacity,2008,101,0.105098855359001
+openalex,de,capacity,2009,117,0.1289966923925027
+openalex,de,capacity,2010,99,0.1085526315789473
+openalex,de,capacity,2011,92,0.1005464480874317
+openalex,de,capacity,2012,107,0.1026871401151631
+openalex,de,capacity,2013,108,0.1068249258160237
+openalex,de,capacity,2014,92,0.0888030888030888
+openalex,de,capacity,2015,106,0.0884808013355592
+openalex,de,capacity,2016,159,0.0870755750273822
+openalex,de,capacity,2017,125,0.1027115858668857
+openalex,de,capacity,2018,172,0.1275964391691394
+openalex,de,capacity,2019,147,0.1152941176470588
+openalex,de,capacity,2020,179,0.1184645929847783
+openalex,de,capacity,2021,166,0.1367380560131795
+openalex,de,capacity,2022,187,0.1300417246175243
+openalex,de,capacity,2023,195,0.13
+openalex,de,capacity,2024,169,0.122286541244573
+openalex,de,capacity,2025,310,0.1521845851742758
+openalex,de,capacity,2026,686,0.2174326465927099
+openalex,de,choice & maturity,1909,1,1.0
+openalex,de,choice & maturity,1918,1,0.5
+openalex,de,choice & maturity,1921,1,0.1666666666666666
+openalex,de,choice & maturity,1948,1,0.5
+openalex,de,choice & maturity,1952,1,0.0666666666666666
+openalex,de,choice & maturity,1953,1,0.0833333333333333
+openalex,de,choice & maturity,1955,1,0.0769230769230769
+openalex,de,choice & maturity,1956,1,0.0666666666666666
+openalex,de,choice & maturity,1957,1,0.0555555555555555
+openalex,de,choice & maturity,1961,1,0.05
+openalex,de,choice & maturity,1965,2,0.0769230769230769
+openalex,de,choice & maturity,1966,5,0.1612903225806451
+openalex,de,choice & maturity,1967,2,0.064516129032258
+openalex,de,choice & maturity,1968,3,0.0681818181818181
+openalex,de,choice & maturity,1969,2,0.0512820512820512
+openalex,de,choice & maturity,1970,2,0.0333333333333333
+openalex,de,choice & maturity,1971,7,0.1458333333333333
+openalex,de,choice & maturity,1972,4,0.0816326530612244
+openalex,de,choice & maturity,1973,5,0.0684931506849315
+openalex,de,choice & maturity,1974,5,0.0806451612903225
+openalex,de,choice & maturity,1975,1,0.0153846153846153
+openalex,de,choice & maturity,1976,3,0.06
+openalex,de,choice & maturity,1977,4,0.0625
+openalex,de,choice & maturity,1978,4,0.0597014925373134
+openalex,de,choice & maturity,1979,3,0.0394736842105263
+openalex,de,choice & maturity,1980,6,0.06
+openalex,de,choice & maturity,1981,3,0.0333333333333333
+openalex,de,choice & maturity,1982,3,0.0333333333333333
+openalex,de,choice & maturity,1983,9,0.12
+openalex,de,choice & maturity,1984,6,0.0759493670886076
+openalex,de,choice & maturity,1985,7,0.0795454545454545
+openalex,de,choice & maturity,1986,9,0.0849056603773584
+openalex,de,choice & maturity,1987,7,0.0636363636363636
+openalex,de,choice & maturity,1988,9,0.0789473684210526
+openalex,de,choice & maturity,1989,6,0.0476190476190476
+openalex,de,choice & maturity,1990,9,0.0692307692307692
+openalex,de,choice & maturity,1991,10,0.0558659217877094
+openalex,de,choice & maturity,1992,7,0.037037037037037
+openalex,de,choice & maturity,1993,8,0.050314465408805
+openalex,de,choice & maturity,1994,12,0.0655737704918032
+openalex,de,choice & maturity,1995,10,0.0444444444444444
+openalex,de,choice & maturity,1996,16,0.0599250936329588
+openalex,de,choice & maturity,1997,14,0.0492957746478873
+openalex,de,choice & maturity,1998,13,0.0451388888888888
+openalex,de,choice & maturity,1999,12,0.035820895522388
+openalex,de,choice & maturity,2000,18,0.0431654676258992
+openalex,de,choice & maturity,2001,10,0.0280898876404494
+openalex,de,choice & maturity,2002,16,0.037037037037037
+openalex,de,choice & maturity,2003,23,0.0457256461232604
+openalex,de,choice & maturity,2004,24,0.0413793103448275
+openalex,de,choice & maturity,2005,19,0.0316666666666666
+openalex,de,choice & maturity,2006,28,0.0512820512820512
+openalex,de,choice & maturity,2007,40,0.0516795865633074
+openalex,de,choice & maturity,2008,38,0.0395421436004162
+openalex,de,choice & maturity,2009,49,0.0540242557883131
+openalex,de,choice & maturity,2010,37,0.0405701754385964
+openalex,de,choice & maturity,2011,33,0.0360655737704918
+openalex,de,choice & maturity,2012,70,0.0671785028790787
+openalex,de,choice & maturity,2013,25,0.0247279920870425
+openalex,de,choice & maturity,2014,35,0.0337837837837837
+openalex,de,choice & maturity,2015,40,0.0333889816360601
+openalex,de,choice & maturity,2016,65,0.0355969331872946
+openalex,de,choice & maturity,2017,50,0.0410846343467543
+openalex,de,choice & maturity,2018,48,0.0356083086053412
+openalex,de,choice & maturity,2019,52,0.0407843137254902
+openalex,de,choice & maturity,2020,67,0.0443414956982131
+openalex,de,choice & maturity,2021,35,0.028830313014827
+openalex,de,choice & maturity,2022,75,0.0521557719054242
+openalex,de,choice & maturity,2023,86,0.0573333333333333
+openalex,de,choice & maturity,2024,70,0.0506512301013024
+openalex,de,choice & maturity,2025,96,0.0471281296023564
+openalex,de,choice & maturity,2026,119,0.0377179080824088
+openalex,de,self-government,1900,1,0.3333333333333333
+openalex,de,self-government,1901,1,0.5
+openalex,de,self-government,1902,2,1.0
+openalex,de,self-government,1905,1,1.0
+openalex,de,self-government,1908,1,0.25
+openalex,de,self-government,1910,3,0.75
+openalex,de,self-government,1911,3,1.0
+openalex,de,self-government,1912,3,1.0
+openalex,de,self-government,1913,3,1.0
+openalex,de,self-government,1916,3,1.0
+openalex,de,self-government,1917,1,0.1666666666666666
+openalex,de,self-government,1918,1,0.5
+openalex,de,self-government,1919,2,0.5
+openalex,de,self-government,1920,3,0.75
+openalex,de,self-government,1921,2,0.3333333333333333
+openalex,de,self-government,1923,3,0.5
+openalex,de,self-government,1924,3,0.75
+openalex,de,self-government,1925,1,0.25
+openalex,de,self-government,1926,12,0.8571428571428571
+openalex,de,self-government,1927,4,0.6666666666666666
+openalex,de,self-government,1928,3,0.5
+openalex,de,self-government,1929,2,0.6666666666666666
+openalex,de,self-government,1930,2,0.2857142857142857
+openalex,de,self-government,1931,4,0.6666666666666666
+openalex,de,self-government,1932,1,1.0
+openalex,de,self-government,1933,2,0.6666666666666666
+openalex,de,self-government,1934,1,0.3333333333333333
+openalex,de,self-government,1935,4,0.4
+openalex,de,self-government,1936,1,1.0
+openalex,de,self-government,1937,2,0.5
+openalex,de,self-government,1938,4,0.5714285714285714
+openalex,de,self-government,1939,2,0.5
+openalex,de,self-government,1940,1,0.5
+openalex,de,self-government,1941,3,1.0
+openalex,de,self-government,1942,1,1.0
+openalex,de,self-government,1949,1,0.3333333333333333
+openalex,de,self-government,1950,2,0.2857142857142857
+openalex,de,self-government,1951,3,0.3333333333333333
+openalex,de,self-government,1952,2,0.1333333333333333
+openalex,de,self-government,1953,5,0.4166666666666667
+openalex,de,self-government,1954,1,0.125
+openalex,de,self-government,1955,7,0.5384615384615384
+openalex,de,self-government,1956,5,0.3333333333333333
+openalex,de,self-government,1957,8,0.4444444444444444
+openalex,de,self-government,1958,4,0.3333333333333333
+openalex,de,self-government,1959,4,0.3076923076923077
+openalex,de,self-government,1960,3,0.2727272727272727
+openalex,de,self-government,1961,14,0.7
+openalex,de,self-government,1962,4,0.3076923076923077
+openalex,de,self-government,1963,6,0.3333333333333333
+openalex,de,self-government,1964,19,0.5588235294117647
+openalex,de,self-government,1965,7,0.2692307692307692
+openalex,de,self-government,1966,8,0.2580645161290322
+openalex,de,self-government,1967,12,0.3870967741935484
+openalex,de,self-government,1968,11,0.25
+openalex,de,self-government,1969,9,0.2307692307692307
+openalex,de,self-government,1970,14,0.2333333333333333
+openalex,de,self-government,1971,22,0.4583333333333333
+openalex,de,self-government,1972,18,0.3673469387755102
+openalex,de,self-government,1973,26,0.3561643835616438
+openalex,de,self-government,1974,21,0.3387096774193548
+openalex,de,self-government,1975,21,0.3230769230769231
+openalex,de,self-government,1976,15,0.3
+openalex,de,self-government,1977,25,0.390625
+openalex,de,self-government,1978,33,0.4925373134328358
+openalex,de,self-government,1979,35,0.4605263157894737
+openalex,de,self-government,1980,52,0.52
+openalex,de,self-government,1981,35,0.3888888888888889
+openalex,de,self-government,1982,54,0.6
+openalex,de,self-government,1983,34,0.4533333333333333
+openalex,de,self-government,1984,40,0.5063291139240507
+openalex,de,self-government,1985,48,0.5454545454545454
+openalex,de,self-government,1986,50,0.4716981132075472
+openalex,de,self-government,1987,60,0.5454545454545454
+openalex,de,self-government,1988,68,0.5964912280701754
+openalex,de,self-government,1989,61,0.4841269841269841
+openalex,de,self-government,1990,66,0.5076923076923077
+openalex,de,self-government,1991,89,0.4972067039106145
+openalex,de,self-government,1992,120,0.6349206349206349
+openalex,de,self-government,1993,100,0.6289308176100629
+openalex,de,self-government,1994,111,0.6065573770491803
+openalex,de,self-government,1995,117,0.52
+openalex,de,self-government,1996,186,0.6966292134831461
+openalex,de,self-government,1997,181,0.6373239436619719
+openalex,de,self-government,1998,174,0.6041666666666666
+openalex,de,self-government,1999,196,0.5850746268656717
+openalex,de,self-government,2000,261,0.6258992805755396
+openalex,de,self-government,2001,235,0.6601123595505618
+openalex,de,self-government,2002,233,0.5393518518518519
+openalex,de,self-government,2003,299,0.5944333996023857
+openalex,de,self-government,2004,349,0.6017241379310345
+openalex,de,self-government,2005,370,0.6166666666666667
+openalex,de,self-government,2006,296,0.5421245421245421
+openalex,de,self-government,2007,448,0.5788113695090439
+openalex,de,self-government,2008,563,0.5858480749219563
+openalex,de,self-government,2009,503,0.5545755237045203
+openalex,de,self-government,2010,529,0.5800438596491229
+openalex,de,self-government,2011,572,0.6251366120218579
+openalex,de,self-government,2012,610,0.5854126679462572
+openalex,de,self-government,2013,631,0.6241345202769535
+openalex,de,self-government,2014,636,0.6138996138996139
+openalex,de,self-government,2015,749,0.6252086811352254
+openalex,de,self-government,2016,1084,0.5936473165388828
+openalex,de,self-government,2017,760,0.6244864420706656
+openalex,de,self-government,2018,813,0.6031157270029673
+openalex,de,self-government,2019,743,0.5827450980392157
+openalex,de,self-government,2020,866,0.5731303772336201
+openalex,de,self-government,2021,710,0.5848434925864909
+openalex,de,self-government,2022,845,0.5876216968011126
+openalex,de,self-government,2023,912,0.608
+openalex,de,self-government,2024,832,0.6020260492040521
+openalex,de,self-government,2025,1215,0.5964653902798233
+openalex,de,self-government,2026,1575,0.4992076069730586
+openalex,de,co-decision & power,1935,2,0.2
+openalex,de,co-decision & power,1937,2,0.5
+openalex,de,co-decision & power,1938,1,0.1428571428571428
+openalex,de,co-decision & power,1939,1,0.25
+openalex,de,co-decision & power,1948,1,0.5
+openalex,de,co-decision & power,1949,2,0.6666666666666666
+openalex,de,co-decision & power,1950,4,0.5714285714285714
+openalex,de,co-decision & power,1951,4,0.4444444444444444
+openalex,de,co-decision & power,1952,9,0.6
+openalex,de,co-decision & power,1953,3,0.25
+openalex,de,co-decision & power,1954,5,0.625
+openalex,de,co-decision & power,1955,2,0.1538461538461538
+openalex,de,co-decision & power,1956,4,0.2666666666666666
+openalex,de,co-decision & power,1957,3,0.1666666666666666
+openalex,de,co-decision & power,1958,3,0.25
+openalex,de,co-decision & power,1959,3,0.2307692307692307
+openalex,de,co-decision & power,1960,2,0.1818181818181818
+openalex,de,co-decision & power,1961,3,0.15
+openalex,de,co-decision & power,1962,7,0.5384615384615384
+openalex,de,co-decision & power,1963,10,0.5555555555555556
+openalex,de,co-decision & power,1964,7,0.2058823529411764
+openalex,de,co-decision & power,1965,10,0.3846153846153846
+openalex,de,co-decision & power,1966,13,0.4193548387096774
+openalex,de,co-decision & power,1967,8,0.2580645161290322
+openalex,de,co-decision & power,1968,26,0.5909090909090909
+openalex,de,co-decision & power,1969,19,0.4871794871794871
+openalex,de,co-decision & power,1970,26,0.4333333333333333
+openalex,de,co-decision & power,1971,12,0.25
+openalex,de,co-decision & power,1972,20,0.4081632653061224
+openalex,de,co-decision & power,1973,34,0.4657534246575342
+openalex,de,co-decision & power,1974,31,0.5
+openalex,de,co-decision & power,1975,34,0.5230769230769231
+openalex,de,co-decision & power,1976,20,0.4
+openalex,de,co-decision & power,1977,26,0.40625
+openalex,de,co-decision & power,1978,22,0.3283582089552239
+openalex,de,co-decision & power,1979,30,0.3947368421052631
+openalex,de,co-decision & power,1980,21,0.21
+openalex,de,co-decision & power,1981,33,0.3666666666666666
+openalex,de,co-decision & power,1982,21,0.2333333333333333
+openalex,de,co-decision & power,1983,22,0.2933333333333333
+openalex,de,co-decision & power,1984,21,0.2658227848101265
+openalex,de,co-decision & power,1985,20,0.2272727272727272
+openalex,de,co-decision & power,1986,25,0.2358490566037736
+openalex,de,co-decision & power,1987,22,0.2
+openalex,de,co-decision & power,1988,21,0.1842105263157894
+openalex,de,co-decision & power,1989,34,0.2698412698412698
+openalex,de,co-decision & power,1990,37,0.2846153846153846
+openalex,de,co-decision & power,1991,41,0.2290502793296089
+openalex,de,co-decision & power,1992,30,0.1587301587301587
+openalex,de,co-decision & power,1993,18,0.1132075471698113
+openalex,de,co-decision & power,1994,28,0.1530054644808743
+openalex,de,co-decision & power,1995,40,0.1777777777777777
+openalex,de,co-decision & power,1996,27,0.1011235955056179
+openalex,de,co-decision & power,1997,33,0.1161971830985915
+openalex,de,co-decision & power,1998,31,0.1076388888888889
+openalex,de,co-decision & power,1999,46,0.1373134328358209
+openalex,de,co-decision & power,2000,44,0.105515587529976
+openalex,de,co-decision & power,2001,38,0.1067415730337078
+openalex,de,co-decision & power,2002,63,0.1458333333333333
+openalex,de,co-decision & power,2003,72,0.1431411530815109
+openalex,de,co-decision & power,2004,66,0.1137931034482758
+openalex,de,co-decision & power,2005,61,0.1016666666666666
+openalex,de,co-decision & power,2006,95,0.1739926739926739
+openalex,de,co-decision & power,2007,88,0.1136950904392764
+openalex,de,co-decision & power,2008,117,0.1217481789802289
+openalex,de,co-decision & power,2009,114,0.1256890848952591
+openalex,de,co-decision & power,2010,147,0.1611842105263158
+openalex,de,co-decision & power,2011,122,0.1333333333333333
+openalex,de,co-decision & power,2012,142,0.1362763915547025
+openalex,de,co-decision & power,2013,122,0.1206726013847675
+openalex,de,co-decision & power,2014,157,0.1515444015444015
+openalex,de,co-decision & power,2015,134,0.1118530884808013
+openalex,de,co-decision & power,2016,209,0.1144578313253012
+openalex,de,co-decision & power,2017,158,0.1298274445357436
+openalex,de,co-decision & power,2018,169,0.1253709198813056
+openalex,de,co-decision & power,2019,144,0.1129411764705882
+openalex,de,co-decision & power,2020,209,0.1383189940436796
+openalex,de,co-decision & power,2021,137,0.1128500823723229
+openalex,de,co-decision & power,2022,122,0.0848400556328233
+openalex,de,co-decision & power,2023,140,0.0933333333333333
+openalex,de,co-decision & power,2024,160,0.1157742402315484
+openalex,de,co-decision & power,2025,172,0.0844378988708885
+openalex,de,co-decision & power,2026,246,0.0779714738510301
+openalex,de,sovereignty,1900,2,0.6666666666666666
+openalex,de,sovereignty,1901,1,0.5
+openalex,de,sovereignty,1904,1,1.0
+openalex,de,sovereignty,1906,1,1.0
+openalex,de,sovereignty,1907,1,1.0
+openalex,de,sovereignty,1908,1,0.25
+openalex,de,sovereignty,1910,1,0.25
+openalex,de,sovereignty,1917,5,0.8333333333333334
+openalex,de,sovereignty,1919,2,0.5
+openalex,de,sovereignty,1920,1,0.25
+openalex,de,sovereignty,1921,3,0.5
+openalex,de,sovereignty,1923,3,0.5
+openalex,de,sovereignty,1926,2,0.1428571428571428
+openalex,de,sovereignty,1928,2,0.3333333333333333
+openalex,de,sovereignty,1929,1,0.3333333333333333
+openalex,de,sovereignty,1930,4,0.5714285714285714
+openalex,de,sovereignty,1931,2,0.3333333333333333
+openalex,de,sovereignty,1935,2,0.2
+openalex,de,sovereignty,1939,1,0.25
+openalex,de,sovereignty,1940,1,0.5
+openalex,de,sovereignty,1946,1,1.0
+openalex,de,sovereignty,1950,1,0.1428571428571428
+openalex,de,sovereignty,1952,2,0.1333333333333333
+openalex,de,sovereignty,1953,3,0.25
+openalex,de,sovereignty,1954,2,0.25
+openalex,de,sovereignty,1955,2,0.1538461538461538
+openalex,de,sovereignty,1956,5,0.3333333333333333
+openalex,de,sovereignty,1957,6,0.3333333333333333
+openalex,de,sovereignty,1958,5,0.4166666666666667
+openalex,de,sovereignty,1959,6,0.4615384615384615
+openalex,de,sovereignty,1960,3,0.2727272727272727
+openalex,de,sovereignty,1961,2,0.1
+openalex,de,sovereignty,1962,1,0.0769230769230769
+openalex,de,sovereignty,1963,1,0.0555555555555555
+openalex,de,sovereignty,1964,8,0.2352941176470588
+openalex,de,sovereignty,1965,5,0.1923076923076923
+openalex,de,sovereignty,1966,2,0.064516129032258
+openalex,de,sovereignty,1967,7,0.2258064516129032
+openalex,de,sovereignty,1968,4,0.0909090909090909
+openalex,de,sovereignty,1969,8,0.2051282051282051
+openalex,de,sovereignty,1970,17,0.2833333333333333
+openalex,de,sovereignty,1971,6,0.125
+openalex,de,sovereignty,1972,4,0.0816326530612244
+openalex,de,sovereignty,1973,4,0.0547945205479452
+openalex,de,sovereignty,1974,5,0.0806451612903225
+openalex,de,sovereignty,1975,4,0.0615384615384615
+openalex,de,sovereignty,1976,6,0.12
+openalex,de,sovereignty,1977,6,0.09375
+openalex,de,sovereignty,1978,6,0.0895522388059701
+openalex,de,sovereignty,1979,5,0.0657894736842105
+openalex,de,sovereignty,1980,14,0.14
+openalex,de,sovereignty,1981,15,0.1666666666666666
+openalex,de,sovereignty,1982,7,0.0777777777777777
+openalex,de,sovereignty,1983,6,0.08
+openalex,de,sovereignty,1984,7,0.0886075949367088
+openalex,de,sovereignty,1985,7,0.0795454545454545
+openalex,de,sovereignty,1986,12,0.1132075471698113
+openalex,de,sovereignty,1987,12,0.109090909090909
+openalex,de,sovereignty,1988,12,0.1052631578947368
+openalex,de,sovereignty,1989,20,0.1587301587301587
+openalex,de,sovereignty,1990,7,0.0538461538461538
+openalex,de,sovereignty,1991,27,0.1508379888268156
+openalex,de,sovereignty,1992,23,0.1216931216931216
+openalex,de,sovereignty,1993,25,0.1572327044025157
+openalex,de,sovereignty,1994,22,0.1202185792349726
+openalex,de,sovereignty,1995,41,0.1822222222222222
+openalex,de,sovereignty,1996,25,0.0936329588014981
+openalex,de,sovereignty,1997,37,0.130281690140845
+openalex,de,sovereignty,1998,47,0.1631944444444444
+openalex,de,sovereignty,1999,46,0.1373134328358209
+openalex,de,sovereignty,2000,57,0.1366906474820144
+openalex,de,sovereignty,2001,51,0.1432584269662921
+openalex,de,sovereignty,2002,66,0.1527777777777778
+openalex,de,sovereignty,2003,61,0.1212723658051689
+openalex,de,sovereignty,2004,78,0.1344827586206896
+openalex,de,sovereignty,2005,100,0.1666666666666666
+openalex,de,sovereignty,2006,80,0.1465201465201465
+openalex,de,sovereignty,2007,113,0.1459948320413436
+openalex,de,sovereignty,2008,142,0.1477627471383975
+openalex,de,sovereignty,2009,124,0.1367144432194046
+openalex,de,sovereignty,2010,100,0.1096491228070175
+openalex,de,sovereignty,2011,96,0.1049180327868852
+openalex,de,sovereignty,2012,113,0.1084452975047984
+openalex,de,sovereignty,2013,125,0.1236399604352126
+openalex,de,sovereignty,2014,116,0.1119691119691119
+openalex,de,sovereignty,2015,169,0.1410684474123539
+openalex,de,sovereignty,2016,309,0.1692223439211391
+openalex,de,sovereignty,2017,124,0.1018898931799507
+openalex,de,sovereignty,2018,146,0.1083086053412463
+openalex,de,sovereignty,2019,189,0.148235294117647
+openalex,de,sovereignty,2020,190,0.1257445400397088
+openalex,de,sovereignty,2021,166,0.1367380560131795
+openalex,de,sovereignty,2022,209,0.1453407510431154
+openalex,de,sovereignty,2023,167,0.1113333333333333
+openalex,de,sovereignty,2024,151,0.1092619392185238
+openalex,de,sovereignty,2025,244,0.1197839960726558
+openalex,de,sovereignty,2026,529,0.1676703645007924
+openalex,fr,capacity,1973,1,0.0196078431372549
+openalex,fr,capacity,1978,1,0.0104166666666666
+openalex,fr,capacity,1981,1,0.0212765957446808
+openalex,fr,capacity,1983,1,0.0175438596491228
+openalex,fr,capacity,1984,1,0.0178571428571428
+openalex,fr,capacity,1986,1,0.0082644628099173
+openalex,fr,capacity,1987,1,0.0067567567567567
+openalex,fr,capacity,1988,2,0.0147058823529411
+openalex,fr,capacity,1989,2,0.0137931034482758
+openalex,fr,capacity,1991,2,0.0136986301369863
+openalex,fr,capacity,1992,4,0.0228571428571428
+openalex,fr,capacity,1993,2,0.0126582278481012
+openalex,fr,capacity,1994,1,0.0057803468208092
+openalex,fr,capacity,1996,5,0.0188679245283018
+openalex,fr,capacity,1997,3,0.0111940298507462
+openalex,fr,capacity,1998,6,0.0203389830508474
+openalex,fr,capacity,1999,3,0.009009009009009
+openalex,fr,capacity,2000,4,0.0101522842639593
+openalex,fr,capacity,2001,3,0.0062630480167014
+openalex,fr,capacity,2002,17,0.0357142857142857
+openalex,fr,capacity,2003,8,0.0167014613778705
+openalex,fr,capacity,2004,7,0.0135658914728682
+openalex,fr,capacity,2005,15,0.0234375
+openalex,fr,capacity,2006,11,0.0170278637770897
+openalex,fr,capacity,2007,17,0.0228187919463087
+openalex,fr,capacity,2008,31,0.0387016229712858
+openalex,fr,capacity,2009,29,0.0317634173055859
+openalex,fr,capacity,2010,50,0.0452488687782805
+openalex,fr,capacity,2011,58,0.0593654042988741
+openalex,fr,capacity,2012,51,0.0440795159896283
+openalex,fr,capacity,2013,64,0.0489296636085626
+openalex,fr,capacity,2014,84,0.0622683469236471
+openalex,fr,capacity,2015,112,0.0805755395683453
+openalex,fr,capacity,2016,149,0.0926616915422885
+openalex,fr,capacity,2017,147,0.0945945945945946
+openalex,fr,capacity,2018,187,0.1152897657213316
+openalex,fr,capacity,2019,169,0.1041923551171393
+openalex,fr,capacity,2020,179,0.1135066582117945
+openalex,fr,capacity,2021,232,0.1374407582938388
+openalex,fr,capacity,2022,241,0.1407710280373831
+openalex,fr,capacity,2023,259,0.167420814479638
+openalex,fr,capacity,2024,320,0.1909307875894988
+openalex,fr,capacity,2025,298,0.1438918396909705
+openalex,fr,capacity,2026,471,0.1485804416403785
+openalex,fr,choice & maturity,1901,1,1.0
+openalex,fr,choice & maturity,1902,1,1.0
+openalex,fr,choice & maturity,1904,2,0.6666666666666666
+openalex,fr,choice & maturity,1905,2,0.6666666666666666
+openalex,fr,choice & maturity,1911,1,1.0
+openalex,fr,choice & maturity,1913,3,0.5
+openalex,fr,choice & maturity,1914,1,1.0
+openalex,fr,choice & maturity,1918,1,1.0
+openalex,fr,choice & maturity,1929,1,0.5
+openalex,fr,choice & maturity,1930,3,0.5
+openalex,fr,choice & maturity,1933,1,0.3333333333333333
+openalex,fr,choice & maturity,1935,2,0.6666666666666666
+openalex,fr,choice & maturity,1936,1,0.3333333333333333
+openalex,fr,choice & maturity,1937,2,0.25
+openalex,fr,choice & maturity,1943,1,0.25
+openalex,fr,choice & maturity,1945,2,0.6666666666666666
+openalex,fr,choice & maturity,1946,2,0.5
+openalex,fr,choice & maturity,1947,2,0.4
+openalex,fr,choice & maturity,1949,3,0.4285714285714285
+openalex,fr,choice & maturity,1950,2,0.6666666666666666
+openalex,fr,choice & maturity,1951,1,0.1666666666666666
+openalex,fr,choice & maturity,1952,2,0.25
+openalex,fr,choice & maturity,1953,3,0.2727272727272727
+openalex,fr,choice & maturity,1954,2,0.1818181818181818
+openalex,fr,choice & maturity,1955,2,0.0869565217391304
+openalex,fr,choice & maturity,1956,3,0.3
+openalex,fr,choice & maturity,1958,1,0.1111111111111111
+openalex,fr,choice & maturity,1959,3,0.3
+openalex,fr,choice & maturity,1961,4,0.2857142857142857
+openalex,fr,choice & maturity,1962,1,0.0555555555555555
+openalex,fr,choice & maturity,1963,5,0.3571428571428571
+openalex,fr,choice & maturity,1964,1,0.125
+openalex,fr,choice & maturity,1965,2,0.1
+openalex,fr,choice & maturity,1966,2,0.1
+openalex,fr,choice & maturity,1967,1,0.0285714285714285
+openalex,fr,choice & maturity,1968,3,0.0652173913043478
+openalex,fr,choice & maturity,1969,3,0.06
+openalex,fr,choice & maturity,1970,2,0.0338983050847457
+openalex,fr,choice & maturity,1971,6,0.0821917808219178
+openalex,fr,choice & maturity,1972,3,0.0491803278688524
+openalex,fr,choice & maturity,1973,4,0.0784313725490196
+openalex,fr,choice & maturity,1974,6,0.0923076923076923
+openalex,fr,choice & maturity,1975,6,0.0714285714285714
+openalex,fr,choice & maturity,1976,9,0.1139240506329113
+openalex,fr,choice & maturity,1977,10,0.1265822784810126
+openalex,fr,choice & maturity,1978,7,0.0729166666666666
+openalex,fr,choice & maturity,1979,5,0.0657894736842105
+openalex,fr,choice & maturity,1980,3,0.075
+openalex,fr,choice & maturity,1981,6,0.1276595744680851
+openalex,fr,choice & maturity,1982,5,0.1136363636363636
+openalex,fr,choice & maturity,1983,7,0.1228070175438596
+openalex,fr,choice & maturity,1984,8,0.1428571428571428
+openalex,fr,choice & maturity,1985,12,0.1558441558441558
+openalex,fr,choice & maturity,1986,9,0.0743801652892562
+openalex,fr,choice & maturity,1987,14,0.0945945945945946
+openalex,fr,choice & maturity,1988,16,0.1176470588235294
+openalex,fr,choice & maturity,1989,12,0.0827586206896551
+openalex,fr,choice & maturity,1990,18,0.1551724137931034
+openalex,fr,choice & maturity,1991,15,0.1027397260273972
+openalex,fr,choice & maturity,1992,21,0.12
+openalex,fr,choice & maturity,1993,13,0.0822784810126582
+openalex,fr,choice & maturity,1994,21,0.1213872832369942
+openalex,fr,choice & maturity,1995,33,0.1506849315068493
+openalex,fr,choice & maturity,1996,31,0.1169811320754717
+openalex,fr,choice & maturity,1997,24,0.0895522388059701
+openalex,fr,choice & maturity,1998,31,0.1050847457627118
+openalex,fr,choice & maturity,1999,50,0.1501501501501501
+openalex,fr,choice & maturity,2000,65,0.1649746192893401
+openalex,fr,choice & maturity,2001,75,0.1565762004175365
+openalex,fr,choice & maturity,2002,69,0.1449579831932773
+openalex,fr,choice & maturity,2003,65,0.1356993736951983
+openalex,fr,choice & maturity,2004,67,0.1298449612403101
+openalex,fr,choice & maturity,2005,117,0.1828125
+openalex,fr,choice & maturity,2006,93,0.1439628482972136
+openalex,fr,choice & maturity,2007,100,0.1342281879194631
+openalex,fr,choice & maturity,2008,112,0.1398252184769038
+openalex,fr,choice & maturity,2009,138,0.1511500547645126
+openalex,fr,choice & maturity,2010,150,0.1357466063348416
+openalex,fr,choice & maturity,2011,140,0.1432958034800409
+openalex,fr,choice & maturity,2012,187,0.1616248919619706
+openalex,fr,choice & maturity,2013,248,0.1896024464831804
+openalex,fr,choice & maturity,2014,224,0.1660489251297257
+openalex,fr,choice & maturity,2015,192,0.1381294964028777
+openalex,fr,choice & maturity,2016,240,0.1492537313432835
+openalex,fr,choice & maturity,2017,259,0.1666666666666666
+openalex,fr,choice & maturity,2018,211,0.1300863131935881
+openalex,fr,choice & maturity,2019,235,0.1448828606658446
+openalex,fr,choice & maturity,2020,221,0.140139505389981
+openalex,fr,choice & maturity,2021,256,0.1516587677725118
+openalex,fr,choice & maturity,2022,242,0.1413551401869159
+openalex,fr,choice & maturity,2023,208,0.134453781512605
+openalex,fr,choice & maturity,2024,218,0.130071599045346
+openalex,fr,choice & maturity,2025,259,0.1250603573153066
+openalex,fr,choice & maturity,2026,279,0.0880126182965299
+openalex,fr,self-government,1903,1,0.3333333333333333
+openalex,fr,self-government,1905,1,0.3333333333333333
+openalex,fr,self-government,1909,1,0.3333333333333333
+openalex,fr,self-government,1920,1,1.0
+openalex,fr,self-government,1921,1,1.0
+openalex,fr,self-government,1923,1,1.0
+openalex,fr,self-government,1926,1,1.0
+openalex,fr,self-government,1933,1,0.3333333333333333
+openalex,fr,self-government,1934,1,0.5
+openalex,fr,self-government,1937,3,0.375
+openalex,fr,self-government,1940,1,0.5
+openalex,fr,self-government,1942,1,0.5
+openalex,fr,self-government,1944,1,1.0
+openalex,fr,self-government,1947,1,0.2
+openalex,fr,self-government,1949,2,0.2857142857142857
+openalex,fr,self-government,1950,1,0.3333333333333333
+openalex,fr,self-government,1951,2,0.3333333333333333
+openalex,fr,self-government,1952,3,0.375
+openalex,fr,self-government,1953,4,0.3636363636363636
+openalex,fr,self-government,1954,2,0.1818181818181818
+openalex,fr,self-government,1955,10,0.4347826086956521
+openalex,fr,self-government,1956,1,0.1
+openalex,fr,self-government,1957,2,0.4
+openalex,fr,self-government,1958,2,0.2222222222222222
+openalex,fr,self-government,1959,1,0.1
+openalex,fr,self-government,1961,4,0.2857142857142857
+openalex,fr,self-government,1962,6,0.3333333333333333
+openalex,fr,self-government,1963,2,0.1428571428571428
+openalex,fr,self-government,1964,2,0.25
+openalex,fr,self-government,1965,8,0.4
+openalex,fr,self-government,1966,4,0.2
+openalex,fr,self-government,1967,1,0.0285714285714285
+openalex,fr,self-government,1968,3,0.0652173913043478
+openalex,fr,self-government,1969,7,0.14
+openalex,fr,self-government,1970,7,0.1186440677966101
+openalex,fr,self-government,1971,10,0.136986301369863
+openalex,fr,self-government,1972,7,0.1147540983606557
+openalex,fr,self-government,1973,8,0.1568627450980392
+openalex,fr,self-government,1974,10,0.1538461538461538
+openalex,fr,self-government,1975,8,0.0952380952380952
+openalex,fr,self-government,1976,15,0.189873417721519
+openalex,fr,self-government,1977,14,0.1772151898734177
+openalex,fr,self-government,1978,20,0.2083333333333333
+openalex,fr,self-government,1979,17,0.2236842105263158
+openalex,fr,self-government,1980,16,0.4
+openalex,fr,self-government,1981,17,0.3617021276595745
+openalex,fr,self-government,1982,21,0.4772727272727273
+openalex,fr,self-government,1983,27,0.4736842105263157
+openalex,fr,self-government,1984,24,0.4285714285714285
+openalex,fr,self-government,1985,34,0.4415584415584415
+openalex,fr,self-government,1986,58,0.4793388429752066
+openalex,fr,self-government,1987,70,0.4729729729729729
+openalex,fr,self-government,1988,64,0.4705882352941176
+openalex,fr,self-government,1989,86,0.593103448275862
+openalex,fr,self-government,1990,55,0.4741379310344827
+openalex,fr,self-government,1991,72,0.4931506849315068
+openalex,fr,self-government,1992,79,0.4514285714285714
+openalex,fr,self-government,1993,82,0.5189873417721519
+openalex,fr,self-government,1994,102,0.5895953757225434
+openalex,fr,self-government,1995,114,0.5205479452054794
+openalex,fr,self-government,1996,139,0.5245283018867924
+openalex,fr,self-government,1997,116,0.4328358208955223
+openalex,fr,self-government,1998,130,0.4406779661016949
+openalex,fr,self-government,1999,155,0.4654654654654654
+openalex,fr,self-government,2000,169,0.4289340101522843
+openalex,fr,self-government,2001,219,0.4572025052192067
+openalex,fr,self-government,2002,197,0.4138655462184873
+openalex,fr,self-government,2003,228,0.4759916492693111
+openalex,fr,self-government,2004,250,0.4844961240310077
+openalex,fr,self-government,2005,269,0.4203125
+openalex,fr,self-government,2006,294,0.4551083591331269
+openalex,fr,self-government,2007,369,0.4953020134228187
+openalex,fr,self-government,2008,358,0.4469413233458177
+openalex,fr,self-government,2009,414,0.4534501642935378
+openalex,fr,self-government,2010,489,0.4425339366515837
+openalex,fr,self-government,2011,463,0.4738996929375639
+openalex,fr,self-government,2012,473,0.4088159031979256
+openalex,fr,self-government,2013,560,0.4281345565749235
+openalex,fr,self-government,2014,613,0.4544106745737583
+openalex,fr,self-government,2015,632,0.4546762589928058
+openalex,fr,self-government,2016,692,0.4303482587064676
+openalex,fr,self-government,2017,681,0.4382239382239382
+openalex,fr,self-government,2018,746,0.4599260172626387
+openalex,fr,self-government,2019,654,0.4032059186189889
+openalex,fr,self-government,2020,623,0.3950538998097653
+openalex,fr,self-government,2021,604,0.3578199052132701
+openalex,fr,self-government,2022,611,0.3568925233644859
+openalex,fr,self-government,2023,537,0.3471234647705236
+openalex,fr,self-government,2024,544,0.324582338902148
+openalex,fr,self-government,2025,769,0.3713182037662965
+openalex,fr,self-government,2026,1025,0.3233438485804416
+openalex,fr,co-decision & power,1931,1,0.25
+openalex,fr,co-decision & power,1957,1,0.2
+openalex,fr,co-decision & power,1959,1,0.1
+openalex,fr,co-decision & power,1962,3,0.1666666666666666
+openalex,fr,co-decision & power,1964,2,0.25
+openalex,fr,co-decision & power,1965,4,0.2
+openalex,fr,co-decision & power,1966,12,0.6
+openalex,fr,co-decision & power,1967,31,0.8857142857142857
+openalex,fr,co-decision & power,1968,32,0.6956521739130435
+openalex,fr,co-decision & power,1969,33,0.66
+openalex,fr,co-decision & power,1970,46,0.7796610169491526
+openalex,fr,co-decision & power,1971,41,0.5616438356164384
+openalex,fr,co-decision & power,1972,47,0.7704918032786885
+openalex,fr,co-decision & power,1973,27,0.5294117647058824
+openalex,fr,co-decision & power,1974,37,0.5692307692307692
+openalex,fr,co-decision & power,1975,62,0.7380952380952381
+openalex,fr,co-decision & power,1976,48,0.6075949367088608
+openalex,fr,co-decision & power,1977,40,0.5063291139240507
+openalex,fr,co-decision & power,1978,60,0.625
+openalex,fr,co-decision & power,1979,24,0.3157894736842105
+openalex,fr,co-decision & power,1980,7,0.175
+openalex,fr,co-decision & power,1981,2,0.0425531914893617
+openalex,fr,co-decision & power,1982,7,0.1590909090909091
+openalex,fr,co-decision & power,1983,4,0.0701754385964912
+openalex,fr,co-decision & power,1984,9,0.1607142857142857
+openalex,fr,co-decision & power,1985,5,0.0649350649350649
+openalex,fr,co-decision & power,1986,10,0.0826446280991735
+openalex,fr,co-decision & power,1987,12,0.081081081081081
+openalex,fr,co-decision & power,1988,9,0.0661764705882353
+openalex,fr,co-decision & power,1989,5,0.0344827586206896
+openalex,fr,co-decision & power,1990,9,0.0775862068965517
+openalex,fr,co-decision & power,1991,6,0.0410958904109589
+openalex,fr,co-decision & power,1992,3,0.0171428571428571
+openalex,fr,co-decision & power,1993,5,0.0316455696202531
+openalex,fr,co-decision & power,1994,3,0.0173410404624277
+openalex,fr,co-decision & power,1995,6,0.0273972602739726
+openalex,fr,co-decision & power,1996,13,0.0490566037735849
+openalex,fr,co-decision & power,1997,12,0.044776119402985
+openalex,fr,co-decision & power,1998,10,0.0338983050847457
+openalex,fr,co-decision & power,1999,14,0.042042042042042
+openalex,fr,co-decision & power,2000,20,0.0507614213197969
+openalex,fr,co-decision & power,2001,26,0.0542797494780793
+openalex,fr,co-decision & power,2002,18,0.0378151260504201
+openalex,fr,co-decision & power,2003,18,0.0375782881002087
+openalex,fr,co-decision & power,2004,20,0.0387596899224806
+openalex,fr,co-decision & power,2005,33,0.0515625
+openalex,fr,co-decision & power,2006,38,0.0588235294117647
+openalex,fr,co-decision & power,2007,37,0.0496644295302013
+openalex,fr,co-decision & power,2008,37,0.0461922596754057
+openalex,fr,co-decision & power,2009,41,0.044906900328587
+openalex,fr,co-decision & power,2010,50,0.0452488687782805
+openalex,fr,co-decision & power,2011,33,0.0337768679631525
+openalex,fr,co-decision & power,2012,64,0.0553154710458081
+openalex,fr,co-decision & power,2013,49,0.0374617737003058
+openalex,fr,co-decision & power,2014,66,0.0489251297257227
+openalex,fr,co-decision & power,2015,64,0.0460431654676259
+openalex,fr,co-decision & power,2016,49,0.0304726368159203
+openalex,fr,co-decision & power,2017,54,0.0347490347490347
+openalex,fr,co-decision & power,2018,60,0.0369913686806411
+openalex,fr,co-decision & power,2019,61,0.0376078914919852
+openalex,fr,co-decision & power,2020,56,0.0355104629042485
+openalex,fr,co-decision & power,2021,45,0.0266587677725118
+openalex,fr,co-decision & power,2022,49,0.0286214953271028
+openalex,fr,co-decision & power,2023,46,0.0297349709114414
+openalex,fr,co-decision & power,2024,39,0.0232696897374701
+openalex,fr,co-decision & power,2025,45,0.0217286335103814
+openalex,fr,co-decision & power,2026,83,0.0261829652996845
+openalex,fr,sovereignty,1900,1,1.0
+openalex,fr,sovereignty,1903,2,0.6666666666666666
+openalex,fr,sovereignty,1904,1,0.3333333333333333
+openalex,fr,sovereignty,1907,1,1.0
+openalex,fr,sovereignty,1908,2,1.0
+openalex,fr,sovereignty,1909,2,0.6666666666666666
+openalex,fr,sovereignty,1910,1,1.0
+openalex,fr,sovereignty,1913,3,0.5
+openalex,fr,sovereignty,1922,3,1.0
+openalex,fr,sovereignty,1925,3,1.0
+openalex,fr,sovereignty,1927,1,1.0
+openalex,fr,sovereignty,1929,1,0.5
+openalex,fr,sovereignty,1930,3,0.5
+openalex,fr,sovereignty,1931,3,0.75
+openalex,fr,sovereignty,1932,1,1.0
+openalex,fr,sovereignty,1933,1,0.3333333333333333
+openalex,fr,sovereignty,1934,1,0.5
+openalex,fr,sovereignty,1935,1,0.3333333333333333
+openalex,fr,sovereignty,1936,2,0.6666666666666666
+openalex,fr,sovereignty,1937,3,0.375
+openalex,fr,sovereignty,1938,2,1.0
+openalex,fr,sovereignty,1939,1,1.0
+openalex,fr,sovereignty,1940,1,0.5
+openalex,fr,sovereignty,1941,2,1.0
+openalex,fr,sovereignty,1942,1,0.5
+openalex,fr,sovereignty,1943,3,0.75
+openalex,fr,sovereignty,1945,1,0.3333333333333333
+openalex,fr,sovereignty,1946,2,0.5
+openalex,fr,sovereignty,1947,2,0.4
+openalex,fr,sovereignty,1948,7,1.0
+openalex,fr,sovereignty,1949,2,0.2857142857142857
+openalex,fr,sovereignty,1951,3,0.5
+openalex,fr,sovereignty,1952,3,0.375
+openalex,fr,sovereignty,1953,4,0.3636363636363636
+openalex,fr,sovereignty,1954,7,0.6363636363636364
+openalex,fr,sovereignty,1955,11,0.4782608695652174
+openalex,fr,sovereignty,1956,6,0.6
+openalex,fr,sovereignty,1957,2,0.4
+openalex,fr,sovereignty,1958,6,0.6666666666666666
+openalex,fr,sovereignty,1959,5,0.5
+openalex,fr,sovereignty,1960,2,1.0
+openalex,fr,sovereignty,1961,6,0.4285714285714285
+openalex,fr,sovereignty,1962,8,0.4444444444444444
+openalex,fr,sovereignty,1963,7,0.5
+openalex,fr,sovereignty,1964,3,0.375
+openalex,fr,sovereignty,1965,6,0.3
+openalex,fr,sovereignty,1966,2,0.1
+openalex,fr,sovereignty,1967,2,0.0571428571428571
+openalex,fr,sovereignty,1968,8,0.1739130434782608
+openalex,fr,sovereignty,1969,7,0.14
+openalex,fr,sovereignty,1970,4,0.0677966101694915
+openalex,fr,sovereignty,1971,16,0.2191780821917808
+openalex,fr,sovereignty,1972,4,0.0655737704918032
+openalex,fr,sovereignty,1973,11,0.2156862745098039
+openalex,fr,sovereignty,1974,12,0.1846153846153846
+openalex,fr,sovereignty,1975,8,0.0952380952380952
+openalex,fr,sovereignty,1976,7,0.0886075949367088
+openalex,fr,sovereignty,1977,15,0.189873417721519
+openalex,fr,sovereignty,1978,8,0.0833333333333333
+openalex,fr,sovereignty,1979,30,0.3947368421052631
+openalex,fr,sovereignty,1980,14,0.35
+openalex,fr,sovereignty,1981,21,0.4468085106382978
+openalex,fr,sovereignty,1982,11,0.25
+openalex,fr,sovereignty,1983,18,0.3157894736842105
+openalex,fr,sovereignty,1984,14,0.25
+openalex,fr,sovereignty,1985,26,0.3376623376623376
+openalex,fr,sovereignty,1986,43,0.3553719008264462
+openalex,fr,sovereignty,1987,51,0.3445945945945945
+openalex,fr,sovereignty,1988,45,0.3308823529411764
+openalex,fr,sovereignty,1989,40,0.2758620689655172
+openalex,fr,sovereignty,1990,34,0.293103448275862
+openalex,fr,sovereignty,1991,51,0.3493150684931507
+openalex,fr,sovereignty,1992,68,0.3885714285714285
+openalex,fr,sovereignty,1993,56,0.3544303797468354
+openalex,fr,sovereignty,1994,46,0.2658959537572254
+openalex,fr,sovereignty,1995,66,0.3013698630136986
+openalex,fr,sovereignty,1996,77,0.290566037735849
+openalex,fr,sovereignty,1997,113,0.4216417910447761
+openalex,fr,sovereignty,1998,118,0.4
+openalex,fr,sovereignty,1999,111,0.3333333333333333
+openalex,fr,sovereignty,2000,136,0.3451776649746192
+openalex,fr,sovereignty,2001,156,0.325678496868476
+openalex,fr,sovereignty,2002,175,0.3676470588235294
+openalex,fr,sovereignty,2003,160,0.3340292275574112
+openalex,fr,sovereignty,2004,172,0.3333333333333333
+openalex,fr,sovereignty,2005,206,0.321875
+openalex,fr,sovereignty,2006,210,0.3250773993808049
+openalex,fr,sovereignty,2007,222,0.2979865771812081
+openalex,fr,sovereignty,2008,263,0.3283395755305868
+openalex,fr,sovereignty,2009,291,0.3187294633077766
+openalex,fr,sovereignty,2010,366,0.3312217194570135
+openalex,fr,sovereignty,2011,283,0.2896622313203685
+openalex,fr,sovereignty,2012,382,0.3301642178046672
+openalex,fr,sovereignty,2013,387,0.2958715596330275
+openalex,fr,sovereignty,2014,362,0.268346923647146
+openalex,fr,sovereignty,2015,390,0.2805755395683453
+openalex,fr,sovereignty,2016,478,0.2972636815920398
+openalex,fr,sovereignty,2017,413,0.2657657657657657
+openalex,fr,sovereignty,2018,418,0.2577065351418002
+openalex,fr,sovereignty,2019,503,0.3101109741060419
+openalex,fr,sovereignty,2020,498,0.3157894736842105
+openalex,fr,sovereignty,2021,551,0.3264218009478673
+openalex,fr,sovereignty,2022,569,0.3323598130841121
+openalex,fr,sovereignty,2023,497,0.3212669683257919
+openalex,fr,sovereignty,2024,555,0.331145584725537
+openalex,fr,sovereignty,2025,700,0.3380009657170449
+openalex,fr,sovereignty,2026,1312,0.4138801261829653

@@ -23,8 +23,15 @@ ARTICLES = {
 
 
 def resolve(lang, title):
+    try:
+        return _resolve(lang, title)
+    except RuntimeError:
+        return title + " [unresolved]"
+
+
+def _resolve(lang, title):
     d = get("wikiapi", f"https://{lang}.wikipedia.org/w/api.php",
-            {"action": "query", "titles": title, "redirects": 1, "format": "json"}, min_interval=1.0, backoff=30)
+            {"action": "query", "titles": title, "redirects": 1, "format": "json"}, min_interval=1.0, backoff=20, retries=2)
     pages = d["query"]["pages"]
     pid, page = next(iter(pages.items()))
     return None if pid == "-1" else page["title"]
@@ -38,6 +45,7 @@ def main():
             log.append(dict(lang=lang, requested=t, resolved=r))
             if not r:
                 continue
+            r = r.replace(" [unresolved]", "")
             url = (f"https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{lang}.wikipedia/all-access/user/"
                    f"{quote(r.replace(' ', '_'), safe='')}/daily/20150701/20261214")
             try:
