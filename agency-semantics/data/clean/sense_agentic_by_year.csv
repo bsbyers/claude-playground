@@ -1,0 +1,270 @@
+sample,lang,year,label,n_sample,share,total_works,est_works
+agentic_en,en,1985,AI / computing,4,0.0,4,0.0
+agentic_en,en,1985,other / unclear,4,0.0,4,0.0
+agentic_en,en,1985,psychology / social science,4,1.0,4,4.0
+agentic_en,en,1985,unclassified,4,0.0,4,0.0
+agentic_en,en,1986,AI / computing,6,0.0,6,0.0
+agentic_en,en,1986,other / unclear,6,0.0,6,0.0
+agentic_en,en,1986,psychology / social science,6,0.8333333333333334,6,5.0
+agentic_en,en,1986,unclassified,6,0.16666666666666666,6,1.0
+agentic_en,en,1987,AI / computing,2,0.0,2,0.0
+agentic_en,en,1987,other / unclear,2,0.0,2,0.0
+agentic_en,en,1987,psychology / social science,2,1.0,2,2.0
+agentic_en,en,1987,unclassified,2,0.0,2,0.0
+agentic_en,en,1988,AI / computing,4,0.0,4,0.0
+agentic_en,en,1988,other / unclear,4,0.0,4,0.0
+agentic_en,en,1988,psychology / social science,4,0.75,4,3.0
+agentic_en,en,1988,unclassified,4,0.25,4,1.0
+agentic_en,en,1989,AI / computing,4,0.0,4,0.0
+agentic_en,en,1989,other / unclear,4,0.0,4,0.0
+agentic_en,en,1989,psychology / social science,4,0.75,4,3.0
+agentic_en,en,1989,unclassified,4,0.25,4,1.0
+agentic_en,en,1990,AI / computing,8,0.0,8,0.0
+agentic_en,en,1990,other / unclear,8,0.125,8,1.0
+agentic_en,en,1990,psychology / social science,8,0.375,8,3.0
+agentic_en,en,1990,unclassified,8,0.5,8,4.0
+agentic_en,en,1991,AI / computing,8,0.0,8,0.0
+agentic_en,en,1991,other / unclear,8,0.0,8,0.0
+agentic_en,en,1991,psychology / social science,8,1.0,8,8.0
+agentic_en,en,1991,unclassified,8,0.0,8,0.0
+agentic_en,en,1992,AI / computing,8,0.0,8,0.0
+agentic_en,en,1992,other / unclear,8,0.0,8,0.0
+agentic_en,en,1992,psychology / social science,8,0.5,8,4.0
+agentic_en,en,1992,unclassified,8,0.5,8,4.0
+agentic_en,en,1993,AI / computing,10,0.0,10,0.0
+agentic_en,en,1993,other / unclear,10,0.0,10,0.0
+agentic_en,en,1993,psychology / social science,10,0.9,10,9.0
+agentic_en,en,1993,unclassified,10,0.1,10,1.0
+agentic_en,en,1994,AI / computing,6,0.0,6,0.0
+agentic_en,en,1994,other / unclear,6,0.0,6,0.0
+agentic_en,en,1994,psychology / social science,6,1.0,6,6.0
+agentic_en,en,1994,unclassified,6,0.0,6,0.0
+agentic_en,en,1995,AI / computing,11,0.0,11,0.0
+agentic_en,en,1995,other / unclear,11,0.09090909090909091,11,1.0
+agentic_en,en,1995,psychology / social science,11,0.6363636363636364,11,7.0
+agentic_en,en,1995,unclassified,11,0.2727272727272727,11,3.0
+agentic_en,en,1996,AI / computing,16,0.0,16,0.0
+agentic_en,en,1996,other / unclear,16,0.0,16,0.0
+agentic_en,en,1996,psychology / social science,16,0.875,16,14.0
+agentic_en,en,1996,unclassified,16,0.125,16,2.0
+agentic_en,en,1997,AI / computing,22,0.0,22,0.0
+agentic_en,en,1997,other / unclear,22,0.045454545454545456,22,1.0
+agentic_en,en,1997,psychology / social science,22,0.8636363636363636,22,19.0
+agentic_en,en,1997,unclassified,22,0.09090909090909091,22,2.0
+agentic_en,en,1998,AI / computing,24,0.0,24,0.0
+agentic_en,en,1998,other / unclear,24,0.0,24,0.0
+agentic_en,en,1998,psychology / social science,24,0.875,24,21.0
+agentic_en,en,1998,unclassified,24,0.125,24,3.0
+agentic_en,en,1999,AI / computing,28,0.03571428571428571,28,1.0
+agentic_en,en,1999,other / unclear,28,0.07142857142857142,28,2.0
+agentic_en,en,1999,psychology / social science,28,0.8214285714285714,28,23.0
+agentic_en,en,1999,unclassified,28,0.07142857142857142,28,2.0
+agentic_en,en,2000,AI / computing,28,0.03571428571428571,28,1.0
+agentic_en,en,2000,other / unclear,28,0.0,28,0.0
+agentic_en,en,2000,psychology / social science,28,0.7142857142857143,28,20.0
+agentic_en,en,2000,unclassified,28,0.25,28,7.0
+agentic_en,en,2001,AI / computing,22,0.0,22,0.0
+agentic_en,en,2001,other / unclear,22,0.0,22,0.0
+agentic_en,en,2001,psychology / social science,22,0.9090909090909091,22,20.0
+agentic_en,en,2001,unclassified,22,0.09090909090909091,22,2.0
+agentic_en,en,2002,AI / computing,30,0.1,30,3.0
+agentic_en,en,2002,other / unclear,30,0.06666666666666667,30,2.0
+agentic_en,en,2002,psychology / social science,30,0.8,30,24.0
+agentic_en,en,2002,unclassified,30,0.03333333333333333,30,1.0
+agentic_en,en,2003,AI / computing,32,0.03125,32,1.0
+agentic_en,en,2003,other / unclear,32,0.09375,32,3.0
+agentic_en,en,2003,psychology / social science,32,0.875,32,28.0
+agentic_en,en,2003,unclassified,32,0.0,32,0.0
+agentic_en,en,2004,AI / computing,43,0.0,43,0.0
+agentic_en,en,2004,other / unclear,43,0.09302325581395349,43,4.0
+agentic_en,en,2004,psychology / social science,43,0.7906976744186046,43,34.0
+agentic_en,en,2004,unclassified,43,0.11627906976744186,43,5.0
+agentic_en,en,2005,AI / computing,49,0.0,49,0.0
+agentic_en,en,2005,other / unclear,49,0.04081632653061224,49,1.9999999999999998
+agentic_en,en,2005,psychology / social science,49,0.8775510204081632,49,43.0
+agentic_en,en,2005,unclassified,49,0.08163265306122448,49,3.9999999999999996
+agentic_en,en,2006,AI / computing,56,0.0,56,0.0
+agentic_en,en,2006,other / unclear,56,0.05357142857142857,56,3.0
+agentic_en,en,2006,psychology / social science,56,0.8571428571428571,56,48.0
+agentic_en,en,2006,unclassified,56,0.08928571428571429,56,5.0
+agentic_en,en,2007,AI / computing,66,0.015151515151515152,66,1.0
+agentic_en,en,2007,other / unclear,66,0.09090909090909091,66,6.0
+agentic_en,en,2007,psychology / social science,66,0.7424242424242424,66,49.0
+agentic_en,en,2007,unclassified,66,0.15151515151515152,66,10.0
+agentic_en,en,2008,AI / computing,93,0.0,93,0.0
+agentic_en,en,2008,other / unclear,93,0.07526881720430108,93,7.0
+agentic_en,en,2008,psychology / social science,93,0.8279569892473119,93,77.0
+agentic_en,en,2008,unclassified,93,0.0967741935483871,93,9.0
+agentic_en,en,2009,AI / computing,99,0.010101010101010102,99,1.0
+agentic_en,en,2009,other / unclear,99,0.04040404040404041,99,4.0
+agentic_en,en,2009,psychology / social science,99,0.8383838383838383,99,83.0
+agentic_en,en,2009,unclassified,99,0.1111111111111111,99,11.0
+agentic_en,en,2010,AI / computing,124,0.056451612903225805,124,7.0
+agentic_en,en,2010,other / unclear,124,0.04838709677419355,124,6.0
+agentic_en,en,2010,psychology / social science,124,0.8306451612903226,124,103.0
+agentic_en,en,2010,unclassified,124,0.06451612903225806,124,8.0
+agentic_en,en,2011,AI / computing,147,0.02040816326530612,147,2.9999999999999996
+agentic_en,en,2011,other / unclear,147,0.07482993197278912,147,11.0
+agentic_en,en,2011,psychology / social science,147,0.7551020408163265,147,110.99999999999999
+agentic_en,en,2011,unclassified,147,0.14965986394557823,147,22.0
+agentic_en,en,2012,AI / computing,188,0.02127659574468085,188,4.0
+agentic_en,en,2012,other / unclear,188,0.0797872340425532,188,15.0
+agentic_en,en,2012,psychology / social science,188,0.7819148936170213,188,147.0
+agentic_en,en,2012,unclassified,188,0.11702127659574468,188,22.0
+agentic_en,en,2013,AI / computing,200,0.03,240,7.199999999999999
+agentic_en,en,2013,other / unclear,200,0.055,240,13.2
+agentic_en,en,2013,psychology / social science,200,0.8,240,192.0
+agentic_en,en,2013,unclassified,200,0.115,240,27.6
+agentic_en,en,2014,AI / computing,200,0.015,268,4.02
+agentic_en,en,2014,other / unclear,200,0.08,268,21.44
+agentic_en,en,2014,psychology / social science,200,0.83,268,222.44
+agentic_en,en,2014,unclassified,200,0.075,268,20.099999999999998
+agentic_en,en,2015,AI / computing,200,0.01,297,2.97
+agentic_en,en,2015,other / unclear,200,0.085,297,25.245
+agentic_en,en,2015,psychology / social science,200,0.81,297,240.57000000000002
+agentic_en,en,2015,unclassified,200,0.095,297,28.215
+agentic_en,en,2016,AI / computing,200,0.015,362,5.43
+agentic_en,en,2016,other / unclear,200,0.085,362,30.770000000000003
+agentic_en,en,2016,psychology / social science,200,0.79,362,285.98
+agentic_en,en,2016,unclassified,200,0.11,362,39.82
+agentic_en,en,2017,AI / computing,200,0.035,475,16.625
+agentic_en,en,2017,other / unclear,200,0.065,475,30.875
+agentic_en,en,2017,psychology / social science,200,0.785,475,372.875
+agentic_en,en,2017,unclassified,200,0.115,475,54.625
+agentic_en,en,2018,AI / computing,200,0.01,530,5.3
+agentic_en,en,2018,other / unclear,200,0.09,530,47.699999999999996
+agentic_en,en,2018,psychology / social science,200,0.72,530,381.59999999999997
+agentic_en,en,2018,unclassified,200,0.18,530,95.39999999999999
+agentic_en,en,2019,AI / computing,200,0.025,612,15.3
+agentic_en,en,2019,other / unclear,200,0.065,612,39.78
+agentic_en,en,2019,psychology / social science,200,0.745,612,455.94
+agentic_en,en,2019,unclassified,200,0.165,612,100.98
+agentic_en,en,2020,AI / computing,200,0.045,683,30.735
+agentic_en,en,2020,other / unclear,200,0.08,683,54.64
+agentic_en,en,2020,psychology / social science,200,0.77,683,525.91
+agentic_en,en,2020,unclassified,200,0.105,683,71.715
+agentic_en,en,2021,AI / computing,200,0.035,729,25.515000000000004
+agentic_en,en,2021,other / unclear,200,0.095,729,69.255
+agentic_en,en,2021,psychology / social science,200,0.74,729,539.46
+agentic_en,en,2021,unclassified,200,0.13,729,94.77000000000001
+agentic_en,en,2022,AI / computing,200,0.03,765,22.95
+agentic_en,en,2022,other / unclear,200,0.045,765,34.425
+agentic_en,en,2022,psychology / social science,200,0.8,765,612.0
+agentic_en,en,2022,unclassified,200,0.125,765,95.625
+agentic_en,en,2023,AI / computing,200,0.085,943,80.155
+agentic_en,en,2023,other / unclear,200,0.045,943,42.434999999999995
+agentic_en,en,2023,psychology / social science,200,0.805,943,759.115
+agentic_en,en,2023,unclassified,200,0.065,943,61.295
+agentic_en,en,2024,AI / computing,200,0.245,1302,318.99
+agentic_en,en,2024,other / unclear,200,0.06,1302,78.11999999999999
+agentic_en,en,2024,psychology / social science,200,0.625,1302,813.75
+agentic_en,en,2024,unclassified,200,0.07,1302,91.14000000000001
+agentic_en,en,2025,AI / computing,200,0.735,5872,4315.92
+agentic_en,en,2025,other / unclear,200,0.035,5872,205.52
+agentic_en,en,2025,psychology / social science,200,0.185,5872,1086.32
+agentic_en,en,2025,unclassified,200,0.045,5872,264.24
+agentic_en,en,2026,AI / computing,200,0.845,31697,26783.965
+agentic_en,en,2026,other / unclear,200,0.05,31697,1584.8500000000001
+agentic_en,en,2026,psychology / social science,200,0.065,31697,2060.3050000000003
+agentic_en,en,2026,unclassified,200,0.04,31697,1267.88
+agentique_fr,fr,1990,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,1990,other / unclear,1,1.0,1,1.0
+agentique_fr,fr,1990,psychology / social science,1,0.0,1,0.0
+agentique_fr,fr,2003,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,2003,other / unclear,1,1.0,1,1.0
+agentique_fr,fr,2003,psychology / social science,1,0.0,1,0.0
+agentique_fr,fr,2006,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,2006,other / unclear,1,0.0,1,0.0
+agentique_fr,fr,2006,psychology / social science,1,1.0,1,1.0
+agentique_fr,fr,2007,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,2007,other / unclear,1,1.0,1,1.0
+agentique_fr,fr,2007,psychology / social science,1,0.0,1,0.0
+agentique_fr,fr,2008,AI / computing,4,0.0,4,0.0
+agentique_fr,fr,2008,other / unclear,4,0.0,4,0.0
+agentique_fr,fr,2008,psychology / social science,4,1.0,4,4.0
+agentique_fr,fr,2009,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,2009,other / unclear,1,1.0,1,1.0
+agentique_fr,fr,2009,psychology / social science,1,0.0,1,0.0
+agentique_fr,fr,2011,AI / computing,2,0.0,2,0.0
+agentique_fr,fr,2011,other / unclear,2,0.0,2,0.0
+agentique_fr,fr,2011,psychology / social science,2,1.0,2,2.0
+agentique_fr,fr,2013,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,2013,other / unclear,1,1.0,1,1.0
+agentique_fr,fr,2013,psychology / social science,1,0.0,1,0.0
+agentique_fr,fr,2015,AI / computing,3,0.0,3,0.0
+agentique_fr,fr,2015,other / unclear,3,0.0,3,0.0
+agentique_fr,fr,2015,psychology / social science,3,1.0,3,3.0
+agentique_fr,fr,2017,AI / computing,1,0.0,1,0.0
+agentique_fr,fr,2017,other / unclear,1,0.0,1,0.0
+agentique_fr,fr,2017,psychology / social science,1,1.0,1,1.0
+agentique_fr,fr,2018,AI / computing,4,0.0,4,0.0
+agentique_fr,fr,2018,other / unclear,4,0.5,4,2.0
+agentique_fr,fr,2018,psychology / social science,4,0.5,4,2.0
+agentique_fr,fr,2019,AI / computing,2,0.0,2,0.0
+agentique_fr,fr,2019,other / unclear,2,0.0,2,0.0
+agentique_fr,fr,2019,psychology / social science,2,1.0,2,2.0
+agentique_fr,fr,2020,AI / computing,2,0.0,2,0.0
+agentique_fr,fr,2020,other / unclear,2,0.0,2,0.0
+agentique_fr,fr,2020,psychology / social science,2,1.0,2,2.0
+agentique_fr,fr,2021,AI / computing,4,0.75,4,3.0
+agentique_fr,fr,2021,other / unclear,4,0.0,4,0.0
+agentique_fr,fr,2021,psychology / social science,4,0.25,4,1.0
+agentique_fr,fr,2022,AI / computing,6,0.16666666666666666,6,1.0
+agentique_fr,fr,2022,other / unclear,6,0.16666666666666666,6,1.0
+agentique_fr,fr,2022,psychology / social science,6,0.6666666666666666,6,4.0
+agentique_fr,fr,2023,AI / computing,6,0.0,6,0.0
+agentique_fr,fr,2023,other / unclear,6,0.16666666666666666,6,1.0
+agentique_fr,fr,2023,psychology / social science,6,0.8333333333333334,6,5.0
+agentique_fr,fr,2024,AI / computing,15,0.06666666666666667,15,1.0
+agentique_fr,fr,2024,other / unclear,15,0.06666666666666667,15,1.0
+agentique_fr,fr,2024,psychology / social science,15,0.8666666666666667,15,13.0
+agentique_fr,fr,2025,AI / computing,14,0.7857142857142857,14,11.0
+agentique_fr,fr,2025,other / unclear,14,0.07142857142857142,14,1.0
+agentique_fr,fr,2025,psychology / social science,14,0.14285714285714285,14,2.0
+agentique_fr,fr,2026,AI / computing,98,0.8673469387755102,98,85.0
+agentique_fr,fr,2026,other / unclear,98,0.07142857142857142,98,7.0
+agentique_fr,fr,2026,psychology / social science,98,0.061224489795918366,98,6.0
+agentisch_de,de,2010,AI / computing,1,0.0,1,0.0
+agentisch_de,de,2010,other / unclear,1,0.0,1,0.0
+agentisch_de,de,2010,psychology / social science,1,1.0,1,1.0
+agentisch_de,de,2010,unclassified,1,0.0,1,0.0
+agentisch_de,de,2011,AI / computing,2,0.0,2,0.0
+agentisch_de,de,2011,other / unclear,2,0.0,2,0.0
+agentisch_de,de,2011,psychology / social science,2,1.0,2,2.0
+agentisch_de,de,2011,unclassified,2,0.0,2,0.0
+agentisch_de,de,2012,AI / computing,2,0.0,2,0.0
+agentisch_de,de,2012,other / unclear,2,0.5,2,1.0
+agentisch_de,de,2012,psychology / social science,2,0.5,2,1.0
+agentisch_de,de,2012,unclassified,2,0.0,2,0.0
+agentisch_de,de,2013,AI / computing,1,0.0,1,0.0
+agentisch_de,de,2013,other / unclear,1,0.0,1,0.0
+agentisch_de,de,2013,psychology / social science,1,1.0,1,1.0
+agentisch_de,de,2013,unclassified,1,0.0,1,0.0
+agentisch_de,de,2016,AI / computing,2,0.0,2,0.0
+agentisch_de,de,2016,other / unclear,2,0.5,2,1.0
+agentisch_de,de,2016,psychology / social science,2,0.0,2,0.0
+agentisch_de,de,2016,unclassified,2,0.5,2,1.0
+agentisch_de,de,2019,AI / computing,1,0.0,1,0.0
+agentisch_de,de,2019,other / unclear,1,1.0,1,1.0
+agentisch_de,de,2019,psychology / social science,1,0.0,1,0.0
+agentisch_de,de,2019,unclassified,1,0.0,1,0.0
+agentisch_de,de,2020,AI / computing,2,0.0,2,0.0
+agentisch_de,de,2020,other / unclear,2,0.0,2,0.0
+agentisch_de,de,2020,psychology / social science,2,1.0,2,2.0
+agentisch_de,de,2020,unclassified,2,0.0,2,0.0
+agentisch_de,de,2022,AI / computing,1,0.0,1,0.0
+agentisch_de,de,2022,other / unclear,1,0.0,1,0.0
+agentisch_de,de,2022,psychology / social science,1,1.0,1,1.0
+agentisch_de,de,2022,unclassified,1,0.0,1,0.0
+agentisch_de,de,2023,AI / computing,1,0.0,1,0.0
+agentisch_de,de,2023,other / unclear,1,0.0,1,0.0
+agentisch_de,de,2023,psychology / social science,1,1.0,1,1.0
+agentisch_de,de,2023,unclassified,1,0.0,1,0.0
+agentisch_de,de,2025,AI / computing,17,0.6470588235294118,17,11.0
+agentisch_de,de,2025,other / unclear,17,0.0,17,0.0
+agentisch_de,de,2025,psychology / social science,17,0.17647058823529413,17,3.0
+agentisch_de,de,2025,unclassified,17,0.17647058823529413,17,3.0
+agentisch_de,de,2026,AI / computing,145,0.7241379310344828,145,105.0
+agentisch_de,de,2026,other / unclear,145,0.09655172413793103,145,14.0
+agentisch_de,de,2026,psychology / social science,145,0.04827586206896552,145,7.0
+agentisch_de,de,2026,unclassified,145,0.1310344827586207,145,19.0

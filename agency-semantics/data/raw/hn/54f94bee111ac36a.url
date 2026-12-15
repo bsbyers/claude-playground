@@ -1,0 +1,1 @@
+https://hn.algolia.com/api/v1/search?query="self-determination"&tags=story&hitsPerPage=0&advancedSyntax=true&typoTolerance=false&numericFilters=created_at_i%3E%3D1593561600,created_at_i%3C1596240000&restrictSearchableAttributes=title

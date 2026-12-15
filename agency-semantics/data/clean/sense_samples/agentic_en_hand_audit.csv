@@ -1,0 +1,101 @@
+i,id,year,rule,title,hand,round,rule_correct_AI_vs_not
+0,https://openalex.org/W4416354552,2025,AI / computing,UpBench: A Dynamically Evolving Real-World Labor-Market Agentic Benchmark Framework Built for Human-Centric AI,AI / computing,1 (initial rules),True
+1,https://openalex.org/W2972694537,2020,AI / computing,Multispecies Interferences: Taxidermy and the Return of Wolves Taxidermy and the Return of Wolves,psychology / social science,1 (initial rules),False
+2,https://openalex.org/W4414954970,2025,AI / computing,Know your agent: Enabling autonomous financial services,AI / computing,1 (initial rules),True
+3,https://openalex.org/W2152687758,2010,AI / computing,"What Is Important on the Job? Differences Across Gender, Perspective, and Job Level1",psychology / social science,1 (initial rules),False
+4,https://openalex.org/W2147863987,2013,AI / computing,Death anxiety and well-being; coping with life-threatening events.,psychology / social science,1 (initial rules),False
+5,https://openalex.org/W7131670025,2026,AI / computing,The Agentic Governance Architecture (AGA): A Foundational Frame of Discipline — Relational Backbone: Cognitive Substrate Architecture (CSA),AI / computing,1 (initial rules),True
+6,https://openalex.org/W2313895976,2015,AI / computing,"Mobility and pathways to autonomy of women : a study of informal workers in fisheries sector in Kerala, India",psychology / social science,1 (initial rules),False
+7,https://openalex.org/W4414742490,2025,AI / computing,RLinf: Flexible and Efficient Large-scale Reinforcement Learning via Macro-to-Micro Flow Transformation,AI / computing,1 (initial rules),True
+8,https://openalex.org/W7225129074,2026,AI / computing,RetryRoute: Retry-Aware Model Routing for Agentic Image Editing Services,AI / computing,1 (initial rules),True
+9,https://openalex.org/W2040896959,2012,AI / computing,Coping with hardship through friendship: the importance of peer social capital among children affected by HIV in Kenya,psychology / social science,1 (initial rules),False
+10,https://openalex.org/W7124535329,2026,AI / computing,"SAGE-AI: Structured, Auditable, and Statistically Rigorous Evaluation of Agentic AI Systems",AI / computing,1 (initial rules),True
+11,https://openalex.org/W4389848914,2023,AI / computing,A Psychology of Human Agency,psychology / social science,1 (initial rules),False
+12,https://openalex.org/W2045942698,2010,AI / computing,Narcissism and Perceived Inequity in Attractiveness in Romantic Relationships,psychology / social science,1 (initial rules),False
+13,https://openalex.org/W10800482,2014,AI / computing,Locomotion (Empowering) and Assessment (Disempowering) Self-Regulatory Dimensions as a Function of Affective Profile in High School Students,psychology / social science,1 (initial rules),False
+14,https://openalex.org/W7154890455,2026,AI / computing,"Achieving Zero-Effort, Quasi-Zero Cost Integration with Zenera RTDC, and Application-Aware AI",AI / computing,1 (initial rules),True
+15,https://openalex.org/W7160518916,2026,AI / computing,AGENTIC UX: AN END-TO-END AI FRAMEWORK FOR RAPID UX DEVELOPMENT,AI / computing,1 (initial rules),True
+16,https://openalex.org/W4396726784,2012,AI / computing,Psychology and the Question of Agency,psychology / social science,1 (initial rules),False
+17,https://openalex.org/W7167697994,2024,AI / computing,BEYOND THE FEED: SOCIAL MEDIA RECOMMENDATION AGENTS AND THE PSYCHOLOGICAL COST OF ENGAGEMENT OPTIMISED AGENTIC AI AMONG YOUNG ADULTS,AI / computing,1 (initial rules),True
+18,https://openalex.org/W2606773536,2015,AI / computing,Language in the interview setting : the effect of powerful and powerless language on gender role interpretation,psychology / social science,1 (initial rules),False
+19,https://openalex.org/W7168295807,2026,AI / computing,AutoProbe,AI / computing,1 (initial rules),True
+20,https://openalex.org/W7224861814,2026,AI / computing,HiPEAC Vision 2026,AI / computing,1 (initial rules),True
+21,https://openalex.org/W2123073197,2012,AI / computing,Can an Agentic Black Woman Get Ahead? The Impact of Race and Interpersonal Dominance on Perceptions of Female Leaders,psychology / social science,1 (initial rules),False
+22,https://openalex.org/W7225145833,2026,AI / computing,Journeyprint: Detecting Malicious Agentic AI by the Behavioral Fingerprint of Its Web Journey,AI / computing,1 (initial rules),True
+23,https://openalex.org/W2897025773,2018,AI / computing,In Search of Progress: Female Academics after Jane Eyre,psychology / social science,1 (initial rules),False
+24,https://openalex.org/W7163754251,2024,AI / computing,AI Agentic Architectures for Autonomous Data Engineering Pipelines,AI / computing,1 (initial rules),True
+25,https://openalex.org/W4389435772,2024,psychology / social science,Reciprocal relationships between narcissism and agentic versus communal work activities across the first 6 years of the career.,psychology / social science,1 (initial rules),True
+26,https://openalex.org/W7236709943,2024,psychology / social science,Iranian poiesis: a cine-/theatrical creative identity,psychology / social science,1 (initial rules),True
+27,https://openalex.org/W4381884114,2023,psychology / social science,Local culture and change agency in old industrial places: spinning forward and digging deeper,psychology / social science,1 (initial rules),True
+28,https://openalex.org/W212169788,2005,psychology / social science,Mobile Technosoma: Some phenomenological reflections on itinerant media devices,psychology / social science,1 (initial rules),True
+29,https://openalex.org/W4387439289,2023,psychology / social science,Student engagement and learning outcomes: an empirical study applying a four-dimensional framework,psychology / social science,1 (initial rules),True
+30,https://openalex.org/W4386110825,2023,psychology / social science,“Agentic” cluster aggression: KIBS auditors and law firms as key tax haven drivers,other / unclear,1 (initial rules),True
+31,https://openalex.org/W2765962911,2017,psychology / social science,Strategically Stealthy: Women’s Agency in Navigating Spousal Violence,psychology / social science,1 (initial rules),True
+32,https://openalex.org/W204027589,2003,psychology / social science,Sex and Higher Education: Do Men and Women Attend College for Different Reasons?,psychology / social science,1 (initial rules),True
+33,https://openalex.org/W2596745258,2013,psychology / social science,Women on Top: Prejudices and Advantages of the Female Leader,psychology / social science,1 (initial rules),True
+34,https://openalex.org/W825967957,2003,psychology / social science,"Knowing victims : feminism, ressentiment and the category 'victim'",psychology / social science,1 (initial rules),True
+35,https://openalex.org/W4214940906,2022,psychology / social science,"Queer Literacies: Queer Objects, Disorientation, and Sponsors of Literacy",psychology / social science,1 (initial rules),True
+36,https://openalex.org/W2967971368,2010,psychology / social science,(research-based) Beyond Epistemological Essentialism: Academic Tribes in the Twenty-First Century,psychology / social science,1 (initial rules),True
+37,https://openalex.org/W279598432,2014,psychology / social science,"Diversity goals, stereotypical career orientation, and facial attractiveness: Perceptions of female leader competence",psychology / social science,1 (initial rules),True
+38,https://openalex.org/W2903044914,2018,psychology / social science,Engaging Students in International Education: Rethinking Student Engagement in a Globalized World,psychology / social science,1 (initial rules),True
+39,https://openalex.org/W380994809,2010,psychology / social science,Some sort of larger force at work: meanings and implications of genetics for women with eating disorders,psychology / social science,1 (initial rules),True
+40,https://openalex.org/W4395038786,2022,psychology / social science,Healthy Cities,psychology / social science,1 (initial rules),True
+41,https://openalex.org/W2100378448,2009,psychology / social science,"`Being Regimented': Aspiration, Discipline and Identity Work in the British Parachute Regiment",psychology / social science,1 (initial rules),True
+42,https://openalex.org/W4220731665,2022,psychology / social science,Narcissism and conspicuous consumption,psychology / social science,1 (initial rules),True
+43,https://openalex.org/W2521461588,2015,psychology / social science,Exploring Girl Scouts' self-perceptions as geoscientists using a feminist standpoint lens and transformative mixed methods,psychology / social science,1 (initial rules),True
+44,https://openalex.org/W4295941067,2022,psychology / social science,"Doing Crime Prevention, Doing Gender: Canadian Women’s Responses to Police-Produced Gendered Crime-Prevention Messaging",psychology / social science,1 (initial rules),True
+45,https://openalex.org/W2050699192,2012,psychology / social science,Bodies and Agentic Practice in Young Women’s Sexual and Intimate Relationships,psychology / social science,1 (initial rules),True
+46,https://openalex.org/W2078133492,2008,psychology / social science,Making Space for an Agentic Sexuality? The Examination of a Lesbian/Queer Bathhouse,psychology / social science,1 (initial rules),True
+47,https://openalex.org/W4390263756,2023,psychology / social science,Lending a Hand to the Competitor: How Brand-to-Brand Help on Social Media Affects Consumer Evaluations,psychology / social science,1 (initial rules),True
+48,https://openalex.org/W4286698925,2022,psychology / social science,“I think I am a very strong woman”: Arabic-Origin Women Mobilizing Values and Claiming Worth in Denmark,psychology / social science,1 (initial rules),True
+49,https://openalex.org/W4403000657,2024,psychology / social science,Supporting kindergarten staff’s agency in inclusion through long-term in-service training,psychology / social science,1 (initial rules),True
+0,https://openalex.org/W4414951049,2025,AI / computing,"Self-Regulating, Knowledge-Driven Distributed Software Systems: Mindful Machines",AI / computing,2 (final rules),True
+1,https://openalex.org/W7129107500,2025,AI / computing,Accelerating Ontology Curation with Agentic AI and GitHub (ICBO 2025 Tutorial),AI / computing,2 (final rules),True
+2,https://openalex.org/W7236242960,2024,AI / computing,The Rise of Augmented Data Analytics How AI is Transforming Business Insights,AI / computing,2 (final rules),True
+3,https://openalex.org/W7202307896,2026,AI / computing,Agentic Instruction Data Selection: Let DataMaster Interpret Your Intent,AI / computing,2 (final rules),True
+4,https://openalex.org/W4405469637,2024,AI / computing,LAW: Legal Agentic Workflows for Custody and Fund Services Contracts,AI / computing,2 (final rules),True
+5,https://openalex.org/W4417120993,2024,AI / computing,DIGITAL TWIN–DRIVEN 6G CAMPUS NETWORKS: INTELLIGENT FAULT RECOVERY AND ENERGY OPTIMIZATION,AI / computing,2 (final rules),True
+6,https://openalex.org/W4406459249,2024,AI / computing,An Agentic AI-based Multi-Agent Framework for Recommender Systems,AI / computing,2 (final rules),True
+7,https://openalex.org/W4379618610,2023,AI / computing,"Blaming yourself, your partner, or an unexpected event: Attribution biases and trust in a physical coordination task",AI / computing,2 (final rules),True
+8,https://openalex.org/W7168258586,2026,AI / computing,"Enterprise AI Governance Framework™: A governance reference model connecting policy, controls, evidence, review, escalation, and lifecycle accountability",AI / computing,2 (final rules),True
+9,https://openalex.org/W2894109391,2019,AI / computing,A New Privacy Paradox? Youth Agentic Practices of Privacy Management Despite “Nothing to Hide” Online,psychology / social science,2 (final rules),False
+10,https://openalex.org/W7241242605,2024,AI / computing,A Multi-Agent AI Architecture for Autonomous Deployment Orchestration and Continuous Delivery Intelligence in Enterprise Environments,AI / computing,2 (final rules),True
+11,https://openalex.org/W7239432493,2026,AI / computing,AI Search Methods: A Framework for Studying How AI Systems Search the Web,AI / computing,2 (final rules),True
+12,https://openalex.org/W4413222071,2025,AI / computing,"A Research Landscape of Agentic AI and Large Language Models: Applications, Challenges and Future Directions",AI / computing,2 (final rules),True
+13,https://openalex.org/W7160422889,2026,AI / computing,FreightBox Zero: Legal Gate Architecture for AI-Operated Regulated Entities,AI / computing,2 (final rules),True
+14,https://openalex.org/W7198931413,2026,AI / computing,The Dual-Framework AI Maturity Model: Aligning Internal Organisational Readiness with External Product Strategy,AI / computing,2 (final rules),True
+15,https://openalex.org/W7127440928,2026,AI / computing,Agentic PAL: Designing Human-Empowered AI Partnerships for Early Childhood Mathematics Learning,AI / computing,2 (final rules),True
+16,https://openalex.org/W7224861814,2026,AI / computing,HiPEAC Vision 2026,AI / computing,2 (final rules),True
+17,https://openalex.org/W2971204798,2019,AI / computing,Surveillance Entanglements: Digital Data Flows and Ageing Bodies in Motion in the Danish Welfare State,psychology / social science,2 (final rules),False
+18,https://openalex.org/W7236309125,2026,AI / computing,NexSight: Verifiable Tasks for Fine-Grained Agentic Long-Video Understanding,AI / computing,2 (final rules),True
+19,https://openalex.org/W4414954970,2025,AI / computing,Know your agent: Enabling autonomous financial services,AI / computing,2 (final rules),True
+20,https://openalex.org/W4415981229,2025,AI / computing,"Agentic-AI Healthcare: Multilingual, Privacy-First Framework with MCP Agents",AI / computing,2 (final rules),True
+21,https://openalex.org/W7224905317,2026,AI / computing,Efficient Agentic Audio-Visual Question Answering through Toolset Pruning and Modality Consolidation,AI / computing,2 (final rules),True
+22,https://openalex.org/W7248866362,2026,AI / computing,"AI-native research designs for OR and SCM: Trustworthy human–AI collaboration, hybrid analytics, and agent-reconstructable science",AI / computing,2 (final rules),True
+23,https://openalex.org/W7166820407,2026,AI / computing,LUMINA: Long-horizon Understanding for Multi-turn Interactive Agents,AI / computing,2 (final rules),True
+24,https://openalex.org/W7131365240,2024,AI / computing,TB-Free RTL Anomaly Detection for Early Chip Verification: A Reproducible Binary Benchmark and Baseline Study on CVDP,AI / computing,2 (final rules),True
+25,https://openalex.org/W2471023572,2016,psychology / social science,Theorizing as Practice: Engaging the Posthuman as Method of Inquiry and Pedagogic Practice within Contemporary Higher Education,psychology / social science,2 (final rules),True
+26,https://openalex.org/W4247743753,2016,psychology / social science,Academic Writing in the Flipped EFL Classroom: A Case Study on Student Engagement in Oman,psychology / social science,2 (final rules),True
+27,https://openalex.org/W4392693055,2024,psychology / social science,Graduate employability and international education: an exploration of foreign students’ experiences in China,psychology / social science,2 (final rules),True
+28,https://openalex.org/W2901890290,2012,psychology / social science,Gender Stereotyping in the Perception of Social Network Roles:Consequences for Individuals & Groups,psychology / social science,2 (final rules),True
+29,https://openalex.org/W2163738647,2010,psychology / social science,Commentary: Structure or agency? The importance of both for addressing social inequalities in health,psychology / social science,2 (final rules),True
+30,https://openalex.org/W2980423882,2018,psychology / social science,Bend de tree when-e young: cultural relevance in reading books,psychology / social science,2 (final rules),True
+31,https://openalex.org/W4388304811,2023,psychology / social science,"“Building Roots”—Developing Agency, Competence, and a Sense of Belonging through Education outside the Classroom",psychology / social science,2 (final rules),True
+32,https://openalex.org/W2097180192,2011,psychology / social science,The cultural production of the modern program evaluator in education,psychology / social science,2 (final rules),True
+33,https://openalex.org/W7242552114,2021,psychology / social science,Philanthropy and the socioeconomic development of Pakistan,psychology / social science,2 (final rules),True
+34,https://openalex.org/W2725099161,2015,psychology / social science,Mobilisational citizenship: identity and collective action in Santiago de Chile’s underprivileged neighbourhoods,psychology / social science,2 (final rules),True
+35,https://openalex.org/W2315326962,2006,psychology / social science,“Street Girl”: “New” sexual subjectivity in a NZ soap drama?,psychology / social science,2 (final rules),True
+36,https://openalex.org/W4254957270,2020,psychology / social science,Board 51: An Initial Step Toward Measuring First-Generation College Students’ Personal Agency: A Scale Validation,psychology / social science,2 (final rules),True
+37,https://openalex.org/W4391358638,2024,psychology / social science,Expanding the Health Narrative Frame,psychology / social science,2 (final rules),True
+38,https://openalex.org/W7112491521,2007,psychology / social science,Deprem yaşamış bireylerde psikolojik sağlamlığa etki eden faktörlerin incelenmesi : bir model test etme çalışması,psychology / social science,2 (final rules),True
+39,https://openalex.org/W2992674335,2019,psychology / social science,Examining teacher beliefs and agency upon implementation of culturally responsive pedagogy and the engineering design process,psychology / social science,2 (final rules),True
+40,https://openalex.org/W2019721838,2015,other / unclear,"Spatial relations, histories from below and the makings of agency: Reflections on The Making of the English Working Class at 50",psychology / social science,2 (final rules),True
+41,https://openalex.org/W4299126608,2017,psychology / social science,A framework for urban integration: the case of Buenos Aires,psychology / social science,2 (final rules),True
+42,https://openalex.org/W1600245649,2002,psychology / social science,Young queers getting together: moving beyond isolation and loneliness,psychology / social science,2 (final rules),True
+43,https://openalex.org/W124072119,2014,psychology / social science,"""If she's drunk, she's easy"" : femininity, binge drinking and music videos : a thesis presented in partial fulfilment of the requirements for the degree of Master of Science in Psychology at Massey University, Wellington, New Zealand",psychology / social science,2 (final rules),True
+44,https://openalex.org/W4200006810,2021,psychology / social science,Self and other reported workplace traits: A communal gap of men across occupations,psychology / social science,2 (final rules),True
+45,https://openalex.org/W2077705388,1992,psychology / social science,Human Agency and the Evolutionary Dynamics of Culture,psychology / social science,2 (final rules),True
+46,https://openalex.org/W2899608441,2017,psychology / social science,"Integrating Attitude, Knowledge and Skills in K-13 English Lessons: Explorations into Teachers’ Agentic Roles in Materials Development",psychology / social science,2 (final rules),True
+47,https://openalex.org/W4211040135,2012,psychology / social science,Familiar Languages,psychology / social science,2 (final rules),True
+48,https://openalex.org/W2590407371,2016,psychology / social science,The Self-determination Theory Approach to Understanding Engagement in Physical Education: Effects of Psychological Needs Satisfaction on Four Dimensions of Engagement,psychology / social science,2 (final rules),True
+49,https://openalex.org/W2999818166,2020,psychology / social science,Egyptian journalists and the struggle for change following the 2011 uprising: The ambiguous journalistic agency between change and conformity,psychology / social science,2 (final rules),True

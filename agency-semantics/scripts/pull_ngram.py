@@ -3,6 +3,7 @@
 smoothing=0, case_insensitive=true; we keep the '(All)' aggregate per phrase.
 Rate = occurrences per million n-grams of that length (Ngram's relative frequency × 1e6).
 Tokenisation: hyphens and French elisions are split ('self - determination', "d ' agir").
+Hyphenated words are queried unspaced (Ngram splits them itself; " - " is parsed as subtraction).
 4-grams such as "pouvoir d ' agir" return nothing (below Google's threshold) — logged as a gap.
 Output: data/clean/ngram.csv
 """
@@ -24,7 +25,7 @@ Q = [
     ("choice", "fr", "libre arbitre", "libre arbitre"), ("choice", "fr", "liberté de choix", "liberté de choix"),
     ("maturity", "de", "Mündigkeit", "Mündigkeit"), ("maturity", "en", "emancipation", "emancipation"),
     ("maturity", "fr", "émancipation", "émancipation"),
-    ("self-government", "en", "self-determination", "self - determination"), ("self-government", "de", "Selbstbestimmung", "Selbstbestimmung"),
+    ("self-government", "en", "self-determination", "self-determination"), ("self-government", "de", "Selbstbestimmung", "Selbstbestimmung"),
     ("self-government", "fr", "autodétermination", "autodétermination"),
     ("autonomy", "en", "autonomy", "autonomy"), ("autonomy", "de", "Autonomie", "Autonomie"), ("autonomy", "fr", "autonomie", "autonomie"),
     ("co-decision", "en", "co-determination", "co-determination"), ("co-decision", "en", "codetermination", "codetermination"),
@@ -59,7 +60,7 @@ def main():
     for concept, lang, term, q in Q:
         d = get("ngram", "https://books.google.com/ngrams/json",
                 {"content": q, "corpus": lang, "year_start": 1800, "year_end": 2022, "smoothing": 0, "case_insensitive": "true"},
-                min_interval=1.5)
+                min_interval=1.5, space20=" - " in q)
         ser = [x for x in d if x["ngram"].endswith("(All)")] or d
         if not ser:
             print("EMPTY", lang, q)

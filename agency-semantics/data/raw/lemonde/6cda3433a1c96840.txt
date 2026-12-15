@@ -1,0 +1,126 @@
+n,annee,gram,total
+1.0,1968,intelligence artificielle,13951527
+1.0,1968,l'intelligence artificielle,13951527
+1.0,1970,intelligence artificielle,15606086
+1.0,1970,l'intelligence artificielle,15606086
+1.0,1975,intelligence artificielle,14690738
+1.0,1975,l'intelligence artificielle,14690738
+1.0,1978,intelligence artificielle,15640077
+4.0,1979,intelligence artificielle,16559913
+5.0,1979,l'intelligence artificielle,16559913
+5.0,1980,intelligence artificielle,17267908
+8.0,1980,l'intelligence artificielle,17267908
+6.0,1981,intelligence artificielle,16287758
+5.0,1981,l'intelligence artificielle,16287758
+5.0,1982,intelligence artificielle,16942775
+12.0,1982,l'intelligence artificielle,16942775
+12.0,1983,intelligence artificielle,14932782
+19.0,1983,l'intelligence artificielle,14932782
+8.0,1984,intelligence artificielle,14766108
+28.0,1984,l'intelligence artificielle,14766108
+17.0,1985,intelligence artificielle,13898030
+57.0,1985,l'intelligence artificielle,13898030
+10.0,1986,intelligence artificielle,14028071
+45.0,1986,l'intelligence artificielle,14028071
+20.0,1987,intelligence artificielle,15262225
+38.0,1987,l'intelligence artificielle,15262225
+23.0,1988,intelligence artificielle,15868588
+43.0,1988,l'intelligence artificielle,15868588
+16.0,1989,intelligence artificielle,16440016
+37.0,1989,l'intelligence artificielle,16440016
+15.0,1990,intelligence artificielle,15502385
+38.0,1990,l'intelligence artificielle,15502385
+6.0,1991,intelligence artificielle,15917477
+15.0,1991,l'intelligence artificielle,15917477
+6.0,1992,intelligence artificielle,16472976
+23.0,1992,l'intelligence artificielle,16472976
+7.0,1993,intelligence artificielle,17268917
+20.0,1993,l'intelligence artificielle,17268917
+3.0,1994,intelligence artificielle,17501319
+2.0,1994,l'intelligence artificielle,17501319
+10.0,1995,intelligence artificielle,16938925
+14.0,1995,l'intelligence artificielle,16938925
+6.0,1996,intelligence artificielle,18192837
+11.0,1996,l'intelligence artificielle,18192837
+6.0,1997,intelligence artificielle,23773238
+18.0,1997,l'intelligence artificielle,23773238
+2.0,1998,intelligence artificielle,20501604
+13.0,1998,l'intelligence artificielle,20501604
+17.0,1999,intelligence artificielle,20424026
+53.0,1999,l'intelligence artificielle,20424026
+45.0,2000,intelligence artificielle,26824739
+97.0,2000,l'intelligence artificielle,26824739
+67.0,2001,intelligence artificielle,45997667
+93.0,2001,l'intelligence artificielle,45997667
+13.0,2002,intelligence artificielle,38182257
+23.0,2002,l'intelligence artificielle,38182257
+2.0,2003,intelligence artificielle,23082207
+10.0,2003,l'intelligence artificielle,23082207
+4.0,2004,intelligence artificielle,23272741
+8.0,2004,l'intelligence artificielle,23272741
+8.0,2005,intelligence artificielle,30143550
+3.0,2005,l'intelligence artificielle,30143550
+2.0,2006,intelligence artificielle,24318601
+11.0,2006,l'intelligence artificielle,24318601
+7.0,2007,intelligence artificielle,19467492
+8.0,2007,l'intelligence artificielle,19467492
+7.0,2008,intelligence artificielle,18947867
+10.0,2008,l'intelligence artificielle,18947867
+10.0,2009,intelligence artificielle,19499464
+10.0,2009,l'intelligence artificielle,19499464
+7.0,2010,intelligence artificielle,23056413
+29.0,2010,l'intelligence artificielle,23056413
+19.0,2011,intelligence artificielle,26891637
+28.0,2011,l'intelligence artificielle,26891637
+10.0,2012,intelligence artificielle,29708253
+26.0,2012,l'intelligence artificielle,29708253
+11.0,2013,intelligence artificielle,26617646
+32.0,2013,l'intelligence artificielle,26617646
+24.0,2014,intelligence artificielle,22098064
+41.0,2014,l'intelligence artificielle,22098064
+42.0,2015,intelligence artificielle,14858631
+104.0,2015,l'intelligence artificielle,14858631
+96.0,2016,intelligence artificielle,20378646
+285.0,2016,l'intelligence artificielle,20378646
+185.0,2017,intelligence artificielle,28170482
+728.0,2017,l'intelligence artificielle,28170482
+298.0,2018,intelligence artificielle,27417502
+953.0,2018,l'intelligence artificielle,27417502
+182.0,2019,intelligence artificielle,26542499
+727.0,2019,l'intelligence artificielle,26542499
+94.0,2020,intelligence artificielle,26459446
+362.0,2020,l'intelligence artificielle,26459446
+78.0,2021,intelligence artificielle,27070670
+366.0,2021,l'intelligence artificielle,27070670
+104.0,2022,intelligence artificielle,31029690
+351.0,2022,l'intelligence artificielle,31029690
+2.0,1967,l'intelligence artificielle,12916649
+1.0,1971,l'intelligence artificielle,15092446
+1.0,1972,l'intelligence artificielle,13763346
+5.0,1974,l'intelligence artificielle,15157352
+2.0,1976,l'intelligence artificielle,15080640
+2.0,1977,l'intelligence artificielle,15755923
+0.0,1945,,3683593
+0.0,1946,,5141374
+0.0,1947,,4629984
+0.0,1948,,5455432
+0.0,1949,,6158580
+0.0,1950,,7032850
+0.0,1951,,7067246
+0.0,1952,,8081859
+0.0,1953,,8408929
+0.0,1954,,9212921
+0.0,1955,,8925188
+0.0,1956,,8980495
+0.0,1957,,8934742
+0.0,1958,,8857382
+0.0,1959,,8792119
+0.0,1960,,9071289
+0.0,1961,,9077377
+0.0,1962,,10419574
+0.0,1963,,10639049
+0.0,1964,,11165044
+0.0,1965,,11175232
+0.0,1966,,11457551
+0.0,1969,,15138438
+0.0,1973,,15254269

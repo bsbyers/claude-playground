@@ -1,0 +1,3322 @@
+concept,lang,term,year,per_million
+capacity,en,agency,1900,24.992992401731698
+capacity,en,agency,1901,25.101928694551415
+capacity,en,agency,1902,25.602217360157223
+capacity,en,agency,1903,27.299979670154332
+capacity,en,agency,1904,28.609305474135613
+capacity,en,agency,1905,29.646740474231773
+capacity,en,agency,1906,30.323851990005092
+capacity,en,agency,1907,31.039266706102875
+capacity,en,agency,1908,31.94630518764859
+capacity,en,agency,1909,32.152834594586146
+capacity,en,agency,1910,32.158922176027396
+capacity,en,agency,1911,33.463275815180666
+capacity,en,agency,1912,35.186188762338645
+capacity,en,agency,1913,37.910365473634954
+capacity,en,agency,1914,38.54003969006962
+capacity,en,agency,1915,39.73075146691587
+capacity,en,agency,1916,39.79160601406267
+capacity,en,agency,1917,40.66979945624207
+capacity,en,agency,1918,41.500777127538115
+capacity,en,agency,1919,42.789504288653916
+capacity,en,agency,1920,43.41225252204919
+capacity,en,agency,1921,43.42630187539887
+capacity,en,agency,1922,43.46732629619451
+capacity,en,agency,1923,44.062659383385665
+capacity,en,agency,1924,44.7818003987549
+capacity,en,agency,1925,46.28227996396339
+capacity,en,agency,1926,47.11343456850295
+capacity,en,agency,1927,47.88348884704012
+capacity,en,agency,1928,49.422280466023444
+capacity,en,agency,1929,51.72874748584494
+capacity,en,agency,1930,53.59202622085234
+capacity,en,agency,1931,54.214808249434164
+capacity,en,agency,1932,54.94082657028776
+capacity,en,agency,1933,56.00204012831215
+capacity,en,agency,1934,57.67464843695521
+capacity,en,agency,1935,67.7181954861957
+capacity,en,agency,1936,98.88591660953591
+capacity,en,agency,1937,101.402217518425
+capacity,en,agency,1938,99.57476995454499
+capacity,en,agency,1939,76.08532323585827
+capacity,en,agency,1940,84.29824727993844
+capacity,en,agency,1941,87.55949652503038
+capacity,en,agency,1942,96.75972306195935
+capacity,en,agency,1943,99.18392082394757
+capacity,en,agency,1944,104.0030281688059
+capacity,en,agency,1945,102.69609941778123
+capacity,en,agency,1946,102.08260941881969
+capacity,en,agency,1947,98.51443127470439
+capacity,en,agency,1948,97.21486578609154
+capacity,en,agency,1949,95.29002493327555
+capacity,en,agency,1950,97.7577529612412
+capacity,en,agency,1951,94.81804413400313
+capacity,en,agency,1952,98.91539348481452
+capacity,en,agency,1953,96.89593071736623
+capacity,en,agency,1954,99.62627013702468
+capacity,en,agency,1955,95.2363371923189
+capacity,en,agency,1956,97.03229152120223
+capacity,en,agency,1957,95.75828641868641
+capacity,en,agency,1958,98.5836614833165
+capacity,en,agency,1959,95.56091940945976
+capacity,en,agency,1960,96.0594675031105
+capacity,en,agency,1961,95.39047776775665
+capacity,en,agency,1962,97.92794291231532
+capacity,en,agency,1963,98.1870529756651
+capacity,en,agency,1964,99.00977533464084
+capacity,en,agency,1965,97.14964081946009
+capacity,en,agency,1966,100.31196577429955
+capacity,en,agency,1967,97.33728500263088
+capacity,en,agency,1968,99.62876303788958
+capacity,en,agency,1969,96.69668671700992
+capacity,en,agency,1970,104.83800170670021
+capacity,en,agency,1971,109.07839877331385
+capacity,en,agency,1972,117.61599639881216
+capacity,en,agency,1973,121.92387122655911
+capacity,en,agency,1974,129.30711321572593
+capacity,en,agency,1975,140.15406709838587
+capacity,en,agency,1976,147.8301535344402
+capacity,en,agency,1977,150.77215492294292
+capacity,en,agency,1978,147.49755742537081
+capacity,en,agency,1979,143.44775623060963
+capacity,en,agency,1980,137.65996906512737
+capacity,en,agency,1981,130.37085964581635
+capacity,en,agency,1982,126.63427199022595
+capacity,en,agency,1983,125.5443219330861
+capacity,en,agency,1984,124.54887689105261
+capacity,en,agency,1985,121.5646587915178
+capacity,en,agency,1986,120.87328283412585
+capacity,en,agency,1987,121.50834673573785
+capacity,en,agency,1988,123.13048473894482
+capacity,en,agency,1989,122.91368842851786
+capacity,en,agency,1990,123.40991711875158
+capacity,en,agency,1991,123.30018163556748
+capacity,en,agency,1992,123.97900831283512
+capacity,en,agency,1993,124.2877055285541
+capacity,en,agency,1994,124.96055647928777
+capacity,en,agency,1995,122.43981083568183
+capacity,en,agency,1996,120.08477608240615
+capacity,en,agency,1997,117.49905752102968
+capacity,en,agency,1998,118.11734070612164
+capacity,en,agency,1999,116.1939272659428
+capacity,en,agency,2000,112.88249194286425
+capacity,en,agency,2001,106.12412376234322
+capacity,en,agency,2002,100.72078868138152
+capacity,en,agency,2003,96.7463522588465
+capacity,en,agency,2004,95.68545392702141
+capacity,en,agency,2005,94.23074609382864
+capacity,en,agency,2006,91.38100214291929
+capacity,en,agency,2007,88.99119140283464
+capacity,en,agency,2008,83.75287918695186
+capacity,en,agency,2009,79.5106510042253
+capacity,en,agency,2010,70.15434318785596
+capacity,en,agency,2011,61.53483739419416
+capacity,en,agency,2012,54.893765386464
+capacity,en,agency,2013,51.24007153285704
+capacity,en,agency,2014,50.5471091392593
+capacity,en,agency,2015,50.216197951186615
+capacity,en,agency,2016,50.38626187306439
+capacity,en,agency,2017,52.02317044014984
+capacity,en,agency,2018,51.71488559084734
+capacity,en,agency,2019,49.46306467385267
+capacity,en,agency,2020,47.09986169836149
+capacity,en,agency,2021,43.578679628576936
+capacity,en,agency,2022,44.301192015242314
+capacity,de,Handlungsfähigkeit,1900,0.49989903058711427
+capacity,de,Handlungsfähigkeit,1901,0.4957203356414918
+capacity,de,Handlungsfähigkeit,1902,0.5109027665465652
+capacity,de,Handlungsfähigkeit,1903,0.4831588113855348
+capacity,de,Handlungsfähigkeit,1904,0.5503904859094354
+capacity,de,Handlungsfähigkeit,1905,0.48967664271574535
+capacity,de,Handlungsfähigkeit,1906,0.47143191215607644
+capacity,de,Handlungsfähigkeit,1907,0.44729724322604497
+capacity,de,Handlungsfähigkeit,1908,0.45959469541223535
+capacity,de,Handlungsfähigkeit,1909,0.42509435032219334
+capacity,de,Handlungsfähigkeit,1910,0.43075788313159014
+capacity,de,Handlungsfähigkeit,1911,0.45922632177508577
+capacity,de,Handlungsfähigkeit,1912,0.4539088154971911
+capacity,de,Handlungsfähigkeit,1913,0.46175365651472206
+capacity,de,Handlungsfähigkeit,1914,0.4786558789141951
+capacity,de,Handlungsfähigkeit,1915,0.590241948798346
+capacity,de,Handlungsfähigkeit,1916,0.5438203936058982
+capacity,de,Handlungsfähigkeit,1917,0.5175714121360049
+capacity,de,Handlungsfähigkeit,1918,0.4497287899122662
+capacity,de,Handlungsfähigkeit,1919,0.3968855975718572
+capacity,de,Handlungsfähigkeit,1920,0.3164670592248341
+capacity,de,Handlungsfähigkeit,1921,0.24298210182793756
+capacity,de,Handlungsfähigkeit,1922,0.23614609802787465
+capacity,de,Handlungsfähigkeit,1923,0.2760537687514681
+capacity,de,Handlungsfähigkeit,1924,0.2645728717961166
+capacity,de,Handlungsfähigkeit,1925,0.2807900237507727
+capacity,de,Handlungsfähigkeit,1926,0.2794246383904426
+capacity,de,Handlungsfähigkeit,1927,0.35585332003318365
+capacity,de,Handlungsfähigkeit,1928,0.4397746522499801
+capacity,de,Handlungsfähigkeit,1929,0.41935999769056775
+capacity,de,Handlungsfähigkeit,1930,0.43596608771216205
+capacity,de,Handlungsfähigkeit,1931,0.3800590980077936
+capacity,de,Handlungsfähigkeit,1932,0.40525103876346913
+capacity,de,Handlungsfähigkeit,1933,0.40977760307203676
+capacity,de,Handlungsfähigkeit,1934,0.42324280928133584
+capacity,de,Handlungsfähigkeit,1935,0.3859559493853599
+capacity,de,Handlungsfähigkeit,1936,0.35002804614029737
+capacity,de,Handlungsfähigkeit,1937,0.2958636597938379
+capacity,de,Handlungsfähigkeit,1938,0.29003517596863176
+capacity,de,Handlungsfähigkeit,1939,0.22702448300900466
+capacity,de,Handlungsfähigkeit,1940,0.2605507663511196
+capacity,de,Handlungsfähigkeit,1941,0.2794070417625841
+capacity,de,Handlungsfähigkeit,1942,0.2872667339189523
+capacity,de,Handlungsfähigkeit,1943,0.41047494884575514
+capacity,de,Handlungsfähigkeit,1944,0.5044250978395818
+capacity,de,Handlungsfähigkeit,1945,0.538006478922881
+capacity,de,Handlungsfähigkeit,1946,0.4056846139762389
+capacity,de,Handlungsfähigkeit,1947,0.5320677419392201
+capacity,de,Handlungsfähigkeit,1948,0.524261794569251
+capacity,de,Handlungsfähigkeit,1949,0.5222358303210346
+capacity,de,Handlungsfähigkeit,1950,0.30423437817154536
+capacity,de,Handlungsfähigkeit,1951,0.31106329834162944
+capacity,de,Handlungsfähigkeit,1952,0.3266376225422954
+capacity,de,Handlungsfähigkeit,1953,0.37450521643093504
+capacity,de,Handlungsfähigkeit,1954,0.3871369150994692
+capacity,de,Handlungsfähigkeit,1955,0.3608792034833403
+capacity,de,Handlungsfähigkeit,1956,0.28521784941245193
+capacity,de,Handlungsfähigkeit,1957,0.26141147237609025
+capacity,de,Handlungsfähigkeit,1958,0.26143256505924595
+capacity,de,Handlungsfähigkeit,1959,0.2972365431748909
+capacity,de,Handlungsfähigkeit,1960,0.30356941051653163
+capacity,de,Handlungsfähigkeit,1961,0.3127359175699358
+capacity,de,Handlungsfähigkeit,1962,0.31338299092779437
+capacity,de,Handlungsfähigkeit,1963,0.37175915594082426
+capacity,de,Handlungsfähigkeit,1964,0.3894906303406978
+capacity,de,Handlungsfähigkeit,1965,0.4199703235914971
+capacity,de,Handlungsfähigkeit,1966,0.4529706102429642
+capacity,de,Handlungsfähigkeit,1967,0.5271056905398196
+capacity,de,Handlungsfähigkeit,1968,0.5763679426692054
+capacity,de,Handlungsfähigkeit,1969,0.5799665406813758
+capacity,de,Handlungsfähigkeit,1970,0.6035783822374203
+capacity,de,Handlungsfähigkeit,1971,0.6347469782378804
+capacity,de,Handlungsfähigkeit,1972,0.6500236266656263
+capacity,de,Handlungsfähigkeit,1973,0.6647284435112865
+capacity,de,Handlungsfähigkeit,1974,0.7387197668943616
+capacity,de,Handlungsfähigkeit,1975,0.9583609156815776
+capacity,de,Handlungsfähigkeit,1976,1.0347696963175501
+capacity,de,Handlungsfähigkeit,1977,1.1352447021698946
+capacity,de,Handlungsfähigkeit,1978,1.0387091191425373
+capacity,de,Handlungsfähigkeit,1979,1.1095626982945046
+capacity,de,Handlungsfähigkeit,1980,1.129369212797086
+capacity,de,Handlungsfähigkeit,1981,1.1948930516147982
+capacity,de,Handlungsfähigkeit,1982,1.3102989650700299
+capacity,de,Handlungsfähigkeit,1983,1.3110072766645924
+capacity,de,Handlungsfähigkeit,1984,1.3312127296790284
+capacity,de,Handlungsfähigkeit,1985,1.313346604248089
+capacity,de,Handlungsfähigkeit,1986,1.3780235577076638
+capacity,de,Handlungsfähigkeit,1987,1.4492820349746676
+capacity,de,Handlungsfähigkeit,1988,1.4249580450413173
+capacity,de,Handlungsfähigkeit,1989,1.494920687091413
+capacity,de,Handlungsfähigkeit,1990,1.5153031997690765
+capacity,de,Handlungsfähigkeit,1991,1.6551988431534603
+capacity,de,Handlungsfähigkeit,1992,1.7529616844202955
+capacity,de,Handlungsfähigkeit,1993,1.8779824679608186
+capacity,de,Handlungsfähigkeit,1994,1.9100454024349272
+capacity,de,Handlungsfähigkeit,1995,1.9042036291105902
+capacity,de,Handlungsfähigkeit,1996,1.9601129345181434
+capacity,de,Handlungsfähigkeit,1997,2.0738745873753275
+capacity,de,Handlungsfähigkeit,1998,2.2378058785836132
+capacity,de,Handlungsfähigkeit,1999,2.3959432015607796
+capacity,de,Handlungsfähigkeit,2000,2.5693780864033404
+capacity,de,Handlungsfähigkeit,2001,2.5933311209221563
+capacity,de,Handlungsfähigkeit,2002,2.633739819420574
+capacity,de,Handlungsfähigkeit,2003,2.667361131303281
+capacity,de,Handlungsfähigkeit,2004,2.7818949736394907
+capacity,de,Handlungsfähigkeit,2005,2.7919120315263632
+capacity,de,Handlungsfähigkeit,2006,2.8485500816928986
+capacity,de,Handlungsfähigkeit,2007,2.9581742137241296
+capacity,de,Handlungsfähigkeit,2008,3.0733653735570687
+capacity,de,Handlungsfähigkeit,2009,3.095551258103235
+capacity,de,Handlungsfähigkeit,2010,2.903333686872974
+capacity,de,Handlungsfähigkeit,2011,2.637712098296774
+capacity,de,Handlungsfähigkeit,2012,2.4186260546195846
+capacity,de,Handlungsfähigkeit,2013,2.4111987252754354
+capacity,de,Handlungsfähigkeit,2014,2.386764387981207
+capacity,de,Handlungsfähigkeit,2015,2.2813097312705346
+capacity,de,Handlungsfähigkeit,2016,2.1511090866344063
+capacity,de,Handlungsfähigkeit,2017,2.196770600907764
+capacity,de,Handlungsfähigkeit,2018,2.261090356873533
+capacity,de,Handlungsfähigkeit,2019,2.3350596941954884
+capacity,de,Handlungsfähigkeit,2020,2.243141568047946
+capacity,de,Handlungsfähigkeit,2021,2.199277314041126
+capacity,de,Handlungsfähigkeit,2022,2.103308304635121
+capacity,fr,agentivité,1900,0.0
+capacity,fr,agentivité,1901,0.0
+capacity,fr,agentivité,1902,0.0
+capacity,fr,agentivité,1903,0.0
+capacity,fr,agentivité,1904,0.0
+capacity,fr,agentivité,1905,0.0
+capacity,fr,agentivité,1906,0.0
+capacity,fr,agentivité,1907,0.0
+capacity,fr,agentivité,1908,0.0
+capacity,fr,agentivité,1909,0.0
+capacity,fr,agentivité,1910,0.0
+capacity,fr,agentivité,1911,0.0
+capacity,fr,agentivité,1912,0.0
+capacity,fr,agentivité,1913,0.0
+capacity,fr,agentivité,1914,0.0
+capacity,fr,agentivité,1915,0.0
+capacity,fr,agentivité,1916,0.0
+capacity,fr,agentivité,1917,0.0
+capacity,fr,agentivité,1918,0.0
+capacity,fr,agentivité,1919,0.0
+capacity,fr,agentivité,1920,0.0
+capacity,fr,agentivité,1921,0.0
+capacity,fr,agentivité,1922,0.0
+capacity,fr,agentivité,1923,0.0
+capacity,fr,agentivité,1924,0.0
+capacity,fr,agentivité,1925,0.0
+capacity,fr,agentivité,1926,0.0
+capacity,fr,agentivité,1927,0.0
+capacity,fr,agentivité,1928,0.0
+capacity,fr,agentivité,1929,0.0
+capacity,fr,agentivité,1930,0.0
+capacity,fr,agentivité,1931,0.0
+capacity,fr,agentivité,1932,0.0002860061446933333
+capacity,fr,agentivité,1933,0.0002860061446933333
+capacity,fr,agentivité,1934,0.0002860061446933333
+capacity,fr,agentivité,1935,0.0
+capacity,fr,agentivité,1936,0.0
+capacity,fr,agentivité,1937,0.0
+capacity,fr,agentivité,1938,0.0
+capacity,fr,agentivité,1939,0.0
+capacity,fr,agentivité,1940,0.0014171564662509
+capacity,fr,agentivité,1941,0.0014171564662509
+capacity,fr,agentivité,1942,0.0014171564662509
+capacity,fr,agentivité,1943,0.0
+capacity,fr,agentivité,1944,0.0
+capacity,fr,agentivité,1945,0.0
+capacity,fr,agentivité,1946,0.0
+capacity,fr,agentivité,1947,0.0
+capacity,fr,agentivité,1948,0.0
+capacity,fr,agentivité,1949,0.0
+capacity,fr,agentivité,1950,0.0
+capacity,fr,agentivité,1951,0.0
+capacity,fr,agentivité,1952,0.0
+capacity,fr,agentivité,1953,0.0
+capacity,fr,agentivité,1954,0.0
+capacity,fr,agentivité,1955,0.0
+capacity,fr,agentivité,1956,0.0006236920609599667
+capacity,fr,agentivité,1957,0.0006236920609599667
+capacity,fr,agentivité,1958,0.0006236920609599667
+capacity,fr,agentivité,1959,0.0
+capacity,fr,agentivité,1960,0.0
+capacity,fr,agentivité,1961,0.0
+capacity,fr,agentivité,1962,0.0
+capacity,fr,agentivité,1963,0.0010442215240639332
+capacity,fr,agentivité,1964,0.0018231925598872999
+capacity,fr,agentivité,1965,0.0018231925598872999
+capacity,fr,agentivité,1966,0.0007789710358233667
+capacity,fr,agentivité,1967,0.0001613772449005
+capacity,fr,agentivité,1968,0.0001613772449005
+capacity,fr,agentivité,1969,0.0001613772449005
+capacity,fr,agentivité,1970,0.0
+capacity,fr,agentivité,1971,0.0
+capacity,fr,agentivité,1972,0.0
+capacity,fr,agentivité,1973,0.0001996492230797
+capacity,fr,agentivité,1974,0.0009979503519848335
+capacity,fr,agentivité,1975,0.0013982038860049333
+capacity,fr,agentivité,1976,0.0022108493554403
+capacity,fr,agentivité,1977,0.0018173979358474665
+capacity,fr,agentivité,1978,0.001806933417706533
+capacity,fr,agentivité,1979,0.0040889520658282
+capacity,fr,agentivité,1980,0.0062585473100303
+capacity,fr,agentivité,1981,0.014031639035868168
+capacity,fr,agentivité,1982,0.020343056757650833
+capacity,fr,agentivité,1983,0.02336133127685727
+capacity,fr,agentivité,1984,0.01798053828050423
+capacity,fr,agentivité,1985,0.015073870152093565
+capacity,fr,agentivité,1986,0.018869862117298866
+capacity,fr,agentivité,1987,0.025475229037397133
+capacity,fr,agentivité,1988,0.03319734324473223
+capacity,fr,agentivité,1989,0.04542107912008927
+capacity,fr,agentivité,1990,0.053046706360859695
+capacity,fr,agentivité,1991,0.04444226327689663
+capacity,fr,agentivité,1992,0.028785418382248865
+capacity,fr,agentivité,1993,0.017846689533603365
+capacity,fr,agentivité,1994,0.017211865488420065
+capacity,fr,agentivité,1995,0.01644999769734307
+capacity,fr,agentivité,1996,0.0412679596791439
+capacity,fr,agentivité,1997,0.04367114740203937
+capacity,fr,agentivité,1998,0.054062866461368465
+capacity,fr,agentivité,1999,0.03449138236133464
+capacity,fr,agentivité,2000,0.0392149105595448
+capacity,fr,agentivité,2001,0.04037734798364073
+capacity,fr,agentivité,2002,0.04184995157826183
+capacity,fr,agentivité,2003,0.04455841031332967
+capacity,fr,agentivité,2004,0.058528215514848804
+capacity,fr,agentivité,2005,0.061476566097044306
+capacity,fr,agentivité,2006,0.060513550226293206
+capacity,fr,agentivité,2007,0.039360952848917635
+capacity,fr,agentivité,2008,0.03855553291446743
+capacity,fr,agentivité,2009,0.0471606340646246
+capacity,fr,agentivité,2010,0.057484335939476404
+capacity,fr,agentivité,2011,0.06826676396398661
+capacity,fr,agentivité,2012,0.059047187750404996
+capacity,fr,agentivité,2013,0.05598766002664247
+capacity,fr,agentivité,2014,0.05758129447327077
+capacity,fr,agentivité,2015,0.06805303485550117
+capacity,fr,agentivité,2016,0.07553673444145774
+capacity,fr,agentivité,2017,0.08254607414270863
+capacity,fr,agentivité,2018,0.09838336079148742
+capacity,fr,agentivité,2019,0.12222171752451767
+capacity,fr,agentivité,2020,0.13840939923811146
+capacity,fr,agentivité,2021,0.1502417149209141
+capacity,fr,agentivité,2022,0.15313557827356655
+choice,en,freedom of choice,1900,0.11857739582824911
+choice,en,freedom of choice,1901,0.11738501779397682
+choice,en,freedom of choice,1902,0.1174989556670021
+choice,en,freedom of choice,1903,0.12851638043117242
+choice,en,freedom of choice,1904,0.1343947108276936
+choice,en,freedom of choice,1905,0.13258480700828462
+choice,en,freedom of choice,1906,0.12436963763943576
+choice,en,freedom of choice,1907,0.11827240066486493
+choice,en,freedom of choice,1908,0.11824789072449136
+choice,en,freedom of choice,1909,0.1283959061385934
+choice,en,freedom of choice,1910,0.14214369469430402
+choice,en,freedom of choice,1911,0.1491035523937256
+choice,en,freedom of choice,1912,0.14937728000837439
+choice,en,freedom of choice,1913,0.14912408587604745
+choice,en,freedom of choice,1914,0.1533906180961608
+choice,en,freedom of choice,1915,0.15336062791915236
+choice,en,freedom of choice,1916,0.15898837931368107
+choice,en,freedom of choice,1917,0.16215006944560645
+choice,en,freedom of choice,1918,0.16861108150430695
+choice,en,freedom of choice,1919,0.17229179561743338
+choice,en,freedom of choice,1920,0.1707321522353977
+choice,en,freedom of choice,1921,0.16346253576641578
+choice,en,freedom of choice,1922,0.1602300609693241
+choice,en,freedom of choice,1923,0.1667832614747159
+choice,en,freedom of choice,1924,0.1849101613123534
+choice,en,freedom of choice,1925,0.19330407237857128
+choice,en,freedom of choice,1926,0.20106447293222193
+choice,en,freedom of choice,1927,0.21308592598282913
+choice,en,freedom of choice,1928,0.21485398188821514
+choice,en,freedom of choice,1929,0.224511434244549
+choice,en,freedom of choice,1930,0.21458117988500572
+choice,en,freedom of choice,1931,0.22150800116823202
+choice,en,freedom of choice,1932,0.22509855949111776
+choice,en,freedom of choice,1933,0.26762392808336405
+choice,en,freedom of choice,1934,0.3140040321369941
+choice,en,freedom of choice,1935,0.35666557129017856
+choice,en,freedom of choice,1936,0.35593774204885814
+choice,en,freedom of choice,1937,0.34747212106685704
+choice,en,freedom of choice,1938,0.3695290561600561
+choice,en,freedom of choice,1939,0.3969958403959861
+choice,en,freedom of choice,1940,0.42047068851691627
+choice,en,freedom of choice,1941,0.412824305550304
+choice,en,freedom of choice,1942,0.4638415068564105
+choice,en,freedom of choice,1943,0.5402520759090201
+choice,en,freedom of choice,1944,0.5929007217640262
+choice,en,freedom of choice,1945,0.6199270966613287
+choice,en,freedom of choice,1946,0.6208920492837647
+choice,en,freedom of choice,1947,0.6332108416680823
+choice,en,freedom of choice,1948,0.6113722376410724
+choice,en,freedom of choice,1949,0.5941871400345448
+choice,en,freedom of choice,1950,0.5888618277508084
+choice,en,freedom of choice,1951,0.623093357736415
+choice,en,freedom of choice,1952,0.6669027628585419
+choice,en,freedom of choice,1953,0.6937215364030691
+choice,en,freedom of choice,1954,0.6755165612183182
+choice,en,freedom of choice,1955,0.66355894965305
+choice,en,freedom of choice,1956,0.6615358842711657
+choice,en,freedom of choice,1957,0.7252034440301721
+choice,en,freedom of choice,1958,0.7764643851238909
+choice,en,freedom of choice,1959,0.8349741668102021
+choice,en,freedom of choice,1960,0.8784049822819587
+choice,en,freedom of choice,1961,0.9035839050527961
+choice,en,freedom of choice,1962,0.9066064643944993
+choice,en,freedom of choice,1963,0.88752025068084
+choice,en,freedom of choice,1964,0.9278306936944906
+choice,en,freedom of choice,1965,1.0454199468624505
+choice,en,freedom of choice,1966,1.1312462123644338
+choice,en,freedom of choice,1967,1.112783056219276
+choice,en,freedom of choice,1968,1.131296839901319
+choice,en,freedom of choice,1969,1.1489536953003994
+choice,en,freedom of choice,1970,1.1687696809745127
+choice,en,freedom of choice,1971,1.1108919084253561
+choice,en,freedom of choice,1972,1.040046283961223
+choice,en,freedom of choice,1973,1.0605742630208823
+choice,en,freedom of choice,1974,1.0204855375173238
+choice,en,freedom of choice,1975,1.0194779394799107
+choice,en,freedom of choice,1976,1.0000275445463485
+choice,en,freedom of choice,1977,0.9859685874830104
+choice,en,freedom of choice,1978,0.9503573107870015
+choice,en,freedom of choice,1979,0.8973027807492503
+choice,en,freedom of choice,1980,0.8797174318962245
+choice,en,freedom of choice,1981,0.8504052023984113
+choice,en,freedom of choice,1982,0.8355201408169477
+choice,en,freedom of choice,1983,0.8294818259618753
+choice,en,freedom of choice,1984,0.8167049140884545
+choice,en,freedom of choice,1985,0.7952253107216626
+choice,en,freedom of choice,1986,0.7573030131301691
+choice,en,freedom of choice,1987,0.7534577851885568
+choice,en,freedom of choice,1988,0.7476109955597184
+choice,en,freedom of choice,1989,0.7520920927798583
+choice,en,freedom of choice,1990,0.7466149196851587
+choice,en,freedom of choice,1991,0.7556598658001642
+choice,en,freedom of choice,1992,0.755263621091823
+choice,en,freedom of choice,1993,0.7392129325704823
+choice,en,freedom of choice,1994,0.7038739680253111
+choice,en,freedom of choice,1995,0.6608745782265187
+choice,en,freedom of choice,1996,0.6574637619651454
+choice,en,freedom of choice,1997,0.6485091336473624
+choice,en,freedom of choice,1998,0.6438678256450817
+choice,en,freedom of choice,1999,0.6346422360368568
+choice,en,freedom of choice,2000,0.6139719486026226
+choice,en,freedom of choice,2001,0.6293476039684331
+choice,en,freedom of choice,2002,0.6267156509332886
+choice,en,freedom of choice,2003,0.6487643720506919
+choice,en,freedom of choice,2004,0.6519224401366671
+choice,en,freedom of choice,2005,0.6457885952127854
+choice,en,freedom of choice,2006,0.6271030523810154
+choice,en,freedom of choice,2007,0.6049699575842725
+choice,en,freedom of choice,2008,0.6188643462586018
+choice,en,freedom of choice,2009,0.6287170032671466
+choice,en,freedom of choice,2010,0.6244280798886614
+choice,en,freedom of choice,2011,0.5954075125193249
+choice,en,freedom of choice,2012,0.5951472083452759
+choice,en,freedom of choice,2013,0.5931710762643871
+choice,en,freedom of choice,2014,0.5919432507252297
+choice,en,freedom of choice,2015,0.6022464523064892
+choice,en,freedom of choice,2016,0.6128247859750006
+choice,en,freedom of choice,2017,0.6311784565849373
+choice,en,freedom of choice,2018,0.6188240415557397
+choice,en,freedom of choice,2019,0.5916943772732904
+choice,en,freedom of choice,2020,0.5958705500871039
+choice,en,freedom of choice,2021,0.5584844682491227
+choice,en,freedom of choice,2022,0.5722975388519624
+choice,de,Entscheidungsfreiheit,1900,0.0027266562341310002
+choice,de,Entscheidungsfreiheit,1901,0.0020369081976667333
+choice,de,Entscheidungsfreiheit,1902,0.0025860752058311336
+choice,de,Entscheidungsfreiheit,1903,0.0035388896998019
+choice,de,Entscheidungsfreiheit,1904,0.004153486591699567
+choice,de,Entscheidungsfreiheit,1905,0.0034303769454642665
+choice,de,Entscheidungsfreiheit,1906,0.0043557237076422665
+choice,de,Entscheidungsfreiheit,1907,0.0050031478959766335
+choice,de,Entscheidungsfreiheit,1908,0.0051530776682776665
+choice,de,Entscheidungsfreiheit,1909,0.0055089977024635655
+choice,de,Entscheidungsfreiheit,1910,0.005272431232346699
+choice,de,Entscheidungsfreiheit,1911,0.009750991125656533
+choice,de,Entscheidungsfreiheit,1912,0.009325021495717034
+choice,de,Entscheidungsfreiheit,1913,0.01098104022527
+choice,de,Entscheidungsfreiheit,1914,0.010105493479054832
+choice,de,Entscheidungsfreiheit,1915,0.0098710499033908
+choice,de,Entscheidungsfreiheit,1916,0.007580199801182567
+choice,de,Entscheidungsfreiheit,1917,0.008645396324761566
+choice,de,Entscheidungsfreiheit,1918,0.010528826773400066
+choice,de,Entscheidungsfreiheit,1919,0.011770867984021466
+choice,de,Entscheidungsfreiheit,1920,0.009839412395962133
+choice,de,Entscheidungsfreiheit,1921,0.010030805963623332
+choice,de,Entscheidungsfreiheit,1922,0.011355332674156634
+choice,de,Entscheidungsfreiheit,1923,0.0102364818843625
+choice,de,Entscheidungsfreiheit,1924,0.008333287393469333
+choice,de,Entscheidungsfreiheit,1925,0.010390224532604435
+choice,de,Entscheidungsfreiheit,1926,0.0126895177328852
+choice,de,Entscheidungsfreiheit,1927,0.014190254897054366
+choice,de,Entscheidungsfreiheit,1928,0.0188135533818467
+choice,de,Entscheidungsfreiheit,1929,0.021526441370175037
+choice,de,Entscheidungsfreiheit,1930,0.029136282719832665
+choice,de,Entscheidungsfreiheit,1931,0.03491482717758263
+choice,de,Entscheidungsfreiheit,1932,0.03673073993108267
+choice,de,Entscheidungsfreiheit,1933,0.04370855144486537
+choice,de,Entscheidungsfreiheit,1934,0.04022918117148794
+choice,de,Entscheidungsfreiheit,1935,0.04610616481196907
+choice,de,Entscheidungsfreiheit,1936,0.05167896897454816
+choice,de,Entscheidungsfreiheit,1937,0.060902695941944494
+choice,de,Entscheidungsfreiheit,1938,0.0638406042289633
+choice,de,Entscheidungsfreiheit,1939,0.061674032991731964
+choice,de,Entscheidungsfreiheit,1940,0.056198459219558496
+choice,de,Entscheidungsfreiheit,1941,0.056427683858828404
+choice,de,Entscheidungsfreiheit,1942,0.04974234476170136
+choice,de,Entscheidungsfreiheit,1943,0.04224174373253686
+choice,de,Entscheidungsfreiheit,1944,0.044846103127345736
+choice,de,Entscheidungsfreiheit,1945,0.060997015438601865
+choice,de,Entscheidungsfreiheit,1946,0.0887478061410244
+choice,de,Entscheidungsfreiheit,1947,0.11998115686158896
+choice,de,Entscheidungsfreiheit,1948,0.11625197752588666
+choice,de,Entscheidungsfreiheit,1949,0.13094825609035368
+choice,de,Entscheidungsfreiheit,1950,0.13239044941807757
+choice,de,Entscheidungsfreiheit,1951,0.18614114375795998
+choice,de,Entscheidungsfreiheit,1952,0.2224741963245217
+choice,de,Entscheidungsfreiheit,1953,0.29031485563694537
+choice,de,Entscheidungsfreiheit,1954,0.3095740241561747
+choice,de,Entscheidungsfreiheit,1955,0.3810853906142479
+choice,de,Entscheidungsfreiheit,1956,0.4319862761947846
+choice,de,Entscheidungsfreiheit,1957,0.4910609362103931
+choice,de,Entscheidungsfreiheit,1958,0.5002841788244913
+choice,de,Entscheidungsfreiheit,1959,0.5091837718499784
+choice,de,Entscheidungsfreiheit,1960,0.5136116110748823
+choice,de,Entscheidungsfreiheit,1961,0.5085432365400008
+choice,de,Entscheidungsfreiheit,1962,0.503071712417332
+choice,de,Entscheidungsfreiheit,1963,0.5251075542167527
+choice,de,Entscheidungsfreiheit,1964,0.5682612874702286
+choice,de,Entscheidungsfreiheit,1965,0.6256843817868211
+choice,de,Entscheidungsfreiheit,1966,0.6760935863196297
+choice,de,Entscheidungsfreiheit,1967,0.7455277724980706
+choice,de,Entscheidungsfreiheit,1968,0.7827440304253308
+choice,de,Entscheidungsfreiheit,1969,0.9082460735350869
+choice,de,Entscheidungsfreiheit,1970,0.9462607420592425
+choice,de,Entscheidungsfreiheit,1971,0.9810070532948837
+choice,de,Entscheidungsfreiheit,1972,0.8895378412384266
+choice,de,Entscheidungsfreiheit,1973,0.8520286041147074
+choice,de,Entscheidungsfreiheit,1974,0.8138858150948577
+choice,de,Entscheidungsfreiheit,1975,0.8114138431343972
+choice,de,Entscheidungsfreiheit,1976,0.7946543384429461
+choice,de,Entscheidungsfreiheit,1977,0.8008168103645907
+choice,de,Entscheidungsfreiheit,1978,0.7879001915345185
+choice,de,Entscheidungsfreiheit,1979,0.787675048278628
+choice,de,Entscheidungsfreiheit,1980,0.7543079244924181
+choice,de,Entscheidungsfreiheit,1981,0.7112010667609248
+choice,de,Entscheidungsfreiheit,1982,0.7178661505051013
+choice,de,Entscheidungsfreiheit,1983,0.7302228353841164
+choice,de,Entscheidungsfreiheit,1984,0.7355756074245434
+choice,de,Entscheidungsfreiheit,1985,0.6747221319436392
+choice,de,Entscheidungsfreiheit,1986,0.6660934284696829
+choice,de,Entscheidungsfreiheit,1987,0.6595238111750668
+choice,de,Entscheidungsfreiheit,1988,0.7166516563702116
+choice,de,Entscheidungsfreiheit,1989,0.7359277358250557
+choice,de,Entscheidungsfreiheit,1990,0.7903182592250424
+choice,de,Entscheidungsfreiheit,1991,0.7574293302559099
+choice,de,Entscheidungsfreiheit,1992,0.7418391544204243
+choice,de,Entscheidungsfreiheit,1993,0.7190342835213434
+choice,de,Entscheidungsfreiheit,1994,0.6962653119613194
+choice,de,Entscheidungsfreiheit,1995,0.6936678133562246
+choice,de,Entscheidungsfreiheit,1996,0.6927078856263277
+choice,de,Entscheidungsfreiheit,1997,0.7744836602966801
+choice,de,Entscheidungsfreiheit,1998,0.8025502688894607
+choice,de,Entscheidungsfreiheit,1999,0.8647214912449463
+choice,de,Entscheidungsfreiheit,2000,0.8972837846806433
+choice,de,Entscheidungsfreiheit,2001,0.9374894299751801
+choice,de,Entscheidungsfreiheit,2002,0.9764666926333673
+choice,de,Entscheidungsfreiheit,2003,0.9518473702285757
+choice,de,Entscheidungsfreiheit,2004,0.994824165739816
+choice,de,Entscheidungsfreiheit,2005,0.9860495079616616
+choice,de,Entscheidungsfreiheit,2006,1.0980499334882026
+choice,de,Entscheidungsfreiheit,2007,1.1330282745081188
+choice,de,Entscheidungsfreiheit,2008,1.174711502627268
+choice,de,Entscheidungsfreiheit,2009,1.1718057128055441
+choice,de,Entscheidungsfreiheit,2010,1.1316259478921786
+choice,de,Entscheidungsfreiheit,2011,1.0623377011316955
+choice,de,Entscheidungsfreiheit,2012,0.9779775643481425
+choice,de,Entscheidungsfreiheit,2013,0.9413946492342617
+choice,de,Entscheidungsfreiheit,2014,0.933929885889769
+choice,de,Entscheidungsfreiheit,2015,0.9019114351286698
+choice,de,Entscheidungsfreiheit,2016,0.8678132620842938
+choice,de,Entscheidungsfreiheit,2017,0.8263756730575444
+choice,de,Entscheidungsfreiheit,2018,0.8294588275531423
+choice,de,Entscheidungsfreiheit,2019,0.8443761734487168
+choice,de,Entscheidungsfreiheit,2020,0.8263300881004391
+choice,de,Entscheidungsfreiheit,2021,0.7597569772662313
+choice,de,Entscheidungsfreiheit,2022,0.6971692411844588
+choice,fr,libre arbitre,1900,2.17125072643487
+choice,fr,libre arbitre,1901,1.9397232812005487
+choice,fr,libre arbitre,1902,1.88374296333782
+choice,fr,libre arbitre,1903,1.7216122852696063
+choice,fr,libre arbitre,1904,1.713917174110217
+choice,fr,libre arbitre,1905,1.7629004028426227
+choice,fr,libre arbitre,1906,1.8485521617132388
+choice,fr,libre arbitre,1907,2.0879334758916457
+choice,fr,libre arbitre,1908,2.2003394550644075
+choice,fr,libre arbitre,1909,2.0903658458822547
+choice,fr,libre arbitre,1910,1.969396249468236
+choice,fr,libre arbitre,1911,1.8796987723372165
+choice,fr,libre arbitre,1912,1.9424975531978639
+choice,fr,libre arbitre,1913,1.9101279945532568
+choice,fr,libre arbitre,1914,1.5338559585057847
+choice,fr,libre arbitre,1915,1.3405164061934076
+choice,fr,libre arbitre,1916,1.0980513993619212
+choice,fr,libre arbitre,1917,1.1100354205447378
+choice,fr,libre arbitre,1918,1.0407545855499005
+choice,fr,libre arbitre,1919,1.2309908917022365
+choice,fr,libre arbitre,1920,1.3102976940126965
+choice,fr,libre arbitre,1921,1.40546673103407
+choice,fr,libre arbitre,1922,1.396537054591344
+choice,fr,libre arbitre,1923,1.6097469862271414
+choice,fr,libre arbitre,1924,1.694210350899894
+choice,fr,libre arbitre,1925,1.7307114218804525
+choice,fr,libre arbitre,1926,1.8135953919381127
+choice,fr,libre arbitre,1927,1.8031904448860085
+choice,fr,libre arbitre,1928,2.009267423552785
+choice,fr,libre arbitre,1929,1.807715488337062
+choice,fr,libre arbitre,1930,1.779962105448914
+choice,fr,libre arbitre,1931,1.5465287948416655
+choice,fr,libre arbitre,1932,1.6836360813103173
+choice,fr,libre arbitre,1933,1.6077311262852056
+choice,fr,libre arbitre,1934,1.4277756911392399
+choice,fr,libre arbitre,1935,1.5893205474644863
+choice,fr,libre arbitre,1936,1.8508429511972697
+choice,fr,libre arbitre,1937,2.0008717624975247
+choice,fr,libre arbitre,1938,1.7227965226999469
+choice,fr,libre arbitre,1939,1.3760079133155283
+choice,fr,libre arbitre,1940,1.3905843135505098
+choice,fr,libre arbitre,1941,1.4573154811792222
+choice,fr,libre arbitre,1942,1.788722576871275
+choice,fr,libre arbitre,1943,2.0490970052596444
+choice,fr,libre arbitre,1944,2.4481547053293675
+choice,fr,libre arbitre,1945,2.5501782268862647
+choice,fr,libre arbitre,1946,2.4488380484892027
+choice,fr,libre arbitre,1947,2.1250293699518843
+choice,fr,libre arbitre,1948,1.8561393722767623
+choice,fr,libre arbitre,1949,1.7923930160090862
+choice,fr,libre arbitre,1950,1.6417020603694727
+choice,fr,libre arbitre,1951,1.732033286794277
+choice,fr,libre arbitre,1952,1.652871975214391
+choice,fr,libre arbitre,1953,1.6487493574857126
+choice,fr,libre arbitre,1954,1.4329097501319943
+choice,fr,libre arbitre,1955,1.342561126734439
+choice,fr,libre arbitre,1956,1.389817248712936
+choice,fr,libre arbitre,1957,1.53227539623213
+choice,fr,libre arbitre,1958,1.5046630419771982
+choice,fr,libre arbitre,1959,1.4182406478472724
+choice,fr,libre arbitre,1960,1.3964029210722373
+choice,fr,libre arbitre,1961,1.4380369679489746
+choice,fr,libre arbitre,1962,1.4638257025412216
+choice,fr,libre arbitre,1963,1.5185591659509317
+choice,fr,libre arbitre,1964,1.8771963345061888
+choice,fr,libre arbitre,1965,1.8818201879914713
+choice,fr,libre arbitre,1966,1.8654808426887826
+choice,fr,libre arbitre,1967,1.5861862237750064
+choice,fr,libre arbitre,1968,1.6033537339292063
+choice,fr,libre arbitre,1969,1.5369594742834873
+choice,fr,libre arbitre,1970,1.381164776252201
+choice,fr,libre arbitre,1971,1.2512439627373102
+choice,fr,libre arbitre,1972,1.2394881745425579
+choice,fr,libre arbitre,1973,1.369859076764494
+choice,fr,libre arbitre,1974,1.3452133609814787
+choice,fr,libre arbitre,1975,1.3451240388392034
+choice,fr,libre arbitre,1976,1.1795323386354362
+choice,fr,libre arbitre,1977,1.3127976239054224
+choice,fr,libre arbitre,1978,1.2419464286983484
+choice,fr,libre arbitre,1979,1.3200777249644524
+choice,fr,libre arbitre,1980,1.3182198763672657
+choice,fr,libre arbitre,1981,1.5212032002572446
+choice,fr,libre arbitre,1982,1.5988907493732123
+choice,fr,libre arbitre,1983,1.7442478229175624
+choice,fr,libre arbitre,1984,1.665983154985895
+choice,fr,libre arbitre,1985,1.6028139216972548
+choice,fr,libre arbitre,1986,1.4193738027875231
+choice,fr,libre arbitre,1987,1.384913186205002
+choice,fr,libre arbitre,1988,1.5089406216565553
+choice,fr,libre arbitre,1989,1.59941291745976
+choice,fr,libre arbitre,1990,1.6904705538537772
+choice,fr,libre arbitre,1991,1.633978314763418
+choice,fr,libre arbitre,1992,1.6773150871933022
+choice,fr,libre arbitre,1993,1.729288920726546
+choice,fr,libre arbitre,1994,1.8446554073866157
+choice,fr,libre arbitre,1995,2.0129007985610534
+choice,fr,libre arbitre,1996,2.006190004918048
+choice,fr,libre arbitre,1997,2.0817165645170554
+choice,fr,libre arbitre,1998,2.149187479668265
+choice,fr,libre arbitre,1999,2.235854038264614
+choice,fr,libre arbitre,2000,2.1598773387032644
+choice,fr,libre arbitre,2001,2.0391057045284398
+choice,fr,libre arbitre,2002,2.0163725981866185
+choice,fr,libre arbitre,2003,2.167600025452613
+choice,fr,libre arbitre,2004,2.2639370056235877
+choice,fr,libre arbitre,2005,2.2657805051988036
+choice,fr,libre arbitre,2006,2.2233633847716185
+choice,fr,libre arbitre,2007,2.212783056454448
+choice,fr,libre arbitre,2008,2.3512701728030847
+choice,fr,libre arbitre,2009,2.5238006399382527
+choice,fr,libre arbitre,2010,2.4858991482523685
+choice,fr,libre arbitre,2011,2.5137678628846714
+choice,fr,libre arbitre,2012,2.4034898329176415
+choice,fr,libre arbitre,2013,2.7111823505306574
+choice,fr,libre arbitre,2014,2.8195193746046363
+choice,fr,libre arbitre,2015,3.019994127180977
+choice,fr,libre arbitre,2016,3.0449602076802287
+choice,fr,libre arbitre,2017,3.17336049930154
+choice,fr,libre arbitre,2018,3.2188944770750183
+choice,fr,libre arbitre,2019,3.1693731477044906
+choice,fr,libre arbitre,2020,3.1926726294743504
+choice,fr,libre arbitre,2021,3.3444336494844094
+choice,fr,libre arbitre,2022,3.474602331882126
+maturity / emancipation,en,emancipation,1900,2.1906586529970205
+maturity / emancipation,en,emancipation,1901,2.086497338164387
+maturity / emancipation,en,emancipation,1902,2.0530500002280405
+maturity / emancipation,en,emancipation,1903,1.9542069852699722
+maturity / emancipation,en,emancipation,1904,1.9063281063343613
+maturity / emancipation,en,emancipation,1905,1.8213335420587855
+maturity / emancipation,en,emancipation,1906,1.7899114889511718
+maturity / emancipation,en,emancipation,1907,1.7544116050297969
+maturity / emancipation,en,emancipation,1908,1.7653935771022589
+maturity / emancipation,en,emancipation,1909,1.835614939456794
+maturity / emancipation,en,emancipation,1910,1.924295556676725
+maturity / emancipation,en,emancipation,1911,1.9425090821793372
+maturity / emancipation,en,emancipation,1912,1.8767206455549967
+maturity / emancipation,en,emancipation,1913,1.751360465836645
+maturity / emancipation,en,emancipation,1914,1.6760703130576833
+maturity / emancipation,en,emancipation,1915,1.5664612919389735
+maturity / emancipation,en,emancipation,1916,1.5707163901386896
+maturity / emancipation,en,emancipation,1917,1.632186349335522
+maturity / emancipation,en,emancipation,1918,1.6692036091114915
+maturity / emancipation,en,emancipation,1919,1.5768357523408365
+maturity / emancipation,en,emancipation,1920,1.4411673022370526
+maturity / emancipation,en,emancipation,1921,1.3628198640702749
+maturity / emancipation,en,emancipation,1922,1.3708081111711106
+maturity / emancipation,en,emancipation,1923,1.4197618387612465
+maturity / emancipation,en,emancipation,1924,1.481705658908557
+maturity / emancipation,en,emancipation,1925,1.5736395203210425
+maturity / emancipation,en,emancipation,1926,1.58705844140646
+maturity / emancipation,en,emancipation,1927,1.6118966019718073
+maturity / emancipation,en,emancipation,1928,1.7218405498435159
+maturity / emancipation,en,emancipation,1929,1.765584676386804
+maturity / emancipation,en,emancipation,1930,1.7887152369648147
+maturity / emancipation,en,emancipation,1931,1.6501452909286247
+maturity / emancipation,en,emancipation,1932,1.631575782331159
+maturity / emancipation,en,emancipation,1933,1.6420220111020474
+maturity / emancipation,en,emancipation,1934,1.643041818747785
+maturity / emancipation,en,emancipation,1935,1.6396429736905322
+maturity / emancipation,en,emancipation,1936,1.6698831526440472
+maturity / emancipation,en,emancipation,1937,1.6898516742950658
+maturity / emancipation,en,emancipation,1938,1.7083913217419422
+maturity / emancipation,en,emancipation,1939,1.6145266824215316
+maturity / emancipation,en,emancipation,1940,1.622693708587993
+maturity / emancipation,en,emancipation,1941,1.632519530521866
+maturity / emancipation,en,emancipation,1942,1.6908936923224853
+maturity / emancipation,en,emancipation,1943,1.6373642199122667
+maturity / emancipation,en,emancipation,1944,1.5515925190593787
+maturity / emancipation,en,emancipation,1945,1.5408725335674944
+maturity / emancipation,en,emancipation,1946,1.5490625345411975
+maturity / emancipation,en,emancipation,1947,1.5481910905871625
+maturity / emancipation,en,emancipation,1948,1.5049336147635965
+maturity / emancipation,en,emancipation,1949,1.5340797911989057
+maturity / emancipation,en,emancipation,1950,1.5955841992839244
+maturity / emancipation,en,emancipation,1951,1.5787307668565138
+maturity / emancipation,en,emancipation,1952,1.5162047025304066
+maturity / emancipation,en,emancipation,1953,1.4420308822593597
+maturity / emancipation,en,emancipation,1954,1.4511163808350602
+maturity / emancipation,en,emancipation,1955,1.465422605188375
+maturity / emancipation,en,emancipation,1956,1.4944408081400222
+maturity / emancipation,en,emancipation,1957,1.4972131404296836
+maturity / emancipation,en,emancipation,1958,1.5403265146337237
+maturity / emancipation,en,emancipation,1959,1.664513138284936
+maturity / emancipation,en,emancipation,1960,1.7936046390332194
+maturity / emancipation,en,emancipation,1961,2.017123704215843
+maturity / emancipation,en,emancipation,1962,2.121189490130367
+maturity / emancipation,en,emancipation,1963,2.2076485125902914
+maturity / emancipation,en,emancipation,1964,2.2089590601126474
+maturity / emancipation,en,emancipation,1965,2.2275674744776097
+maturity / emancipation,en,emancipation,1966,2.3064476562713785
+maturity / emancipation,en,emancipation,1967,2.540109573345717
+maturity / emancipation,en,emancipation,1968,3.223166560909855
+maturity / emancipation,en,emancipation,1969,3.430338652539907
+maturity / emancipation,en,emancipation,1970,3.3604844205115114
+maturity / emancipation,en,emancipation,1971,2.770685696873443
+maturity / emancipation,en,emancipation,1972,2.5113696627461954
+maturity / emancipation,en,emancipation,1973,2.3583183098215463
+maturity / emancipation,en,emancipation,1974,2.3225570278858263
+maturity / emancipation,en,emancipation,1975,2.3139205100145928
+maturity / emancipation,en,emancipation,1976,2.2905486135963806
+maturity / emancipation,en,emancipation,1977,2.186286235901965
+maturity / emancipation,en,emancipation,1978,2.164490853810245
+maturity / emancipation,en,emancipation,1979,2.137308759605124
+maturity / emancipation,en,emancipation,1980,2.1468386570688835
+maturity / emancipation,en,emancipation,1981,2.1592521027476628
+maturity / emancipation,en,emancipation,1982,2.109533331425458
+maturity / emancipation,en,emancipation,1983,2.1319222890762526
+maturity / emancipation,en,emancipation,1984,2.0663251956894633
+maturity / emancipation,en,emancipation,1985,2.0604852567866296
+maturity / emancipation,en,emancipation,1986,2.0415642545401624
+maturity / emancipation,en,emancipation,1987,2.094813171519642
+maturity / emancipation,en,emancipation,1988,2.099768504848498
+maturity / emancipation,en,emancipation,1989,2.1224158241276805
+maturity / emancipation,en,emancipation,1990,2.144929794667405
+maturity / emancipation,en,emancipation,1991,2.235749774352295
+maturity / emancipation,en,emancipation,1992,2.291600090131851
+maturity / emancipation,en,emancipation,1993,2.3705755130739212
+maturity / emancipation,en,emancipation,1994,2.412178221315268
+maturity / emancipation,en,emancipation,1995,2.490247724769764
+maturity / emancipation,en,emancipation,1996,2.5794283047275712
+maturity / emancipation,en,emancipation,1997,2.71316437524168
+maturity / emancipation,en,emancipation,1998,2.8408009230910616
+maturity / emancipation,en,emancipation,1999,3.015605312128855
+maturity / emancipation,en,emancipation,2000,3.0353958339427813
+maturity / emancipation,en,emancipation,2001,3.099521534248121
+maturity / emancipation,en,emancipation,2002,3.068442473145675
+maturity / emancipation,en,emancipation,2003,3.196154711559984
+maturity / emancipation,en,emancipation,2004,3.244353067088923
+maturity / emancipation,en,emancipation,2005,3.3542924029461574
+maturity / emancipation,en,emancipation,2006,3.4632991929110326
+maturity / emancipation,en,emancipation,2007,3.5256113643337508
+maturity / emancipation,en,emancipation,2008,3.5609967596883507
+maturity / emancipation,en,emancipation,2009,3.5272329306224037
+maturity / emancipation,en,emancipation,2010,3.4889621899717818
+maturity / emancipation,en,emancipation,2011,3.232863008998758
+maturity / emancipation,en,emancipation,2012,3.1626106687573006
+maturity / emancipation,en,emancipation,2013,3.2608728860831584
+maturity / emancipation,en,emancipation,2014,3.5626270851925788
+maturity / emancipation,en,emancipation,2015,3.8781731367028747
+maturity / emancipation,en,emancipation,2016,3.8868040318125927
+maturity / emancipation,en,emancipation,2017,3.961237839670654
+maturity / emancipation,en,emancipation,2018,3.9034592163034176
+maturity / emancipation,en,emancipation,2019,3.910397751975362
+maturity / emancipation,en,emancipation,2020,4.046024431640187
+maturity / emancipation,en,emancipation,2021,4.072713974068165
+maturity / emancipation,en,emancipation,2022,4.244296265554226
+maturity / emancipation,de,Mündigkeit,1900,0.2975380570073108
+maturity / emancipation,de,Mündigkeit,1901,0.3075624803727805
+maturity / emancipation,de,Mündigkeit,1902,0.30663968667947
+maturity / emancipation,de,Mündigkeit,1903,0.31790778602195735
+maturity / emancipation,de,Mündigkeit,1904,0.315991235548078
+maturity / emancipation,de,Mündigkeit,1905,0.3114017180413005
+maturity / emancipation,de,Mündigkeit,1906,0.2958254382197841
+maturity / emancipation,de,Mündigkeit,1907,0.32150051509916006
+maturity / emancipation,de,Mündigkeit,1908,0.3117622853210377
+maturity / emancipation,de,Mündigkeit,1909,0.3131611142255981
+maturity / emancipation,de,Mündigkeit,1910,0.2899562202192858
+maturity / emancipation,de,Mündigkeit,1911,0.29262129898806793
+maturity / emancipation,de,Mündigkeit,1912,0.2740785452851983
+maturity / emancipation,de,Mündigkeit,1913,0.25503065372485995
+maturity / emancipation,de,Mündigkeit,1914,0.23278453535150825
+maturity / emancipation,de,Mündigkeit,1915,0.23003756766115657
+maturity / emancipation,de,Mündigkeit,1916,0.24145617120533794
+maturity / emancipation,de,Mündigkeit,1917,0.2591668645616589
+maturity / emancipation,de,Mündigkeit,1918,0.2856017230120263
+maturity / emancipation,de,Mündigkeit,1919,0.2709944689390416
+maturity / emancipation,de,Mündigkeit,1920,0.2538282188879748
+maturity / emancipation,de,Mündigkeit,1921,0.22869599192176784
+maturity / emancipation,de,Mündigkeit,1922,0.2324024842200363
+maturity / emancipation,de,Mündigkeit,1923,0.22891197737351368
+maturity / emancipation,de,Mündigkeit,1924,0.213767524570585
+maturity / emancipation,de,Mündigkeit,1925,0.20506309598526207
+maturity / emancipation,de,Mündigkeit,1926,0.20187510248644472
+maturity / emancipation,de,Mündigkeit,1927,0.20391918768384676
+maturity / emancipation,de,Mündigkeit,1928,0.18839791985728974
+maturity / emancipation,de,Mündigkeit,1929,0.18698595738442236
+maturity / emancipation,de,Mündigkeit,1930,0.20499717893566563
+maturity / emancipation,de,Mündigkeit,1931,0.2353327381854342
+maturity / emancipation,de,Mündigkeit,1932,0.2411945985159036
+maturity / emancipation,de,Mündigkeit,1933,0.2505403771853783
+maturity / emancipation,de,Mündigkeit,1934,0.21967357355379133
+maturity / emancipation,de,Mündigkeit,1935,0.2132932266363241
+maturity / emancipation,de,Mündigkeit,1936,0.1904531927721109
+maturity / emancipation,de,Mündigkeit,1937,0.19901684803850606
+maturity / emancipation,de,Mündigkeit,1938,0.2080010563787482
+maturity / emancipation,de,Mündigkeit,1939,0.21479619860542698
+maturity / emancipation,de,Mündigkeit,1940,0.19925571474270024
+maturity / emancipation,de,Mündigkeit,1941,0.22635469439554376
+maturity / emancipation,de,Mündigkeit,1942,0.21801108237203456
+maturity / emancipation,de,Mündigkeit,1943,0.29102615665503134
+maturity / emancipation,de,Mündigkeit,1944,0.32277000287332197
+maturity / emancipation,de,Mündigkeit,1945,0.40697549937481386
+maturity / emancipation,de,Mündigkeit,1946,0.4454504215119688
+maturity / emancipation,de,Mündigkeit,1947,0.5301111649647082
+maturity / emancipation,de,Mündigkeit,1948,0.49102171151282903
+maturity / emancipation,de,Mündigkeit,1949,0.43873709576480735
+maturity / emancipation,de,Mündigkeit,1950,0.33087699743047
+maturity / emancipation,de,Mündigkeit,1951,0.3417447489439951
+maturity / emancipation,de,Mündigkeit,1952,0.3305836757672153
+maturity / emancipation,de,Mündigkeit,1953,0.35025423191411176
+maturity / emancipation,de,Mündigkeit,1954,0.3490580119761925
+maturity / emancipation,de,Mündigkeit,1955,0.354579914078427
+maturity / emancipation,de,Mündigkeit,1956,0.3525215499326309
+maturity / emancipation,de,Mündigkeit,1957,0.3646259110386592
+maturity / emancipation,de,Mündigkeit,1958,0.3737020041009545
+maturity / emancipation,de,Mündigkeit,1959,0.40271301088301564
+maturity / emancipation,de,Mündigkeit,1960,0.434547029766937
+maturity / emancipation,de,Mündigkeit,1961,0.4591529258468618
+maturity / emancipation,de,Mündigkeit,1962,0.4807434480687729
+maturity / emancipation,de,Mündigkeit,1963,0.5211626849336662
+maturity / emancipation,de,Mündigkeit,1964,0.5877638702596796
+maturity / emancipation,de,Mündigkeit,1965,0.6336234151989769
+maturity / emancipation,de,Mündigkeit,1966,0.6684802667522582
+maturity / emancipation,de,Mündigkeit,1967,0.734983077991617
+maturity / emancipation,de,Mündigkeit,1968,0.8544665130634973
+maturity / emancipation,de,Mündigkeit,1969,1.0188334017187846
+maturity / emancipation,de,Mündigkeit,1970,1.1453837421478614
+maturity / emancipation,de,Mündigkeit,1971,1.2653770266416824
+maturity / emancipation,de,Mündigkeit,1972,1.3260030173878334
+maturity / emancipation,de,Mündigkeit,1973,1.4341763238482723
+maturity / emancipation,de,Mündigkeit,1974,1.422072679354199
+maturity / emancipation,de,Mündigkeit,1975,1.476677265096112
+maturity / emancipation,de,Mündigkeit,1976,1.4281553032032452
+maturity / emancipation,de,Mündigkeit,1977,1.4199399433663846
+maturity / emancipation,de,Mündigkeit,1978,1.3361195020378247
+maturity / emancipation,de,Mündigkeit,1979,1.7219342736130017
+maturity / emancipation,de,Mündigkeit,1980,1.7653753613770344
+maturity / emancipation,de,Mündigkeit,1981,1.6604349160065368
+maturity / emancipation,de,Mündigkeit,1982,1.1966475957544038
+maturity / emancipation,de,Mündigkeit,1983,1.039744260652083
+maturity / emancipation,de,Mündigkeit,1984,1.0390534096460513
+maturity / emancipation,de,Mündigkeit,1985,0.9901250875114324
+maturity / emancipation,de,Mündigkeit,1986,0.9878884102421104
+maturity / emancipation,de,Mündigkeit,1987,1.0147020449620865
+maturity / emancipation,de,Mündigkeit,1988,1.0337778998577758
+maturity / emancipation,de,Mündigkeit,1989,1.133580475783565
+maturity / emancipation,de,Mündigkeit,1990,1.1505749530164404
+maturity / emancipation,de,Mündigkeit,1991,1.163077836707771
+maturity / emancipation,de,Mündigkeit,1992,1.1123774343128427
+maturity / emancipation,de,Mündigkeit,1993,1.0762838597392725
+maturity / emancipation,de,Mündigkeit,1994,1.0132400861303144
+maturity / emancipation,de,Mündigkeit,1995,0.9811410510337145
+maturity / emancipation,de,Mündigkeit,1996,0.9714805552600106
+maturity / emancipation,de,Mündigkeit,1997,1.009119980096192
+maturity / emancipation,de,Mündigkeit,1998,1.016031394610965
+maturity / emancipation,de,Mündigkeit,1999,1.0656210931991872
+maturity / emancipation,de,Mündigkeit,2000,1.0632736644293022
+maturity / emancipation,de,Mündigkeit,2001,1.0542241661304352
+maturity / emancipation,de,Mündigkeit,2002,1.019018886596242
+maturity / emancipation,de,Mündigkeit,2003,1.0551196086191112
+maturity / emancipation,de,Mündigkeit,2004,1.1117599128066906
+maturity / emancipation,de,Mündigkeit,2005,1.1833507762385824
+maturity / emancipation,de,Mündigkeit,2006,1.1951310584512598
+maturity / emancipation,de,Mündigkeit,2007,1.222711321043531
+maturity / emancipation,de,Mündigkeit,2008,1.1825206378916302
+maturity / emancipation,de,Mündigkeit,2009,1.232194502505853
+maturity / emancipation,de,Mündigkeit,2010,1.1979306508980159
+maturity / emancipation,de,Mündigkeit,2011,1.1118829919369115
+maturity / emancipation,de,Mündigkeit,2012,0.9172675430324517
+maturity / emancipation,de,Mündigkeit,2013,0.8513185913994192
+maturity / emancipation,de,Mündigkeit,2014,0.8848695265776622
+maturity / emancipation,de,Mündigkeit,2015,1.0227778943772137
+maturity / emancipation,de,Mündigkeit,2016,1.0837095296700738
+maturity / emancipation,de,Mündigkeit,2017,1.0604381716442883
+maturity / emancipation,de,Mündigkeit,2018,1.003148911863742
+maturity / emancipation,de,Mündigkeit,2019,0.9885929668218552
+maturity / emancipation,de,Mündigkeit,2020,1.0013504263550743
+maturity / emancipation,de,Mündigkeit,2021,1.0155321774618642
+maturity / emancipation,de,Mündigkeit,2022,0.9694247604663531
+maturity / emancipation,fr,émancipation,1900,0.9103169483400583
+maturity / emancipation,fr,émancipation,1901,0.862535377047872
+maturity / emancipation,fr,émancipation,1902,0.8569308895071496
+maturity / emancipation,fr,émancipation,1903,0.8600542891201712
+maturity / emancipation,fr,émancipation,1904,0.8379350508273357
+maturity / emancipation,fr,émancipation,1905,0.7813137251252064
+maturity / emancipation,fr,émancipation,1906,0.7762462705211229
+maturity / emancipation,fr,émancipation,1907,0.8420741461160711
+maturity / emancipation,fr,émancipation,1908,0.8136977503644024
+maturity / emancipation,fr,émancipation,1909,0.8214920192983755
+maturity / emancipation,fr,émancipation,1910,0.7406627657857712
+maturity / emancipation,fr,émancipation,1911,0.7631163520353349
+maturity / emancipation,fr,émancipation,1912,0.7054481289496076
+maturity / emancipation,fr,émancipation,1913,0.68010179088418
+maturity / emancipation,fr,émancipation,1914,0.5755893163206238
+maturity / emancipation,fr,émancipation,1915,0.6783430652375818
+maturity / emancipation,fr,émancipation,1916,0.6767204896821847
+maturity / emancipation,fr,émancipation,1917,0.7619221718731713
+maturity / emancipation,fr,émancipation,1918,0.6695323087058114
+maturity / emancipation,fr,émancipation,1919,0.6839963804239346
+maturity / emancipation,fr,émancipation,1920,0.6657690496680857
+maturity / emancipation,fr,émancipation,1921,0.6407236015822567
+maturity / emancipation,fr,émancipation,1922,0.6216414215979663
+maturity / emancipation,fr,émancipation,1923,0.5960588141581032
+maturity / emancipation,fr,émancipation,1924,0.6027117723424643
+maturity / emancipation,fr,émancipation,1925,0.5809171816177164
+maturity / emancipation,fr,émancipation,1926,0.5866378837519429
+maturity / emancipation,fr,émancipation,1927,0.586989754876773
+maturity / emancipation,fr,émancipation,1928,0.5735498949851111
+maturity / emancipation,fr,émancipation,1929,0.5688869313402733
+maturity / emancipation,fr,émancipation,1930,0.5401124291518992
+maturity / emancipation,fr,émancipation,1931,0.5503621564410347
+maturity / emancipation,fr,émancipation,1932,0.5856555850651072
+maturity / emancipation,fr,émancipation,1933,0.613362294880441
+maturity / emancipation,fr,émancipation,1934,0.6124957897905384
+maturity / emancipation,fr,émancipation,1935,0.5983490132995447
+maturity / emancipation,fr,émancipation,1936,0.6248961303967349
+maturity / emancipation,fr,émancipation,1937,0.6633333461773342
+maturity / emancipation,fr,émancipation,1938,0.6586718779288958
+maturity / emancipation,fr,émancipation,1939,0.6009582185958114
+maturity / emancipation,fr,émancipation,1940,0.540745899021052
+maturity / emancipation,fr,émancipation,1941,0.5232216112223872
+maturity / emancipation,fr,émancipation,1942,0.5358408398474049
+maturity / emancipation,fr,émancipation,1943,0.576341188847825
+maturity / emancipation,fr,émancipation,1944,0.674534079111074
+maturity / emancipation,fr,émancipation,1945,0.7944513282787113
+maturity / emancipation,fr,émancipation,1946,0.9047932604625922
+maturity / emancipation,fr,émancipation,1947,0.8981753421011263
+maturity / emancipation,fr,émancipation,1948,0.8483115270981519
+maturity / emancipation,fr,émancipation,1949,0.787331865481633
+maturity / emancipation,fr,émancipation,1950,0.7721802045187095
+maturity / emancipation,fr,émancipation,1951,0.7577796103201232
+maturity / emancipation,fr,émancipation,1952,0.7488059282264222
+maturity / emancipation,fr,émancipation,1953,0.7308264131644648
+maturity / emancipation,fr,émancipation,1954,0.731323598568423
+maturity / emancipation,fr,émancipation,1955,0.7601498793382196
+maturity / emancipation,fr,émancipation,1956,0.7605058391924047
+maturity / emancipation,fr,émancipation,1957,0.8062520862791208
+maturity / emancipation,fr,émancipation,1958,0.8126163636804998
+maturity / emancipation,fr,émancipation,1959,0.8340288889148914
+maturity / emancipation,fr,émancipation,1960,0.828746273976814
+maturity / emancipation,fr,émancipation,1961,0.8387663760582124
+maturity / emancipation,fr,émancipation,1962,0.8235654592366378
+maturity / emancipation,fr,émancipation,1963,0.8321421571070667
+maturity / emancipation,fr,émancipation,1964,0.866926775848024
+maturity / emancipation,fr,émancipation,1965,0.954285579742494
+maturity / emancipation,fr,émancipation,1966,1.0032398242524703
+maturity / emancipation,fr,émancipation,1967,0.9764781182160694
+maturity / emancipation,fr,émancipation,1968,0.924528468596956
+maturity / emancipation,fr,émancipation,1969,0.882835356523041
+maturity / emancipation,fr,émancipation,1970,0.8844622604679367
+maturity / emancipation,fr,émancipation,1971,0.9114746957195052
+maturity / emancipation,fr,émancipation,1972,1.0037098195544065
+maturity / emancipation,fr,émancipation,1973,1.0609619799003174
+maturity / emancipation,fr,émancipation,1974,1.117754236131437
+maturity / emancipation,fr,émancipation,1975,1.0986165956220855
+maturity / emancipation,fr,émancipation,1976,1.1386516955980142
+maturity / emancipation,fr,émancipation,1977,1.1482198945718853
+maturity / emancipation,fr,émancipation,1978,1.168164153853013
+maturity / emancipation,fr,émancipation,1979,1.125808706111305
+maturity / emancipation,fr,émancipation,1980,1.0705730100942408
+maturity / emancipation,fr,émancipation,1981,1.0277248125116027
+maturity / emancipation,fr,émancipation,1982,1.0342854954714653
+maturity / emancipation,fr,émancipation,1983,1.1015215006793255
+maturity / emancipation,fr,émancipation,1984,1.1615928811418523
+maturity / emancipation,fr,émancipation,1985,1.2733377789212834
+maturity / emancipation,fr,émancipation,1986,1.2540368592439677
+maturity / emancipation,fr,émancipation,1987,1.2244799529881334
+maturity / emancipation,fr,émancipation,1988,1.2115942903771308
+maturity / emancipation,fr,émancipation,1989,1.2489829338916774
+maturity / emancipation,fr,émancipation,1990,1.2599490537557045
+maturity / emancipation,fr,émancipation,1991,1.242344965198446
+maturity / emancipation,fr,émancipation,1992,1.2627348204100979
+maturity / emancipation,fr,émancipation,1993,1.3420284507385343
+maturity / emancipation,fr,émancipation,1994,1.3364367106305508
+maturity / emancipation,fr,émancipation,1995,1.3768127230899079
+maturity / emancipation,fr,émancipation,1996,1.4234621534825465
+maturity / emancipation,fr,émancipation,1997,1.5876885424148668
+maturity / emancipation,fr,émancipation,1998,1.6291789097048575
+maturity / emancipation,fr,émancipation,1999,1.7522774111711215
+maturity / emancipation,fr,émancipation,2000,1.7318916721483408
+maturity / emancipation,fr,émancipation,2001,1.7666995644205485
+maturity / emancipation,fr,émancipation,2002,1.7023914364126351
+maturity / emancipation,fr,émancipation,2003,1.7572768206501148
+maturity / emancipation,fr,émancipation,2004,1.8501488311765495
+maturity / emancipation,fr,émancipation,2005,1.894553025868125
+maturity / emancipation,fr,émancipation,2006,1.897389561023033
+maturity / emancipation,fr,émancipation,2007,1.8637927059472759
+maturity / emancipation,fr,émancipation,2008,1.9229590808578223
+maturity / emancipation,fr,émancipation,2009,1.80769067862722
+maturity / emancipation,fr,émancipation,2010,1.720932533070633
+maturity / emancipation,fr,émancipation,2011,1.478601936296305
+maturity / emancipation,fr,émancipation,2012,1.4102059511245102
+maturity / emancipation,fr,émancipation,2013,1.3572308453409694
+maturity / emancipation,fr,émancipation,2014,1.4390976635543968
+maturity / emancipation,fr,émancipation,2015,1.4877258648719287
+maturity / emancipation,fr,émancipation,2016,1.5237735488208652
+maturity / emancipation,fr,émancipation,2017,1.5133425955345576
+maturity / emancipation,fr,émancipation,2018,1.5382759540235231
+maturity / emancipation,fr,émancipation,2019,1.561832088251928
+maturity / emancipation,fr,émancipation,2020,1.5566235808487743
+maturity / emancipation,fr,émancipation,2021,1.5368275591380136
+maturity / emancipation,fr,émancipation,2022,1.5128309738265955
+self-determination,en,self-determination,1900,0.07953464115547272
+self-determination,en,self-determination,1901,0.07518574066574703
+self-determination,en,self-determination,1902,0.04965931372595076
+self-determination,en,self-determination,1903,0.045757465131727494
+self-determination,en,self-determination,1904,0.047018577711832536
+self-determination,en,self-determination,1905,0.04756839521817077
+self-determination,en,self-determination,1906,0.05951451050959874
+self-determination,en,self-determination,1907,0.053086993699139905
+self-determination,en,self-determination,1908,0.055667902981726365
+self-determination,en,self-determination,1909,0.04549868895994027
+self-determination,en,self-determination,1910,0.05947961624156817
+self-determination,en,self-determination,1911,0.055820078439146735
+self-determination,en,self-determination,1912,0.05310720435173586
+self-determination,en,self-determination,1913,0.04475176932731503
+self-determination,en,self-determination,1914,0.050122828262888434
+self-determination,en,self-determination,1915,0.0594680222796665
+self-determination,en,self-determination,1916,0.12284190630910496
+self-determination,en,self-determination,1917,0.5185803184417267
+self-determination,en,self-determination,1918,1.2049738281015114
+self-determination,en,self-determination,1919,1.5459952560868224
+self-determination,en,self-determination,1920,1.3915880631802195
+self-determination,en,self-determination,1921,0.8956814048962277
+self-determination,en,self-determination,1922,0.624028428338382
+self-determination,en,self-determination,1923,0.5145377577342458
+self-determination,en,self-determination,1924,0.43908178145220705
+self-determination,en,self-determination,1925,0.4179328566185821
+self-determination,en,self-determination,1926,0.39811782862978856
+self-determination,en,self-determination,1927,0.3862102169506961
+self-determination,en,self-determination,1928,0.38255592285652007
+self-determination,en,self-determination,1929,0.3899673528447629
+self-determination,en,self-determination,1930,0.4119425660910798
+self-determination,en,self-determination,1931,0.4400892574807358
+self-determination,en,self-determination,1932,0.4456214570680572
+self-determination,en,self-determination,1933,0.4764194446356858
+self-determination,en,self-determination,1934,0.4720541580035172
+self-determination,en,self-determination,1935,0.5016295955099596
+self-determination,en,self-determination,1936,0.4658996456963216
+self-determination,en,self-determination,1937,0.5571372582539406
+self-determination,en,self-determination,1938,0.6381252408889834
+self-determination,en,self-determination,1939,0.7128751569237165
+self-determination,en,self-determination,1940,0.6669899393213496
+self-determination,en,self-determination,1941,0.6857231121676355
+self-determination,en,self-determination,1942,0.7722629765810618
+self-determination,en,self-determination,1943,0.8347552659058547
+self-determination,en,self-determination,1944,0.8810434850894019
+self-determination,en,self-determination,1945,1.111628116357936
+self-determination,en,self-determination,1946,1.2602243776999034
+self-determination,en,self-determination,1947,1.1914629714828335
+self-determination,en,self-determination,1948,0.8699984834353858
+self-determination,en,self-determination,1949,0.7131968297232246
+self-determination,en,self-determination,1950,0.7537170526155287
+self-determination,en,self-determination,1951,0.9413744843413582
+self-determination,en,self-determination,1952,1.073689740958376
+self-determination,en,self-determination,1953,1.1710936619451402
+self-determination,en,self-determination,1954,1.3506840437817653
+self-determination,en,self-determination,1955,1.4912715715631464
+self-determination,en,self-determination,1956,1.5585820953706309
+self-determination,en,self-determination,1957,1.4768095604675289
+self-determination,en,self-determination,1958,1.380995299065287
+self-determination,en,self-determination,1959,1.4850238753879215
+self-determination,en,self-determination,1960,1.6984727325859243
+self-determination,en,self-determination,1961,1.896330413915052
+self-determination,en,self-determination,1962,1.9521502623113622
+self-determination,en,self-determination,1963,1.90065047054692
+self-determination,en,self-determination,1964,2.0185202579241683
+self-determination,en,self-determination,1965,2.098196021725618
+self-determination,en,self-determination,1966,2.092904221449865
+self-determination,en,self-determination,1967,2.0098682834331547
+self-determination,en,self-determination,1968,2.102716331928156
+self-determination,en,self-determination,1969,2.279456084518239
+self-determination,en,self-determination,1970,2.4373691452754995
+self-determination,en,self-determination,1971,2.587313271791107
+self-determination,en,self-determination,1972,2.6728267958237946
+self-determination,en,self-determination,1973,2.933491813366755
+self-determination,en,self-determination,1974,2.8823912568374612
+self-determination,en,self-determination,1975,2.8347828376860487
+self-determination,en,self-determination,1976,2.712192735893996
+self-determination,en,self-determination,1977,2.761660539788805
+self-determination,en,self-determination,1978,2.732695258226651
+self-determination,en,self-determination,1979,2.7246364278736093
+self-determination,en,self-determination,1980,2.717166992588042
+self-determination,en,self-determination,1981,2.8234028337491743
+self-determination,en,self-determination,1982,2.771258069631429
+self-determination,en,self-determination,1983,2.7526354150324743
+self-determination,en,self-determination,1984,2.681702723571211
+self-determination,en,self-determination,1985,2.648174372820352
+self-determination,en,self-determination,1986,2.6611002970471556
+self-determination,en,self-determination,1987,2.7854578443532265
+self-determination,en,self-determination,1988,2.8229875469789243
+self-determination,en,self-determination,1989,2.861891369253707
+self-determination,en,self-determination,1990,2.974840349501129
+self-determination,en,self-determination,1991,3.131281882307972
+self-determination,en,self-determination,1992,3.1965144389652553
+self-determination,en,self-determination,1993,3.118202697898846
+self-determination,en,self-determination,1994,3.2036805055364144
+self-determination,en,self-determination,1995,3.2606532937457886
+self-determination,en,self-determination,1996,3.2305908271960946
+self-determination,en,self-determination,1997,3.1539716205339814
+self-determination,en,self-determination,1998,3.102495227994227
+self-determination,en,self-determination,1999,3.1554357979579617
+self-determination,en,self-determination,2000,3.1665902130879426
+self-determination,en,self-determination,2001,3.2795612336794506
+self-determination,en,self-determination,2002,3.2561755622939614
+self-determination,en,self-determination,2003,3.209719209436764
+self-determination,en,self-determination,2004,3.1685839536055305
+self-determination,en,self-determination,2005,3.162497158238029
+self-determination,en,self-determination,2006,3.188846454735041
+self-determination,en,self-determination,2007,3.181500668996094
+self-determination,en,self-determination,2008,3.191016152992906
+self-determination,en,self-determination,2009,3.118698014677179
+self-determination,en,self-determination,2010,2.9478945243952004
+self-determination,en,self-determination,2011,2.766592938264571
+self-determination,en,self-determination,2012,2.807440948175467
+self-determination,en,self-determination,2013,3.031673021112782
+self-determination,en,self-determination,2014,3.3215388055435793
+self-determination,en,self-determination,2015,3.7356901673238347
+self-determination,en,self-determination,2016,3.7644964552737323
+self-determination,en,self-determination,2017,3.974877900447121
+self-determination,en,self-determination,2018,3.867706129702155
+self-determination,en,self-determination,2019,3.876548978130195
+self-determination,en,self-determination,2020,3.9858845068592905
+self-determination,en,self-determination,2021,3.8668748268411157
+self-determination,en,self-determination,2022,4.017490133151336
+self-determination,de,Selbstbestimmung,1900,0.7797279527229269
+self-determination,de,Selbstbestimmung,1901,0.7493341539858515
+self-determination,de,Selbstbestimmung,1902,0.7339613903682244
+self-determination,de,Selbstbestimmung,1903,0.8047347044478256
+self-determination,de,Selbstbestimmung,1904,0.9254591636180068
+self-determination,de,Selbstbestimmung,1905,0.9432628904441446
+self-determination,de,Selbstbestimmung,1906,0.9142820058076021
+self-determination,de,Selbstbestimmung,1907,0.8526566331138833
+self-determination,de,Selbstbestimmung,1908,0.8678086790836481
+self-determination,de,Selbstbestimmung,1909,0.8541170687566731
+self-determination,de,Selbstbestimmung,1910,0.8847236412553213
+self-determination,de,Selbstbestimmung,1911,0.8793330004512138
+self-determination,de,Selbstbestimmung,1912,0.897648379442432
+self-determination,de,Selbstbestimmung,1913,0.9600069139081846
+self-determination,de,Selbstbestimmung,1914,1.0522988999617233
+self-determination,de,Selbstbestimmung,1915,1.0771424234593912
+self-determination,de,Selbstbestimmung,1916,1.3354008698100255
+self-determination,de,Selbstbestimmung,1917,2.0580180422058447
+self-determination,de,Selbstbestimmung,1918,2.52895359061552
+self-determination,de,Selbstbestimmung,1919,2.4528363178344392
+self-determination,de,Selbstbestimmung,1920,1.8313749157912913
+self-determination,de,Selbstbestimmung,1921,1.486090258924951
+self-determination,de,Selbstbestimmung,1922,1.377223229422538
+self-determination,de,Selbstbestimmung,1923,1.319719607262293
+self-determination,de,Selbstbestimmung,1924,1.2705148200546172
+self-determination,de,Selbstbestimmung,1925,1.2226695277709847
+self-determination,de,Selbstbestimmung,1926,1.2390125300557977
+self-determination,de,Selbstbestimmung,1927,1.1597982185751476
+self-determination,de,Selbstbestimmung,1928,1.0899257837001148
+self-determination,de,Selbstbestimmung,1929,1.0790331022766015
+self-determination,de,Selbstbestimmung,1930,1.1081415864181803
+self-determination,de,Selbstbestimmung,1931,1.1247306197133728
+self-determination,de,Selbstbestimmung,1932,1.1557649449711604
+self-determination,de,Selbstbestimmung,1933,1.2276424841325035
+self-determination,de,Selbstbestimmung,1934,1.2929570788281868
+self-determination,de,Selbstbestimmung,1935,1.1911090698387323
+self-determination,de,Selbstbestimmung,1936,1.1350493901070753
+self-determination,de,Selbstbestimmung,1937,1.155349309889253
+self-determination,de,Selbstbestimmung,1938,1.197692400404608
+self-determination,de,Selbstbestimmung,1939,1.177307349164991
+self-determination,de,Selbstbestimmung,1940,1.0418058073261942
+self-determination,de,Selbstbestimmung,1941,0.9164416006068876
+self-determination,de,Selbstbestimmung,1942,0.9036398231169566
+self-determination,de,Selbstbestimmung,1943,0.9264913511941586
+self-determination,de,Selbstbestimmung,1944,1.0486492859248149
+self-determination,de,Selbstbestimmung,1945,1.2640737168112537
+self-determination,de,Selbstbestimmung,1946,1.6190714727433904
+self-determination,de,Selbstbestimmung,1947,1.7767448469522644
+self-determination,de,Selbstbestimmung,1948,1.5809180864042223
+self-determination,de,Selbstbestimmung,1949,1.2720352348116748
+self-determination,de,Selbstbestimmung,1950,1.1214338916746651
+self-determination,de,Selbstbestimmung,1951,1.2735444251399386
+self-determination,de,Selbstbestimmung,1952,1.3610875398232618
+self-determination,de,Selbstbestimmung,1953,1.5224951972851268
+self-determination,de,Selbstbestimmung,1954,1.5153984466720338
+self-determination,de,Selbstbestimmung,1955,1.6811895151014333
+self-determination,de,Selbstbestimmung,1956,1.6603307127494027
+self-determination,de,Selbstbestimmung,1957,1.7202619832327553
+self-determination,de,Selbstbestimmung,1958,1.8029751143918322
+self-determination,de,Selbstbestimmung,1959,2.22149087332942
+self-determination,de,Selbstbestimmung,1960,2.6232908879597616
+self-determination,de,Selbstbestimmung,1961,2.78607219631836
+self-determination,de,Selbstbestimmung,1962,2.664678043810357
+self-determination,de,Selbstbestimmung,1963,2.693485503949914
+self-determination,de,Selbstbestimmung,1964,2.7612618574054024
+self-determination,de,Selbstbestimmung,1965,3.0185575815392753
+self-determination,de,Selbstbestimmung,1966,3.025058093834391
+self-determination,de,Selbstbestimmung,1967,3.2389478780148195
+self-determination,de,Selbstbestimmung,1968,3.336041086747047
+self-determination,de,Selbstbestimmung,1969,3.9696361997891096
+self-determination,de,Selbstbestimmung,1970,4.480260054950946
+self-determination,de,Selbstbestimmung,1971,5.041169326573207
+self-determination,de,Selbstbestimmung,1972,5.186309370112478
+self-determination,de,Selbstbestimmung,1973,5.339344641974719
+self-determination,de,Selbstbestimmung,1974,5.107643988792414
+self-determination,de,Selbstbestimmung,1975,4.958297363799602
+self-determination,de,Selbstbestimmung,1976,4.834939353030403
+self-determination,de,Selbstbestimmung,1977,4.919159192133075
+self-determination,de,Selbstbestimmung,1978,4.999567398744631
+self-determination,de,Selbstbestimmung,1979,4.969595919446235
+self-determination,de,Selbstbestimmung,1980,4.937508119473577
+self-determination,de,Selbstbestimmung,1981,4.771725132579618
+self-determination,de,Selbstbestimmung,1982,4.726681034868581
+self-determination,de,Selbstbestimmung,1983,4.9090512595680496
+self-determination,de,Selbstbestimmung,1984,5.115433487764183
+self-determination,de,Selbstbestimmung,1985,5.3074309983950725
+self-determination,de,Selbstbestimmung,1986,5.314265776083331
+self-determination,de,Selbstbestimmung,1987,5.462569793150222
+self-determination,de,Selbstbestimmung,1988,5.984053486414916
+self-determination,de,Selbstbestimmung,1989,6.955788564392644
+self-determination,de,Selbstbestimmung,1990,7.2684281627507135
+self-determination,de,Selbstbestimmung,1991,7.100284814024842
+self-determination,de,Selbstbestimmung,1992,6.562674726910227
+self-determination,de,Selbstbestimmung,1993,6.317778448542792
+self-determination,de,Selbstbestimmung,1994,6.111742283376742
+self-determination,de,Selbstbestimmung,1995,6.146685611496672
+self-determination,de,Selbstbestimmung,1996,6.177861291608207
+self-determination,de,Selbstbestimmung,1997,6.405807525792599
+self-determination,de,Selbstbestimmung,1998,6.426892536381956
+self-determination,de,Selbstbestimmung,1999,6.814571042272159
+self-determination,de,Selbstbestimmung,2000,6.831076140893326
+self-determination,de,Selbstbestimmung,2001,6.963052160043522
+self-determination,de,Selbstbestimmung,2002,7.123961579165912
+self-determination,de,Selbstbestimmung,2003,7.285539191936863
+self-determination,de,Selbstbestimmung,2004,7.588816088135071
+self-determination,de,Selbstbestimmung,2005,7.689886754952414
+self-determination,de,Selbstbestimmung,2006,8.098128796448409
+self-determination,de,Selbstbestimmung,2007,8.027084179286954
+self-determination,de,Selbstbestimmung,2008,7.97839328321263
+self-determination,de,Selbstbestimmung,2009,8.017016103867292
+self-determination,de,Selbstbestimmung,2010,8.020529874771162
+self-determination,de,Selbstbestimmung,2011,7.6094679264393505
+self-determination,de,Selbstbestimmung,2012,6.452522671285266
+self-determination,de,Selbstbestimmung,2013,6.174833231092912
+self-determination,de,Selbstbestimmung,2014,6.079443580433071
+self-determination,de,Selbstbestimmung,2015,6.8101967785246424
+self-determination,de,Selbstbestimmung,2016,6.649923513966464
+self-determination,de,Selbstbestimmung,2017,6.806865353629436
+self-determination,de,Selbstbestimmung,2018,6.736461697326445
+self-determination,de,Selbstbestimmung,2019,6.9135541430527985
+self-determination,de,Selbstbestimmung,2020,6.820276029958124
+self-determination,de,Selbstbestimmung,2021,6.5802061351057555
+self-determination,de,Selbstbestimmung,2022,6.346042790622564
+self-determination,fr,autodétermination,1900,0.003943039598534366
+self-determination,fr,autodétermination,1901,0.0028357662514484996
+self-determination,fr,autodétermination,1902,0.0031402172713986334
+self-determination,fr,autodétermination,1903,0.0007762465855283666
+self-determination,fr,autodétermination,1904,0.0010077386887925666
+self-determination,fr,autodétermination,1905,0.0012414401913869333
+self-determination,fr,autodétermination,1906,0.0021821717210989337
+self-determination,fr,autodétermination,1907,0.0019506796178347333
+self-determination,fr,autodétermination,1908,0.0014310909309441
+self-determination,fr,autodétermination,1909,0.0011518053733006
+self-determination,fr,autodétermination,1910,0.0020292921232289668
+self-determination,fr,autodétermination,1911,0.0022335621870557664
+self-determination,fr,autodétermination,1912,0.0013171794395934664
+self-determination,fr,autodétermination,1913,0.0014910382188185667
+self-determination,fr,autodétermination,1914,0.0010513455291534667
+self-determination,fr,autodétermination,1915,0.0010513455291534667
+self-determination,fr,autodétermination,1916,0.0
+self-determination,fr,autodétermination,1917,0.0009546237874265667
+self-determination,fr,autodétermination,1918,0.0020571425303946337
+self-determination,fr,autodétermination,1919,0.0032580916483245
+self-determination,fr,autodétermination,1920,0.004945935142922966
+self-determination,fr,autodétermination,1921,0.006098225924233667
+self-determination,fr,autodétermination,1922,0.0058648081946444
+self-determination,fr,autodétermination,1923,0.005227637286016766
+self-determination,fr,autodétermination,1924,0.005179383588682599
+self-determination,fr,autodétermination,1925,0.006128651660238366
+self-determination,fr,autodétermination,1926,0.005352416139932766
+self-determination,fr,autodétermination,1927,0.0040990516166535
+self-determination,fr,autodétermination,1928,0.003668395217223
+self-determination,fr,autodétermination,1929,0.0055978099193036
+self-determination,fr,autodétermination,1930,0.0054844567406083
+self-determination,fr,autodétermination,1931,0.007018669793505166
+self-determination,fr,autodétermination,1932,0.005576231143500299
+self-determination,fr,autodétermination,1933,0.0075854520812748995
+self-determination,fr,autodétermination,1934,0.0063052665311146665
+self-determination,fr,autodétermination,1935,0.0058395596876555005
+self-determination,fr,autodétermination,1936,0.008227651226988502
+self-determination,fr,autodétermination,1937,0.009221757172698568
+self-determination,fr,autodétermination,1938,0.009044678820716903
+self-determination,fr,autodétermination,1939,0.003807528218639268
+self-determination,fr,autodétermination,1940,0.005324720960449701
+self-determination,fr,autodétermination,1941,0.0057939469518449
+self-determination,fr,autodétermination,1942,0.007326607172804668
+self-determination,fr,autodétermination,1943,0.009084898907237434
+self-determination,fr,autodétermination,1944,0.020067777365776803
+self-determination,fr,autodétermination,1945,0.02627640420064613
+self-determination,fr,autodétermination,1946,0.027443292379321766
+self-determination,fr,autodétermination,1947,0.024504633266975103
+self-determination,fr,autodétermination,1948,0.027377470753394268
+self-determination,fr,autodétermination,1949,0.022425997484957536
+self-determination,fr,autodétermination,1950,0.016030815378857203
+self-determination,fr,autodétermination,1951,0.014067792208916035
+self-determination,fr,autodétermination,1952,0.014052010906725068
+self-determination,fr,autodétermination,1953,0.013985641533764637
+self-determination,fr,autodétermination,1954,0.009157327396369569
+self-determination,fr,autodétermination,1955,0.010090019394078503
+self-determination,fr,autodétermination,1956,0.014241280858288435
+self-determination,fr,autodétermination,1957,0.024583354167143967
+self-determination,fr,autodétermination,1958,0.04844634641602374
+self-determination,fr,autodétermination,1959,0.09574288006852781
+self-determination,fr,autodétermination,1960,0.17030870395432865
+self-determination,fr,autodétermination,1961,0.22475300953672672
+self-determination,fr,autodétermination,1962,0.19615343956521272
+self-determination,fr,autodétermination,1963,0.13603442624206719
+self-determination,fr,autodétermination,1964,0.09314410768605318
+self-determination,fr,autodétermination,1965,0.09233947991423476
+self-determination,fr,autodétermination,1966,0.09326961677065997
+self-determination,fr,autodétermination,1967,0.08698599907042133
+self-determination,fr,autodétermination,1968,0.09944705840296086
+self-determination,fr,autodétermination,1969,0.10253785024764517
+self-determination,fr,autodétermination,1970,0.1112249363351599
+self-determination,fr,autodétermination,1971,0.10862357546770336
+self-determination,fr,autodétermination,1972,0.12336033165342519
+self-determination,fr,autodétermination,1973,0.14448870507462644
+self-determination,fr,autodétermination,1974,0.1701311485765207
+self-determination,fr,autodétermination,1975,0.1902045126585723
+self-determination,fr,autodétermination,1976,0.19411521849181188
+self-determination,fr,autodétermination,1977,0.1947790634707994
+self-determination,fr,autodétermination,1978,0.18229659348723
+self-determination,fr,autodétermination,1979,0.18276259509490222
+self-determination,fr,autodétermination,1980,0.18106917620830387
+self-determination,fr,autodétermination,1981,0.18651424597374933
+self-determination,fr,autodétermination,1982,0.1907173699707461
+self-determination,fr,autodétermination,1983,0.20005292837114527
+self-determination,fr,autodétermination,1984,0.2046789121893747
+self-determination,fr,autodétermination,1985,0.1923548524166799
+self-determination,fr,autodétermination,1986,0.1818936732345122
+self-determination,fr,autodétermination,1987,0.17958763328292562
+self-determination,fr,autodétermination,1988,0.18673713766033842
+self-determination,fr,autodétermination,1989,0.2089622880100764
+self-determination,fr,autodétermination,1990,0.24790056350291556
+self-determination,fr,autodétermination,1991,0.2626351952583761
+self-determination,fr,autodétermination,1992,0.2429873126412
+self-determination,fr,autodétermination,1993,0.20605359685177402
+self-determination,fr,autodétermination,1994,0.19099526330871672
+self-determination,fr,autodétermination,1995,0.21200326427717184
+self-determination,fr,autodétermination,1996,0.22512207549970256
+self-determination,fr,autodétermination,1997,0.22539310891763378
+self-determination,fr,autodétermination,1998,0.1992970219966139
+self-determination,fr,autodétermination,1999,0.1941044615779338
+self-determination,fr,autodétermination,2000,0.19315121594735507
+self-determination,fr,autodétermination,2001,0.19855528147575774
+self-determination,fr,autodétermination,2002,0.19003252878698373
+self-determination,fr,autodétermination,2003,0.19939098109637376
+self-determination,fr,autodétermination,2004,0.20556097668489307
+self-determination,fr,autodétermination,2005,0.20858143930565132
+self-determination,fr,autodétermination,2006,0.20047991267091445
+self-determination,fr,autodétermination,2007,0.2026791590855244
+self-determination,fr,autodétermination,2008,0.21877071328576156
+self-determination,fr,autodétermination,2009,0.21331309389231257
+self-determination,fr,autodétermination,2010,0.20494595072880384
+self-determination,fr,autodétermination,2011,0.1804429476948143
+self-determination,fr,autodétermination,2012,0.18177264182739342
+self-determination,fr,autodétermination,2013,0.19043258114859177
+self-determination,fr,autodétermination,2014,0.1902613831668749
+self-determination,fr,autodétermination,2015,0.16962027327149795
+self-determination,fr,autodétermination,2016,0.1541294368060756
+self-determination,fr,autodétermination,2017,0.1564154046470219
+self-determination,fr,autodétermination,2018,0.17668451722056366
+self-determination,fr,autodétermination,2019,0.18181202371403407
+self-determination,fr,autodétermination,2020,0.17868000190546232
+self-determination,fr,autodétermination,2021,0.1761127848739126
+self-determination,fr,autodétermination,2022,0.1746077087361186
+autonomy,en,autonomy,1900,0.7969067826370709
+autonomy,en,autonomy,1901,0.8112428796872942
+autonomy,en,autonomy,1902,0.7883291498108255
+autonomy,en,autonomy,1903,0.7808459979348944
+autonomy,en,autonomy,1904,1.2652301819571221
+autonomy,en,autonomy,1905,1.2499141866702719
+autonomy,en,autonomy,1906,1.3138464665847966
+autonomy,en,autonomy,1907,0.7581636015293233
+autonomy,en,autonomy,1908,0.7367095213872688
+autonomy,en,autonomy,1909,0.7802911778931332
+autonomy,en,autonomy,1910,0.9127651379910636
+autonomy,en,autonomy,1911,1.0175523931602963
+autonomy,en,autonomy,1912,1.0133392693845167
+autonomy,en,autonomy,1913,0.962522135476244
+autonomy,en,autonomy,1914,0.8897317057924662
+autonomy,en,autonomy,1915,0.8538281610626086
+autonomy,en,autonomy,1916,0.9141996060909227
+autonomy,en,autonomy,1917,1.1561533736307676
+autonomy,en,autonomy,1918,1.3694333317696799
+autonomy,en,autonomy,1919,1.4205884687849373
+autonomy,en,autonomy,1920,1.3367919707481708
+autonomy,en,autonomy,1921,1.2873071550956183
+autonomy,en,autonomy,1922,1.2671674965621567
+autonomy,en,autonomy,1923,1.2615616450754412
+autonomy,en,autonomy,1924,1.2690351664327675
+autonomy,en,autonomy,1925,1.4277949560437264
+autonomy,en,autonomy,1926,1.4825482459457362
+autonomy,en,autonomy,1927,1.50505123475142
+autonomy,en,autonomy,1928,1.4909725279584525
+autonomy,en,autonomy,1929,1.5679127951528926
+autonomy,en,autonomy,1930,1.59857276370301
+autonomy,en,autonomy,1931,1.6111376503156565
+autonomy,en,autonomy,1932,1.6211011659578167
+autonomy,en,autonomy,1933,1.7334707624883094
+autonomy,en,autonomy,1934,1.8026537767686552
+autonomy,en,autonomy,1935,1.872032942188314
+autonomy,en,autonomy,1936,1.8896503822460329
+autonomy,en,autonomy,1937,1.981043242932819
+autonomy,en,autonomy,1938,1.990989979212358
+autonomy,en,autonomy,1939,1.9089238622408782
+autonomy,en,autonomy,1940,1.7095679597881979
+autonomy,en,autonomy,1941,1.6669227305143863
+autonomy,en,autonomy,1942,1.7759975827758012
+autonomy,en,autonomy,1943,1.9500508067575122
+autonomy,en,autonomy,1944,2.046628919671889
+autonomy,en,autonomy,1945,2.1393105722467
+autonomy,en,autonomy,1946,2.1847554621719687
+autonomy,en,autonomy,1947,2.1879073166530816
+autonomy,en,autonomy,1948,2.093103229109753
+autonomy,en,autonomy,1949,2.0823052751713553
+autonomy,en,autonomy,1950,2.0375283344975514
+autonomy,en,autonomy,1951,2.0996509923302633
+autonomy,en,autonomy,1952,2.100038974916137
+autonomy,en,autonomy,1953,2.2054589865992216
+autonomy,en,autonomy,1954,2.258394980622635
+autonomy,en,autonomy,1955,2.365985063636685
+autonomy,en,autonomy,1956,2.4777111272966668
+autonomy,en,autonomy,1957,2.5732536859853403
+autonomy,en,autonomy,1958,2.7141462079309044
+autonomy,en,autonomy,1959,2.8596344841721097
+autonomy,en,autonomy,1960,3.036769374631376
+autonomy,en,autonomy,1961,3.0608762185598457
+autonomy,en,autonomy,1962,3.0993921787588383
+autonomy,en,autonomy,1963,3.297550015694354
+autonomy,en,autonomy,1964,3.4625038642007353
+autonomy,en,autonomy,1965,3.8047870425939045
+autonomy,en,autonomy,1966,3.9406773046600043
+autonomy,en,autonomy,1967,4.2080282718949995
+autonomy,en,autonomy,1968,4.318367784035548
+autonomy,en,autonomy,1969,4.580334134679972
+autonomy,en,autonomy,1970,5.0173140705179575
+autonomy,en,autonomy,1971,5.36086324440475
+autonomy,en,autonomy,1972,5.522015355382178
+autonomy,en,autonomy,1973,5.488362357225495
+autonomy,en,autonomy,1974,5.44925173553747
+autonomy,en,autonomy,1975,5.49238783504232
+autonomy,en,autonomy,1976,5.6327894311693685
+autonomy,en,autonomy,1977,5.966608741733715
+autonomy,en,autonomy,1978,6.2738223244688625
+autonomy,en,autonomy,1979,6.725528393758395
+autonomy,en,autonomy,1980,6.883883656882972
+autonomy,en,autonomy,1981,7.116562519084852
+autonomy,en,autonomy,1982,6.935432703346113
+autonomy,en,autonomy,1983,7.073577828907209
+autonomy,en,autonomy,1984,7.084201707622621
+autonomy,en,autonomy,1985,7.512535944442789
+autonomy,en,autonomy,1986,7.813683583277978
+autonomy,en,autonomy,1987,8.2895739338118
+autonomy,en,autonomy,1988,8.589502444297793
+autonomy,en,autonomy,1989,8.915313111770852
+autonomy,en,autonomy,1990,9.232921190866865
+autonomy,en,autonomy,1991,9.498996653626671
+autonomy,en,autonomy,1992,9.69392790698779
+autonomy,en,autonomy,1993,9.887505704334979
+autonomy,en,autonomy,1994,10.21835820802508
+autonomy,en,autonomy,1995,10.612586225453718
+autonomy,en,autonomy,1996,10.787059811846975
+autonomy,en,autonomy,1997,11.004981065704014
+autonomy,en,autonomy,1998,11.239387475702836
+autonomy,en,autonomy,1999,11.650800881425617
+autonomy,en,autonomy,2000,11.676182808633788
+autonomy,en,autonomy,2001,11.86072943286723
+autonomy,en,autonomy,2002,11.88125165252236
+autonomy,en,autonomy,2003,12.052491453178744
+autonomy,en,autonomy,2004,12.220911336682333
+autonomy,en,autonomy,2005,12.3803384032307
+autonomy,en,autonomy,2006,12.4505204410393
+autonomy,en,autonomy,2007,12.346282060694131
+autonomy,en,autonomy,2008,12.546949954551218
+autonomy,en,autonomy,2009,12.76443183999392
+autonomy,en,autonomy,2010,12.60517558980545
+autonomy,en,autonomy,2011,11.919654235419593
+autonomy,en,autonomy,2012,12.197615935208757
+autonomy,en,autonomy,2013,12.55087670371663
+autonomy,en,autonomy,2014,13.447743101957046
+autonomy,en,autonomy,2015,14.63355043780414
+autonomy,en,autonomy,2016,15.706629245664423
+autonomy,en,autonomy,2017,16.780683868284722
+autonomy,en,autonomy,2018,16.493277529885017
+autonomy,en,autonomy,2019,15.962234157844888
+autonomy,en,autonomy,2020,15.877143747305515
+autonomy,en,autonomy,2021,15.487416993519945
+autonomy,en,autonomy,2022,15.924032662751468
+autonomy,de,Autonomie,1900,2.095971908033789
+autonomy,de,Autonomie,1901,2.3592178535943495
+autonomy,de,Autonomie,1902,2.4287008050979018
+autonomy,de,Autonomie,1903,2.3292693115406493
+autonomy,de,Autonomie,1904,2.2103124761955564
+autonomy,de,Autonomie,1905,2.4609230100391954
+autonomy,de,Autonomie,1906,2.758711255064957
+autonomy,de,Autonomie,1907,3.124392261300013
+autonomy,de,Autonomie,1908,3.2118263173230854
+autonomy,de,Autonomie,1909,3.0833032236832203
+autonomy,de,Autonomie,1910,2.9047900788337078
+autonomy,de,Autonomie,1911,2.8363124608965506
+autonomy,de,Autonomie,1912,2.910604520576602
+autonomy,de,Autonomie,1913,2.965251706436393
+autonomy,de,Autonomie,1914,3.0036787766659265
+autonomy,de,Autonomie,1915,3.0914634481608405
+autonomy,de,Autonomie,1916,3.52207851746685
+autonomy,de,Autonomie,1917,4.300469131431524
+autonomy,de,Autonomie,1918,4.4747090333086
+autonomy,de,Autonomie,1919,4.247321567711164
+autonomy,de,Autonomie,1920,3.440883682278203
+autonomy,de,Autonomie,1921,3.282561554647975
+autonomy,de,Autonomie,1922,3.1095960248972436
+autonomy,de,Autonomie,1923,3.0762102397237836
+autonomy,de,Autonomie,1924,3.190076559208185
+autonomy,de,Autonomie,1925,3.255582176397987
+autonomy,de,Autonomie,1926,3.445826692020463
+autonomy,de,Autonomie,1927,3.276593841102423
+autonomy,de,Autonomie,1928,3.3755209904266317
+autonomy,de,Autonomie,1929,3.475762590632314
+autonomy,de,Autonomie,1930,3.7115633220174975
+autonomy,de,Autonomie,1931,3.881229845588882
+autonomy,de,Autonomie,1932,4.052491119936145
+autonomy,de,Autonomie,1933,4.08297752807485
+autonomy,de,Autonomie,1934,3.880209341315203
+autonomy,de,Autonomie,1935,3.6018512568070093
+autonomy,de,Autonomie,1936,3.458401667044697
+autonomy,de,Autonomie,1937,3.497625644740173
+autonomy,de,Autonomie,1938,3.314878138057272
+autonomy,de,Autonomie,1939,3.0437205538191847
+autonomy,de,Autonomie,1940,2.590995714424338
+autonomy,de,Autonomie,1941,2.4754500826951187
+autonomy,de,Autonomie,1942,2.527027523383888
+autonomy,de,Autonomie,1943,2.6858651840377945
+autonomy,de,Autonomie,1944,2.9316653504067127
+autonomy,de,Autonomie,1945,3.254043823582483
+autonomy,de,Autonomie,1946,4.053826137514112
+autonomy,de,Autonomie,1947,4.393754729085468
+autonomy,de,Autonomie,1948,4.113262912201303
+autonomy,de,Autonomie,1949,3.4706027658426564
+autonomy,de,Autonomie,1950,3.3146837339348423
+autonomy,de,Autonomie,1951,3.7441727847031814
+autonomy,de,Autonomie,1952,3.840151136487909
+autonomy,de,Autonomie,1953,3.9020827672745875
+autonomy,de,Autonomie,1954,3.7752165533699866
+autonomy,de,Autonomie,1955,3.839582150962547
+autonomy,de,Autonomie,1956,3.9624011271370088
+autonomy,de,Autonomie,1957,4.1240547904071905
+autonomy,de,Autonomie,1958,4.3638403058506485
+autonomy,de,Autonomie,1959,4.398833765684174
+autonomy,de,Autonomie,1960,4.430812910053798
+autonomy,de,Autonomie,1961,4.350239200719604
+autonomy,de,Autonomie,1962,4.365781031800964
+autonomy,de,Autonomie,1963,4.596892384671018
+autonomy,de,Autonomie,1964,5.174388969149864
+autonomy,de,Autonomie,1965,5.654431703897937
+autonomy,de,Autonomie,1966,6.368385310058973
+autonomy,de,Autonomie,1967,6.770291731683642
+autonomy,de,Autonomie,1968,7.622111785584214
+autonomy,de,Autonomie,1969,7.90690003012647
+autonomy,de,Autonomie,1970,8.484390114027462
+autonomy,de,Autonomie,1971,8.636383009926382
+autonomy,de,Autonomie,1972,9.380094985781776
+autonomy,de,Autonomie,1973,9.81537544634629
+autonomy,de,Autonomie,1974,10.102644494599152
+autonomy,de,Autonomie,1975,10.005643475826295
+autonomy,de,Autonomie,1976,10.29182530013865
+autonomy,de,Autonomie,1977,10.606983067873443
+autonomy,de,Autonomie,1978,10.93735405651349
+autonomy,de,Autonomie,1979,10.989899593027985
+autonomy,de,Autonomie,1980,11.097566081493445
+autonomy,de,Autonomie,1981,11.11808037694099
+autonomy,de,Autonomie,1982,11.025638859389156
+autonomy,de,Autonomie,1983,10.984727273566364
+autonomy,de,Autonomie,1984,11.041165337862443
+autonomy,de,Autonomie,1985,10.821487254138637
+autonomy,de,Autonomie,1986,11.101174429484217
+autonomy,de,Autonomie,1987,11.377312736963555
+autonomy,de,Autonomie,1988,11.954709784471143
+autonomy,de,Autonomie,1989,12.535414670722389
+autonomy,de,Autonomie,1990,13.456071142077993
+autonomy,de,Autonomie,1991,14.221825900051499
+autonomy,de,Autonomie,1992,14.77175198457322
+autonomy,de,Autonomie,1993,14.575744306929058
+autonomy,de,Autonomie,1994,14.159093950638635
+autonomy,de,Autonomie,1995,14.308002366310765
+autonomy,de,Autonomie,1996,14.806161240462265
+autonomy,de,Autonomie,1997,15.444899795843034
+autonomy,de,Autonomie,1998,15.638982613808139
+autonomy,de,Autonomie,1999,16.002448437172728
+autonomy,de,Autonomie,2000,16.274149684155265
+autonomy,de,Autonomie,2001,16.16848678646458
+autonomy,de,Autonomie,2002,16.196100703543454
+autonomy,de,Autonomie,2003,16.492621573623484
+autonomy,de,Autonomie,2004,16.7688593748494
+autonomy,de,Autonomie,2005,16.502817336080017
+autonomy,de,Autonomie,2006,17.035250149769848
+autonomy,de,Autonomie,2007,17.34342027503999
+autonomy,de,Autonomie,2008,17.14657352221612
+autonomy,de,Autonomie,2009,16.348602226656794
+autonomy,de,Autonomie,2010,15.321796058861045
+autonomy,de,Autonomie,2011,14.168182986532921
+autonomy,de,Autonomie,2012,13.066950360259474
+autonomy,de,Autonomie,2013,12.709428999594744
+autonomy,de,Autonomie,2014,12.57609811311511
+autonomy,de,Autonomie,2015,12.997189096234747
+autonomy,de,Autonomie,2016,12.400695666177816
+autonomy,de,Autonomie,2017,12.292935947399997
+autonomy,de,Autonomie,2018,11.635798773686664
+autonomy,de,Autonomie,2019,11.23018106419238
+autonomy,de,Autonomie,2020,10.657350538660163
+autonomy,de,Autonomie,2021,9.672208733491061
+autonomy,de,Autonomie,2022,9.2679523975292
+autonomy,fr,autonomie,1900,2.582988225826218
+autonomy,fr,autonomie,1901,2.3227722182698565
+autonomy,fr,autonomie,1902,2.3091584506751417
+autonomy,fr,autonomie,1903,2.422911535404637
+autonomy,fr,autonomie,1904,2.5741191255571985
+autonomy,fr,autonomie,1905,2.559893699978962
+autonomy,fr,autonomie,1906,2.543653056482261
+autonomy,fr,autonomie,1907,2.6342628297963224
+autonomy,fr,autonomie,1908,2.744345730813317
+autonomy,fr,autonomie,1909,2.7611879529487737
+autonomy,fr,autonomie,1910,2.826682041323636
+autonomy,fr,autonomie,1911,2.9273053074874156
+autonomy,fr,autonomie,1912,2.9557349024618893
+autonomy,fr,autonomie,1913,2.9539793651167656
+autonomy,fr,autonomie,1914,2.8204982388165454
+autonomy,fr,autonomie,1915,3.1555319835637383
+autonomy,fr,autonomie,1916,3.4966806361502734
+autonomy,fr,autonomie,1917,4.065850100006448
+autonomy,fr,autonomie,1918,4.135114707093379
+autonomy,fr,autonomie,1919,4.026392247169497
+autonomy,fr,autonomie,1920,3.7556253390154857
+autonomy,fr,autonomie,1921,3.5909950414729033
+autonomy,fr,autonomie,1922,3.4407645153796316
+autonomy,fr,autonomie,1923,3.2441040769271012
+autonomy,fr,autonomie,1924,3.161266896848739
+autonomy,fr,autonomie,1925,3.2237074929497567
+autonomy,fr,autonomie,1926,3.242214737871526
+autonomy,fr,autonomie,1927,3.371703365691777
+autonomy,fr,autonomie,1928,3.2526023865386837
+autonomy,fr,autonomie,1929,3.408819554924966
+autonomy,fr,autonomie,1930,3.2265186457417863
+autonomy,fr,autonomie,1931,3.3518244902571346
+autonomy,fr,autonomie,1932,3.3372245405634735
+autonomy,fr,autonomie,1933,3.3538750751442117
+autonomy,fr,autonomie,1934,3.195373358503654
+autonomy,fr,autonomie,1935,3.252881797995618
+autonomy,fr,autonomie,1936,3.474953615523191
+autonomy,fr,autonomie,1937,3.830279324527434
+autonomy,fr,autonomie,1938,3.9409104347261823
+autonomy,fr,autonomie,1939,3.6918190288541077
+autonomy,fr,autonomie,1940,3.2910063694953826
+autonomy,fr,autonomie,1941,3.0295714338694304
+autonomy,fr,autonomie,1942,3.2221358184555036
+autonomy,fr,autonomie,1943,3.68477009526913
+autonomy,fr,autonomie,1944,4.389253119777929
+autonomy,fr,autonomie,1945,4.869201138291146
+autonomy,fr,autonomie,1946,4.984762579596236
+autonomy,fr,autonomie,1947,4.9021462065942005
+autonomy,fr,autonomie,1948,5.3272397183927
+autonomy,fr,autonomie,1949,5.269873081914511
+autonomy,fr,autonomie,1950,5.0727679834494666
+autonomy,fr,autonomie,1951,4.515466519213381
+autonomy,fr,autonomie,1952,4.845129989661245
+autonomy,fr,autonomie,1953,5.055566954107841
+autonomy,fr,autonomie,1954,5.123387590325971
+autonomy,fr,autonomie,1955,4.973842203289299
+autonomy,fr,autonomie,1956,4.882949848905582
+autonomy,fr,autonomie,1957,4.824454771087024
+autonomy,fr,autonomie,1958,4.971592733937769
+autonomy,fr,autonomie,1959,5.106648321392034
+autonomy,fr,autonomie,1960,5.3053293574597165
+autonomy,fr,autonomie,1961,5.326095720903368
+autonomy,fr,autonomie,1962,5.508496829046787
+autonomy,fr,autonomie,1963,5.624875358970864
+autonomy,fr,autonomie,1964,5.972131843871391
+autonomy,fr,autonomie,1965,6.1979710276697615
+autonomy,fr,autonomie,1966,6.471938187739094
+autonomy,fr,autonomie,1967,6.787571779890793
+autonomy,fr,autonomie,1968,7.05347618416378
+autonomy,fr,autonomie,1969,7.377945998143787
+autonomy,fr,autonomie,1970,7.548912203484785
+autonomy,fr,autonomie,1971,7.721129058779752
+autonomy,fr,autonomie,1972,8.016362170811439
+autonomy,fr,autonomie,1973,8.616081871082315
+autonomy,fr,autonomie,1974,8.974039789203895
+autonomy,fr,autonomie,1975,9.226581388096141
+autonomy,fr,autonomie,1976,9.27372682231938
+autonomy,fr,autonomie,1977,9.68255749474641
+autonomy,fr,autonomie,1978,10.067509113772152
+autonomy,fr,autonomie,1979,10.179558955769608
+autonomy,fr,autonomie,1980,10.680967150733522
+autonomy,fr,autonomie,1981,11.03136811764216
+autonomy,fr,autonomie,1982,11.769321777895433
+autonomy,fr,autonomie,1983,11.83378746342593
+autonomy,fr,autonomie,1984,11.855061700316583
+autonomy,fr,autonomie,1985,11.69035433671676
+autonomy,fr,autonomie,1986,11.932897701664539
+autonomy,fr,autonomie,1987,12.363549482567274
+autonomy,fr,autonomie,1988,12.629407995253436
+autonomy,fr,autonomie,1989,12.901839497203582
+autonomy,fr,autonomie,1990,13.209730785964288
+autonomy,fr,autonomie,1991,13.61405593058862
+autonomy,fr,autonomie,1992,13.762213569634696
+autonomy,fr,autonomie,1993,13.533632734189874
+autonomy,fr,autonomie,1994,13.473511259576298
+autonomy,fr,autonomie,1995,13.535936986386332
+autonomy,fr,autonomie,1996,13.985059451234369
+autonomy,fr,autonomie,1997,14.344832356035417
+autonomy,fr,autonomie,1998,14.367165081334102
+autonomy,fr,autonomie,1999,14.59235429971765
+autonomy,fr,autonomie,2000,14.570810480544575
+autonomy,fr,autonomie,2001,14.547475563138809
+autonomy,fr,autonomie,2002,14.253404169532287
+autonomy,fr,autonomie,2003,14.173609616345098
+autonomy,fr,autonomie,2004,14.44468427062399
+autonomy,fr,autonomie,2005,14.429318971072766
+autonomy,fr,autonomie,2006,14.155867473183056
+autonomy,fr,autonomie,2007,13.661884447439357
+autonomy,fr,autonomie,2008,13.479930707660515
+autonomy,fr,autonomie,2009,13.031178551633124
+autonomy,fr,autonomie,2010,12.721567415496793
+autonomy,fr,autonomie,2011,11.849506954320077
+autonomy,fr,autonomie,2012,11.32308663661282
+autonomy,fr,autonomie,2013,10.735954807235736
+autonomy,fr,autonomie,2014,10.697937312897922
+autonomy,fr,autonomie,2015,10.072601085653332
+autonomy,fr,autonomie,2016,9.970039556606025
+autonomy,fr,autonomie,2017,9.749683727022784
+autonomy,fr,autonomie,2018,10.19623348241794
+autonomy,fr,autonomie,2019,10.094389627586983
+autonomy,fr,autonomie,2020,9.93883556077435
+autonomy,fr,autonomie,2021,9.663708503637736
+autonomy,fr,autonomie,2022,9.51655497871684
+co-decision,en,co-determination,1900,0.0006387620432590667
+co-decision,en,co-determination,1901,0.0006387620432590667
+co-decision,en,co-determination,1902,0.0
+co-decision,en,co-determination,1903,5.15575591479e-05
+co-decision,en,co-determination,1904,5.15575591479e-05
+co-decision,en,co-determination,1905,0.00014765357917813333
+co-decision,en,co-determination,1906,9.609602003023333e-05
+co-decision,en,co-determination,1907,9.609602003023333e-05
+co-decision,en,co-determination,1908,0.0
+co-decision,en,co-determination,1909,0.0
+co-decision,en,co-determination,1910,4.2503625619066666e-05
+co-decision,en,co-determination,1911,4.2503625619066666e-05
+co-decision,en,co-determination,1912,0.0006866188312359667
+co-decision,en,co-determination,1913,0.0006441152056169
+co-decision,en,co-determination,1914,0.0006876405047225334
+co-decision,en,co-determination,1915,4.3525299105633335e-05
+co-decision,en,co-determination,1916,4.3525299105633335e-05
+co-decision,en,co-determination,1917,9.542848918479999e-05
+co-decision,en,co-determination,1918,0.00022753617508656666
+co-decision,en,co-determination,1919,0.0007712942876972667
+co-decision,en,co-determination,1920,0.0016032602699148667
+co-decision,en,co-determination,1921,0.0018876771257225332
+co-decision,en,co-determination,1922,0.0014966587783919
+co-decision,en,co-determination,1923,0.0005692643069895
+co-decision,en,co-determination,1924,0.00031155469870643333
+co-decision,en,co-determination,1925,0.00020789252264113336
+co-decision,en,co-determination,1926,0.00020789252264113336
+co-decision,en,co-determination,1927,4.907758921476667e-05
+co-decision,en,co-determination,1928,0.0
+co-decision,en,co-determination,1929,0.0
+co-decision,en,co-determination,1930,0.0001374201678376
+co-decision,en,co-determination,1931,0.00037947321211240004
+co-decision,en,co-determination,1932,0.0005435965936643
+co-decision,en,co-determination,1933,0.0004581041240791333
+co-decision,en,co-determination,1934,0.0005115028539614333
+co-decision,en,co-determination,1935,0.0005922205966364334
+co-decision,en,co-determination,1936,0.0005868753862510334
+co-decision,en,co-determination,1937,0.0015909196691513668
+co-decision,en,co-determination,1938,0.0016562978303694667
+co-decision,en,co-determination,1939,0.0019311154342282668
+co-decision,en,co-determination,1940,0.0017207984574310999
+co-decision,en,co-determination,1941,0.0019431599338851663
+co-decision,en,co-determination,1942,0.0020308463383189
+co-decision,en,co-determination,1943,0.001252461338345
+co-decision,en,co-determination,1944,0.001423641986704867
+co-decision,en,co-determination,1945,0.0020145977802643
+co-decision,en,co-determination,1946,0.0102229362845355
+co-decision,en,co-determination,1947,0.015956283109611932
+co-decision,en,co-determination,1948,0.029807997052137335
+co-decision,en,co-determination,1949,0.0520932910326917
+co-decision,en,co-determination,1950,0.10498142884636978
+co-decision,en,co-determination,1951,0.1236593201170421
+co-decision,en,co-determination,1952,0.12556865532549932
+co-decision,en,co-determination,1953,0.08634934182497976
+co-decision,en,co-determination,1954,0.0860686580154516
+co-decision,en,co-determination,1955,0.0735774873250605
+co-decision,en,co-determination,1956,0.0706543630268896
+co-decision,en,co-determination,1957,0.05263910007879954
+co-decision,en,co-determination,1958,0.051607545311268134
+co-decision,en,co-determination,1959,0.04736504769879227
+co-decision,en,co-determination,1960,0.045871217010014675
+co-decision,en,co-determination,1961,0.042377208769872575
+co-decision,en,co-determination,1962,0.04340451704535706
+co-decision,en,co-determination,1963,0.043010998124204336
+co-decision,en,co-determination,1964,0.043164920138227765
+co-decision,en,co-determination,1965,0.049181268631700165
+co-decision,en,co-determination,1966,0.05735295099951183
+co-decision,en,co-determination,1967,0.06423478334423764
+co-decision,en,co-determination,1968,0.07706904140795477
+co-decision,en,co-determination,1969,0.0794852298424686
+co-decision,en,co-determination,1970,0.07623256122653756
+co-decision,en,co-determination,1971,0.07353841705951913
+co-decision,en,co-determination,1972,0.09458334656227878
+co-decision,en,co-determination,1973,0.11821404588552294
+co-decision,en,co-determination,1974,0.1396440022135199
+co-decision,en,co-determination,1975,0.17992804446365082
+co-decision,en,co-determination,1976,0.21500987923417367
+co-decision,en,co-determination,1977,0.22789815560623575
+co-decision,en,co-determination,1978,0.20719788818013282
+co-decision,en,co-determination,1979,0.20117784949036374
+co-decision,en,co-determination,1980,0.1817238794998843
+co-decision,en,co-determination,1981,0.17277040479749906
+co-decision,en,co-determination,1982,0.1412285863070887
+co-decision,en,co-determination,1983,0.14746345922134194
+co-decision,en,co-determination,1984,0.12924831671590192
+co-decision,en,co-determination,1985,0.13021677639872084
+co-decision,en,co-determination,1986,0.12787067219891904
+co-decision,en,co-determination,1987,0.1248779154157849
+co-decision,en,co-determination,1988,0.11891583695522451
+co-decision,en,co-determination,1989,0.10574085429482231
+co-decision,en,co-determination,1990,0.11537085083575715
+co-decision,en,co-determination,1991,0.12793842263381092
+co-decision,en,co-determination,1992,0.13489111401939383
+co-decision,en,co-determination,1993,0.12069589801673901
+co-decision,en,co-determination,1994,0.103507146557528
+co-decision,en,co-determination,1995,0.1019257996892619
+co-decision,en,co-determination,1996,0.10008577446448297
+co-decision,en,co-determination,1997,0.11085550305489626
+co-decision,en,co-determination,1998,0.09426756950962434
+co-decision,en,co-determination,1999,0.0958773025046729
+co-decision,en,co-determination,2000,0.08100606424532585
+co-decision,en,co-determination,2001,0.0841515514031036
+co-decision,en,co-determination,2002,0.0866337944530985
+co-decision,en,co-determination,2003,0.08554191349707803
+co-decision,en,co-determination,2004,0.0856352776745783
+co-decision,en,co-determination,2005,0.07352351205636147
+co-decision,en,co-determination,2006,0.07105071107849073
+co-decision,en,co-determination,2007,0.06454886612716754
+co-decision,en,co-determination,2008,0.07600577813885823
+co-decision,en,co-determination,2009,0.0832433350213731
+co-decision,en,co-determination,2010,0.0877818919405489
+co-decision,en,co-determination,2011,0.07778699789157123
+co-decision,en,co-determination,2012,0.07999739031622206
+co-decision,en,co-determination,2013,0.075282973718375
+co-decision,en,co-determination,2014,0.07544068312640793
+co-decision,en,co-determination,2015,0.07692860835388037
+co-decision,en,co-determination,2016,0.0944482937785077
+co-decision,en,co-determination,2017,0.10030672254838591
+co-decision,en,co-determination,2018,0.10180205781140643
+co-decision,en,co-determination,2019,0.08451289261468536
+co-decision,en,co-determination,2020,0.08152397160584203
+co-decision,en,co-determination,2021,0.06970344715769473
+co-decision,en,co-determination,2022,0.07263935877799271
+co-decision,de,Mitbestimmung,1900,0.037448486793027265
+co-decision,de,Mitbestimmung,1901,0.03762492402821963
+co-decision,de,Mitbestimmung,1902,0.0348183810672253
+co-decision,de,Mitbestimmung,1903,0.03408996936589873
+co-decision,de,Mitbestimmung,1904,0.042147037267644266
+co-decision,de,Mitbestimmung,1905,0.05298634656962043
+co-decision,de,Mitbestimmung,1906,0.0638794427724557
+co-decision,de,Mitbestimmung,1907,0.06727479255156743
+co-decision,de,Mitbestimmung,1908,0.06637649837178587
+co-decision,de,Mitbestimmung,1909,0.07065083127792227
+co-decision,de,Mitbestimmung,1910,0.07211703621316323
+co-decision,de,Mitbestimmung,1911,0.080637857594971
+co-decision,de,Mitbestimmung,1912,0.07506931846516329
+co-decision,de,Mitbestimmung,1913,0.07844791838351738
+co-decision,de,Mitbestimmung,1914,0.06813636114581334
+co-decision,de,Mitbestimmung,1915,0.10036407142403427
+co-decision,de,Mitbestimmung,1916,0.11393594453087035
+co-decision,de,Mitbestimmung,1917,0.14660792165462527
+co-decision,de,Mitbestimmung,1918,0.20319585776936336
+co-decision,de,Mitbestimmung,1919,0.2888391084828375
+co-decision,de,Mitbestimmung,1920,0.3306027357060278
+co-decision,de,Mitbestimmung,1921,0.2820643345557982
+co-decision,de,Mitbestimmung,1922,0.21877513722845518
+co-decision,de,Mitbestimmung,1923,0.17599392280557657
+co-decision,de,Mitbestimmung,1924,0.17449031016377367
+co-decision,de,Mitbestimmung,1925,0.16864457924592455
+co-decision,de,Mitbestimmung,1926,0.17848447347867938
+co-decision,de,Mitbestimmung,1927,0.179404910538583
+co-decision,de,Mitbestimmung,1928,0.1880082911946227
+co-decision,de,Mitbestimmung,1929,0.19604999124123168
+co-decision,de,Mitbestimmung,1930,0.19690117880610813
+co-decision,de,Mitbestimmung,1931,0.2072591532472264
+co-decision,de,Mitbestimmung,1932,0.2055817797478691
+co-decision,de,Mitbestimmung,1933,0.2061704184412131
+co-decision,de,Mitbestimmung,1934,0.18395652290337236
+co-decision,de,Mitbestimmung,1935,0.17707940240067424
+co-decision,de,Mitbestimmung,1936,0.16930840825620427
+co-decision,de,Mitbestimmung,1937,0.15664443727321972
+co-decision,de,Mitbestimmung,1938,0.13149195628632995
+co-decision,de,Mitbestimmung,1939,0.11597335240291307
+co-decision,de,Mitbestimmung,1940,0.12102597442738743
+co-decision,de,Mitbestimmung,1941,0.12462053196789687
+co-decision,de,Mitbestimmung,1942,0.14863785224861203
+co-decision,de,Mitbestimmung,1943,0.15014778398381165
+co-decision,de,Mitbestimmung,1944,0.2547819282957183
+co-decision,de,Mitbestimmung,1945,0.4809605182269176
+co-decision,de,Mitbestimmung,1946,0.6843461108907434
+co-decision,de,Mitbestimmung,1947,0.8446029900651316
+co-decision,de,Mitbestimmung,1948,0.8554552129262186
+co-decision,de,Mitbestimmung,1949,1.2303077360220627
+co-decision,de,Mitbestimmung,1950,1.925629461848229
+co-decision,de,Mitbestimmung,1951,2.619880591877196
+co-decision,de,Mitbestimmung,1952,2.8659762213815534
+co-decision,de,Mitbestimmung,1953,2.7695601720149434
+co-decision,de,Mitbestimmung,1954,2.699312069772327
+co-decision,de,Mitbestimmung,1955,2.7523573059388498
+co-decision,de,Mitbestimmung,1956,2.818915776081621
+co-decision,de,Mitbestimmung,1957,2.485284138524039
+co-decision,de,Mitbestimmung,1958,2.3432635988437
+co-decision,de,Mitbestimmung,1959,2.289291839041585
+co-decision,de,Mitbestimmung,1960,2.6082811451962526
+co-decision,de,Mitbestimmung,1961,2.7947986325216334
+co-decision,de,Mitbestimmung,1962,2.9701148095047833
+co-decision,de,Mitbestimmung,1963,2.82248452876388
+co-decision,de,Mitbestimmung,1964,3.088488859030273
+co-decision,de,Mitbestimmung,1965,4.0012187000707895
+co-decision,de,Mitbestimmung,1966,4.925667653754573
+co-decision,de,Mitbestimmung,1967,6.114605956231145
+co-decision,de,Mitbestimmung,1968,7.56560390291483
+co-decision,de,Mitbestimmung,1969,9.544759207891218
+co-decision,de,Mitbestimmung,1970,10.130127408025658
+co-decision,de,Mitbestimmung,1971,10.450641361773686
+co-decision,de,Mitbestimmung,1972,11.600480821272185
+co-decision,de,Mitbestimmung,1973,13.312369827526519
+co-decision,de,Mitbestimmung,1974,13.856238297194068
+co-decision,de,Mitbestimmung,1975,13.099140061238282
+co-decision,de,Mitbestimmung,1976,12.002754884813763
+co-decision,de,Mitbestimmung,1977,11.022925091216015
+co-decision,de,Mitbestimmung,1978,10.362616881328298
+co-decision,de,Mitbestimmung,1979,10.100751887639111
+co-decision,de,Mitbestimmung,1980,10.17639439027107
+co-decision,de,Mitbestimmung,1981,9.390402265552211
+co-decision,de,Mitbestimmung,1982,9.166437450858211
+co-decision,de,Mitbestimmung,1983,8.279115435290882
+co-decision,de,Mitbestimmung,1984,8.133676393147956
+co-decision,de,Mitbestimmung,1985,7.1773564786307515
+co-decision,de,Mitbestimmung,1986,7.39597469904633
+co-decision,de,Mitbestimmung,1987,7.116607654585512
+co-decision,de,Mitbestimmung,1988,7.223834319466012
+co-decision,de,Mitbestimmung,1989,6.608379780577896
+co-decision,de,Mitbestimmung,1990,6.420172413257319
+co-decision,de,Mitbestimmung,1991,5.638228413336795
+co-decision,de,Mitbestimmung,1992,5.025286167044858
+co-decision,de,Mitbestimmung,1993,4.7969266484907775
+co-decision,de,Mitbestimmung,1994,4.746373960529127
+co-decision,de,Mitbestimmung,1995,5.025685762364655
+co-decision,de,Mitbestimmung,1996,4.623488290000921
+co-decision,de,Mitbestimmung,1997,4.739362041187671
+co-decision,de,Mitbestimmung,1998,4.592591434556444
+co-decision,de,Mitbestimmung,1999,4.775100739410713
+co-decision,de,Mitbestimmung,2000,4.971126601915898
+co-decision,de,Mitbestimmung,2001,4.9085132841260775
+co-decision,de,Mitbestimmung,2002,4.911786768720579
+co-decision,de,Mitbestimmung,2003,4.622869851071225
+co-decision,de,Mitbestimmung,2004,5.152371568802512
+co-decision,de,Mitbestimmung,2005,5.3538422134143575
+co-decision,de,Mitbestimmung,2006,5.598820388641457
+co-decision,de,Mitbestimmung,2007,5.338752374702456
+co-decision,de,Mitbestimmung,2008,5.113124704081429
+co-decision,de,Mitbestimmung,2009,5.133391872173358
+co-decision,de,Mitbestimmung,2010,4.471547166170116
+co-decision,de,Mitbestimmung,2011,3.943060540153217
+co-decision,de,Mitbestimmung,2012,3.7859643096105344
+co-decision,de,Mitbestimmung,2013,3.6829136029759013
+co-decision,de,Mitbestimmung,2014,3.573449818568738
+co-decision,de,Mitbestimmung,2015,2.95783561014377
+co-decision,de,Mitbestimmung,2016,2.83478949329267
+co-decision,de,Mitbestimmung,2017,3.1640584405116337
+co-decision,de,Mitbestimmung,2018,3.219052760128349
+co-decision,de,Mitbestimmung,2019,3.435850194725513
+co-decision,de,Mitbestimmung,2020,2.9411592170625056
+co-decision,de,Mitbestimmung,2021,2.742694108937016
+co-decision,de,Mitbestimmung,2022,2.336005203051883
+co-decision,fr,autogestion,1900,0.0007142474759783999
+co-decision,fr,autogestion,1901,0.0007142474759783999
+co-decision,fr,autogestion,1902,0.0007142474759783999
+co-decision,fr,autogestion,1903,0.0
+co-decision,fr,autogestion,1904,0.0
+co-decision,fr,autogestion,1905,0.0
+co-decision,fr,autogestion,1906,0.0004782673146408333
+co-decision,fr,autogestion,1907,0.0004782673146408333
+co-decision,fr,autogestion,1908,0.0004782673146408333
+co-decision,fr,autogestion,1909,0.0002290956868655667
+co-decision,fr,autogestion,1910,0.0002290956868655667
+co-decision,fr,autogestion,1911,0.0004489420316981
+co-decision,fr,autogestion,1912,0.00021984634483253332
+co-decision,fr,autogestion,1913,0.00021984634483253332
+co-decision,fr,autogestion,1914,0.0
+co-decision,fr,autogestion,1915,0.0
+co-decision,fr,autogestion,1916,0.0
+co-decision,fr,autogestion,1917,0.0
+co-decision,fr,autogestion,1918,0.0
+co-decision,fr,autogestion,1919,0.0
+co-decision,fr,autogestion,1920,0.0
+co-decision,fr,autogestion,1921,0.0
+co-decision,fr,autogestion,1922,0.0
+co-decision,fr,autogestion,1923,0.0
+co-decision,fr,autogestion,1924,0.0009456667671159333
+co-decision,fr,autogestion,1925,0.0009456667671159333
+co-decision,fr,autogestion,1926,0.0009456667671159333
+co-decision,fr,autogestion,1927,0.0009531913036653333
+co-decision,fr,autogestion,1928,0.0009531913036653333
+co-decision,fr,autogestion,1929,0.0009531913036653333
+co-decision,fr,autogestion,1930,0.0
+co-decision,fr,autogestion,1931,0.006864445715552367
+co-decision,fr,autogestion,1932,0.006864445715552367
+co-decision,fr,autogestion,1933,0.006864445715552367
+co-decision,fr,autogestion,1934,0.0
+co-decision,fr,autogestion,1935,0.0009377475092738333
+co-decision,fr,autogestion,1936,0.0012650694195907
+co-decision,fr,autogestion,1937,0.0016068539832047666
+co-decision,fr,autogestion,1938,0.013905877560560468
+co-decision,fr,autogestion,1939,0.013578555650243601
+co-decision,fr,autogestion,1940,0.013236771086629533
+co-decision,fr,autogestion,1941,0.0
+co-decision,fr,autogestion,1942,0.0
+co-decision,fr,autogestion,1943,0.0
+co-decision,fr,autogestion,1944,0.0085400150654872
+co-decision,fr,autogestion,1945,0.0149349911697053
+co-decision,fr,autogestion,1946,0.016239836438576967
+co-decision,fr,autogestion,1947,0.0094428571628668
+co-decision,fr,autogestion,1948,0.020295832607134866
+co-decision,fr,autogestion,1949,0.02010357528596053
+co-decision,fr,autogestion,1950,0.020681641177411298
+co-decision,fr,autogestion,1951,0.005596464921116667
+co-decision,fr,autogestion,1952,0.004483876973419333
+co-decision,fr,autogestion,1953,0.0037253481780889
+co-decision,fr,autogestion,1954,0.0039518148753359
+co-decision,fr,autogestion,1955,0.007093901318218801
+co-decision,fr,autogestion,1956,0.0134314278588121
+co-decision,fr,autogestion,1957,0.019048411477780733
+co-decision,fr,autogestion,1958,0.0211899274053332
+co-decision,fr,autogestion,1959,0.028004033906607096
+co-decision,fr,autogestion,1960,0.0299417640311124
+co-decision,fr,autogestion,1961,0.040293534453450464
+co-decision,fr,autogestion,1962,0.0614562150243654
+co-decision,fr,autogestion,1963,0.14027109364785528
+co-decision,fr,autogestion,1964,0.22025441426265494
+co-decision,fr,autogestion,1965,0.3020898073913258
+co-decision,fr,autogestion,1966,0.3255538221225151
+co-decision,fr,autogestion,1967,0.4026087836450642
+co-decision,fr,autogestion,1968,0.480959075825164
+co-decision,fr,autogestion,1969,0.6335686422905459
+co-decision,fr,autogestion,1970,0.7850177402938622
+co-decision,fr,autogestion,1971,0.7994850790282726
+co-decision,fr,autogestion,1972,0.9649079378467226
+co-decision,fr,autogestion,1973,0.9807878171841367
+co-decision,fr,autogestion,1974,1.1392726015913013
+co-decision,fr,autogestion,1975,0.9982005112855555
+co-decision,fr,autogestion,1976,1.1799345713825458
+co-decision,fr,autogestion,1977,1.2013974194739299
+co-decision,fr,autogestion,1978,1.2355442298902137
+co-decision,fr,autogestion,1979,1.0271548707881568
+co-decision,fr,autogestion,1980,0.9567666670780758
+co-decision,fr,autogestion,1981,0.985256839669546
+co-decision,fr,autogestion,1982,0.9708307189271181
+co-decision,fr,autogestion,1983,0.888121237589227
+co-decision,fr,autogestion,1984,0.777473302922734
+co-decision,fr,autogestion,1985,0.7045914388233617
+co-decision,fr,autogestion,1986,0.6464704605709433
+co-decision,fr,autogestion,1987,0.5742724085896118
+co-decision,fr,autogestion,1988,0.4832313020841638
+co-decision,fr,autogestion,1989,0.4442494378290954
+co-decision,fr,autogestion,1990,0.40951262677187583
+co-decision,fr,autogestion,1991,0.38021848099608246
+co-decision,fr,autogestion,1992,0.3434921020210404
+co-decision,fr,autogestion,1993,0.28784167109089737
+co-decision,fr,autogestion,1994,0.27899942741290323
+co-decision,fr,autogestion,1995,0.23817312448196984
+co-decision,fr,autogestion,1996,0.2406123176257323
+co-decision,fr,autogestion,1997,0.21572069316041118
+co-decision,fr,autogestion,1998,0.20934376721015713
+co-decision,fr,autogestion,1999,0.22175672675928118
+co-decision,fr,autogestion,2000,0.2123697971552947
+co-decision,fr,autogestion,2001,0.22910409969156822
+co-decision,fr,autogestion,2002,0.24847984218349464
+co-decision,fr,autogestion,2003,0.2586852367869596
+co-decision,fr,autogestion,2004,0.27793730872360806
+co-decision,fr,autogestion,2005,0.24651085143527016
+co-decision,fr,autogestion,2006,0.25368496459066125
+co-decision,fr,autogestion,2007,0.28052290623747916
+co-decision,fr,autogestion,2008,0.2632613210392283
+co-decision,fr,autogestion,2009,0.24379040490056045
+co-decision,fr,autogestion,2010,0.18829773688426119
+co-decision,fr,autogestion,2011,0.1870222003190017
+co-decision,fr,autogestion,2012,0.17496356526554746
+co-decision,fr,autogestion,2013,0.1675860776817472
+co-decision,fr,autogestion,2014,0.16309826000870933
+co-decision,fr,autogestion,2015,0.16444324735243032
+co-decision,fr,autogestion,2016,0.15885159280563468
+co-decision,fr,autogestion,2017,0.16062808746071974
+co-decision,fr,autogestion,2018,0.18146097668925157
+co-decision,fr,autogestion,2019,0.1970928960037809
+co-decision,fr,autogestion,2020,0.19325391146611057
+co-decision,fr,autogestion,2021,0.1788066891587428
+co-decision,fr,autogestion,2022,0.1686972843639721
+power to decide,en,decision-making power,1900,0.0009521499514756333
+power to decide,en,decision-making power,1901,0.0009521499514756333
+power to decide,en,decision-making power,1902,0.00018310393941806666
+power to decide,en,decision-making power,1903,0.0
+power to decide,en,decision-making power,1904,0.000336544495975
+power to decide,en,decision-making power,1905,0.000336544495975
+power to decide,en,decision-making power,1906,0.000336544495975
+power to decide,en,decision-making power,1907,0.0
+power to decide,en,decision-making power,1908,0.0
+power to decide,en,decision-making power,1909,0.0
+power to decide,en,decision-making power,1910,0.0
+power to decide,en,decision-making power,1911,0.0
+power to decide,en,decision-making power,1912,0.0
+power to decide,en,decision-making power,1913,4.6077711091100004e-05
+power to decide,en,decision-making power,1914,4.6077711091100004e-05
+power to decide,en,decision-making power,1915,4.6077711091100004e-05
+power to decide,en,decision-making power,1916,0.0
+power to decide,en,decision-making power,1917,5.294755837473333e-05
+power to decide,en,decision-making power,1918,0.00015067683674833333
+power to decide,en,decision-making power,1919,0.00015067683674833333
+power to decide,en,decision-making power,1920,0.00019127577299823335
+power to decide,en,decision-making power,1921,9.354649462463333e-05
+power to decide,en,decision-making power,1922,0.00031959695075593335
+power to decide,en,decision-making power,1923,0.0002847215380130333
+power to decide,en,decision-making power,1924,0.0002847215380130333
+power to decide,en,decision-making power,1925,5.867108188173333e-05
+power to decide,en,decision-making power,1926,0.0
+power to decide,en,decision-making power,1927,0.0
+power to decide,en,decision-making power,1928,5.04195897995e-05
+power to decide,en,decision-making power,1929,5.04195897995e-05
+power to decide,en,decision-making power,1930,0.0004578377260644
+power to decide,en,decision-making power,1931,0.0006218173568643
+power to decide,en,decision-making power,1932,0.0006824435507442333
+power to decide,en,decision-making power,1933,0.0004476586370112667
+power to decide,en,decision-making power,1934,0.0008331669104632666
+power to decide,en,decision-making power,1935,0.004424424271398633
+power to decide,en,decision-making power,1936,0.004406949138946433
+power to decide,en,decision-making power,1937,0.004424646501040733
+power to decide,en,decision-making power,1938,0.0009691154360484001
+power to decide,en,decision-making power,1939,0.002492763625146667
+power to decide,en,decision-making power,1940,0.0032338834573171667
+power to decide,en,decision-making power,1941,0.0034132838407548334
+power to decide,en,decision-making power,1942,0.0028091550937266335
+power to decide,en,decision-making power,1943,0.0021959070487890336
+power to decide,en,decision-making power,1944,0.0023769954893281997
+power to decide,en,decision-making power,1945,0.0042066840381475
+power to decide,en,decision-making power,1946,0.0045525245564078
+power to decide,en,decision-making power,1947,0.006039722592425033
+power to decide,en,decision-making power,1948,0.0046507905582249
+power to decide,en,decision-making power,1949,0.0056146966474305325
+power to decide,en,decision-making power,1950,0.0071646920109709675
+power to decide,en,decision-making power,1951,0.009052998610018867
+power to decide,en,decision-making power,1952,0.011703018716150766
+power to decide,en,decision-making power,1953,0.013568690634032233
+power to decide,en,decision-making power,1954,0.0149864412407607
+power to decide,en,decision-making power,1955,0.01714945914906463
+power to decide,en,decision-making power,1956,0.01944943152828073
+power to decide,en,decision-making power,1957,0.0241101306650929
+power to decide,en,decision-making power,1958,0.027596547389855702
+power to decide,en,decision-making power,1959,0.030459925764540235
+power to decide,en,decision-making power,1960,0.0370772483109423
+power to decide,en,decision-making power,1961,0.04010306014814073
+power to decide,en,decision-making power,1962,0.04390490504491137
+power to decide,en,decision-making power,1963,0.047678583051565394
+power to decide,en,decision-making power,1964,0.050308802667745935
+power to decide,en,decision-making power,1965,0.05976265525740407
+power to decide,en,decision-making power,1966,0.0661708559936598
+power to decide,en,decision-making power,1967,0.0787914887362406
+power to decide,en,decision-making power,1968,0.09074196700986632
+power to decide,en,decision-making power,1969,0.10554209121937937
+power to decide,en,decision-making power,1970,0.12706908860312296
+power to decide,en,decision-making power,1971,0.14449845123683702
+power to decide,en,decision-making power,1972,0.16178388573262478
+power to decide,en,decision-making power,1973,0.1716453627426117
+power to decide,en,decision-making power,1974,0.17556414159033049
+power to decide,en,decision-making power,1975,0.17284450231728565
+power to decide,en,decision-making power,1976,0.16993345609376634
+power to decide,en,decision-making power,1977,0.16469903951303133
+power to decide,en,decision-making power,1978,0.1591651307188598
+power to decide,en,decision-making power,1979,0.1666395862409686
+power to decide,en,decision-making power,1980,0.17015285455612703
+power to decide,en,decision-making power,1981,0.18112437617327315
+power to decide,en,decision-making power,1982,0.17732607117867025
+power to decide,en,decision-making power,1983,0.18690159301707843
+power to decide,en,decision-making power,1984,0.2024934661245166
+power to decide,en,decision-making power,1985,0.22303564616484484
+power to decide,en,decision-making power,1986,0.22892614189492136
+power to decide,en,decision-making power,1987,0.21967277065900362
+power to decide,en,decision-making power,1988,0.19945899805880643
+power to decide,en,decision-making power,1989,0.19023991879030253
+power to decide,en,decision-making power,1990,0.18945182105508288
+power to decide,en,decision-making power,1991,0.21298837267017903
+power to decide,en,decision-making power,1992,0.2209400504031104
+power to decide,en,decision-making power,1993,0.22979050806615217
+power to decide,en,decision-making power,1994,0.21847598185205833
+power to decide,en,decision-making power,1995,0.21773822664328255
+power to decide,en,decision-making power,1996,0.2197143540161317
+power to decide,en,decision-making power,1997,0.21396541338702943
+power to decide,en,decision-making power,1998,0.22198623791010633
+power to decide,en,decision-making power,1999,0.21609952167526514
+power to decide,en,decision-making power,2000,0.21942686017258536
+power to decide,en,decision-making power,2001,0.22050520441056298
+power to decide,en,decision-making power,2002,0.22383010451117638
+power to decide,en,decision-making power,2003,0.22691761913014766
+power to decide,en,decision-making power,2004,0.22756786792939754
+power to decide,en,decision-making power,2005,0.22807492756904404
+power to decide,en,decision-making power,2006,0.2234042209744065
+power to decide,en,decision-making power,2007,0.2222163103434334
+power to decide,en,decision-making power,2008,0.22487724175845877
+power to decide,en,decision-making power,2009,0.22670213274678108
+power to decide,en,decision-making power,2010,0.21746055600217287
+power to decide,en,decision-making power,2011,0.2004304866705849
+power to decide,en,decision-making power,2012,0.2018779726766414
+power to decide,en,decision-making power,2013,0.20389685572811767
+power to decide,en,decision-making power,2014,0.22175020089147213
+power to decide,en,decision-making power,2015,0.2486932498176516
+power to decide,en,decision-making power,2016,0.272008157655342
+power to decide,en,decision-making power,2017,0.28880213078878264
+power to decide,en,decision-making power,2018,0.29650665718528035
+power to decide,en,decision-making power,2019,0.29822039754786217
+power to decide,en,decision-making power,2020,0.30395298508447316
+power to decide,en,decision-making power,2021,0.29340347193716293
+power to decide,en,decision-making power,2022,0.29717838497325677
+power to decide,de,Entscheidungsgewalt,1900,0.01043345602506437
+power to decide,de,Entscheidungsgewalt,1901,0.01212324537055067
+power to decide,de,Entscheidungsgewalt,1902,0.014666522811050168
+power to decide,de,Entscheidungsgewalt,1903,0.011547309775039568
+power to decide,de,Entscheidungsgewalt,1904,0.015806849458973166
+power to decide,de,Entscheidungsgewalt,1905,0.015667561766482135
+power to decide,de,Entscheidungsgewalt,1906,0.02122942947361627
+power to decide,de,Entscheidungsgewalt,1907,0.021943522554579403
+power to decide,de,Entscheidungsgewalt,1908,0.024941614995555
+power to decide,de,Entscheidungsgewalt,1909,0.019779435570891703
+power to decide,de,Entscheidungsgewalt,1910,0.02014481855402057
+power to decide,de,Entscheidungsgewalt,1911,0.0254363368886364
+power to decide,de,Entscheidungsgewalt,1912,0.028524013965617667
+power to decide,de,Entscheidungsgewalt,1913,0.027573035410455266
+power to decide,de,Entscheidungsgewalt,1914,0.02150900139478527
+power to decide,de,Entscheidungsgewalt,1915,0.0192949724346173
+power to decide,de,Entscheidungsgewalt,1916,0.017492661837555535
+power to decide,de,Entscheidungsgewalt,1917,0.015602128478064935
+power to decide,de,Entscheidungsgewalt,1918,0.019318264321555003
+power to decide,de,Entscheidungsgewalt,1919,0.019856840320168535
+power to decide,de,Entscheidungsgewalt,1920,0.018965958877477804
+power to decide,de,Entscheidungsgewalt,1921,0.014473414170860571
+power to decide,de,Entscheidungsgewalt,1922,0.022296887595511305
+power to decide,de,Entscheidungsgewalt,1923,0.0229890595448978
+power to decide,de,Entscheidungsgewalt,1924,0.02602065318768607
+power to decide,de,Entscheidungsgewalt,1925,0.016998059552501332
+power to decide,de,Entscheidungsgewalt,1926,0.018765775896175268
+power to decide,de,Entscheidungsgewalt,1927,0.0179362231733648
+power to decide,de,Entscheidungsgewalt,1928,0.03105618162635433
+power to decide,de,Entscheidungsgewalt,1929,0.0378269901328091
+power to decide,de,Entscheidungsgewalt,1930,0.044190832918881505
+power to decide,de,Entscheidungsgewalt,1931,0.047595233828208905
+power to decide,de,Entscheidungsgewalt,1932,0.0536655247647862
+power to decide,de,Entscheidungsgewalt,1933,0.06593776428568766
+power to decide,de,Entscheidungsgewalt,1934,0.06883413069166026
+power to decide,de,Entscheidungsgewalt,1935,0.07037323257463862
+power to decide,de,Entscheidungsgewalt,1936,0.06183846797587946
+power to decide,de,Entscheidungsgewalt,1937,0.06621243168562306
+power to decide,de,Entscheidungsgewalt,1938,0.0662957167681573
+power to decide,de,Entscheidungsgewalt,1939,0.07123475143089304
+power to decide,de,Entscheidungsgewalt,1940,0.060566590557679434
+power to decide,de,Entscheidungsgewalt,1941,0.052425219128811734
+power to decide,de,Entscheidungsgewalt,1942,0.04808289470285363
+power to decide,de,Entscheidungsgewalt,1943,0.05813144573115394
+power to decide,de,Entscheidungsgewalt,1944,0.06007799058238556
+power to decide,de,Entscheidungsgewalt,1945,0.07624174713782847
+power to decide,de,Entscheidungsgewalt,1946,0.08797332640142484
+power to decide,de,Entscheidungsgewalt,1947,0.09138439338585154
+power to decide,de,Entscheidungsgewalt,1948,0.08777767845913327
+power to decide,de,Entscheidungsgewalt,1949,0.06616116721147586
+power to decide,de,Entscheidungsgewalt,1950,0.08767527385581764
+power to decide,de,Entscheidungsgewalt,1951,0.09778970285386394
+power to decide,de,Entscheidungsgewalt,1952,0.12034706742269914
+power to decide,de,Entscheidungsgewalt,1953,0.13128976187696625
+power to decide,de,Entscheidungsgewalt,1954,0.1368848453845809
+power to decide,de,Entscheidungsgewalt,1955,0.1536108555910686
+power to decide,de,Entscheidungsgewalt,1956,0.16309009254200643
+power to decide,de,Entscheidungsgewalt,1957,0.17861284599500016
+power to decide,de,Entscheidungsgewalt,1958,0.18166069537528529
+power to decide,de,Entscheidungsgewalt,1959,0.18131167678347992
+power to decide,de,Entscheidungsgewalt,1960,0.17608882293037212
+power to decide,de,Entscheidungsgewalt,1961,0.1842431961070663
+power to decide,de,Entscheidungsgewalt,1962,0.18226770729749353
+power to decide,de,Entscheidungsgewalt,1963,0.19270898595398944
+power to decide,de,Entscheidungsgewalt,1964,0.20194696095006862
+power to decide,de,Entscheidungsgewalt,1965,0.23066986944616133
+power to decide,de,Entscheidungsgewalt,1966,0.2487893818551671
+power to decide,de,Entscheidungsgewalt,1967,0.2759242079634442
+power to decide,de,Entscheidungsgewalt,1968,0.30515910861191503
+power to decide,de,Entscheidungsgewalt,1969,0.32422082970236704
+power to decide,de,Entscheidungsgewalt,1970,0.33358263521835835
+power to decide,de,Entscheidungsgewalt,1971,0.33121702632440037
+power to decide,de,Entscheidungsgewalt,1972,0.33952535457200855
+power to decide,de,Entscheidungsgewalt,1973,0.32276101014083736
+power to decide,de,Entscheidungsgewalt,1974,0.30699130541359904
+power to decide,de,Entscheidungsgewalt,1975,0.3198975262463932
+power to decide,de,Entscheidungsgewalt,1976,0.33301387084942274
+power to decide,de,Entscheidungsgewalt,1977,0.3281630870192546
+power to decide,de,Entscheidungsgewalt,1978,0.29744993573777023
+power to decide,de,Entscheidungsgewalt,1979,0.2737434843617474
+power to decide,de,Entscheidungsgewalt,1980,0.2659384909139047
+power to decide,de,Entscheidungsgewalt,1981,0.25470344601948486
+power to decide,de,Entscheidungsgewalt,1982,0.2571251634201725
+power to decide,de,Entscheidungsgewalt,1983,0.2536301716797122
+power to decide,de,Entscheidungsgewalt,1984,0.26483842859488976
+power to decide,de,Entscheidungsgewalt,1985,0.255745954265881
+power to decide,de,Entscheidungsgewalt,1986,0.25686095174911233
+power to decide,de,Entscheidungsgewalt,1987,0.24381344696881393
+power to decide,de,Entscheidungsgewalt,1988,0.2483638479137499
+power to decide,de,Entscheidungsgewalt,1989,0.2517296317320709
+power to decide,de,Entscheidungsgewalt,1990,0.2832991866097423
+power to decide,de,Entscheidungsgewalt,1991,0.28785923097037386
+power to decide,de,Entscheidungsgewalt,1992,0.29500524045822374
+power to decide,de,Entscheidungsgewalt,1993,0.27710411522792927
+power to decide,de,Entscheidungsgewalt,1994,0.27194663432261734
+power to decide,de,Entscheidungsgewalt,1995,0.2758129910388855
+power to decide,de,Entscheidungsgewalt,1996,0.2898227242642548
+power to decide,de,Entscheidungsgewalt,1997,0.3083901939741433
+power to decide,de,Entscheidungsgewalt,1998,0.32184819550214644
+power to decide,de,Entscheidungsgewalt,1999,0.3281266796698971
+power to decide,de,Entscheidungsgewalt,2000,0.33040159447272904
+power to decide,de,Entscheidungsgewalt,2001,0.35621540363702425
+power to decide,de,Entscheidungsgewalt,2002,0.36501138013974216
+power to decide,de,Entscheidungsgewalt,2003,0.38528577767094063
+power to decide,de,Entscheidungsgewalt,2004,0.37237380455061125
+power to decide,de,Entscheidungsgewalt,2005,0.38820694865197386
+power to decide,de,Entscheidungsgewalt,2006,0.38557444289229653
+power to decide,de,Entscheidungsgewalt,2007,0.4093633516980925
+power to decide,de,Entscheidungsgewalt,2008,0.39169607511195065
+power to decide,de,Entscheidungsgewalt,2009,0.41128121921104227
+power to decide,de,Entscheidungsgewalt,2010,0.3839080107333655
+power to decide,de,Entscheidungsgewalt,2011,0.37253388988448916
+power to decide,de,Entscheidungsgewalt,2012,0.3315241864735678
+power to decide,de,Entscheidungsgewalt,2013,0.33249703471072145
+power to decide,de,Entscheidungsgewalt,2014,0.3332351726318776
+power to decide,de,Entscheidungsgewalt,2015,0.34553928117871574
+power to decide,de,Entscheidungsgewalt,2016,0.3366559227687323
+power to decide,de,Entscheidungsgewalt,2017,0.3316111708747312
+power to decide,de,Entscheidungsgewalt,2018,0.32706995014194123
+power to decide,de,Entscheidungsgewalt,2019,0.3287142312976184
+power to decide,de,Entscheidungsgewalt,2020,0.33246714863562526
+power to decide,de,Entscheidungsgewalt,2021,0.3145161609902081
+power to decide,de,Entscheidungsgewalt,2022,0.3015003060893862
+power to decide,fr,pouvoir de décision,1900,0.08338480842843643
+power to decide,fr,pouvoir de décision,1901,0.07542082972970353
+power to decide,fr,pouvoir de décision,1902,0.07965461072216107
+power to decide,fr,pouvoir de décision,1903,0.071432875725641
+power to decide,fr,pouvoir de décision,1904,0.0786237341898754
+power to decide,fr,pouvoir de décision,1905,0.08557438561466542
+power to decide,fr,pouvoir de décision,1906,0.1056806886075752
+power to decide,fr,pouvoir de décision,1907,0.10620836193853116
+power to decide,fr,pouvoir de décision,1908,0.10675444837386171
+power to decide,fr,pouvoir de décision,1909,0.10992633542317161
+power to decide,fr,pouvoir de décision,1910,0.13304635818981814
+power to decide,fr,pouvoir de décision,1911,0.14592602774291896
+power to decide,fr,pouvoir de décision,1912,0.12288235643846213
+power to decide,fr,pouvoir de décision,1913,0.1180385173308688
+power to decide,fr,pouvoir de décision,1914,0.10102506931008999
+power to decide,fr,pouvoir de décision,1915,0.16560419361747825
+power to decide,fr,pouvoir de décision,1916,0.1810812334894033
+power to decide,fr,pouvoir de décision,1917,0.21198998312321746
+power to decide,fr,pouvoir de décision,1918,0.20207542287635025
+power to decide,fr,pouvoir de décision,1919,0.21035515821813763
+power to decide,fr,pouvoir de décision,1920,0.23541847793406837
+power to decide,fr,pouvoir de décision,1921,0.21921025187647078
+power to decide,fr,pouvoir de décision,1922,0.20821772787430834
+power to decide,fr,pouvoir de décision,1923,0.1621675133807916
+power to decide,fr,pouvoir de décision,1924,0.1618243093230257
+power to decide,fr,pouvoir de décision,1925,0.16509608202763806
+power to decide,fr,pouvoir de décision,1926,0.1905997952430145
+power to decide,fr,pouvoir de décision,1927,0.19687919146823174
+power to decide,fr,pouvoir de décision,1928,0.1907375690353892
+power to decide,fr,pouvoir de décision,1929,0.22852661111609027
+power to decide,fr,pouvoir de décision,1930,0.20534115174886122
+power to decide,fr,pouvoir de décision,1931,0.2323580500969887
+power to decide,fr,pouvoir de décision,1932,0.21088705141429165
+power to decide,fr,pouvoir de décision,1933,0.2561996708487039
+power to decide,fr,pouvoir de décision,1934,0.255046617751257
+power to decide,fr,pouvoir de décision,1935,0.26054624139663446
+power to decide,fr,pouvoir de décision,1936,0.2858852046575913
+power to decide,fr,pouvoir de décision,1937,0.27772873227120215
+power to decide,fr,pouvoir de décision,1938,0.26731881097585836
+power to decide,fr,pouvoir de décision,1939,0.19957609268909468
+power to decide,fr,pouvoir de décision,1940,0.188210937945854
+power to decide,fr,pouvoir de décision,1941,0.18486483381134153
+power to decide,fr,pouvoir de décision,1942,0.2862906126980627
+power to decide,fr,pouvoir de décision,1943,0.36921851960987806
+power to decide,fr,pouvoir de décision,1944,0.47080092742864577
+power to decide,fr,pouvoir de décision,1945,0.46909293116570433
+power to decide,fr,pouvoir de décision,1946,0.48940076361840085
+power to decide,fr,pouvoir de décision,1947,0.47687344206792653
+power to decide,fr,pouvoir de décision,1948,0.5906041647777786
+power to decide,fr,pouvoir de décision,1949,0.5970071820053194
+power to decide,fr,pouvoir de décision,1950,0.653595732147405
+power to decide,fr,pouvoir de décision,1951,0.5690618030869861
+power to decide,fr,pouvoir de décision,1952,0.5929702842077943
+power to decide,fr,pouvoir de décision,1953,0.5596461349899328
+power to decide,fr,pouvoir de décision,1954,0.586728534350082
+power to decide,fr,pouvoir de décision,1955,0.6015155153971107
+power to decide,fr,pouvoir de décision,1956,0.6601093001841936
+power to decide,fr,pouvoir de décision,1957,0.69369277366782
+power to decide,fr,pouvoir de décision,1958,0.7507508530402163
+power to decide,fr,pouvoir de décision,1959,0.7873589663957384
+power to decide,fr,pouvoir de décision,1960,0.8416678104472552
+power to decide,fr,pouvoir de décision,1961,0.847931134824916
+power to decide,fr,pouvoir de décision,1962,0.8675551595264489
+power to decide,fr,pouvoir de décision,1963,0.966005932837947
+power to decide,fr,pouvoir de décision,1964,1.111028119689846
+power to decide,fr,pouvoir de décision,1965,1.2368321486618445
+power to decide,fr,pouvoir de décision,1966,1.2350536877647755
+power to decide,fr,pouvoir de décision,1967,1.2948164611614743
+power to decide,fr,pouvoir de décision,1968,1.2815316739652378
+power to decide,fr,pouvoir de décision,1969,1.4148845812004633
+power to decide,fr,pouvoir de décision,1970,1.4654850528650343
+power to decide,fr,pouvoir de décision,1971,1.4995416952971279
+power to decide,fr,pouvoir de décision,1972,1.434624666803626
+power to decide,fr,pouvoir de décision,1973,1.4526971486850113
+power to decide,fr,pouvoir de décision,1974,1.539167417593153
+power to decide,fr,pouvoir de décision,1975,1.6361593893806277
+power to decide,fr,pouvoir de décision,1976,1.6229873792313516
+power to decide,fr,pouvoir de décision,1977,1.541159694492163
+power to decide,fr,pouvoir de décision,1978,1.4612564555038785
+power to decide,fr,pouvoir de décision,1979,1.4196636350568186
+power to decide,fr,pouvoir de décision,1980,1.4972195961175194
+power to decide,fr,pouvoir de décision,1981,1.4654632865355548
+power to decide,fr,pouvoir de décision,1982,1.4762699908077437
+power to decide,fr,pouvoir de décision,1983,1.4603785338795914
+power to decide,fr,pouvoir de décision,1984,1.43833851710499
+power to decide,fr,pouvoir de décision,1985,1.3722254659231934
+power to decide,fr,pouvoir de décision,1986,1.3076078602125563
+power to decide,fr,pouvoir de décision,1987,1.340657862725081
+power to decide,fr,pouvoir de décision,1988,1.33976238954799
+power to decide,fr,pouvoir de décision,1989,1.3241112422068824
+power to decide,fr,pouvoir de décision,1990,1.3192740497824929
+power to decide,fr,pouvoir de décision,1991,1.3256849023720225
+power to decide,fr,pouvoir de décision,1992,1.316804168297973
+power to decide,fr,pouvoir de décision,1993,1.2665464949416598
+power to decide,fr,pouvoir de décision,1994,1.24993213623803
+power to decide,fr,pouvoir de décision,1995,1.257699259108828
+power to decide,fr,pouvoir de décision,1996,1.2598405045860517
+power to decide,fr,pouvoir de décision,1997,1.2710553587054936
+power to decide,fr,pouvoir de décision,1998,1.2556802917821723
+power to decide,fr,pouvoir de décision,1999,1.2696268295956752
+power to decide,fr,pouvoir de décision,2000,1.2451151000606824
+power to decide,fr,pouvoir de décision,2001,1.1811480761606912
+power to decide,fr,pouvoir de décision,2002,1.1676790703981272
+power to decide,fr,pouvoir de décision,2003,1.1517509238556656
+power to decide,fr,pouvoir de décision,2004,1.1836884977374968
+power to decide,fr,pouvoir de décision,2005,1.1249527637387697
+power to decide,fr,pouvoir de décision,2006,1.076546070085301
+power to decide,fr,pouvoir de décision,2007,1.0306119378282002
+power to decide,fr,pouvoir de décision,2008,0.9981783169095889
+power to decide,fr,pouvoir de décision,2009,0.9665517234913601
+power to decide,fr,pouvoir de décision,2010,0.90448143537832
+power to decide,fr,pouvoir de décision,2011,0.844515995727472
+power to decide,fr,pouvoir de décision,2012,0.8146488123713288
+power to decide,fr,pouvoir de décision,2013,0.7857814844728731
+power to decide,fr,pouvoir de décision,2014,0.8054362140944941
+power to decide,fr,pouvoir de décision,2015,0.7542466541702689
+power to decide,fr,pouvoir de décision,2016,0.7484253826313866
+power to decide,fr,pouvoir de décision,2017,0.7194506668935693
+power to decide,fr,pouvoir de décision,2018,0.7249253321332342
+power to decide,fr,pouvoir de décision,2019,0.7383923883441668
+power to decide,fr,pouvoir de décision,2020,0.7256433744995405
+power to decide,fr,pouvoir de décision,2021,0.6993455199203839
+power to decide,fr,pouvoir de décision,2022,0.6666314185943545
+sovereignty,en,sovereignty,1900,5.2783658771223445
+sovereignty,en,sovereignty,1901,4.728993673097648
+sovereignty,en,sovereignty,1902,4.1249096184535015
+sovereignty,en,sovereignty,1903,3.813885965991045
+sovereignty,en,sovereignty,1904,3.435559517525611
+sovereignty,en,sovereignty,1905,3.324397517897223
+sovereignty,en,sovereignty,1906,3.0835644370489734
+sovereignty,en,sovereignty,1907,3.0043824520061455
+sovereignty,en,sovereignty,1908,2.921476764246774
+sovereignty,en,sovereignty,1909,3.2529104300368004
+sovereignty,en,sovereignty,1910,3.5695518420184036
+sovereignty,en,sovereignty,1911,3.6575069643149383
+sovereignty,en,sovereignty,1912,3.2105863735758704
+sovereignty,en,sovereignty,1913,3.0667932965818454
+sovereignty,en,sovereignty,1914,3.0076079193900687
+sovereignty,en,sovereignty,1915,3.1259919490804013
+sovereignty,en,sovereignty,1916,3.1234996740366525
+sovereignty,en,sovereignty,1917,3.333175745504994
+sovereignty,en,sovereignty,1918,3.9339073581075765
+sovereignty,en,sovereignty,1919,4.014952376338773
+sovereignty,en,sovereignty,1920,3.9512605263224607
+sovereignty,en,sovereignty,1921,3.4709277370754505
+sovereignty,en,sovereignty,1922,3.3627552605552946
+sovereignty,en,sovereignty,1923,3.4915977178510507
+sovereignty,en,sovereignty,1924,3.4550588633395587
+sovereignty,en,sovereignty,1925,3.7721057472249
+sovereignty,en,sovereignty,1926,3.686018963763859
+sovereignty,en,sovereignty,1927,3.838509282825623
+sovereignty,en,sovereignty,1928,3.7582855148543537
+sovereignty,en,sovereignty,1929,3.8148962029892672
+sovereignty,en,sovereignty,1930,3.6898211655510735
+sovereignty,en,sovereignty,1931,3.709502542014835
+sovereignty,en,sovereignty,1932,3.6752041671916924
+sovereignty,en,sovereignty,1933,3.857169368496708
+sovereignty,en,sovereignty,1934,3.7488572719919975
+sovereignty,en,sovereignty,1935,3.7826234760470387
+sovereignty,en,sovereignty,1936,3.7260900423256396
+sovereignty,en,sovereignty,1937,3.7275205715299933
+sovereignty,en,sovereignty,1938,3.837137914126469
+sovereignty,en,sovereignty,1939,3.895191839545694
+sovereignty,en,sovereignty,1940,3.9137448666048034
+sovereignty,en,sovereignty,1941,3.85421670699021
+sovereignty,en,sovereignty,1942,4.218109009482274
+sovereignty,en,sovereignty,1943,4.447823351451848
+sovereignty,en,sovereignty,1944,4.755492508163687
+sovereignty,en,sovereignty,1945,4.870375665132673
+sovereignty,en,sovereignty,1946,5.011582824530902
+sovereignty,en,sovereignty,1947,5.139982865301946
+sovereignty,en,sovereignty,1948,4.872520463450788
+sovereignty,en,sovereignty,1949,4.726437008062875
+sovereignty,en,sovereignty,1950,4.4491642937095435
+sovereignty,en,sovereignty,1951,4.452349557419743
+sovereignty,en,sovereignty,1952,4.415498088813918
+sovereignty,en,sovereignty,1953,4.572056340125992
+sovereignty,en,sovereignty,1954,4.644412439335407
+sovereignty,en,sovereignty,1955,4.7610354932670065
+sovereignty,en,sovereignty,1956,4.683189663484687
+sovereignty,en,sovereignty,1957,4.691034038560119
+sovereignty,en,sovereignty,1958,4.707318406650211
+sovereignty,en,sovereignty,1959,4.977692524665844
+sovereignty,en,sovereignty,1960,5.240998282492655
+sovereignty,en,sovereignty,1961,5.365929918084896
+sovereignty,en,sovereignty,1962,5.321237768865043
+sovereignty,en,sovereignty,1963,5.40497395066832
+sovereignty,en,sovereignty,1964,5.773219199147842
+sovereignty,en,sovereignty,1965,5.903276697515984
+sovereignty,en,sovereignty,1966,5.79490265815071
+sovereignty,en,sovereignty,1967,5.747462770091158
+sovereignty,en,sovereignty,1968,5.853172756665564
+sovereignty,en,sovereignty,1969,6.0976296501179705
+sovereignty,en,sovereignty,1970,6.2719282747439316
+sovereignty,en,sovereignty,1971,6.337638773330305
+sovereignty,en,sovereignty,1972,6.38099902921611
+sovereignty,en,sovereignty,1973,6.472830841255014
+sovereignty,en,sovereignty,1974,6.493296353504014
+sovereignty,en,sovereignty,1975,6.374393338088915
+sovereignty,en,sovereignty,1976,6.171258318932633
+sovereignty,en,sovereignty,1977,6.0769792554378474
+sovereignty,en,sovereignty,1978,5.90031235462446
+sovereignty,en,sovereignty,1979,5.789234929230262
+sovereignty,en,sovereignty,1980,5.717996621604677
+sovereignty,en,sovereignty,1981,5.941188340468269
+sovereignty,en,sovereignty,1982,5.894079091900196
+sovereignty,en,sovereignty,1983,5.866550330786933
+sovereignty,en,sovereignty,1984,5.690238077807794
+sovereignty,en,sovereignty,1985,5.697721075873889
+sovereignty,en,sovereignty,1986,5.723489885672838
+sovereignty,en,sovereignty,1987,5.887941020428962
+sovereignty,en,sovereignty,1988,5.949700503218395
+sovereignty,en,sovereignty,1989,6.360439734792954
+sovereignty,en,sovereignty,1990,6.862284735436458
+sovereignty,en,sovereignty,1991,7.308837745142784
+sovereignty,en,sovereignty,1992,7.340730105230101
+sovereignty,en,sovereignty,1993,7.261693876771159
+sovereignty,en,sovereignty,1994,7.420656530033921
+sovereignty,en,sovereignty,1995,7.668990344341283
+sovereignty,en,sovereignty,1996,7.79531957184031
+sovereignty,en,sovereignty,1997,7.827832662874595
+sovereignty,en,sovereignty,1998,8.009208663529536
+sovereignty,en,sovereignty,1999,8.21849871548754
+sovereignty,en,sovereignty,2000,8.343196759887094
+sovereignty,en,sovereignty,2001,8.407819635723504
+sovereignty,en,sovereignty,2002,8.506570461996645
+sovereignty,en,sovereignty,2003,8.721660157331305
+sovereignty,en,sovereignty,2004,8.922389268338955
+sovereignty,en,sovereignty,2005,8.941772319507693
+sovereignty,en,sovereignty,2006,9.01218736790397
+sovereignty,en,sovereignty,2007,9.177067111956296
+sovereignty,en,sovereignty,2008,9.59900497896765
+sovereignty,en,sovereignty,2009,9.754911639341111
+sovereignty,en,sovereignty,2010,9.421413736540595
+sovereignty,en,sovereignty,2011,8.65105838274959
+sovereignty,en,sovereignty,2012,8.68017011999266
+sovereignty,en,sovereignty,2013,9.06428544828151
+sovereignty,en,sovereignty,2014,10.175377148990277
+sovereignty,en,sovereignty,2015,11.64588866483148
+sovereignty,en,sovereignty,2016,12.573471683727476
+sovereignty,en,sovereignty,2017,13.055395721444283
+sovereignty,en,sovereignty,2018,12.60771330651005
+sovereignty,en,sovereignty,2019,12.449352152781495
+sovereignty,en,sovereignty,2020,12.811013530858451
+sovereignty,en,sovereignty,2021,12.518307849531304
+sovereignty,en,sovereignty,2022,12.728113108236364
+sovereignty,de,Souveränität,1900,1.0424640824642968
+sovereignty,de,Souveränität,1901,1.1397238418216677
+sovereignty,de,Souveränität,1902,1.3350272141110509
+sovereignty,de,Souveränität,1903,1.459024160747428
+sovereignty,de,Souveränität,1904,1.5828709813240731
+sovereignty,de,Souveränität,1905,1.5740966335571944
+sovereignty,de,Souveränität,1906,1.5430379968299028
+sovereignty,de,Souveränität,1907,1.5971173347728573
+sovereignty,de,Souveränität,1908,1.7438870316133226
+sovereignty,de,Souveränität,1909,2.0851325951513435
+sovereignty,de,Souveränität,1910,2.185110097011981
+sovereignty,de,Souveränität,1911,2.248033368346114
+sovereignty,de,Souveränität,1912,2.101546319484745
+sovereignty,de,Souveränität,1913,2.067040351031816
+sovereignty,de,Souveränität,1914,2.169519123166689
+sovereignty,de,Souveränität,1915,2.2321050229071973
+sovereignty,de,Souveränität,1916,2.4366639164534
+sovereignty,de,Souveränität,1917,2.5936102039011053
+sovereignty,de,Souveränität,1918,3.1435870630110627
+sovereignty,de,Souveränität,1919,3.1908405165870235
+sovereignty,de,Souveränität,1920,2.9682760148697085
+sovereignty,de,Souveränität,1921,2.5562061298408283
+sovereignty,de,Souveränität,1922,2.7400975152191975
+sovereignty,de,Souveränität,1923,2.789855778506656
+sovereignty,de,Souveränität,1924,2.918292765663466
+sovereignty,de,Souveränität,1925,2.6938512065477482
+sovereignty,de,Souveränität,1926,2.9624077556948216
+sovereignty,de,Souveränität,1927,3.0276867276450106
+sovereignty,de,Souveränität,1928,3.7270170141397627
+sovereignty,de,Souveränität,1929,3.876142857295317
+sovereignty,de,Souveränität,1930,3.9674879574273327
+sovereignty,de,Souveränität,1931,3.768150664940073
+sovereignty,de,Souveränität,1932,3.7687247699998614
+sovereignty,de,Souveränität,1933,3.770020004493594
+sovereignty,de,Souveränität,1934,3.5334268960925583
+sovereignty,de,Souveränität,1935,3.545042278452204
+sovereignty,de,Souveränität,1936,3.5113352901590864
+sovereignty,de,Souveränität,1937,3.3802381256275993
+sovereignty,de,Souveränität,1938,3.20396203205379
+sovereignty,de,Souveränität,1939,3.0811106389213214
+sovereignty,de,Souveränität,1940,3.0059288565661055
+sovereignty,de,Souveränität,1941,3.0577501478242417
+sovereignty,de,Souveränität,1942,2.9741910210952702
+sovereignty,de,Souveränität,1943,3.280416985089
+sovereignty,de,Souveränität,1944,3.867011750443202
+sovereignty,de,Souveränität,1945,5.153420702471341
+sovereignty,de,Souveränität,1946,6.154701668833103
+sovereignty,de,Souveränität,1947,6.706662729394353
+sovereignty,de,Souveränität,1948,5.614395396480454
+sovereignty,de,Souveränität,1949,4.626070844208444
+sovereignty,de,Souveränität,1950,3.83902664417383
+sovereignty,de,Souveränität,1951,4.409474573918715
+sovereignty,de,Souveränität,1952,4.652083588870444
+sovereignty,de,Souveränität,1953,5.404250855119604
+sovereignty,de,Souveränität,1954,5.5000262961790725
+sovereignty,de,Souveränität,1955,5.6498876547609695
+sovereignty,de,Souveränität,1956,5.257093639521315
+sovereignty,de,Souveränität,1957,5.150653619908259
+sovereignty,de,Souveränität,1958,5.372233028951475
+sovereignty,de,Souveränität,1959,5.271499015672513
+sovereignty,de,Souveränität,1960,5.2021786746495975
+sovereignty,de,Souveränität,1961,4.964164267651228
+sovereignty,de,Souveränität,1962,4.965675554746696
+sovereignty,de,Souveränität,1963,5.305757299881956
+sovereignty,de,Souveränität,1964,5.968263854683187
+sovereignty,de,Souveränität,1965,6.249242335313691
+sovereignty,de,Souveränität,1966,6.545684685388409
+sovereignty,de,Souveränität,1967,6.7668161268426745
+sovereignty,de,Souveränität,1968,7.429659311627053
+sovereignty,de,Souveränität,1969,8.301777508397853
+sovereignty,de,Souveränität,1970,8.49727269465935
+sovereignty,de,Souveränität,1971,8.29603092296812
+sovereignty,de,Souveränität,1972,7.734681960987662
+sovereignty,de,Souveränität,1973,7.707848685238143
+sovereignty,de,Souveränität,1974,7.714031651377222
+sovereignty,de,Souveränität,1975,7.645522766293785
+sovereignty,de,Souveränität,1976,7.581362298836325
+sovereignty,de,Souveränität,1977,7.838507413815421
+sovereignty,de,Souveränität,1978,7.919693110203241
+sovereignty,de,Souveränität,1979,7.644218369703045
+sovereignty,de,Souveränität,1980,7.266797591073034
+sovereignty,de,Souveränität,1981,7.11202159668171
+sovereignty,de,Souveränität,1982,7.165150889942851
+sovereignty,de,Souveränität,1983,7.442725921495232
+sovereignty,de,Souveränität,1984,7.3901233578569725
+sovereignty,de,Souveränität,1985,7.248301898984028
+sovereignty,de,Souveränität,1986,7.177274412277037
+sovereignty,de,Souveränität,1987,7.220874545410537
+sovereignty,de,Souveränität,1988,7.744145515520272
+sovereignty,de,Souveränität,1989,8.352176709654676
+sovereignty,de,Souveränität,1990,9.05843714556672
+sovereignty,de,Souveränität,1991,9.184151352759073
+sovereignty,de,Souveränität,1992,9.317835746536216
+sovereignty,de,Souveränität,1993,9.097672843812648
+sovereignty,de,Souveränität,1994,9.337426252346383
+sovereignty,de,Souveränität,1995,9.101907871844615
+sovereignty,de,Souveränität,1996,9.04932401043131
+sovereignty,de,Souveränität,1997,8.701883528416941
+sovereignty,de,Souveränität,1998,8.628985996110098
+sovereignty,de,Souveränität,1999,8.761873586819272
+sovereignty,de,Souveränität,2000,8.90477360989313
+sovereignty,de,Souveränität,2001,8.723549365541315
+sovereignty,de,Souveränität,2002,8.910200083237877
+sovereignty,de,Souveränität,2003,8.993498973689876
+sovereignty,de,Souveränität,2004,9.153373063656526
+sovereignty,de,Souveränität,2005,8.749051207364763
+sovereignty,de,Souveränität,2006,8.466665642507346
+sovereignty,de,Souveränität,2007,8.201813378979258
+sovereignty,de,Souveränität,2008,7.9214033297247965
+sovereignty,de,Souveränität,2009,7.654727171383748
+sovereignty,de,Souveränität,2010,6.867034656761934
+sovereignty,de,Souveränität,2011,6.10334363256489
+sovereignty,de,Souveränität,2012,5.136801866534312
+sovereignty,de,Souveränität,2013,5.261630940130619
+sovereignty,de,Souveränität,2014,5.3471114185299475
+sovereignty,de,Souveränität,2015,5.87150453619974
+sovereignty,de,Souveränität,2016,5.61451055958173
+sovereignty,de,Souveränität,2017,5.4703910355632
+sovereignty,de,Souveränität,2018,5.345642996109252
+sovereignty,de,Souveränität,2019,5.208062720048662
+sovereignty,de,Souveränität,2020,5.153636317108596
+sovereignty,de,Souveränität,2021,4.735762766531573
+sovereignty,de,Souveränität,2022,4.652332096011234
+sovereignty,fr,souveraineté,1900,10.441085531739022
+sovereignty,fr,souveraineté,1901,9.280798446550017
+sovereignty,fr,souveraineté,1902,9.628163318823693
+sovereignty,fr,souveraineté,1903,9.877983814021718
+sovereignty,fr,souveraineté,1904,10.77989605456168
+sovereignty,fr,souveraineté,1905,10.165423886006792
+sovereignty,fr,souveraineté,1906,9.46026697062896
+sovereignty,fr,souveraineté,1907,9.173682159987115
+sovereignty,fr,souveraineté,1908,8.924656879590506
+sovereignty,fr,souveraineté,1909,9.095417548602805
+sovereignty,fr,souveraineté,1910,9.306812021492306
+sovereignty,fr,souveraineté,1911,9.822424865764864
+sovereignty,fr,souveraineté,1912,9.491291794302045
+sovereignty,fr,souveraineté,1913,9.344066071836911
+sovereignty,fr,souveraineté,1914,8.463737716439084
+sovereignty,fr,souveraineté,1915,8.897987580043972
+sovereignty,fr,souveraineté,1916,9.0166072297763
+sovereignty,fr,souveraineté,1917,10.305851744181934
+sovereignty,fr,souveraineté,1918,11.111246024634683
+sovereignty,fr,souveraineté,1919,11.941549515152397
+sovereignty,fr,souveraineté,1920,12.416693738359632
+sovereignty,fr,souveraineté,1921,11.686540173490764
+sovereignty,fr,souveraineté,1922,12.134355405498306
+sovereignty,fr,souveraineté,1923,11.439005762762614
+sovereignty,fr,souveraineté,1924,12.031592798204352
+sovereignty,fr,souveraineté,1925,11.530372922563537
+sovereignty,fr,souveraineté,1926,12.60144743816157
+sovereignty,fr,souveraineté,1927,13.018259153970332
+sovereignty,fr,souveraineté,1928,13.31245489074225
+sovereignty,fr,souveraineté,1929,13.222860911099588
+sovereignty,fr,souveraineté,1930,12.854260853364016
+sovereignty,fr,souveraineté,1931,13.378404556618761
+sovereignty,fr,souveraineté,1932,15.405102130235568
+sovereignty,fr,souveraineté,1933,15.839645996607032
+sovereignty,fr,souveraineté,1934,14.185502469861907
+sovereignty,fr,souveraineté,1935,11.817672934455459
+sovereignty,fr,souveraineté,1936,11.596397335722486
+sovereignty,fr,souveraineté,1937,12.26406165244498
+sovereignty,fr,souveraineté,1938,11.855314909325898
+sovereignty,fr,souveraineté,1939,10.216648843671313
+sovereignty,fr,souveraineté,1940,8.606228346271413
+sovereignty,fr,souveraineté,1941,8.063813615658924
+sovereignty,fr,souveraineté,1942,9.092021662363928
+sovereignty,fr,souveraineté,1943,11.011564071017332
+sovereignty,fr,souveraineté,1944,13.06938756366153
+sovereignty,fr,souveraineté,1945,13.987330496586145
+sovereignty,fr,souveraineté,1946,14.044079374997409
+sovereignty,fr,souveraineté,1947,14.305449206849138
+sovereignty,fr,souveraineté,1948,15.312380879114093
+sovereignty,fr,souveraineté,1949,14.809346172484084
+sovereignty,fr,souveraineté,1950,13.226313040348714
+sovereignty,fr,souveraineté,1951,11.725469433325012
+sovereignty,fr,souveraineté,1952,12.611831512761759
+sovereignty,fr,souveraineté,1953,13.376892241012683
+sovereignty,fr,souveraineté,1954,12.948839189637814
+sovereignty,fr,souveraineté,1955,11.836777256727755
+sovereignty,fr,souveraineté,1956,10.490652994595472
+sovereignty,fr,souveraineté,1957,10.464452665578014
+sovereignty,fr,souveraineté,1958,10.22148534109609
+sovereignty,fr,souveraineté,1959,10.376459044891817
+sovereignty,fr,souveraineté,1960,10.324523483262737
+sovereignty,fr,souveraineté,1961,11.120384460383548
+sovereignty,fr,souveraineté,1962,10.994802966735051
+sovereignty,fr,souveraineté,1963,11.031065229853235
+sovereignty,fr,souveraineté,1964,10.997089488521775
+sovereignty,fr,souveraineté,1965,11.458543324849302
+sovereignty,fr,souveraineté,1966,11.424876582899477
+sovereignty,fr,souveraineté,1967,11.118936523761093
+sovereignty,fr,souveraineté,1968,11.173221844555194
+sovereignty,fr,souveraineté,1969,11.834952845790612
+sovereignty,fr,souveraineté,1970,11.857290798389373
+sovereignty,fr,souveraineté,1971,11.954631092769839
+sovereignty,fr,souveraineté,1972,11.7826583850289
+sovereignty,fr,souveraineté,1973,12.225093772318582
+sovereignty,fr,souveraineté,1974,12.64070797019068
+sovereignty,fr,souveraineté,1975,13.390605970424
+sovereignty,fr,souveraineté,1976,14.152221233132423
+sovereignty,fr,souveraineté,1977,14.236382933556039
+sovereignty,fr,souveraineté,1978,14.365738626527977
+sovereignty,fr,souveraineté,1979,13.912291651744605
+sovereignty,fr,souveraineté,1980,13.921567611892746
+sovereignty,fr,souveraineté,1981,13.850909914125964
+sovereignty,fr,souveraineté,1982,14.186755003346244
+sovereignty,fr,souveraineté,1983,15.245122107524859
+sovereignty,fr,souveraineté,1984,15.26176609919124
+sovereignty,fr,souveraineté,1985,15.078723040555056
+sovereignty,fr,souveraineté,1986,15.325305646740617
+sovereignty,fr,souveraineté,1987,15.579950337389164
+sovereignty,fr,souveraineté,1988,16.866734392699072
+sovereignty,fr,souveraineté,1989,17.228697971808742
+sovereignty,fr,souveraineté,1990,18.794472467220658
+sovereignty,fr,souveraineté,1991,20.225383556097636
+sovereignty,fr,souveraineté,1992,20.006020809463603
+sovereignty,fr,souveraineté,1993,20.394888364509235
+sovereignty,fr,souveraineté,1994,20.204087157082995
+sovereignty,fr,souveraineté,1995,21.46778975209429
+sovereignty,fr,souveraineté,1996,21.287301532761187
+sovereignty,fr,souveraineté,1997,20.926832897671943
+sovereignty,fr,souveraineté,1998,20.55392457546897
+sovereignty,fr,souveraineté,1999,21.689176764020747
+sovereignty,fr,souveraineté,2000,22.7643226930474
+sovereignty,fr,souveraineté,2001,22.734859432678906
+sovereignty,fr,souveraineté,2002,21.63809842414821
+sovereignty,fr,souveraineté,2003,20.975680456429092
+sovereignty,fr,souveraineté,2004,21.21753432728542
+sovereignty,fr,souveraineté,2005,21.117842424552464
+sovereignty,fr,souveraineté,2006,20.13856614742811
+sovereignty,fr,souveraineté,2007,19.398654799829277
+sovereignty,fr,souveraineté,2008,18.759250248005326
+sovereignty,fr,souveraineté,2009,18.422506829078127
+sovereignty,fr,souveraineté,2010,17.34592901433037
+sovereignty,fr,souveraineté,2011,15.453547443718593
+sovereignty,fr,souveraineté,2012,13.925412347330173
+sovereignty,fr,souveraineté,2013,13.591270741686314
+sovereignty,fr,souveraineté,2014,14.397541403828503
+sovereignty,fr,souveraineté,2015,14.771330063343783
+sovereignty,fr,souveraineté,2016,14.055503004678505
+sovereignty,fr,souveraineté,2017,13.102570179881107
+sovereignty,fr,souveraineté,2018,12.83703332433106
+sovereignty,fr,souveraineté,2019,13.110121576194919
+sovereignty,fr,souveraineté,2020,12.84798132890804
+sovereignty,fr,souveraineté,2021,12.666207420390188
+sovereignty,fr,souveraineté,2022,12.293115268846577
+empowerment,en,empowerment,1900,0.03884615262794703
+empowerment,en,empowerment,1901,0.0385502396208862
+empowerment,en,empowerment,1902,0.010078734046422134
+empowerment,en,empowerment,1903,0.0039999448151842665
+empowerment,en,empowerment,1904,0.0073679119796017664
+empowerment,en,empowerment,1905,0.0076093305730514
+empowerment,en,empowerment,1906,0.005262852542653434
+empowerment,en,empowerment,1907,0.004703151257334733
+empowerment,en,empowerment,1908,0.004481750887075301
+empowerment,en,empowerment,1909,0.0052263203857241996
+empowerment,en,empowerment,1910,0.002428060391634833
+empowerment,en,empowerment,1911,0.0022368852325982
+empowerment,en,empowerment,1912,0.0015203782677275332
+empowerment,en,empowerment,1913,0.002098026456269
+empowerment,en,empowerment,1914,0.0035011374540279334
+empowerment,en,empowerment,1915,0.0041642723713763334
+empowerment,en,empowerment,1916,0.003941591238583867
+empowerment,en,empowerment,1917,0.0025038919548858334
+empowerment,en,empowerment,1918,0.004096926196443301
+empowerment,en,empowerment,1919,0.0040109056677802
+empowerment,en,empowerment,1920,0.004685223556344333
+empowerment,en,empowerment,1921,0.0030424946682409
+empowerment,en,empowerment,1922,0.0029419052749446
+empowerment,en,empowerment,1923,0.003170761209148
+empowerment,en,empowerment,1924,0.0030748346369069003
+empowerment,en,empowerment,1925,0.0027267194243248
+empowerment,en,empowerment,1926,0.0018899040295690334
+empowerment,en,empowerment,1927,0.0015070152718324667
+empowerment,en,empowerment,1928,0.0031664419974930004
+empowerment,en,empowerment,1929,0.0033567054321299666
+empowerment,en,empowerment,1930,0.009928574453329099
+empowerment,en,empowerment,1931,0.010253029656774099
+empowerment,en,empowerment,1932,0.010674487978719767
+empowerment,en,empowerment,1933,0.0074201127927183
+empowerment,en,empowerment,1934,0.0068388415116101
+empowerment,en,empowerment,1935,0.05128767844679116
+empowerment,en,empowerment,1936,0.050404205263291695
+empowerment,en,empowerment,1937,0.04991847503410526
+empowerment,en,empowerment,1938,0.008352399091804357
+empowerment,en,empowerment,1939,0.008356161605253291
+empowerment,en,empowerment,1940,0.009316793433966556
+empowerment,en,empowerment,1941,0.010865327688495423
+empowerment,en,empowerment,1942,0.012725375447830624
+empowerment,en,empowerment,1943,0.015288753392924225
+empowerment,en,empowerment,1944,0.011599544713636258
+empowerment,en,empowerment,1945,0.049302060896779354
+empowerment,en,empowerment,1946,0.06130976503796822
+empowerment,en,empowerment,1947,0.06364682878419912
+empowerment,en,empowerment,1948,0.03381424591719632
+empowerment,en,empowerment,1949,0.021868167665584026
+empowerment,en,empowerment,1950,0.020179785208592357
+empowerment,en,empowerment,1951,0.009150940408209024
+empowerment,en,empowerment,1952,0.009553284011087857
+empowerment,en,empowerment,1953,0.010293143337669558
+empowerment,en,empowerment,1954,0.013438363385039459
+empowerment,en,empowerment,1955,0.010990258950590123
+empowerment,en,empowerment,1956,0.01255565824226359
+empowerment,en,empowerment,1957,0.012962994823395491
+empowerment,en,empowerment,1958,0.012004574089415458
+empowerment,en,empowerment,1959,0.013555643367061691
+empowerment,en,empowerment,1960,0.01995820513485859
+empowerment,en,empowerment,1961,0.026491020641006224
+empowerment,en,empowerment,1962,0.033607344647930824
+empowerment,en,empowerment,1963,0.032902171024732696
+empowerment,en,empowerment,1964,0.034888704952828996
+empowerment,en,empowerment,1965,0.03105894762674603
+empowerment,en,empowerment,1966,0.0642318153387666
+empowerment,en,empowerment,1967,0.05979224694992636
+empowerment,en,empowerment,1968,0.0645498494470745
+empowerment,en,empowerment,1969,0.032907816194249685
+empowerment,en,empowerment,1970,0.05917731249471809
+empowerment,en,empowerment,1971,0.0667052147222217
+empowerment,en,empowerment,1972,0.07228710711496923
+empowerment,en,empowerment,1973,0.06316363609926152
+empowerment,en,empowerment,1974,0.06909389978678364
+empowerment,en,empowerment,1975,0.07493033275333492
+empowerment,en,empowerment,1976,0.0875066561434323
+empowerment,en,empowerment,1977,0.09866474896350981
+empowerment,en,empowerment,1978,0.1025759934029461
+empowerment,en,empowerment,1979,0.1058143121272318
+empowerment,en,empowerment,1980,0.11420012683653145
+empowerment,en,empowerment,1981,0.15465951593481475
+empowerment,en,empowerment,1982,0.18318643727847447
+empowerment,en,empowerment,1983,0.23992361223671796
+empowerment,en,empowerment,1984,0.2686207301201096
+empowerment,en,empowerment,1985,0.3725256701794799
+empowerment,en,empowerment,1986,0.4444505741380926
+empowerment,en,empowerment,1987,0.6414635217074268
+empowerment,en,empowerment,1988,0.8198675480741713
+empowerment,en,empowerment,1989,1.1557675154705294
+empowerment,en,empowerment,1990,1.5284629691173872
+empowerment,en,empowerment,1991,2.001591596356711
+empowerment,en,empowerment,1992,2.5432702035107133
+empowerment,en,empowerment,1993,3.213497493504321
+empowerment,en,empowerment,1994,3.8872893222431184
+empowerment,en,empowerment,1995,4.359130124019274
+empowerment,en,empowerment,1996,4.6773986325648425
+empowerment,en,empowerment,1997,4.928863720946725
+empowerment,en,empowerment,1998,5.092010947403229
+empowerment,en,empowerment,1999,5.234736835210696
+empowerment,en,empowerment,2000,5.3094175399929595
+empowerment,en,empowerment,2001,5.41576394478179
+empowerment,en,empowerment,2002,5.435976241224826
+empowerment,en,empowerment,2003,5.56891611377952
+empowerment,en,empowerment,2004,5.948620517064647
+empowerment,en,empowerment,2005,6.242254684818427
+empowerment,en,empowerment,2006,6.241463812751516
+empowerment,en,empowerment,2007,6.027337241536664
+empowerment,en,empowerment,2008,5.868110245804691
+empowerment,en,empowerment,2009,5.709979500706971
+empowerment,en,empowerment,2010,5.36637622451421
+empowerment,en,empowerment,2011,4.840083891204337
+empowerment,en,empowerment,2012,4.672495061490191
+empowerment,en,empowerment,2013,4.734711460837453
+empowerment,en,empowerment,2014,5.107229870642919
+empowerment,en,empowerment,2015,5.52986126618633
+empowerment,en,empowerment,2016,5.901624216307401
+empowerment,en,empowerment,2017,6.242048917593409
+empowerment,en,empowerment,2018,6.403031852468312
+empowerment,en,empowerment,2019,6.297870219804797
+empowerment,en,empowerment,2020,6.2743637939723556
+empowerment,en,empowerment,2021,6.081528133958237
+empowerment,en,empowerment,2022,6.20344741705109
+empowerment,de,Empowerment (loan),1900,0.0008933888073769666
+empowerment,de,Empowerment (loan),1901,0.0006595519685958997
+empowerment,de,Empowerment (loan),1902,0.0
+empowerment,de,Empowerment (loan),1903,0.0
+empowerment,de,Empowerment (loan),1904,0.00016598374526683333
+empowerment,de,Empowerment (loan),1905,0.0009154138188212667
+empowerment,de,Empowerment (loan),1906,0.0009154138188212667
+empowerment,de,Empowerment (loan),1907,0.0010316149601230333
+empowerment,de,Empowerment (loan),1908,0.0002821848865686
+empowerment,de,Empowerment (loan),1909,0.00042853730749153337
+empowerment,de,Empowerment (loan),1910,0.00014635242092293335
+empowerment,de,Empowerment (loan),1911,0.00014635242092293335
+empowerment,de,Empowerment (loan),1912,0.0
+empowerment,de,Empowerment (loan),1913,0.0
+empowerment,de,Empowerment (loan),1914,0.0
+empowerment,de,Empowerment (loan),1915,0.0
+empowerment,de,Empowerment (loan),1916,0.0
+empowerment,de,Empowerment (loan),1917,0.0
+empowerment,de,Empowerment (loan),1918,0.0
+empowerment,de,Empowerment (loan),1919,0.0
+empowerment,de,Empowerment (loan),1920,0.0
+empowerment,de,Empowerment (loan),1921,0.00042618468013936667
+empowerment,de,Empowerment (loan),1922,0.00042618468013936667
+empowerment,de,Empowerment (loan),1923,0.00042618468013936667
+empowerment,de,Empowerment (loan),1924,0.0
+empowerment,de,Empowerment (loan),1925,0.0
+empowerment,de,Empowerment (loan),1926,0.0
+empowerment,de,Empowerment (loan),1927,0.0
+empowerment,de,Empowerment (loan),1928,0.0
+empowerment,de,Empowerment (loan),1929,0.0
+empowerment,de,Empowerment (loan),1930,0.0
+empowerment,de,Empowerment (loan),1931,0.0
+empowerment,de,Empowerment (loan),1932,0.0002336339270196
+empowerment,de,Empowerment (loan),1933,0.0002336339270196
+empowerment,de,Empowerment (loan),1934,0.0002336339270196
+empowerment,de,Empowerment (loan),1935,0.0
+empowerment,de,Empowerment (loan),1936,0.0
+empowerment,de,Empowerment (loan),1937,0.0
+empowerment,de,Empowerment (loan),1938,0.0
+empowerment,de,Empowerment (loan),1939,0.0
+empowerment,de,Empowerment (loan),1940,0.0
+empowerment,de,Empowerment (loan),1941,0.0
+empowerment,de,Empowerment (loan),1942,0.0
+empowerment,de,Empowerment (loan),1943,0.0
+empowerment,de,Empowerment (loan),1944,0.0
+empowerment,de,Empowerment (loan),1945,0.0
+empowerment,de,Empowerment (loan),1946,0.0
+empowerment,de,Empowerment (loan),1947,0.0004927092807823333
+empowerment,de,Empowerment (loan),1948,0.01570191846915017
+empowerment,de,Empowerment (loan),1949,0.01619325336784287
+empowerment,de,Empowerment (loan),1950,0.015990648823590168
+empowerment,de,Empowerment (loan),1951,0.0013204912533796
+empowerment,de,Empowerment (loan),1952,0.0008291563546869001
+empowerment,de,Empowerment (loan),1953,0.0005390516181572667
+empowerment,de,Empowerment (loan),1954,0.00020740999658503333
+empowerment,de,Empowerment (loan),1955,0.00020740999658503333
+empowerment,de,Empowerment (loan),1956,0.00020740999658503333
+empowerment,de,Empowerment (loan),1957,0.0001880437472401
+empowerment,de,Empowerment (loan),1958,0.0001880437472401
+empowerment,de,Empowerment (loan),1959,0.016578649360739633
+empowerment,de,Empowerment (loan),1960,0.0168101165580007
+empowerment,de,Empowerment (loan),1961,0.0168101165580007
+empowerment,de,Empowerment (loan),1962,0.0004195109445011667
+empowerment,de,Empowerment (loan),1963,0.0
+empowerment,de,Empowerment (loan),1964,0.00035603020531736664
+empowerment,de,Empowerment (loan),1965,0.0006864297648807999
+empowerment,de,Empowerment (loan),1966,0.0014291512510459
+empowerment,de,Empowerment (loan),1967,0.0010731210457285334
+empowerment,de,Empowerment (loan),1968,0.0019157997873294
+empowerment,de,Empowerment (loan),1969,0.0018561100064336331
+empowerment,de,Empowerment (loan),1970,0.006483048838508833
+empowerment,de,Empowerment (loan),1971,0.006182539591392765
+empowerment,de,Empowerment (loan),1972,0.0060494065127573325
+empowerment,de,Empowerment (loan),1973,0.0019959886891444335
+empowerment,de,Empowerment (loan),1974,0.0052909115607254
+empowerment,de,Empowerment (loan),1975,0.004932914687838467
+empowerment,de,Empowerment (loan),1976,0.004919043727902234
+empowerment,de,Empowerment (loan),1977,0.001647434910712
+empowerment,de,Empowerment (loan),1978,0.0014555331569650334
+empowerment,de,Empowerment (loan),1979,0.005044357209715833
+empowerment,de,Empowerment (loan),1980,0.004504903838853367
+empowerment,de,Empowerment (loan),1981,0.004504903838853367
+empowerment,de,Empowerment (loan),1982,0.0023105640734044333
+empowerment,de,Empowerment (loan),1983,0.008731661319908766
+empowerment,de,Empowerment (loan),1984,0.0150568234176991
+empowerment,de,Empowerment (loan),1985,0.0150955442960546
+empowerment,de,Empowerment (loan),1986,0.010923420538470369
+empowerment,de,Empowerment (loan),1987,0.010701659188446367
+empowerment,de,Empowerment (loan),1988,0.011870152638593335
+empowerment,de,Empowerment (loan),1989,0.0141631580537667
+empowerment,de,Empowerment (loan),1990,0.01923399395309383
+empowerment,de,Empowerment (loan),1991,0.03313677909844153
+empowerment,de,Empowerment (loan),1992,0.04340074373961513
+empowerment,de,Empowerment (loan),1993,0.07614442754100277
+empowerment,de,Empowerment (loan),1994,0.15920696908959064
+empowerment,de,Empowerment (loan),1995,0.24174788126884997
+empowerment,de,Empowerment (loan),1996,0.29682147053196783
+empowerment,de,Empowerment (loan),1997,0.3377597938928703
+empowerment,de,Empowerment (loan),1998,0.4133661407057509
+empowerment,de,Empowerment (loan),1999,0.5728136318605691
+empowerment,de,Empowerment (loan),2000,0.7074272461715658
+empowerment,de,Empowerment (loan),2001,0.7974537093446976
+empowerment,de,Empowerment (loan),2002,0.8935862942001845
+empowerment,de,Empowerment (loan),2003,0.9629107288559405
+empowerment,de,Empowerment (loan),2004,1.1288293302417578
+empowerment,de,Empowerment (loan),2005,1.3284259195722736
+empowerment,de,Empowerment (loan),2006,1.528633368932016
+empowerment,de,Empowerment (loan),2007,1.6036816883335803
+empowerment,de,Empowerment (loan),2008,1.6232988432710964
+empowerment,de,Empowerment (loan),2009,1.6741004877918186
+empowerment,de,Empowerment (loan),2010,1.7678181720715003
+empowerment,de,Empowerment (loan),2011,1.6329311087008118
+empowerment,de,Empowerment (loan),2012,1.350170529749543
+empowerment,de,Empowerment (loan),2013,1.2433969559152067
+empowerment,de,Empowerment (loan),2014,1.226390208053374
+empowerment,de,Empowerment (loan),2015,1.4571903581561685
+empowerment,de,Empowerment (loan),2016,1.3293039640149829
+empowerment,de,Empowerment (loan),2017,1.3556167334597784
+empowerment,de,Empowerment (loan),2018,1.2517808926452527
+empowerment,de,Empowerment (loan),2019,1.4039864539109697
+empowerment,de,Empowerment (loan),2020,1.4386218275911726
+empowerment,de,Empowerment (loan),2021,1.4976366690492664
+empowerment,de,Empowerment (loan),2022,1.4731055628658396
+empowerment,fr,autonomisation,1900,0.0032270363788574
+empowerment,fr,autonomisation,1901,0.0032270363788573994
+empowerment,fr,autonomisation,1902,0.0024033973330024666
+empowerment,fr,autonomisation,1903,0.0002606549050672664
+empowerment,fr,autonomisation,1904,0.0007236391115956997
+empowerment,fr,autonomisation,1905,0.0004629842065284331
+empowerment,fr,autonomisation,1906,0.00046298420652843313
+empowerment,fr,autonomisation,1907,0.0
+empowerment,fr,autonomisation,1908,0.0
+empowerment,fr,autonomisation,1909,0.0
+empowerment,fr,autonomisation,1910,0.0002193716874820664
+empowerment,fr,autonomisation,1911,0.0002193716874820664
+empowerment,fr,autonomisation,1912,0.0037486518889017994
+empowerment,fr,autonomisation,1913,0.004054952965996466
+empowerment,fr,autonomisation,1914,0.004054952965996466
+empowerment,fr,autonomisation,1915,0.0009912513772765662
+empowerment,fr,autonomisation,1916,0.0009324277276215994
+empowerment,fr,autonomisation,1917,0.0009324277276215994
+empowerment,fr,autonomisation,1918,0.000834355362577766
+empowerment,fr,autonomisation,1919,0.00036750624765599947
+empowerment,fr,autonomisation,1920,0.00036750624765599947
+empowerment,fr,autonomisation,1921,0.0
+empowerment,fr,autonomisation,1922,0.0
+empowerment,fr,autonomisation,1923,0.0006684321244657994
+empowerment,fr,autonomisation,1924,0.0006684321244657994
+empowerment,fr,autonomisation,1925,0.000987898688779366
+empowerment,fr,autonomisation,1926,0.0012412622041324329
+empowerment,fr,autonomisation,1927,0.001558992638687533
+empowerment,fr,autonomisation,1928,0.001239526074373966
+empowerment,fr,autonomisation,1929,0.0006048645658414661
+empowerment,fr,autonomisation,1930,0.0005670801606072327
+empowerment,fr,autonomisation,1931,0.000841657984048266
+empowerment,fr,autonomisation,1932,0.0014125422498344994
+empowerment,fr,autonomisation,1933,0.005247903648678866
+empowerment,fr,autonomisation,1934,0.005263354252438232
+empowerment,fr,autonomisation,1935,0.004405335855365632
+empowerment,fr,autonomisation,1936,0.0006173503375172655
+empowerment,fr,autonomisation,1937,0.0003273219103168655
+empowerment,fr,autonomisation,1938,0.0046203287492237325
+empowerment,fr,autonomisation,1939,0.005703386540822898
+empowerment,fr,autonomisation,1940,0.006411964773948332
+empowerment,fr,autonomisation,1941,0.0036614356361633657
+empowerment,fr,autonomisation,1942,0.0022510559342473323
+empowerment,fr,autonomisation,1943,0.0015424777011218988
+empowerment,fr,autonomisation,1944,0.003985340502055098
+empowerment,fr,autonomisation,1945,0.01139004975521843
+empowerment,fr,autonomisation,1946,0.012042472389654264
+empowerment,fr,autonomisation,1947,0.010381179656645131
+empowerment,fr,autonomisation,1948,0.007222120235184065
+empowerment,fr,autonomisation,1949,0.009073020483067231
+empowerment,fr,autonomisation,1950,0.007039110424174731
+empowerment,fr,autonomisation,1951,0.005226582740676798
+empowerment,fr,autonomisation,1952,0.004104131460606397
+empowerment,fr,autonomisation,1953,0.007980854569803797
+empowerment,fr,autonomisation,1954,0.007459125983544331
+empowerment,fr,autonomisation,1955,0.006975993375550098
+empowerment,fr,autonomisation,1956,0.005096003397042598
+empowerment,fr,autonomisation,1957,0.003595185519659531
+empowerment,fr,autonomisation,1958,0.003088824492477197
+empowerment,fr,autonomisation,1959,0.002664511315290431
+empowerment,fr,autonomisation,1960,0.004739924674979031
+empowerment,fr,autonomisation,1961,0.007621066740644698
+empowerment,fr,autonomisation,1962,0.01117741377232303
+empowerment,fr,autonomisation,1963,0.01433022141691013
+empowerment,fr,autonomisation,1964,0.016510498708951063
+empowerment,fr,autonomisation,1965,0.0223207254161176
+empowerment,fr,autonomisation,1966,0.026228976731286897
+empowerment,fr,autonomisation,1967,0.02642438294101856
+empowerment,fr,autonomisation,1968,0.022301308244543294
+empowerment,fr,autonomisation,1969,0.026200859445009866
+empowerment,fr,autonomisation,1970,0.031464072865657465
+empowerment,fr,autonomisation,1971,0.045734346569107694
+empowerment,fr,autonomisation,1972,0.0586258957306166
+empowerment,fr,autonomisation,1973,0.06887729694001381
+empowerment,fr,autonomisation,1974,0.08322494230809474
+empowerment,fr,autonomisation,1975,0.08690580836449391
+empowerment,fr,autonomisation,1976,0.10198314048803776
+empowerment,fr,autonomisation,1977,0.10714898601715812
+empowerment,fr,autonomisation,1978,0.11279566762093884
+empowerment,fr,autonomisation,1979,0.11841267514670996
+empowerment,fr,autonomisation,1980,0.13780777533926403
+empowerment,fr,autonomisation,1981,0.14418091572506356
+empowerment,fr,autonomisation,1982,0.16430359376743786
+empowerment,fr,autonomisation,1983,0.16077441770493783
+empowerment,fr,autonomisation,1984,0.19106986134017248
+empowerment,fr,autonomisation,1985,0.19910603913745695
+empowerment,fr,autonomisation,1986,0.20545116830028576
+empowerment,fr,autonomisation,1987,0.19285523611412
+empowerment,fr,autonomisation,1988,0.19234128891450666
+empowerment,fr,autonomisation,1989,0.2059034340251564
+empowerment,fr,autonomisation,1990,0.22313890687038665
+empowerment,fr,autonomisation,1991,0.24148958534716172
+empowerment,fr,autonomisation,1992,0.2405203542813853
+empowerment,fr,autonomisation,1993,0.2506755293341101
+empowerment,fr,autonomisation,1994,0.274034539911779
+empowerment,fr,autonomisation,1995,0.3201937530302364
+empowerment,fr,autonomisation,1996,0.3562809659148532
+empowerment,fr,autonomisation,1997,0.3759562465048087
+empowerment,fr,autonomisation,1998,0.3883779208605868
+empowerment,fr,autonomisation,1999,0.395266781601696
+empowerment,fr,autonomisation,2000,0.41745745601081313
+empowerment,fr,autonomisation,2001,0.4227485401742115
+empowerment,fr,autonomisation,2002,0.4222393049276481
+empowerment,fr,autonomisation,2003,0.44795324138924286
+empowerment,fr,autonomisation,2004,0.4692036536339354
+empowerment,fr,autonomisation,2005,0.4930064954796383
+empowerment,fr,autonomisation,2006,0.4857714044348427
+empowerment,fr,autonomisation,2007,0.48426900948565316
+empowerment,fr,autonomisation,2008,0.506920286931963
+empowerment,fr,autonomisation,2009,0.4974172624905293
+empowerment,fr,autonomisation,2010,0.4921544628129955
+empowerment,fr,autonomisation,2011,0.4424157478144508
+empowerment,fr,autonomisation,2012,0.4145045825835562
+empowerment,fr,autonomisation,2013,0.36765097773579686
+empowerment,fr,autonomisation,2014,0.36730922022461715
+empowerment,fr,autonomisation,2015,0.335745592513111
+empowerment,fr,autonomisation,2016,0.3640062031055416
+empowerment,fr,autonomisation,2017,0.3562675310320173
+empowerment,fr,autonomisation,2018,0.38659824630471457
+empowerment,fr,autonomisation,2019,0.3835029152761867
+empowerment,fr,autonomisation,2020,0.3843300919736947
+empowerment,fr,autonomisation,2021,0.3877416832794485
+empowerment,fr,autonomisation,2022,0.38306854599490237

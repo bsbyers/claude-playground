@@ -67,19 +67,19 @@ SPEC = {
         "fr": [("liberté de choix / libre choix", r"liberté de choi|libre choix|liberté du choix"), ("liberté de décision / décider", r"liberté de décision|liberté de décider|libres? de décider"),
                ("choisir / choix", r"choisir|choix"), ("liberté", r"libert")]}),
     "Handlungsfähigkeit": ("de", r"handlungsfähig", {
-        "en": [("capacity / ability to act", r"(capacity|ability|power) to act"), ("capable / able to act", r"(capable|able) (of acting|to act)"),
-               ("effective(ness)", r"effectiv"), ("capacity for action", r"capacity for action|capacity of action"), ("capacity / ability", r"capacit|abilit|capable|able")],
-        "fr": [("capacité d'action", r"capacité d.action"), ("capacité / pouvoir d'agir", r"capacité d.agir|pouvoir d.agir|capables? d.agir|agir"), ("efficace / efficacité", r"effica"), ("capacité", r"capacit|capable")]}),
+        "en": [("ability to act", r"(capacity|ability|power) to act"), ("able to act", r"(capable|able) (of acting|to act)"),
+               ("effective(ness)", r"effectiv"), ("capacity for action", r"capacity for action|capacity of action"), ("capacity (other)", r"capacit|abilit|capable|able")],
+        "fr": [("capacité d'action", r"capacité d.action"), ("capacité d'agir", r"capacité d.agir|pouvoir d.agir|capables? d.agir|agir"), ("efficace", r"effica"), ("capacité (autre)", r"capacit|capable")]}),
     "Mitbestimmung": ("de", r"mitbestimm", {
         "en": [("co-determination", r"co-?determination"), ("codecision", r"co-?decision"), ("participation", r"participat"), ("consultation / involvement", r"consult|involv"), ("say", r"\bsay\b")],
         "fr": [("cogestion", r"cogestion"), ("codétermination", r"codétermination"), ("codécision", r"codécision"), ("participation", r"participation"), ("consultation", r"consultation")]}),
     "Eigenverantwortung": ("de", r"eigenverantwort|selbstverantwort", {
         "en": [("ownership", r"ownership"), ("own responsibility", r"own responsibilit|responsibility of their own"), ("personal / individual responsibility", r"(personal|individual) responsibilit"),
                ("self-reliance", r"self-relian"), ("responsibility (other)", r"responsib")],
-        "fr": [("appropriation", r"appropriation"), ("responsabilité propre / personnelle / individuelle", r"responsabilités? (propre|personnelle|individuelle)|propre responsabilité"),
+        "fr": [("appropriation", r"appropriation"), ("resp. propre / personnelle", r"responsabilités? (propre|personnelle|individuelle)|propre responsabilité"),
                ("responsabilisation", r"responsabilis"), ("responsabilité (autre)", r"responsab")]}),
     "Entscheidungsgewalt": ("de", r"entscheidungsgewalt", {
-        "en": [("decision-making power(s)", r"decision-making power"), ("power(s) of decision / to decide", r"power(s)? (of decision|to decide)"), ("authority", r"authorit"),
+        "en": [("decision-making power", r"decision-making power"), ("power to decide", r"power(s)? (of decision|to decide)"), ("authority", r"authorit"),
                ("power", r"\bpowers?\b"), ("decision(s)", r"decision")],
         "fr": [("pouvoir de décision / décisionnel", r"pouvoirs? (de décision|décisionn)"), ("pouvoir", r"pouvoir"), ("décision", r"décision"), ("compétence", r"compétence")]}),
 }

@@ -38,7 +38,7 @@ TRANSCRIPT_TERMS = {
 def fetch(url, tries=6):
     for i in range(tries):
         try:
-            r = requests.get(url, headers=HDR, timeout=300)
+            r = requests.get(url, headers=HDR, timeout=(20, 120))
             if r.status_code == 200 and r.text.lstrip().startswith("{"):
                 return r.json()["d"]
             err = r.text[:120]
@@ -58,15 +58,17 @@ def businesses():
         p = OUT / f"business_{lang}.jsonl"
         if p.exists():
             continue
-        rows, skip = [], 0
-        while True:
-            d = fetch(f"{B}/Business?$top=1000&$skip={skip}&$filter=Language%20eq%20'{lang}'&$format=json&$select={sel}&$orderby=ID")
+        rows, last = [], 0
+        while True:  # keyset pagination: deep $skip offsets take >80 s per page server-side
+            d = fetch(f"{B}/Business?$top=1000&$filter=Language%20eq%20'{lang}'%20and%20ID%20gt%20{last}"
+                      f"&$format=json&$select={sel}&$orderby=ID")
             for x in d:
                 x.pop("__metadata", None)
             rows += d
-            skip += 1000
+            print("  page", lang, len(rows), flush=True)
             if len(d) < 1000:
                 break
+            last = d[-1]["ID"]
         p.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in rows))
         print("business", lang, len(rows), flush=True)
 

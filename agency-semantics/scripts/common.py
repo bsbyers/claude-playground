@@ -10,7 +10,7 @@ import json
 import os
 import time
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 import requests
 
@@ -34,13 +34,14 @@ def cache_path(source: str, url: str, ext: str = "json") -> Path:
 
 def get(source: str, base: str, params: dict | None = None, *, min_interval: float = 0.2,
         retries: int = 5, timeout: int = 120, as_json: bool = True, ok_check=None,
-        backoff: float = 10.0):
+        backoff: float = 10.0, space20: bool = False):
     """GET with on-disk cache, per-source rate limit and retries.
 
     Returns parsed JSON (as_json) or text. Raises RuntimeError after retries.
     ok_check(text) -> bool lets a caller reject soft errors (e.g. rate-limit pages with 200).
     """
-    url = base + ("?" + urlencode(params, safe=":,()\"") if params else "")
+    q = urlencode(params, safe=":,()\"", quote_via=quote) if space20 else urlencode(params, safe=":,()\"")
+    url = base + ("?" + q if params else "")
     p = cache_path(source, url, "json" if as_json else "txt")
     if p.exists():
         txt = p.read_text()

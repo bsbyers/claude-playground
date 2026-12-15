@@ -1,0 +1,79 @@
+n,annee,gram,total
+5.0,1945,nation souveraine,3683593
+7.0,1946,nation souveraine,5141374
+5.0,1947,nation souveraine,4629984
+1.0,1948,nation souveraine,5455432
+2.0,1949,nation souveraine,6158580
+1.0,1950,nation souveraine,7032850
+6.0,1951,nation souveraine,7067246
+3.0,1952,nation souveraine,8081859
+2.0,1953,nation souveraine,8408929
+3.0,1954,nation souveraine,9212921
+8.0,1955,nation souveraine,8925188
+5.0,1956,nation souveraine,8980495
+3.0,1957,nation souveraine,8934742
+5.0,1958,nation souveraine,8857382
+2.0,1959,nation souveraine,8792119
+3.0,1960,nation souveraine,9071289
+4.0,1961,nation souveraine,9077377
+8.0,1962,nation souveraine,10419574
+2.0,1963,nation souveraine,10639049
+2.0,1964,nation souveraine,11165044
+2.0,1965,nation souveraine,11175232
+2.0,1966,nation souveraine,11457551
+2.0,1967,nation souveraine,12916649
+2.0,1968,nation souveraine,13951527
+2.0,1969,nation souveraine,15138438
+4.0,1970,nation souveraine,15606086
+5.0,1971,nation souveraine,15092446
+2.0,1972,nation souveraine,13763346
+2.0,1973,nation souveraine,15254269
+1.0,1974,nation souveraine,15157352
+2.0,1976,nation souveraine,15080640
+5.0,1977,nation souveraine,15755923
+1.0,1978,nation souveraine,15640077
+4.0,1979,nation souveraine,16559913
+2.0,1980,nation souveraine,17267908
+3.0,1981,nation souveraine,16287758
+2.0,1982,nation souveraine,16942775
+1.0,1983,nation souveraine,14932782
+1.0,1984,nation souveraine,14766108
+3.0,1989,nation souveraine,16440016
+3.0,1990,nation souveraine,15502385
+2.0,1991,nation souveraine,15917477
+1.0,1992,nation souveraine,16472976
+3.0,1993,nation souveraine,17268917
+1.0,1995,nation souveraine,16938925
+4.0,1997,nation souveraine,23773238
+3.0,1998,nation souveraine,20501604
+1.0,1999,nation souveraine,20424026
+1.0,2000,nation souveraine,26824739
+8.0,2001,nation souveraine,45997667
+3.0,2002,nation souveraine,38182257
+10.0,2003,nation souveraine,23082207
+1.0,2004,nation souveraine,23272741
+1.0,2005,nation souveraine,30143550
+3.0,2006,nation souveraine,24318601
+4.0,2008,nation souveraine,18947867
+1.0,2009,nation souveraine,19499464
+1.0,2011,nation souveraine,26891637
+2.0,2012,nation souveraine,29708253
+6.0,2013,nation souveraine,26617646
+3.0,2014,nation souveraine,22098064
+2.0,2015,nation souveraine,14858631
+1.0,2016,nation souveraine,20378646
+3.0,2017,nation souveraine,28170482
+1.0,2018,nation souveraine,27417502
+5.0,2020,nation souveraine,26459446
+5.0,2021,nation souveraine,27070670
+7.0,2022,nation souveraine,31029690
+0.0,1975,,14690738
+0.0,1985,,13898030
+0.0,1986,,14028071
+0.0,1987,,15262225
+0.0,1988,,15868588
+0.0,1994,,17501319
+0.0,1996,,18192837
+0.0,2007,,19467492
+0.0,2010,,23056413
+0.0,2019,,26542499

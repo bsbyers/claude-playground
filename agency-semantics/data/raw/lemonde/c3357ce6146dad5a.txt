@@ -1,0 +1,79 @@
+n,annee,gram,total
+1.0,1954,développement durable,9212921
+1.0,1955,développement durable,8925188
+1.0,1963,développement durable,10639049
+1.0,1964,développement durable,11165044
+1.0,1968,développement durable,13951527
+1.0,1969,développement durable,15138438
+1.0,1970,développement durable,15606086
+1.0,1971,développement durable,15092446
+1.0,1973,développement durable,15254269
+1.0,1976,développement durable,15080640
+1.0,1977,développement durable,15755923
+2.0,1979,développement durable,16559913
+2.0,1981,développement durable,16287758
+1.0,1983,développement durable,14932782
+3.0,1984,développement durable,14766108
+1.0,1987,développement durable,15262225
+5.0,1989,développement durable,16440016
+1.0,1990,développement durable,15502385
+8.0,1991,développement durable,15917477
+38.0,1992,développement durable,16472976
+38.0,1993,développement durable,17268917
+48.0,1994,développement durable,17501319
+25.0,1995,développement durable,16938925
+69.0,1996,développement durable,18192837
+103.0,1997,développement durable,23773238
+114.0,1998,développement durable,20501604
+146.0,1999,développement durable,20424026
+168.0,2000,développement durable,26824739
+558.0,2001,développement durable,45997667
+1194.0,2002,développement durable,38182257
+505.0,2003,développement durable,23082207
+480.0,2004,développement durable,23272741
+647.0,2005,développement durable,30143550
+398.0,2006,développement durable,24318601
+614.0,2007,développement durable,19467492
+652.0,2008,développement durable,18947867
+678.0,2009,développement durable,19499464
+651.0,2010,développement durable,23056413
+588.0,2011,développement durable,26891637
+869.0,2012,développement durable,29708253
+528.0,2013,développement durable,26617646
+346.0,2014,développement durable,22098064
+263.0,2015,développement durable,14858631
+286.0,2016,développement durable,20378646
+486.0,2017,développement durable,28170482
+478.0,2018,développement durable,27417502
+471.0,2019,développement durable,26542499
+383.0,2020,développement durable,26459446
+379.0,2021,développement durable,27070670
+460.0,2022,développement durable,31029690
+0.0,1945,,3683593
+0.0,1946,,5141374
+0.0,1947,,4629984
+0.0,1948,,5455432
+0.0,1949,,6158580
+0.0,1950,,7032850
+0.0,1951,,7067246
+0.0,1952,,8081859
+0.0,1953,,8408929
+0.0,1956,,8980495
+0.0,1957,,8934742
+0.0,1958,,8857382
+0.0,1959,,8792119
+0.0,1960,,9071289
+0.0,1961,,9077377
+0.0,1962,,10419574
+0.0,1965,,11175232
+0.0,1966,,11457551
+0.0,1967,,12916649
+0.0,1972,,13763346
+0.0,1974,,15157352
+0.0,1975,,14690738
+0.0,1978,,15640077
+0.0,1980,,17267908
+0.0,1982,,16942775
+0.0,1985,,13898030
+0.0,1986,,14028071
+0.0,1988,,15868588

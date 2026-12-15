@@ -139,16 +139,16 @@ europarl,de,Entscheidungsfreiheit,fr,liberté de décision / décider,15,143,0.1
 europarl,de,Entscheidungsfreiheit,fr,choisir / choix,34,143,0.23776223776223776
 europarl,de,Entscheidungsfreiheit,fr,liberté,16,143,0.11188811188811189
 europarl,de,Entscheidungsfreiheit,fr,other / paraphrase,28,143,0.1958041958041958
-europarl,de,Handlungsfähigkeit,en,capacity / ability to act,184,654,0.28134556574923547
-europarl,de,Handlungsfähigkeit,en,capable / able to act,55,654,0.08409785932721713
+europarl,de,Handlungsfähigkeit,en,ability to act,184,654,0.28134556574923547
+europarl,de,Handlungsfähigkeit,en,able to act,55,654,0.08409785932721713
 europarl,de,Handlungsfähigkeit,en,effective(ness),78,654,0.11926605504587157
 europarl,de,Handlungsfähigkeit,en,capacity for action,29,654,0.04434250764525994
-europarl,de,Handlungsfähigkeit,en,capacity / ability,169,654,0.25840978593272174
+europarl,de,Handlungsfähigkeit,en,capacity (other),169,654,0.25840978593272174
 europarl,de,Handlungsfähigkeit,en,other / paraphrase,139,654,0.21253822629969418
 europarl,de,Handlungsfähigkeit,fr,capacité d'action,131,654,0.20030581039755352
-europarl,de,Handlungsfähigkeit,fr,capacité / pouvoir d'agir,202,654,0.308868501529052
-europarl,de,Handlungsfähigkeit,fr,efficace / efficacité,90,654,0.13761467889908258
-europarl,de,Handlungsfähigkeit,fr,capacité,67,654,0.10244648318042814
+europarl,de,Handlungsfähigkeit,fr,capacité d'agir,202,654,0.308868501529052
+europarl,de,Handlungsfähigkeit,fr,efficace,90,654,0.13761467889908258
+europarl,de,Handlungsfähigkeit,fr,capacité (autre),67,654,0.10244648318042814
 europarl,de,Handlungsfähigkeit,fr,other / paraphrase,164,654,0.25076452599388377
 europarl,de,Mitbestimmung,en,co-determination,97,430,0.2255813953488372
 europarl,de,Mitbestimmung,en,codecision,108,430,0.25116279069767444
@@ -169,12 +169,12 @@ europarl,de,Eigenverantwortung,en,self-reliance,1,302,0.0033112582781456954
 europarl,de,Eigenverantwortung,en,responsibility (other),89,302,0.2947019867549669
 europarl,de,Eigenverantwortung,en,other / paraphrase,62,302,0.2052980132450331
 europarl,de,Eigenverantwortung,fr,appropriation,55,302,0.18211920529801323
-europarl,de,Eigenverantwortung,fr,responsabilité propre / personnelle / individuelle,63,302,0.20860927152317882
+europarl,de,Eigenverantwortung,fr,resp. propre / personnelle,63,302,0.20860927152317882
 europarl,de,Eigenverantwortung,fr,responsabilisation,15,302,0.04966887417218543
 europarl,de,Eigenverantwortung,fr,responsabilité (autre),88,302,0.2913907284768212
 europarl,de,Eigenverantwortung,fr,other / paraphrase,81,302,0.2682119205298013
-europarl,de,Entscheidungsgewalt,en,decision-making power(s),18,80,0.225
-europarl,de,Entscheidungsgewalt,en,power(s) of decision / to decide,10,80,0.125
+europarl,de,Entscheidungsgewalt,en,decision-making power,18,80,0.225
+europarl,de,Entscheidungsgewalt,en,power to decide,10,80,0.125
 europarl,de,Entscheidungsgewalt,en,authority,5,80,0.0625
 europarl,de,Entscheidungsgewalt,en,power,10,80,0.125
 europarl,de,Entscheidungsgewalt,en,decision(s),12,80,0.15

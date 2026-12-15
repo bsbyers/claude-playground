@@ -1,0 +1,114 @@
+n,annee,gram,total
+1.0,1946,l'état souverain,5141374
+12.0,1946,état souverain,5141374
+2.0,1947,l'état souverain,4629984
+12.0,1947,état souverain,4629984
+2.0,1949,l'état souverain,6158580
+6.0,1949,état souverain,6158580
+2.0,1950,l'état souverain,7032850
+13.0,1950,état souverain,7032850
+3.0,1951,l'état souverain,7067246
+7.0,1951,état souverain,7067246
+1.0,1952,l'état souverain,8081859
+8.0,1952,état souverain,8081859
+4.0,1953,l'état souverain,8408929
+11.0,1953,état souverain,8408929
+2.0,1954,l'état souverain,9212921
+19.0,1954,état souverain,9212921
+2.0,1955,l'état souverain,8925188
+13.0,1955,état souverain,8925188
+3.0,1957,l'état souverain,8934742
+11.0,1957,état souverain,8934742
+3.0,1958,l'état souverain,8857382
+11.0,1958,état souverain,8857382
+2.0,1959,l'état souverain,8792119
+18.0,1959,état souverain,8792119
+1.0,1960,l'état souverain,9071289
+26.0,1960,état souverain,9071289
+3.0,1961,l'état souverain,9077377
+45.0,1961,état souverain,9077377
+2.0,1962,l'état souverain,10419574
+12.0,1962,état souverain,10419574
+2.0,1963,l'état souverain,10639049
+12.0,1963,état souverain,10639049
+1.0,1964,l'état souverain,11165044
+17.0,1964,état souverain,11165044
+2.0,1966,l'état souverain,11457551
+7.0,1966,état souverain,11457551
+4.0,1967,l'état souverain,12916649
+21.0,1967,état souverain,12916649
+1.0,1968,l'état souverain,13951527
+18.0,1968,état souverain,13951527
+3.0,1970,l'état souverain,15606086
+13.0,1970,état souverain,15606086
+1.0,1971,l'état souverain,15092446
+5.0,1971,état souverain,15092446
+5.0,1972,l'état souverain,13763346
+9.0,1972,état souverain,13763346
+3.0,1973,l'état souverain,15254269
+16.0,1973,état souverain,15254269
+4.0,1974,l'état souverain,15157352
+19.0,1974,état souverain,15157352
+2.0,1975,l'état souverain,14690738
+13.0,1975,état souverain,14690738
+1.0,1977,l'état souverain,15755923
+27.0,1977,état souverain,15755923
+3.0,1978,l'état souverain,15640077
+15.0,1978,état souverain,15640077
+2.0,1979,l'état souverain,16559913
+13.0,1979,état souverain,16559913
+1.0,1981,l'état souverain,16287758
+17.0,1981,état souverain,16287758
+4.0,1982,l'état souverain,16942775
+33.0,1982,état souverain,16942775
+1.0,1983,l'état souverain,14932782
+17.0,1983,état souverain,14932782
+5.0,1985,l'état souverain,13898030
+16.0,1985,état souverain,13898030
+2.0,1986,l'état souverain,14028071
+7.0,1986,état souverain,14028071
+2.0,1991,l'état souverain,15917477
+1.0,1991,état souverain,15917477
+1.0,2010,l'état souverain,23056413
+1.0,2012,l'état souverain,29708253
+3.0,1945,état souverain,3683593
+10.0,1948,état souverain,5455432
+20.0,1956,état souverain,8980495
+13.0,1965,état souverain,11175232
+6.0,1969,état souverain,15138438
+13.0,1976,état souverain,15080640
+18.0,1980,état souverain,17267908
+13.0,1984,état souverain,14766108
+4.0,1990,état souverain,15502385
+1.0,1993,état souverain,17268917
+2.0,1997,état souverain,23773238
+1.0,2001,état souverain,45997667
+2.0,2002,état souverain,38182257
+1.0,2004,état souverain,23272741
+4.0,2005,état souverain,30143550
+1.0,2007,état souverain,19467492
+2.0,2013,état souverain,26617646
+1.0,2014,état souverain,22098064
+1.0,2015,état souverain,14858631
+1.0,2018,état souverain,27417502
+1.0,2022,état souverain,31029690
+0.0,1987,,15262225
+0.0,1988,,15868588
+0.0,1989,,16440016
+0.0,1992,,16472976
+0.0,1994,,17501319
+0.0,1995,,16938925
+0.0,1996,,18192837
+0.0,1998,,20501604
+0.0,1999,,20424026
+0.0,2000,,26824739
+0.0,2003,,23082207
+0.0,2006,,24318601
+0.0,2008,,18947867
+0.0,2009,,19499464
+0.0,2011,,26891637
+0.0,2016,,20378646
+0.0,2017,,28170482
+0.0,2019,,26542499
+0.0,2020,,26459446
+0.0,2021,,27070670
