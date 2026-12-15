@@ -6,28 +6,34 @@ sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 
 FIG = Path(__file__).parents[1] / "figures"
 ITEMS = [  # (file id, tag, headline, caption, RQ, section)
+    ("F15_translation_fan", "Figure 1 · translation", "The state words cross every border as one word; the person words fray in every language",
+     "How EU Parliament translators rendered each English word in French, German and Italian, on the same Europarl sentences (EN–FR–DE–IT). Ribbon width = share.", "agency", "main"),
+    ("F17_drift_tracks", "Figure 4 · drift", "English drifted, French flipped, German and Italian imported: 'agentic' reached the machine sense three ways",
+     "Each dot is one year of research-paper sentences placed on a human ↔ machine meaning axis (multilingual embeddings); top: agentic/agentique/agentisch/agentico; bottom: the human-agency nouns.", "agency", "main"),
+    ("F16_human_agency_vs_ai", "Figure 5 · backflow", "Human agency is now written about against the machine: in English, 38% of papers on it mention AI, four times the German share",
+     "Share of research papers using each language's human-agency words that also mention AI, 2016–2026 (OpenAlex).", "agency", "main"),
     ("F1_semantic_map", "F1 · hero", "The agent in 'agentic AI' is a long way from human agency; the state rungs coincide across languages, the person-scale words drift apart",
-     "Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.", "RQ5", "main"),
-    ("F3_agentic_senses", "F3", "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",
+     "Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.", "RQ5", "appendix"),
+    ("F3_agentic_senses", "Figure 3", "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",
      "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8", "main"),
-    ("U2_agent_framing", "U2 · usage", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
+    ("U2_agent_framing", "Figure 2 · usage", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
      "Framing of every AI-agent sentence in papers (EN/DE/FR), Hacker News and the US Federal Register. Multi-label; hand-audited.", "beyond frequency", "main"),
     ("F12_translation_rope", "F12 · translation", "Souveränität crosses into English as one word; Mündigkeit and Entscheidungsgewalt fray into five or more",
-     "Each German word is a rung; ribbons carry it into English, width = share of Europarl sentence pairs using that rendering. Rungs sorted by effective renderings (2^entropy).", "RQ5", "main"),
+     "Each German word is a rung; ribbons carry it into English, width = share of Europarl sentence pairs using that rendering. Rungs sorted by effective renderings (2^entropy).", "RQ5", "appendix"),
     ("F8_selbstbestimmung_spikes", "F8", "'Selbstbestimmung' is three words wearing one coat: a Swiss sovereignty vote, a German gender-identity law, and a fading data-protection sense",
-     "German Wikipedia pageviews for three sense-specific articles; Swiss parliament speeches by sense.", "RQ6", "main"),
+     "German Wikipedia pageviews for three sense-specific articles; Swiss parliament speeches by sense.", "RQ6", "appendix"),
     ("F4_agentic_vs_sovereign_grid", "F4", "No drift from 'agentic' to 'sovereign': the order was the reverse, and Swiss parliament talks sovereignty, not agents",
-     "Rows = language, columns = source (papers, online, English news, Swiss parliament); agent family vs tech-sovereignty family, log scales.", "RQ2 · RQ3", "main"),
+     "Rows = language, columns = source (papers, online, English news, Swiss parliament); agent family vs tech-sovereignty family, log scales.", "RQ2 · RQ3", "appendix"),
     ("U1_whose_sovereignty", "U1 · usage", "Whose sovereignty? The state's in Swiss parliament, Indigenous nations' in US federal text, Europe's or the customer's on Hacker News",
-     "Holder, counterpart and goal-vs-product framing of every tech-sovereignty sentence, by venue and language. Hand-audited.", "beyond frequency", "main"),
+     "Holder, counterpart and goal-vs-product framing of every tech-sovereignty sentence, by venue and language. Hand-audited.", "beyond frequency", "appendix"),
     ("T1_public_search", "T1 · public search", "Of five regions, Germany is the only one where people still search 'digital sovereignty' more than 'AI agents'",
-     "Google Trends, monthly 2024–2026, agent terms vs sovereignty terms compared within one request per region (US, worldwide, FR, CH, DE).", "social layer", "main"),
+     "Google Trends, monthly 2024–2026, agent terms vs sovereignty terms compared within one request per region (US, worldwide, FR, CH, DE).", "social layer", "appendix"),
     ("F10_sustainability_template", "F10", "The word's home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English",
-     "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9", "main"),
+     "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9", "appendix"),
     ("F14_genealogy", "F14 · beyond AI", "AI is the newest branch, not the root: food, Indigenous and energy sovereignty came first, and machine 'agents' had their first boom around 2003",
-     "Google Books 1950–2022, one ribbon per phrase (height ∝ √frequency), EN/DE/FR; right column = growth in OpenAlex papers per 10k, 2022→2026.", "lens check", "main"),
+     "Google Books 1950–2022, one ribbon per phrase (height ∝ √frequency), EN/DE/FR; right column = growth in OpenAlex papers per 10k, 2022→2026.", "lens check", "appendix"),
     ("F13_agency_compass", "F13 · usage", "Whose sovereignty, and who acts? Hacker News moved from the customer's sovereignty to the state's; German papers leave the most room for the person",
-     "x: share of named sovereignty holders that are private (person, firm, customer) vs collective (state, EU, community). y: share of AI-agent clauses with the agent as grammatical subject. Crosshairs = 95% Wilson intervals; inset = crypto-style vs AI/state sovereignty on HN.", "beyond frequency · crypto", "main"),
+     "x: share of named sovereignty holders that are private (person, firm, customer) vs collective (state, EU, community). y: share of AI-agent clauses with the agent as grammatical subject. Crosshairs = 95% Wilson intervals; inset = crypto-style vs AI/state sovereignty on HN.", "beyond frequency · crypto", "appendix"),
     ("F4b_trait_vs_machine", "F4b", "The human trait rose with the machine: 'high agency' on HN went from ~7 comments a year to 128, and half now mention AI",
      "Hacker News comments and English papers; untranslated 'high agency' appears 0 times in German and French papers.", "RQ6b", "appendix"),
     ("F5_what_sovereign_modifies", "F5", "English 'sovereign' is turning from a finance word into a tech word; German 'souverän' mostly means 'confident'",
@@ -57,6 +63,9 @@ img{width:100%;height:auto;display:block} a{color:inherit} .links{font-size:13px
 h2.sec{font-size:22px;margin:40px 0 8px}
 nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
 """
+
+ORDER = ["F15", "U2", "F3", "F17", "F16"]  # outline order for the main figures; appendix keeps file order
+ITEMS = sorted(ITEMS, key=lambda x: (x[5] != "main", ORDER.index(x[0].split("_")[0]) if x[0].split("_")[0] in ORDER else 99))
 
 
 def main():

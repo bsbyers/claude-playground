@@ -23,13 +23,14 @@ FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
 # (markdown source, output, figure placement by section number, figures for the closing appendix, title, subtitle, how-to note)
 DOCS = [
-    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F14", "T1"], "2.": ["F13"], "3.": ["U2"], "4.": ["F12"], "5.": ["F1"]}, [],
-     "The vocabulary of dependence", "Outline for comments (~1,000 words) · EN / DE / FR, with Switzerland at the centre · 15 Dec 2026",
+    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F15"], "2.": ["U2"], "3.": ["F3"], "4.": ["F17"], "5.": ["F16"]}, [],
+     "Agents Without Principals", "Outline for comments (~1,000 words) · EN / DE / FR / IT, with Switzerland at the centre · 15 Dec 2026",
      "How to use this doc: comment anywhere. Each section lists its claims with confidence, its figure, and questions for each of us. "
-     "Numbers come from FINDINGS.md; everything that did not fit is in the companion addendum."),
-    ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {}, ["F3", "F4", "U1", "U3", "F7", "F8", "F10", "F4b", "F5", "F6", "F11", "F2"],
-     "The vocabulary of dependence: addendum", "Full claims, evidence, earlier structure, cut list and sources · 15 Dec 2026",
-     "Companion to the ~1,000-word outline. Nothing here is lost; it is the reservoir we draw on while writing."),
+     "Numbers come from FINDINGS.md; everything that did not fit, including both red-team passes, is in the companion addendum.", ""),
+    ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {},
+     ["F1", "F12", "T1", "F14", "F13", "F7", "F4", "U1", "U3", "F8", "F10", "F4b", "F5", "F6", "F11", "F2"],
+     "Agents Without Principals: addendum", "Red-team notes, full claims, earlier structure, cut list and sources · 15 Dec 2026",
+     "Companion to the ~1,000-word outline. Nothing here is lost; it is the reservoir we draw on while writing.", "A"),
 ]
 TOKEN = re.compile(r"(\*\*.+?\*\*|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*])|`[^`]+`|https?://(?:[^\s()·]|\([^\s()]*\))+)")  # URLs may contain balanced parentheses
 

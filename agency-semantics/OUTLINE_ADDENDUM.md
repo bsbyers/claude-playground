@@ -4,7 +4,9 @@
 
 ---
 
-## A. Support and provocation ratings for the 2,000-word structure
+*Note: sections A–C were written before the 15 Dec refocus on agency (sovereignty is now a short premise). They stay as a reservoir.*
+
+## A. Support and provocation ratings (pre-refocus structure)
 
 The ~1,000-word outline follows this table. **Support** = how well the data carries it; **Provocation** = how much it should make a TT reader argue. Everything else in this outline stays available.
 
@@ -178,3 +180,50 @@ The ~1,000-word outline follows this table. **Support** = how well the data carr
 - NIST AI Agent Standards Initiative: https://labs.cloudsecurityalliance.org/research/csa-research-note-nist-ai-agent-standards-federal-framework/
 - Swiss digital sovereignty report / e-ID / Apertus: https://www.deza.eda.admin.ch/en/newnsb/2VPWG78YrVs4eAVeiklQx · https://www.swissinfo.ch/eng/swiss-politics/swiss-e-id-vote-digitalisation-must-serve-citizens-interests/89972123 · https://www.swissinfo.ch/eng/swiss-ai/switzerlands-uphill-climb-to-ai-sovereignty/90288140
 - AI Continent Action Plan: https://digital-strategy.ec.europa.eu/en/factpages/ai-continent-action-plan
+
+
+## H. Red-team 1: veracity (15 Dec)
+
+What we checked, and what changed as a result.
+
+| Claim as first drafted | Check | Outcome |
+|---|---|---|
+| *Ermächtigung* "never" renders "empowerment" | Europarl quads, noun vs verb | **Corrected.** The noun becomes *Ermächtigung* in 6 of 95 sentences, almost all legal ("empowerment clause"); the verb in 41 of 305, as legal authorisation. FINDINGS §6 fixed. |
+| Italian human-agency papers mention AI in 14–30% | Italian "ai" is a preposition | **Dropped.** The filter over-matches; Italian left out of Figure 5. The Italian sense labeller was fixed for the same reason. |
+| 38% of English human-agency papers mention AI | 40 random 2026 titles | **Holds.** 30 of 40 name AI or a related technology in the title; the rest in the abstract. Some 2026 records are grey literature. |
+| French *agentique* had a pre-AI life in "linguistics" | read all 27 pre-2025 papers | **Corrected** to education research ("engagement agentique"), psychology, gender and leadership. |
+| "ChatGPT did not do it; agent products did" | causal language | **Rewritten** as "coincides with". |
+| "Four times faster" (human agency vs AI, EN vs DE) | 38% vs 9% is a level, not a rate | **Rewritten** as "four times as often". |
+| "Empowerment paraphrased 55–63%" | grey strand includes minor renderings | **Rewritten:** no single rendering covers more than 26%. |
+| US searches for "high agency" ×6.7 | 2016 baseline sits at Google's floor | **Dropped**; Hacker News counts kept. |
+| Microsoft sells sovereignty to the continent "that coined it against Microsoft" | not supported | **Rewritten:** "took up the word to depend less on firms like Microsoft". |
+| AI Act translates "human agency" differently | official DE/FR/IT recital 27 | **Verified:** *menschliches Handeln*, *action humaine*, *intervento e sorveglianza umani*. |
+| ≤4% of agent sentences "say whom the agent acts for" | coding method | **Narrowed** to explicit phrases ("on behalf of", "for you"); implicit principals may be missed. |
+
+Still open: the embedding axis is built partly from the same 2010–19 English sentences it measures, so English starts near 0.25, not 0; German, French and Italian adjective samples are 17–147 papers a year; Trends values are relative within one request.
+
+## I. Red-team 2: the reader (startup, VC, R&D, tech policy)
+
+The objections a sharp reader in this space will raise, and the answer the post should carry.
+
+1. **"Words follow products; this is hype-cycle lexicography."** Concede it: the 2025 flip coincides with agent launches. The finding is not that the word changed but what it dropped (the principal) and how unevenly it arrived (English drifted, German imported). Imported meanings come pre-shaped; that is a policy fact, not a curiosity.
+2. **"So what for my portfolio?"** Give one diligence question: on whose behalf does the agent act, and who bears the agency cost when it errs? Map it to familiar instruments (board seats, information rights, vesting).
+3. **"Abstracts are not the market."** Agreed, which is why the post pairs papers with Google Trends and Hacker News, and uses X only for quotes.
+4. **"Embeddings are a black box."** Lead with the plain numbers (AI share 26% → 70% in two quarters; 38% vs 9% vs 4%) and treat the drift figure as illustration.
+5. **"Digital sovereignty is also about China and resilience."** Concede: in our coded sentences the named counterpart is mostly the US or Big Tech, China is minor, and the wider vocabulary of dependence (resilience, strategic autonomy) rose with it. Keep this to one sentence; it is the premise, not the finding.
+6. **"Isn't 'agentic' just jargon that will fade?"** Possibly; that is what the predictions are for. The sovereignty-washing prediction tests the European side; the paper-growth prediction tests whether agent vocabulary keeps outrunning sovereignty vocabulary.
+7. **Tone risk.** This audience discounts moralising. Keep the close on actions (name the principal; separate state sovereignty from citizen capacity), not on warnings about machines.
+
+## J. Figure index
+
+Reader-facing numbers in the outline map to files in `figures/`:
+
+| Outline | File | What it shows |
+|---|---|---|
+| Figure 1 | `F15_translation_fan` | English words fanning into French, German and Italian (Europarl) |
+| Figure 2 | `U2_agent_framing` | How AI-agent sentences frame the agent, by venue |
+| Figure 3 | `F3_agentic_senses` | Who uses "agentic": psychology vs AI, by year |
+| Figure 4 | `F17_drift_tracks` | Drift, flip, import: four languages on a human ↔ machine axis |
+| Figure 5 | `F16_human_agency_vs_ai` | Share of human-agency papers that mention AI, EN/DE/FR |
+
+Addendum figures are numbered A1, A2… in the order they appear at the end of the addendum document.

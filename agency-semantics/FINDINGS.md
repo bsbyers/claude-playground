@@ -23,6 +23,8 @@
 
 12. **Public search agrees with the papers on Germany, and adds a sense we had missed.** Of five regions, Germany is the only one where *digitale Souveränität* still outsearches *KI-Agent* (2026: 26 vs 18 within one Trends request; the US leans to agents ×29). Worldwide the most-searched sovereignty is the US "sovereign citizen" movement, not crypto or AI, and German *Souveränität* peaked when Russia invaded Ukraine (Feb 2022). *(§11e, T1)*
 
+13. **Agency, not sovereignty, is where the languages differ most (refocus, §11g).** English *drifted* into the machine sense of "agentic" over 2022–25 (AI share 70% by 2025Q1); French *flipped* in one year; German and Italian *imported* the finished meaning, and the public in Germany and Italy searches the English loanword, not a translation (France is the exception). Human agency is now written about against AI: 38% of English human-agency papers mention AI in 2026, against 9% in German and 4% in French. *(F15–F17)*
+
 **What surprised us** (details §11): the reversed direction (1); that agentic's AI takeover is a 2025 event; that the Europarl "agency" null is total; that German *souverän* mostly means "confident"; that "sovereignty-washing" is already a term of art (CISPE, Mar 2026); that German policy now *defines* digital sovereignty as *Handlungsfähigkeit*, so the top rung is defined by the bottom one.
 
 ---
@@ -39,7 +41,7 @@
 | Swiss Parliament OData | 69,265 business items × DE/FR/IT (1970s → Dec 2026); transcripts 1999 → 2026 by spoken language | ✅ | RQ5 (Swiss), RQ6, F4, F8, F11 (Swiss) |
 | Le Monde via Gallicagram | 1945–2022 yearly phrase counts | ✅ (added; not in spec) | RQ3, RQ4 (FR press), F5 |
 | GDELT DOC 2.0 | 2017-01 → 2026-12 monthly | ⚠️ **partial**: English-language family series only; German / French / Swiss slices, rung and collocation queries refused (HTTP 429) from this shared egress IP | RQ2 (EN news), RQ6b, F4 |
-| arXiv API | — | ❌ internal server errors on date-range queries | dropped; OpenAlex covers CS preprints |
+| arXiv API | n/a | ❌ internal server errors on date-range queries | dropped; OpenAlex covers CS preprints |
 | Sentence-transformers (HF) | `paraphrase-multilingual-mpnet-base-v2` | ✅ | F1 |
 | Crypto-sovereignty probe (HN Algolia, OpenAlex) | 2010–2026 yearly: "self-sovereign", "sovereign individual", sovereignty AND crypto/bitcoin/blockchain, vs the AI/cloud/digital/data family | ✅ (added after review) | §11c, F13 inset |
 | Google Trends | 11 requests, monthly 2018-01 → 2026-11, US / worldwide / DE / FR / CH; via the Trends web endpoints (pytrends was refused with HTTP 429) | ✅ | §11e, T1 |
@@ -47,7 +49,7 @@
 
 ---
 
-## 2. RQ1 · Did *agentic* get taken over by AI usage? — **Supported (but later than assumed)**
+## 2. RQ1 · Did *agentic* get taken over by AI usage?: **Supported (but later than assumed)**
 
 - **EN (OpenAlex, 200 sampled abstracts/yr, rule labels):** AI/computing share of "agentic" = 1% (2018), 2% (2019), 4% (2020–21), 3% (2022), **8% (2023), 24% (2024), 74% (2025), 84% (2026)**. Psychology/social science was 70–88% every year 1996–2023 (Bandura's agentic perspective; "agentic vs communal" traits in gender and leadership research). `data/clean/sense_agentic_by_year.csv`
 - **Volume (EN, language-filtered):** 530 (2018) → 765 (2022) → 943 (2023) → 1,302 (2024) → 5,872 (2025) → 31,697 (2026 YTD). Any-language counts reproduce the spec's preliminary numbers exactly: 959 / 1,317 / 5,973 / 32,305.
@@ -55,7 +57,7 @@
 - **EN vs DE vs FR:** same timing in all three. *agentique* (FR) AI share 7% (2024, n=15) → 79% (2025, n=14) → 87% (2026, n=98). *agentisch* (DE) had no AI uses before 2025 and then 65% (2025, n=17) → 72% (2026, n=145). DE/FR samples are tiny; the timing match, not the shares, is the finding. Milgram's "agentic state" (1974) is the ironic ancestor (verified, §13).
 - Figure: **F3**.
 
-## 3. RQ2 · Is there a drift from *agentic* toward *sovereign*? — **Not supported as stated; the data supports the reverse ordering in Europe**
+## 3. RQ2 · Is there a drift from *agentic* toward *sovereign*?: **Not supported as stated; the data supports the reverse ordering in Europe**
 
 Ratio of sovereign-tech family to agent family (OpenAlex, own-language papers):
 
@@ -63,7 +65,7 @@ Ratio of sovereign-tech family to agent family (OpenAlex, own-language papers):
 |---|---|---|---|---|---|---|---|---|
 | EN | 0.07 | 0.13 | 0.23 | 0.44 | **0.54** | 0.49 | 0.30 | 0.16 |
 | DE | 14 | 18 | **55** | 25 | 5.3 | 6.4 | 1.2 | 0.68 |
-| FR | — | 2.8 | 12.7 | 5.3 | 6.5 | 1.4 | 2.7 | 1.02 |
+| FR | n/a | 2.8 | 12.7 | 5.3 | 6.5 | 1.4 | 2.7 | 1.02 |
 
 - **EN:** sovereign-tech grew faster than agentic from 2016 to 2023, *before* the agentic wave, and then was swamped. 2025→26 growth: "agentic" ×4.2 (rate 6.2 → 26.0 per 10k), "sovereign AI" ×8.4 (0.10 → 0.84 per 10k; but 18% of 2026 "sovereign AI" works are one self-published serial record set, see §10), "digital sovereignty" ×1.9.
 - **HN (EN, comments per 100k items):** agent family 1.9 → 538 (2022 → 2026); sovereign-tech 1.8 → 20.
@@ -73,7 +75,7 @@ Ratio of sovereign-tech family to agent family (OpenAlex, own-language papers):
 - Lead–lag on monthly differenced HN series (agent vs sovereign-tech): peak |r| = 0.25 at −9 months, permutation p = 0.72. **No lead–lag.** `data/clean/timing_leadlag.csv`
 - Figures: **F4**, F6.
 
-## 4. RQ3 · Did the AI sense of *sovereign* start in Europe and move to the US? — **Supported for "digital/data sovereignty"; not testable for the exact phrase "sovereign AI"**
+## 4. RQ3 · Did the AI sense of *sovereign* start in Europe and move to the US?: **Supported for "digital/data sovereignty"; not testable for the exact phrase "sovereign AI"**
 
 - Papers per 10k from each country (OpenAlex, author affiliation), digital/data-sovereignty family:
 
@@ -93,7 +95,7 @@ Ratio of sovereign-tech family to agent family (OpenAlex, own-language papers):
 - Monthly lead–lag on differenced series shows **no significant lead in any pair** (block-permutation p ≥ 0.06; bootstrap lag CIs span ±12 months): Wikipedia DE vs EN digital sovereignty (r = 0.33 at +4 mo, p = 0.96), FR vs EN (p = 0.77), DE vs FR (contemporaneous r = 0.45, p = 0.064), DE Wikipedia vs HN sovereign-tech (p = 0.77). The European lead is visible in levels and dates (years), not in month-to-month co-movement. `data/clean/timing_leadlag.csv`, `timing_changepoints.csv`
 - Figure: **F6**.
 
-## 5. RQ4 · Has the sense of *sovereign* shifted? — **Supported in English; partly in French and German**
+## 5. RQ4 · Has the sense of *sovereign* shifted?: **Supported in English; partly in French and German**
 
 - **EN paper titles** (OpenAlex, ~190 collocations/yr): finance 54–65% (2010–18) → 41–47% (2021–24) → 36% (2025) → **18% (2026)**; tech 0–1% (≤2017) → 2–9% (2018–22) → 11–14% (2023–24) → **24% (2025), 23% (2026)**; state/legal 13–26% → 9%. 2026 "other" (50%) is swollen by "sovereign" as a generic brand word in self-published grey literature ("Sovereign Containment Architecture", "Sovereign Security Stack").
 - **HN comments:** tech share of *sovereign* phrases (tech vs sovereign debt / wealth fund) = 19% (2016), 11% (2018), 42% (2022), 60% (2024), 70% (2025), **82% (2026)**.
@@ -101,7 +103,7 @@ Ratio of sovereign-tech family to agent family (OpenAlex, own-language papers):
 - **DE paper titles:** the largest sense of *souverän* (25–69% of collocates, median ~50%, every year) is **"confident, composed"** (*souverän auftreten*, *souverän meistern*, *souveräner Sieg*), not political. Tech uses appear only in 2026 (13%, n=85). Germans reach for *Souveränität* (the noun) for politics and tech, and use the adjective for poise.
 - Figure: **F5**. GDELT headline collocations (planned) pending, §12.
 
-## 6. RQ5 · Do the German and French words carve agency differently? — **Strongly supported**
+## 6. RQ5 · Do the German and French words carve agency differently?: **Strongly supported**
 
 Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderings = 2^entropy (higher = the concept does not map cleanly):
 
@@ -136,7 +138,7 @@ Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderi
 - **What differs:** French maps the state rungs most cleanly (sovereignty 1.13, autonomy 1.21) but spreads *co-determination* over participation / cogestion / codécision. German maps co-determination cleanly (it is a German institution) but scatters choice and power words. English lacks a word for *Mündigkeit* and sends *Eigenverantwortung* to "ownership".
 - Figures: **F12** (the German rungs as a rope that frays: one ribbon per English rendering, main text), **F7** (all source terms as bars, appendix), **F1**.
 
-## 7. RQ6 · Do the ladder words spike on different kinds of events? — **Supported**
+## 7. RQ6 · Do the ladder words spike on different kinds of events?: **Supported**
 
 - **Wikipedia (de), weekly views:** *Selbstbestimmungsinitiative* article: median 23/week; vote week (to 25 Nov 2018) **3,621 (157×)**. *Selbstbestimmungsgesetz* article: median 228/week; week of the Bundestag vote (12 Apr 2024) **8,955 (39×)**; also 6,196 (week to 27 Aug 2023), 5,287 (entry into force, Nov 2024), 8,672 (week to 26 Oct 2025, trigger UNVERIFIED). *Informationelle Selbstbestimmung*: no large spikes (max 1,861 vs median 812), with yearly views falling from 54.5k (2021) to 11.8k (2026 YTD, −78%).
 - German Wikipedia has **no article for bare *Selbstbestimmung*** (it redirects to *Autonomie*); *Entscheidungsfreiheit* redirects to *Freier Wille*; *Datensouveränität* to *Datenhoheit*.
@@ -145,7 +147,7 @@ Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderi
 - **What differs:** the national sense is Swiss, the identity sense German (federal law), and the data sense German-constitutional (1983 census ruling). French *autodétermination* is mostly about peoples (Western Sahara, Timor in Europarl) and rarely personal.
 - Figure: **F8**.
 
-## 8. RQ6b · Trait vs machine: did "high agency" rise with "agentic AI", in the same community? — **Supported on HN; not in papers; absent in DE/FR**
+## 8. RQ6b · Trait vs machine: did "high agency" rise with "agentic AI", in the same community?: **Supported on HN; not in papers; absent in DE/FR**
 
 - **HN comments:** "high agency" 3 (2018), 7 (2022), 10 (2023), 37 (2024), 103 (2025), **128 (2026)**; "agentic" 12 (2022), 98, 505, 4,807, **13,043**. Rate per 100k items: high agency 0.31 → 5.75 (×18); agentic 0.27 → 293 (×1,000). PELT changepoint for "high agency": May 2024.
 - **Same community:** share of "high agency" comments that also contain "AI": 0% (2019–22), 10% (2023), 8% (2024), **41% (2025), 51% (2026)**. In a 30-comment sample (2024–26), all use the trait sense, roughly a third are résumés / "who's hiring" posts, and one applies the trait to an AI model ("a high agency model").
@@ -155,7 +157,7 @@ Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderi
 - Origins: Eric Weinstein (Tim Ferriss podcast, Jan 2016) is the commonly cited origin; George Mack's "High Agency" essay is dated variously early 2024 / 2025 (exact date UNVERIFIED).
 - Figure: **F4b**.
 
-## 9. RQ8 · Borrow or translate? — **Translate, mostly; no naturalisation trend yet**
+## 9. RQ8 · Borrow or translate?: **Translate, mostly; no naturalisation trend yet**
 
 - **German papers**, English loan share in the agent family (*agentic*, *AI agent* vs *agentisch*, *KI-Agent*, *agentische KI*): **17% (2025, n = 103), 26% (2026, n = 491)**. The calque *agentische KI* appears from 2026 (76 works). The loan share is rising, not falling.
 - **French papers:** **22% (2025, n = 23), 21% (2026, n = 188)**; native *agentique* and *agents IA* dominate. *IA agentique* has 10 works in 2026.
@@ -166,7 +168,7 @@ Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderi
 - **What differs:** French is not faster to naturalise than German for the agent terms (loan shares are similar and flat), contrary to the hypothesis that French terminology bodies would speed it up. Both prefer native forms from the start.
 - Figure: F3 (right panel).
 
-## 10. RQ9 · Do buzzwords have different life cycles by language? — **Mixed**
+## 10. RQ9 · Do buzzwords have different life cycles by language?: **Mixed**
 
 Ngram (3-year centred mean; peak year · 2022 level as % of peak):
 
@@ -291,7 +293,7 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 | Papers EN | 18% [12–26] (118) | 40% [32–49] (127) |
 | Hacker News | 33% [30–37] (686) | 42% [37–46] (461) |
 | US Federal Register | 0% [0–18] (17) | 27% [14–46] (26) |
-| Swiss Parliament DE / FR | 4% / 5% (115 / 117) | — (no codable agent clauses) |
+| Swiss Parliament DE / FR | 4% / 5% (115 / 117) | n/a (no codable agent clauses) |
 
 - The x-axis separates venues clearly: German papers give sovereignty to persons and organisations far more than any other venue (8 read out of 37 such sentences: data sovereignty that "stays with the users", patients and practitioners, firms, universities and libraries); governance texts almost never do.
 - The y-axis does not: most intervals overlap, so "who acts" differs less between venues than the point estimates suggest. Only the US Federal Register (27%) is clearly lower than German papers.
@@ -363,6 +365,43 @@ Trends values are 0–100 **within one request**, so only terms pulled together 
 - **Shares, timing and take-off months cannot be read from this sample.** A second Grok pass with dated windows would be needed (prompt: `social/GROK_PROMPT_v2.md`).
 
 **Quoting:** quote institutional accounts (media, companies, governments) by name; posts by private individuals should be paraphrased or anonymised.
+
+## 11g. Agency and agentic: recent change and rate of semantic change by language (F15–F17)
+
+Added 15 Dec after the refocus. Scripts: `pull_agency_samples.py` (OpenAlex samples and counts), `analysis_drift.py` (embeddings), `build_europarl_quads.py` + `analysis_europarl.py::main_en4` (Italian), `pull_trends.py` (cross-country payloads).
+
+**1. The handover, by quarter (English, 60 sampled papers a quarter).** AI share of "agentic": 0% (2022Q1), 26% (2024Q3), 49% (2024Q4), **70% (2025Q1)**, 91% (2025Q4), 98% (2026Q4). The biggest move took two quarters. The word also narrowed: mean distance of sentences to their period centroid fell from 0.43 (2024) to 0.35–0.38 (2026), i.e. one meaning crowded out the others.
+
+**2. Three ways to arrive (F17).** Position on a human ↔ machine meaning axis (0 = psychology sense of "agentic", 1 = how papers write about AI agents; multilingual embeddings; yearly means):
+
+| | 2016 | 2022 | 2024 | 2025 | 2026 | papers using the word (2022 / 2024 / 2025 / 2026) |
+|---|---|---|---|---|---|---|
+| EN *agentic* | 0.28 | 0.30 | 0.45 | 0.82 | 0.91 | 765 / 1,302 / 5,872 / 31,697 |
+| FR *agentique* | | | 0.34 (n=17) | 0.81 (n=17) | 0.78 | 6 / 15 / 14 / 98 |
+| DE *agentisch* | | | | 0.73 (n=17) | 0.86 | 1 / 0 / 17 / 145 |
+| IT *agentico* | | | | | 0.79 | 0 / 0 / 6 / 40 |
+
+- **English drifted:** a gradual move over three years, through a long mixed period.
+- **French flipped:** *agentique* had a small pre-AI life (education research on learner "engagement agentique", psychology, gender and leadership studies) and jumped in one year (0.34 → 0.81).
+- **German and Italian imported:** the words barely existed before 2025 and arrived already in the machine sense. In 2026 German and French sentences sit close to English ones (cosine of centroids 0.90 and 0.92).
+
+**3. Public search imported the English word (Google Trends, weekly 2022–26, 4-week smoothing).** "Agentic AI" reached half its own peak in Nov 2025 in the US, France, Italy and Switzerland, and in **Mar 2026 in Germany** (four months later). Sep–Nov 2026, loanword vs local word in the same request: Germany "agentic AI" 17.2 vs *agentische KI* 0.3 (≈57×); Italy 34.3 vs *IA agentica* 0.9 (≈38×); **France 8.6 vs *IA agentique* 5.0 (≈1.7×)**. France is the only one of the four that searches its own word.
+
+**4. The backflow: human agency written against AI (F16).** Share of papers using the human-agency words that also mention AI (exact phrases; `agency_counts.csv`):
+
+| | 2016 | 2022 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|
+| EN human / sense of / personal / individual agency | 0.2% (2 of 1,211) | 3.9% | 9.7% | 22.5% | **38.1% (2,795 of 7,336)** |
+| DE *Handlungsfähigkeit* | 0% | 1.3% | 2.2% | 6.6% | 9.1% (60 of 662) |
+| FR *agentivité*, *pouvoir d'agir* | 0% | 0% | 1.0% | 1.9% | 3.7% (16 of 432) |
+
+Spot check: 30 of 40 sampled 2026 English titles name AI or a related technology outright; the rest discuss it in the abstract. Italian (*agentività*, 3–19 papers a year) is excluded: Italian "ai" is also a preposition, so the AI filter over-matches. In the embedding measure only English "human agency" moved toward the machine pole (0.29 in 2016, 0.33 in 2025, **0.44 in 2026**); *Handlungsfähigkeit* (0.29 → 0.35) and *agentivité* (0.30 → 0.35) barely moved.
+
+**5. The translation fan from English (F15; Europarl EN–FR–DE–IT, 15,633 sentence sets).** Effective renderings FR / DE / IT: sovereignty 1.13 / 1.59 / 1.16; self-determination 1.78 / 1.31 / 1.30; autonomy 1.18 / 2.37 / 1.26; emancipation 1.49 / 2.28 / 1.20; freedom of choice 2.03 / 4.18 / 2.30; capacity to act 2.77 / 2.20 / 4.48; co-determination 4.32 / 1.83 / 3.69; decision-making power 4.49 / 4.28 / 2.89; **empowerment 6.42 / 6.07 / 4.77** (top rendering only 16% / 21% / 26%). German keeps co-determination clean (*Mitbestimmung* 85%) because it is a German institution; French and Italian split it three ways.
+
+**6. The EU's own AI law splits "human agency" (verified 15 Dec, AI Act Service Desk, recital 27 in DE/FR/IT).** The first of the 2019 HLEG principles, "human agency and oversight", reads *menschliches Handeln und menschliche Aufsicht* (DE, "human acting"), *action humaine et contrôle humain* (FR, "human action") and *intervento e sorveglianza umani* (IT, "human intervention"). All three render a capacity as an act. Sources: https://ai-act-service-desk.ec.europa.eu/de/ai-act/recital-27, …/fr/…, …/it/… (EUR-Lex itself refused automated access).
+
+**Caveats.** The human pole is built from 2010–19 psychology-sense "agentic" sentences, which overlap with the English 2016–19 baseline, so English starts near 0.25 rather than 0; read positions as relative. German, French and Italian adjective samples are small (n = 17–147 a year) and only exist from 2024–25. The rule labeller is audited for EN/DE/FR (§13–14), not for Italian. Trends values are relative within one request.
 
 ## 12. Not done / partial
 
