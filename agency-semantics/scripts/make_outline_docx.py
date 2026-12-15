@@ -1,4 +1,4 @@
-"""Build OUTLINE.docx (for Google Docs import) from OUTLINE.md, with figures embedded where the outline places them.
+"""Build OUTLINE.docx and OUTLINE_ADDENDUM.docx (for Google Docs import) from the markdown, with figures embedded where the outline places them.
 Real heading styles, real bullet / numbered lists (each numbered list restarts), clickable links, captioned figures.
 Usage: python -I scripts/make_outline_docx.py  →  agency-semantics/OUTLINE.docx
 """
@@ -21,8 +21,16 @@ from make_gallery import ITEMS
 ROOT = Path(__file__).parents[1]
 FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
-PLACE = {"1.": ["F1"], "2.": ["F3", "U2"], "3.": ["F12", "F8"], "4.": ["F4", "U1", "T1"], "5.": ["F10", "F14"], "6.": ["F13"]}
-APPENDIX = ["F7", "U3", "F4b", "F5", "F6", "F11", "F2"]
+# (markdown source, output, figure placement by section number, figures for the closing appendix, title, subtitle, how-to note)
+DOCS = [
+    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F14", "T1"], "2.": ["F13"], "3.": ["U2"], "4.": ["F12"], "5.": ["F1"]}, [],
+     "The vocabulary of dependence", "Outline for comments (~1,000 words) · EN / DE / FR, with Switzerland at the centre · 15 Dec 2026",
+     "How to use this doc: comment anywhere. Each section lists its claims with confidence, its figure, and questions for each of us. "
+     "Numbers come from FINDINGS.md; everything that did not fit is in the companion addendum."),
+    ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {}, ["F3", "F4", "U1", "U3", "F7", "F8", "F10", "F4b", "F5", "F6", "F11", "F2"],
+     "The vocabulary of dependence: addendum", "Full claims, evidence, earlier structure, cut list and sources · 15 Dec 2026",
+     "Companion to the ~1,000-word outline. Nothing here is lost; it is the reservoir we draw on while writing."),
+]
 TOKEN = re.compile(r"(\*\*.+?\*\*|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*])|`[^`]+`|https?://(?:[^\s()·]|\([^\s()]*\))+)")  # URLs may contain balanced parentheses
 
 
@@ -103,8 +111,8 @@ def figure(doc, fig_id, done):
     cap.paragraph_format.space_after = Pt(14)
 
 
-def main():
-    md = (ROOT / "OUTLINE.md").read_text().splitlines()
+def build(src, dst, PLACE, APPENDIX, title, subtitle, howto):
+    md = (ROOT / src).read_text().splitlines()
     doc = Document()
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Inches(8.27), Inches(11.69)  # A4
@@ -117,7 +125,7 @@ def main():
         st.paragraph_format.keep_with_next = True
     doc.styles["Caption"].font.color.rgb = RGBColor(0x55, 0x55, 0x55)
     doc.styles["Caption"].font.size = Pt(9.5)
-    done, cur_sec, pending_figs, num_id, in_numbered = set(), None, None, None, False
+    done, cur_sec, pending_figs, num_id, in_numbered, intro_done = set(), None, None, None, False, False
     table_rows = []
     for line in md + [""]:
         s = line.rstrip()
@@ -162,9 +170,9 @@ def main():
         if not s or s == "---":
             continue
         if s.startswith("# "):
-            doc.add_paragraph("The semantics of agency", style="Title")
+            doc.add_paragraph(title, style="Title")
             sub = doc.add_paragraph(style="Subtitle")
-            sub.add_run("Outline for comments · EN / DE / FR, with Switzerland at the centre · draft of 15 Dec 2026")
+            sub.add_run(subtitle)
             continue
         if s.startswith("## "):
             doc.add_heading(s[3:], level=1); cur_sec = None; continue
@@ -192,20 +200,27 @@ def main():
             inline(p, s[1:-1], italic=True)  # whole-paragraph italics that contain bold markers
         else:
             inline(p, s)
-        if s.startswith("*Co-authored"):
+        if s.startswith("*") and not intro_done:
+            intro_done = True
             n = doc.add_paragraph()
-            inline(n, "How to use this doc: comment anywhere. Each section lists claims (with evidence and confidence), where its figure goes, and open questions for each of us. Numbers come from FINDINGS.md and the CSV behind each figure (repo folder agency-semantics).")
+            inline(n, howto)
     if pending_figs:
         for f in pending_figs:
             figure(doc, f, done)
-    doc.add_heading("Appendix: supporting figures", level=1)
-    p = doc.add_paragraph()
-    inline(p, "Frequency charts that back the claims above but are not needed in the main text.")
-    for f in APPENDIX:
-        figure(doc, f, done)
-    out = ROOT / "OUTLINE.docx"
+    if APPENDIX:
+        doc.add_heading("Supporting figures", level=1)
+        p = doc.add_paragraph()
+        inline(p, "Figures that back the claims but are not in the main outline. All figures with captions: the gallery and `figures/`.")
+        for f in APPENDIX:
+            figure(doc, f, done)
+    out = ROOT / dst
     doc.save(out)
     print(out, round(out.stat().st_size / 1e6, 2), "MB; figures:", sorted(done))
+
+
+def main():
+    for d in DOCS:
+        build(*d)
 
 
 if __name__ == "__main__":
