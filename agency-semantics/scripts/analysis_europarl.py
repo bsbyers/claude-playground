@@ -55,6 +55,12 @@ SPEC = {
         "de": [("Emanzipation", r"emanzip"), ("Befreiung", r"befrei"), ("Gleichstellung", r"gleichstell"), ("Selbstbestimmung", r"selbstbestimm")],
         "fr": [("émancipation", r"émancip"), ("libération", r"libér"), ("autonomisation", r"autonomis")]}),
     # ---- German sources: Matthias's words ----
+    "Souveränität": ("de", r"souveränität", {
+        "en": [("sovereignty", r"sovereignt"), ("sovereign", r"sovereign"), ("independence", r"independen"), ("self-determination", r"self-determination"), ("autonomy", r"autonom")],
+        "fr": [("souveraineté", r"souverainet"), ("souverain", r"souverain"), ("indépendance", r"indépendan"), ("autonomie", r"autonom")]}),
+    "Autonomie": ("de", r"\bautonomie", {
+        "en": [("autonomy", r"autonom"), ("independence", r"independen"), ("self-government", r"self-govern"), ("self-determination", r"self-determination"), ("freedom", r"freedom")],
+        "fr": [("autonomie", r"autonom"), ("indépendance", r"indépendan"), ("autodétermination", r"autodétermin"), ("liberté", r"libert")]}),
     "Selbstbestimmung": ("de", r"selbstbestimm", {
         "en": [("self-determination", r"self-determination"), ("autonomy", r"autonom"), ("self-government", r"self-govern"), ("independence", r"independen"),
                ("freedom / free to decide", r"freedom|free to"), ("(own) choice / decide", r"choice|choose|decide")],

@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"self-sovereign+identity"%7C"self+sovereign+identity"&group_by=publication_year&mailto=research-client%40example.org

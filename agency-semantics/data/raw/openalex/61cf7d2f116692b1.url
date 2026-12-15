@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"sovereignty",title_and_abstract.search:blockchain%7Cbitcoin%7Ccryptocurrency&group_by=publication_year&mailto=research-client%40example.org

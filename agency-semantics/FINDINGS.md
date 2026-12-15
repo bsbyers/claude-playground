@@ -17,6 +17,8 @@
 
 9. **Beyond frequency (U1–U3):** sovereignty belongs to **the state** in Swiss parliament (64–65% of sentences), to **Indigenous nations** in US federal text (92%), and to Europe or **the customer** on Hacker News, where 31% of sentences aim it at US Big Tech. The "agent" almost never acts **on someone's behalf** (≤4% of sentences in any venue). US regulators frame it as a security risk (58%), and a human appears in only 6–21% of sentences about agents. *(§11b, U1, U2, U3)*
 
+10. **Crypto got to tech sovereignty first, at least on Hacker News, but the two vocabularies barely touch.** Crypto-style sovereignty ("self-sovereign", "sovereign individual") outnumbered the AI/cloud/digital/data family on HN until 2023 (2018: 60 vs 14 comments; 2022: 163 vs 76). The AI/state family overtook it in 2024 and leads 821 to 75 in 2026. Inside the AI/digital sentences, though, only 2–4% mention crypto, keys or wallets, and "sovereign individual" itself stays under 30 comments a year. Over the same years HN's sovereignty holders moved from private (customer, person) to collective (state, EU): **61% → 33%** private. *(§11c, F13)*
+
 **What surprised us** (details §11): the reversed direction (1); that agentic's AI takeover is a 2025 event; that the Europarl "agency" null is total; that German *souverän* mostly means "confident"; that "sovereignty-washing" is already a term of art (CISPE, Mar 2026); that German policy now *defines* digital sovereignty as *Handlungsfähigkeit*, so the top rung is defined by the bottom one.
 
 ---
@@ -35,6 +37,9 @@
 | GDELT DOC 2.0 | 2017-01 → 2026-12 monthly | ⚠️ **partial**: English-language family series only; German / French / Swiss slices, rung and collocation queries refused (HTTP 429) from this shared egress IP | RQ2 (EN news), RQ6b, F4 |
 | arXiv API | — | ❌ internal server errors on date-range queries | dropped; OpenAlex covers CS preprints |
 | Sentence-transformers (HF) | `paraphrase-multilingual-mpnet-base-v2` | ✅ | F1 |
+| Crypto-sovereignty probe (HN Algolia, OpenAlex) | 2010–2026 yearly: "self-sovereign", "sovereign individual", sovereignty AND crypto/bitcoin/blockchain, vs the AI/cloud/digital/data family | ✅ (added after review) | §11c, F13 inset |
+| Google Trends | — | ❌ the unofficial API (pytrends) returned HTTP 429 twice from this IP. Manual export steps are in `social/GOOGLE_TRENDS.md`; `scripts/load_social.py` reads the files | social layer (pending) |
+| X / Twitter via Grok | — | ⏳ no API access here. Prompt for a Grok pull is in `social/GROK_PROMPT.md`; results go in `social/x/` and `scripts/load_social.py` reads them | social layer (pending) |
 
 ---
 
@@ -117,13 +122,15 @@ Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderi
 | Handlungsfähigkeit | 5.13 | 4.66 | ability to act 28% |
 | Entscheidungsgewalt | 5.35 | 4.18 | decision-making power 22% (n = 80) |
 | **Mündigkeit / mündig** | **6.81** | 5.36 | responsible 22%, mature 20%, informed, adult, grown-up… |
+| Souveränität (added) | **1.30** | 1.28 | sovereignty 95% (n = 2,045) / souveraineté 95% |
+| Autonomie (added) | 2.34 | 2.14 | autonomy 56%, paraphrase 40% (n = 1,500) / autonomie 59% |
 
 - **Swiss replication** (business items, DE→FR document-level): *Souveränität* → *souveraineté* 98% (1.15 effective renderings); *digitale Souveränität* 95% (1.23); but *Selbstbestimmung* → *autodétermination* only 52% (*autonomie* 24%; 4.23); *Handlungsfähigkeit* 4.72 (no standard rendering in 51% of documents); *Mündigkeit* 4.72 (none in 46%); *Eigenverantwortung* 4.53; *Mitbestimmung* 4.49. `data/clean/swiss_alignment.csv`
 - **English "agency":** 5,617 Europarl uses, ≥5,579 (99.3%) mean an EU body or agency work; ≤8 match capacity-sense patterns, of which ~2 are genuine ("human agency" in environmental causation). The English capacity sense is absent from EU political speech.
 - **Ermächtigung ≠ empowerment:** *Ermächtigung* aligns with "authorisation" (legal delegation), never with "empowerment". In embeddings, cos(empowerment, Ermächtigung) = 0.64 vs cos(empowerment, autonomisation) = 0.91.
 - **Mündigkeit has no home in English:** its nearest embedding neighbour is *Entscheidungsfreiheit* (0.87), not "emancipation" (0.70). In Europarl it attaches to consumers and citizens (*der mündige Verbraucher*).
 - **What differs:** French maps the state rungs most cleanly (sovereignty 1.13, autonomy 1.21) but spreads *co-determination* over participation / cogestion / codécision. German maps co-determination cleanly (it is a German institution) but scatters choice and power words. English lacks a word for *Mündigkeit* and sends *Eigenverantwortung* to "ownership".
-- Figures: **F7**, **F1**.
+- Figures: **F12** (the German rungs as a rope that frays: one ribbon per English rendering, main text), **F7** (all source terms as bars, appendix), **F1**.
 
 ## 7. RQ6 · Do the ladder words spike on different kinds of events? — **Supported**
 
@@ -253,6 +260,38 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 
 **Audits** (`data/clean/sense_samples/usage_audit_summary.csv`): sovereignty holder 43/56 agreement on the first pass (implicit-state and Indigenous-context errors fixed afterwards); agent framing ~85% label precision; agent grammatical role 35/50 first pass, 26/30 (87%) on a fresh sample after fixes; **agent principal ("on whose behalf") only 8/18 correct, so it is not reported**, and the delegation framing (explicit "on behalf of / for you / *im Auftrag* / *pour le compte de*") is used instead. Caveats: dictionaries can miss implicit holders; US Federal Register n is small (26 sovereignty, 72 agent sentences); HN is English-only and US-centred; papers are sampled (≤200 per language × family × period).
 
+## 11c. Crypto sovereignty, and the compass (F13)
+
+**Question (Brandon):** is English tech-sovereignty also a crypto idea (*The Sovereign Individual*, 1997; self-sovereign identity; "not your keys, not your coins"), not only an AI/state one? `scripts/pull_crypto.py` → `data/clean/crypto_sov.csv`.
+
+| HN comments per year | 2016 | 2018 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026* |
+|---|---|---|---|---|---|---|---|---|---|
+| "self-sovereign" | 6 | 58 | 64 | 84 | 142 | 72 | 36 | 70 | 68 |
+| "sovereign individual" | 5 | 2 | 15 | 28 | 21 | 5 | 6 | 8 | 7 |
+| sovereignty AND crypto/bitcoin/blockchain | 14 | 35 | 34 | 92 | 97 | 41 | 25 | 40 | 50 |
+| sovereign AI / cloud, digital / data sovereignty | 15 | 14 | 49 | 59 | 76 | 67 | 102 | 394 | 821 |
+
+\*2026 to 15 Dec. The AND row can overlap the first two.
+
+- **On HN the crypto vocabulary came first.** Crypto-style phrases ("self-sovereign" + "sovereign individual") led the AI/state family every year 2017–2022 and were still slightly ahead in 2023 (77 vs 67). The AI/state family took over in 2024 (102 vs 42) and the gap is now 11 to 1. The crypto peak (2021–22) coincides with the 2021 crypto boom and its aftermath.
+- **In papers the crypto strand is real but small.** "Self-sovereign identity" grew from 17 papers (2018) to 392 (2026); sovereignty + blockchain/bitcoin/crypto from 21 to 660. The AI/cloud/digital/data family went from 64 to 6,320. "Sovereign individual" is in 7–29 papers a year (we did not check how many cite the book).
+- **The vocabularies run in parallel; they don't mix.** Among the 1,355 HN sentences with an AI/cloud/digital/data sovereignty phrase, only 3.5% (2018–23) and 1.7% (2024–26) mention crypto, blockchain, keys, wallets or "self-sovereign". So crypto did not shape what "digital sovereignty" means. It held the **individual** pole of tech sovereignty on HN until the state pole took over.
+- **The holder shift fits that story.** Among HN sentences with a named holder, the private share (a person, firm or customer rather than a state, the EU or a community) fell from **61% (2018–23, n = 169, 95% CI 53–68%) to 33% (2024–26, n = 686, 30–37%)**. This coincides with the handover; it does not show that one caused the other.
+
+**The compass (F13)** puts each venue on the two dichotomies Brandon liked: whose sovereignty (private ↔ collective holder, x) and who acts (AI agent as grammatical subject ↔ used / acted on, y). Different sentences feed each axis (sovereignty sentences for x, agent sentences for y), so a point is a profile of a venue, not of one sentence. 2024–26, with 95% Wilson intervals:
+
+| Venue | Private holder share (n) | Agent is subject (n clauses) |
+|---|---|---|
+| Papers DE | **49%** [38–60] (76) | 54% [41–66] (56) |
+| Papers FR | 14% [9–23] (97) | 50% [35–65] (40) |
+| Papers EN | 18% [12–26] (118) | 40% [32–49] (127) |
+| Hacker News | 33% [30–37] (686) | 42% [37–46] (461) |
+| US Federal Register | 0% [0–18] (17) | 27% [14–46] (26) |
+| Swiss Parliament DE / FR | 4% / 5% (115 / 117) | — (no codable agent clauses) |
+
+- The x-axis separates venues clearly: German papers give sovereignty to persons and organisations far more than any other venue (8 read out of 37 such sentences: data sovereignty that "stays with the users", patients and practitioners, firms, universities and libraries); governance texts almost never do.
+- The y-axis does not: most intervals overlap, so "who acts" differs less between venues than the point estimates suggest. Only the US Federal Register (27%) is clearly lower than German papers.
+
 ## 12. Not done / partial
 
 - **GDELT news series:** blocked by HTTP 429 from the shared egress IP for ~90 minutes, then only the three English family series came through before the session ended. Missing: German / French / Swiss news slices, news rung shares (F11 news panels), headline collocations (F5 news panel) and monthly news lead–lag (F6). The puller (`pull_gdelt.py`) resumes from cache. BigQuery (the spec's fallback) needs a GCP project, which only Brandon can decide.
@@ -260,6 +299,7 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 - **arXiv cross-check:** API returned internal errors; OpenAlex covers CS preprints.
 - **Wikipedia (fr / en / it):** MediaWiki title resolution was throttled, so non-German titles were fetched as exact titles without redirect-following; *Agentivité* and *Sovranità digitale* returned no pageviews.
 - **Italian:** only via Swiss business items (alignment DE→IT computed in `swiss_alignment.csv`, not discussed).
+- **Social layer (Google Trends, X):** Trends blocked (HTTP 429); X needs a pull outside this environment. Both have hand-off files in `social/` and a loader (`scripts/load_social.py`), but no results are in this document yet.
 - **LLM-assisted sense classification:** done as rules plus hand audits by the analyst (samples saved), not a separate model pass.
 
 ## 13. Verification of anecdotes (§9) and events (§7)

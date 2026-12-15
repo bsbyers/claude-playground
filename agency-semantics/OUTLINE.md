@@ -64,10 +64,10 @@ We tracked the words for agency across English, German and French in papers, for
 
 *Purpose:* answer Matthias's original question with the translation data. This is the most original section.
 
-- **Claim:** Professional translators agree on the state words and scatter on the person words. In 1.8 M EU Parliament sentence triples, *sovereignty* has one rendering (98% *souveraineté*); *Mündigkeit* has about seven ("responsible", "mature", "informed", "adult"…) and "empowerment" about six. Swiss federal translation replicates it independently: *Souveränität* → *souveraineté* 98%, but *Handlungsfähigkeit* has no standard French rendering in half of federal documents. *Evidence:* F7; FINDINGS §6. *Confidence:* high.
+- **Claim:** Professional translators agree on the state words and scatter on the person words. In 1.8 M EU Parliament sentence triples, *sovereignty* has one rendering (98% *souveraineté*); *Mündigkeit* has about seven ("responsible", "mature", "informed", "adult"…) and "empowerment" about six. Going the other way, *Souveränität* becomes "sovereignty" 95% of the time; *Mündigkeit* frays into six renderings. Swiss federal translation replicates it independently: *Souveränität* → *souveraineté* 98%, but *Handlungsfähigkeit* has no standard French rendering in half of federal documents. *Evidence:* F12; FINDINGS §6. *Confidence:* high.
 - **Claim:** The human sense of English "agency" is absent from European political speech (99.3% of 5,617 uses mean an EU body), and the false friends run deep: *Ermächtigung* is legal authorisation, not empowerment; *Eigenverantwortung* becomes "ownership". The paradox is an Anglo-American import. *Evidence:* F7, F1. *Confidence:* high.
 - **Claim (box):** *Selbstbestimmung* is three words in one coat: it spikes for a Swiss sovereignty vote (2018, 157× baseline attention) and a German gender-identity law (2024–25, 39×), while its data-protection sense fades. In Swiss debate the personal sense (care, disability, body) is the most common. *Evidence:* F8. *Confidence:* high.
-- **Figures:** **F7** (*"Translators agree at the top of the ladder and scatter at the bottom"*) and **F8** as a sidebar.
+- **Figures:** **F12**, the translation rope (*"Souveränität crosses into English as one word; Mündigkeit and Entscheidungsgewalt fray into five or more"*), and **F8** as a sidebar. F7 (the same data as bars, all source terms) moves to the appendix.
 - **[MB?]** Is *Entscheidungsgewalt* ever used positively for communities, or does it always read top-down? And is *der mündige Bürger* a living political value today, or a Sunday-speech word?
 - **[LF?]** Does *autodétermination* ever carry the personal sense in French, or is it always about peoples?
 
@@ -77,10 +77,12 @@ We tracked the words for agency across English, German and French in papers, for
 
 - **Claim:** There was no drift from agentic to sovereign. The order was the reverse: tech-sovereignty vocabulary led agent vocabulary in German and French papers every year 2016–2024 (German 5–55×, French 1.4–13×), and even in English-language news until 2023; the agent wave overtook it everywhere in 2024–26. German-affiliated papers used "digital sovereignty" at 8.5× the US rate in 2022, and German and French Wikipedia had the article six years before English. *Evidence:* F4; FINDINGS §3–4. *Confidence:* high (papers, EN news, Wikipedia); DE/FR news not available.
 - **Claim:** "Sovereign" means different things in different rooms. In Swiss parliament it is **the state's** and **a goal** (64–65% state; 44–57% goal language). In US federal text, "data sovereignty" is **Indigenous / tribal** (92%). On Hacker News it belongs to Europe or **the customer** and is aimed at **US Big Tech** in 31% of sentences. *Evidence:* U1 (3,231 sentences, coded and hand-audited). *Confidence:* medium-high (US federal n = 26).
+- **Claim:** In English tech talk, crypto held the individual pole first. On Hacker News "self-sovereign" and "sovereign individual" outnumbered AI/cloud/digital sovereignty until 2023 (2018: 60 vs 14); the state family took over in 2024 (2026: 821 vs 75), and the private share of sovereignty holders fell from 61% to 33%. The two vocabularies barely mix (2–4% of digital-sovereignty sentences mention crypto). *Evidence:* FINDINGS §11c; F13 inset. *Confidence:* medium (HN only; X data pending).
 - **Claim:** The direction of trade flipped. "Sovereign AI" is now something US firms and the US government sell abroad (OpenAI for Countries 2025; the White House "American AI stack" pitch, Feb 2026), yet the phrase never appears in US federal regulation about the US itself. *Evidence:* verification table; Federal Register search (0 documents for "sovereign AI" or "digital sovereignty", 2016–26). *Confidence:* high.
 - **Claim:** The top rung is being defined by the bottom one. German policy writing and the Swiss Federal Council (Nov 2025) define digital sovereignty as *Handlungsfähigkeit*, the capacity to act. *Evidence:* OpenAlex sample; Swiss report (verified). *Confidence:* medium.
 - **Figures:** **F4** (*"No drift from 'agentic' to 'sovereign': the order was the reverse"*) and **U1** (*"Whose sovereignty?"*). F5 (finance → tech collocations), F6 (who said it first) and F11 (ladder mix) move to the appendix.
 - **[MB?]** Is the Swiss "sovereignty, not agents" pattern a choice (neutrality, the 2018 initiative's legacy) or just the parliamentary agenda? Does *digitale Souveränität* in Bern mean the state's capacity to act or the citizen's?
+- **[BB?]** Crypto: is *The Sovereign Individual* worth a named mention, given the phrase itself is rare (under 30 HN comments a year) while "self-sovereign" carried the idea?
 - **[BB?]** The US uses "sovereignty" at home for tribal nations and sells it abroad as a product. Is that contrast worth a paragraph, and can we cite a published count of "sovereign AI" on earnings calls?
 - **[LF?]** Does *IA souveraine* sound like marketing or like policy to a French ear? And does the everyday sense of *souverain* ("supreme", *remède souverain*) colour it?
 
@@ -99,10 +101,11 @@ We tracked the words for agency across English, German and French in papers, for
 
 *Purpose:* callback to Kant; end with the question, not an answer.
 
-- **Claim:** Kant (1784) defined Enlightenment as leaving self-imposed *Unmündigkeit*, which he described as being unable to use one's own understanding without another's guidance (paraphrase; pick a published translation before quoting). English has no word for *Mündigkeit*: translators use "immaturity", "minority", "tutelage", and in Europarl six different words. *Evidence:* verification table; F7. *Confidence:* high.
-- **Claim:** The language already leaves the human out. A user, worker or developer appears in only 6–21% of sentences about AI agents, and in German and French papers the agent is the grammatical actor in half of its clauses. *Evidence:* U3 (dependency parses, hand-audited 87%). *Confidence:* medium.
+- **Claim:** Kant (1784) defined Enlightenment as leaving self-imposed *Unmündigkeit*, which he described as being unable to use one's own understanding without another's guidance (paraphrase; pick a published translation before quoting). English has no word for *Mündigkeit*: translators use "immaturity", "minority", "tutelage", and in Europarl six different words. *Evidence:* verification table; F12. *Confidence:* high.
+- **Claim:** The language already leaves the human out. A user, worker or developer appears in only 6–21% of sentences about AI agents, and in German and French papers the agent is the grammatical actor in half of its clauses. *Evidence:* U3 (dependency parses, 26 of 30 correct on a hand sample). *Confidence:* medium.
+- **Claim:** Put the two dichotomies together (whose sovereignty × who acts) and the venues separate on the first, not the second. German papers give sovereignty to persons and organisations in 49% of sentences with a named holder; governance texts almost never do (0–5%). Who acts in agent sentences differs less than it looks (overlapping intervals). *Evidence:* F13. *Confidence:* medium.
 - **Claim:** Delegating to agents is a choice about *Mündigkeit*, not about sovereignty. A state can own its whole stack while its citizens become less able to decide for themselves. *Evidence:* argument, not data. *Confidence:* speculative (an essay claim, flagged as such).
-- **Figure:** **U3**, headline *"Who acts? The AI agent is the actor in half its clauses; a human appears in only 6–21% of sentences about agents."*
+- **Figure:** **F13**, the agency compass (*"Hacker News moved from the customer's sovereignty to the state's; German papers leave the most room for the person"*). U3 (who acts, by venue) moves to the appendix.
 - **[MB?]** Does the "Material Anchor" piece want this line ("agency decay" ↔ voluntary *Unmündigkeit*)? Link lightly, as agreed.
 
 ---
@@ -120,6 +123,7 @@ We tracked the words for agency across English, German and French in papers, for
 4. **German *souverän* mostly means "confident"**, so *souveräne KI* can read as "assured AI" (F5).
 5. **The sustainability template fails for the native word.** *Nachhaltigkeit* hasn't tired; only the translated Brundtland phrase has (F10).
 6. **The "agent" has lost its principal.** Acting on someone's behalf, the original meaning of "agent", appears in at most 4% of sentences about AI agents (U2).
+7. **Crypto was there first, then the state took the word.** On Hacker News, crypto-style "self-sovereign" talk led AI/state sovereignty until 2023; the two vocabularies hardly ever share a sentence (F13 inset).
 
 ## Cut list (interesting, didn't fit)
 
@@ -128,11 +132,13 @@ We tracked the words for agency across English, German and French in papers, for
 - *Mitbestimmung* peaked in German books in 1974 and is down 80% (F2).
 - "Robot" comes from *robota*, forced labour (Čapek 1920): machines named for unfree work, now sold as agents.
 - *Informationelle Selbstbestimmung* (1983) vs "the right to be let alone" (Warren & Brandeis 1890): privacy as a power to exercise vs a space to retreat into.
-- Appendix figures: F4b (high agency vs agentic), F5 (what "sovereign" modifies), F6 (who said it first), F11 (ladder mix), F2 (a century of ladder words).
+- Appendix figures: F7 (translation bars, all terms), U3 (who acts, by venue), F4b (high agency vs agentic), F5 (what "sovereign" modifies), F6 (who said it first), F11 (ladder mix), F2 (a century of ladder words).
 
 ## Sources
 
 **Data (all pulled 15 Dec 2026; code in `scripts/`):** OpenAlex https://api.openalex.org · Google Books Ngram https://books.google.com/ngrams · Hacker News Algolia API https://hn.algolia.com/api · Wikimedia pageviews https://wikimedia.org/api/rest_v1/ · Europarl v8 via OPUS https://object.pouta.csc.fi/OPUS-Europarl/v8/moses/ · Swiss Parliament open data https://ws.parlament.ch/odata.svc/ · Gallicagram (Le Monde) https://shiny.ens-paris-saclay.fr/guni/ · GDELT DOC 2.0 https://api.gdeltproject.org/api/v2/doc/doc · Model: https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2
+
+**Data layers:** academic (OpenAlex, incl. SSRN records), governance (Europarl, Swiss Parliament, US Federal Register), social (Hacker News, Wikipedia, GDELT news). **Pending social data:** Google Trends (manual export, `social/GOOGLE_TRENDS.md`) and X via Grok (`social/GROK_PROMPT.md`).
 
 **Verification (cited claims):**
 - Carlowitz / Nachhaltigkeit: https://en.wikipedia.org/wiki/Hans_Carl_von_Carlowitz · https://www.waldwissen.net/de/lernen-und-vermitteln/forstgeschichte/300-jahre-sylvicultura-oeconomica · https://fao.org/4/i3364e/i3364e01.pdf · Grober, WZB 2007: https://hdl.handle.net/10419/50254

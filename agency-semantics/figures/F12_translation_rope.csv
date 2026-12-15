@@ -1,0 +1,44 @@
+rung,german,english,share,n,effective_renderings
+1,Souveränität,sovereignty,0.9452,2045,
+1,Souveränität,paraphrase / no single word,0.0548,2045,1.3
+2,Selbstbestimmung,self-determination,0.7977,702,
+2,Selbstbestimmung,paraphrase / no single word,0.2023,702,2.18
+3,Autonomie,autonomy,0.5607,1500,
+3,Autonomie,independence,0.04,1500,
+3,Autonomie,paraphrase / no single word,0.3993,1500,2.34
+4,Entscheidungsfreiheit,freedom of choice,0.3776,143,
+4,Entscheidungsfreiheit,choice,0.2378,143,
+4,Entscheidungsfreiheit,freedom to decide / of decision,0.0769,143,
+4,Entscheidungsfreiheit,free choice / free to choose,0.042,143,
+4,Entscheidungsfreiheit,discretion / latitude,0.042,143,
+4,Entscheidungsfreiheit,paraphrase / no single word,0.2238,143,4.52
+5,Eigenverantwortung,ownership,0.3013,302,
+5,Eigenverantwortung,responsibility,0.2947,302,
+5,Eigenverantwortung,personal responsibility,0.1192,302,
+5,Eigenverantwortung,own responsibility,0.0762,302,
+5,Eigenverantwortung,paraphrase / no single word,0.2086,302,4.55
+6,Mitbestimmung,participation,0.2907,430,
+6,Mitbestimmung,codecision,0.2512,430,
+6,Mitbestimmung,co-determination,0.2256,430,
+6,Mitbestimmung,say,0.0488,430,
+6,Mitbestimmung,consultation / involvement,0.0419,430,
+6,Mitbestimmung,paraphrase / no single word,0.1419,430,4.95
+7,Handlungsfähigkeit,ability to act,0.2813,654,
+7,Handlungsfähigkeit,capacity,0.2584,654,
+7,Handlungsfähigkeit,effective(ness),0.1193,654,
+7,Handlungsfähigkeit,able to act,0.0841,654,
+7,Handlungsfähigkeit,capacity for action,0.0443,654,
+7,Handlungsfähigkeit,paraphrase / no single word,0.2125,654,5.13
+8,Entscheidungsgewalt,decision-making power,0.225,80,
+8,Entscheidungsgewalt,decision(s),0.15,80,
+8,Entscheidungsgewalt,power to decide,0.125,80,
+8,Entscheidungsgewalt,power,0.125,80,
+8,Entscheidungsgewalt,authority,0.0625,80,
+8,Entscheidungsgewalt,paraphrase / no single word,0.3125,80,5.35
+9,Mündigkeit / mündig,responsible,0.2155,116,
+9,Mündigkeit / mündig,mature / maturity,0.1983,116,
+9,Mündigkeit / mündig,informed / well-informed,0.0948,116,
+9,Mündigkeit / mündig,adult / grown-up,0.0862,116,
+9,Mündigkeit / mündig,emancipated,0.0431,116,
+9,Mündigkeit / mündig,of age / majority,0.0431,116,
+9,Mündigkeit / mündig,paraphrase / no single word,0.319,116,6.81

@@ -12,8 +12,8 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8", "main"),
     ("U2_agent_framing", "U2 · usage", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
      "Framing of every AI-agent sentence in papers (EN/DE/FR), Hacker News and the US Federal Register. Multi-label; hand-audited.", "beyond frequency", "main"),
-    ("F7_translation_renderings", "F7", "Translators agree at the top of the ladder and scatter at the bottom: 'sovereignty' has one rendering, Mündigkeit and empowerment about six",
-     "Europarl, 1.82 M EN–DE–FR sentence triples. Effective renderings = 2^entropy.", "RQ5", "main"),
+    ("F12_translation_rope", "F12 · translation", "Souveränität crosses into English as one word; Mündigkeit and Entscheidungsgewalt fray into five or more",
+     "Each German word is a rung; ribbons carry it into English, width = share of Europarl sentence pairs using that rendering. Rungs sorted by effective renderings (2^entropy).", "RQ5", "main"),
     ("F8_selbstbestimmung_spikes", "F8", "'Selbstbestimmung' is three words wearing one coat: a Swiss sovereignty vote, a German gender-identity law, and a fading data-protection sense",
      "German Wikipedia pageviews for three sense-specific articles; Swiss parliament speeches by sense.", "RQ6", "main"),
     ("F4_agentic_vs_sovereign_grid", "F4", "No drift from 'agentic' to 'sovereign': the order was the reverse, and Swiss parliament talks sovereignty, not agents",
@@ -22,8 +22,8 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "Holder, counterpart and goal-vs-product framing of every tech-sovereignty sentence, by venue and language. Hand-audited.", "beyond frequency", "main"),
     ("F10_sustainability_template", "F10", "The word's home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English",
      "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9", "main"),
-    ("U3_who_acts", "U3 · usage", "Who acts? In German and French papers the AI agent is the actor in half its clauses; a human appears in only 6–21% of sentences about agents",
-     "Dependency parses (spaCy EN/DE/FR) of every AI-agent sentence: actor, described, used/acted on, or named only.", "beyond frequency", "main"),
+    ("F13_agency_compass", "F13 · usage", "Whose sovereignty, and who acts? Hacker News moved from the customer's sovereignty to the state's; German papers leave the most room for the person",
+     "x: share of named sovereignty holders that are private (person, firm, customer) vs collective (state, EU, community). y: share of AI-agent clauses with the agent as grammatical subject. Crosshairs = 95% Wilson intervals; inset = crypto-style vs AI/state sovereignty on HN.", "beyond frequency · crypto", "main"),
     ("F4b_trait_vs_machine", "F4b", "The human trait rose with the machine: 'high agency' on HN went from ~7 comments a year to 128, and half now mention AI",
      "Hacker News comments and English papers; untranslated 'high agency' appears 0 times in German and French papers.", "RQ6b", "appendix"),
     ("F5_what_sovereign_modifies", "F5", "English 'sovereign' is turning from a finance word into a tech word; German 'souverän' mostly means 'confident'",
@@ -34,6 +34,10 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "Share of ladder-rung mentions per year, by language (OpenAlex; Swiss parliament by spoken language).", "within-language", "appendix"),
     ("F2_century_of_ladder_words", "F2", "Before AI, each language already leaned on different rungs",
      "Google Books Ngram, 1900–2022, per million words; one panel per concept.", "background", "appendix"),
+    ("F7_translation_renderings", "F7", "Translators agree at the top of the ladder and scatter at the bottom: 'sovereignty' has one rendering, Mündigkeit and empowerment about six",
+     "Europarl, 1.82 M EN–DE–FR sentence triples. Effective renderings = 2^entropy.", "RQ5", "appendix"),
+    ("U3_who_acts", "U3 · usage", "Who acts? In German and French papers the AI agent is the actor in half its clauses; a human appears in only 6–21% of sentences about agents",
+     "Dependency parses (spaCy EN/DE/FR) of every AI-agent sentence: actor, described, used/acted on, or named only.", "beyond frequency", "appendix"),
 ]
 CSS = """
 :root{--surface:#fff;--text:#191919;--text2:#666;--rule:#ececec;color-scheme:light}
