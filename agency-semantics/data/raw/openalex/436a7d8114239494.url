@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"souver%C3%A4ne+Cloud"%7C"souver%C3%A4nen+Cloud"%7C"souver%C3%A4ner+Cloud",language:de&group_by=publication_year&mailto=research-client%40example.org

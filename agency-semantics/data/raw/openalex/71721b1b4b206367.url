@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentische+KI"%7C"agentischen+KI"%7C"agentischer+KI"&group_by=publication_year&mailto=research-client%40example.org

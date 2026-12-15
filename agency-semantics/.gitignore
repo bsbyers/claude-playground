@@ -1,0 +1,7 @@
+# Large raw downloads (>20 MB) — re-fetch with the pull scripts (see scripts/README.md)
+data/raw/europarl/*.zip
+data/raw/swiss/business_*.jsonl
+data/raw/swiss/tr_*.json
+!data/raw/swiss/tr_totals.json
+__pycache__/
+*.pyc

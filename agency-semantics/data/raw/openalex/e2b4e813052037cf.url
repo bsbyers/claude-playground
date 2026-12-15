@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"technologische+Souver%C3%A4nit%C3%A4t"%7C"technologischen+Souver%C3%A4nit%C3%A4t"%7C"technologischer+Souver%C3%A4nit%C3%A4t"&group_by=publication_year&mailto=research-client%40example.org

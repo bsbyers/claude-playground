@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentique"%7C"agentiques",publication_year:2021&per_page=200&sample=200&seed=42&select=id,title,publication_year,abstract_inverted_index,primary_topic,language&mailto=research-client%40example.org

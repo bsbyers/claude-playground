@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"pouvoir+de+d%C3%A9cision"%7C"pouvoir+d%C3%A9cisionnel",language:fr&group_by=publication_year&mailto=research-client%40example.org
