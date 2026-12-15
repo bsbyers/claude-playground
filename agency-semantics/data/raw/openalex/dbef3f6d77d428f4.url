@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentisch"%7C"agentische"%7C"agentischen"%7C"agentischer"%7C"agentisches",from_publication_date:2024-10-01,to_publication_date:2024-12-31&per_page=60&sample=60&seed=42&select=id,title,publication_year,publication_date,abstract_inverted_index,primary_topic,language&mailto=research-client%40example.org

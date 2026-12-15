@@ -19,7 +19,17 @@ P = [
  ('de_sov_senses','DE',['Ernährungssouveränität','Energiesouveränität','digitale Souveränität','Souveränität','Selbstbestimmung']),
  ('fr_sov_senses','FR',['souveraineté alimentaire','souveraineté énergétique','souveraineté numérique','souveraineté','autonomie stratégique']),
  ('ww_plain','',['sovereignty','agency','autonomy','agentic','sovereign']),
+ # Per-item geo: entry = (name, None, [(term, geo), ...]); one request, one shared 0-100 scale. Time window TF2 (weekly).
+ ('xc_agentic_loan',None,[('agentic AI',g) for g in ['US','DE','FR','IT','CH']]),
+ ('xc_agentic_native',None,[('agentic AI','US'),('agentische KI','DE'),('IA agentique','FR'),('IA agentica','IT'),('KI-Agent','DE')]),
+ ('it_terms','IT',['agente IA','agenti AI','IA agentica','sovranità digitale','agentic AI']),
+ ('xc_agency_plain',None,[('agency','US'),('Handlungsfähigkeit','DE'),('agentivité','FR'),('agentività','IT'),('high agency','US')]),
 ]
+TF2 = '2022-01-01 2026-12-14'
+TIMES = {n:TF2 for n in ('xc_agentic_loan','xc_agentic_native','it_terms','xc_agency_plain')}
+def items(geo, terms):
+    """Normalise a payload to [(term, geo)]: legacy entries share one geo; new ones list (term, geo) pairs."""
+    return [t if isinstance(t, tuple) else (t, geo) for t in terms]
 s = requests.Session()
 s.verify = CA
 s.headers['User-Agent'] = UA
@@ -29,7 +39,7 @@ def init():
     r = s.get('https://trends.google.com/?geo=US', timeout=30); print('init', r.status_code, list(s.cookies.keys()), flush=True)
     return r.status_code
 def fetch(name, geo, terms):
-    req = {'comparisonItem':[{'keyword':k,'geo':geo,'time':TF} for k in terms],'category':0,'property':''}
+    req = {'comparisonItem':[{'keyword':k,'geo':g,'time':TIMES.get(name,TF)} for k,g in items(geo,terms)],'category':0,'property':''}
     r = s.get('https://trends.google.com/trends/api/explore', params={'hl':'en-US','tz':0,'req':json.dumps(req,separators=(',',':'))}, timeout=30)
     if r.status_code != 200: raise RuntimeError('explore HTTP %d'%r.status_code)
     ex = strip(r.text)

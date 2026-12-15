@@ -92,10 +92,12 @@ def set_num(par, num_id):
     ppr.append(numpr)
 
 
-def figure(doc, fig_id, done):
+def figure(doc, fig_id, done, prefix=""):
+    """Embed a figure with a sequential reader-facing number (Figure 1, 2… or A1, A2…), not the internal file ID."""
     if fig_id in done or fig_id not in HEAD:
         return
     done.add(fig_id)
+    num = f"{prefix}{len(done)}"
     fid, head = HEAD[fig_id]
     im = Image.open(FIG / f"{fid}.png").convert("RGB")
     im.thumbnail((1800, 4000))
@@ -106,12 +108,12 @@ def figure(doc, fig_id, done):
     p.paragraph_format.keep_with_next = True
     p.add_run().add_picture(buf, width=Inches(6.5))
     cap = doc.add_paragraph(style="Caption")
-    r = cap.add_run(f"Figure {fig_id}. "); r.bold = True
+    r = cap.add_run(f"Figure {num}. "); r.bold = True
     cap.add_run(head + ".")
     cap.paragraph_format.space_after = Pt(14)
 
 
-def build(src, dst, PLACE, APPENDIX, title, subtitle, howto):
+def build(src, dst, PLACE, APPENDIX, title, subtitle, howto, prefix=""):
     md = (ROOT / src).read_text().splitlines()
     doc = Document()
     sec = doc.sections[0]
@@ -165,7 +167,7 @@ def build(src, dst, PLACE, APPENDIX, title, subtitle, howto):
             in_numbered = False
         if pending_figs and not s.startswith("- "):
             for f in pending_figs:
-                figure(doc, f, done)
+                figure(doc, f, done, prefix)
             pending_figs = None
         if not s or s == "---":
             continue
@@ -206,13 +208,13 @@ def build(src, dst, PLACE, APPENDIX, title, subtitle, howto):
             inline(n, howto)
     if pending_figs:
         for f in pending_figs:
-            figure(doc, f, done)
+            figure(doc, f, done, prefix)
     if APPENDIX:
         doc.add_heading("Supporting figures", level=1)
         p = doc.add_paragraph()
         inline(p, "Figures that back the claims but are not in the main outline. All figures with captions: the gallery and `figures/`.")
         for f in APPENDIX:
-            figure(doc, f, done)
+            figure(doc, f, done, prefix)
     out = ROOT / dst
     doc.save(out)
     print(out, round(out.stat().st_size / 1e6, 2), "MB; figures:", sorted(done))
