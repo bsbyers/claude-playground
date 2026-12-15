@@ -1,0 +1,37 @@
+term,scale,mode,rationale
+agency (human),1.0,5.0,a person's capacity to act
+Handlungsfähigkeit,2.0,5.0,capacity to act; in EU usage often the Union's
+pouvoir d'agir,1.0,5.0,power to act; Québec rendering of empowerment
+agentivité,1.0,5.0,academic calque of agency
+empowerment,1.5,4.0,giving people power; development jargon
+Ermächtigung,4.0,4.0,legal authorisation by an authority
+autonomisation,1.5,4.0,French administrative rendering of empowerment
+freedom of choice,1.0,2.0,a protected choice set
+Entscheidungsfreiheit,1.0,2.0,"freedom to decide (consumer, patient)"
+libre arbitre,1.0,1.5,metaphysical free will
+Mündigkeit,1.0,3.0,the competence to judge for oneself (Kant)
+emancipation,2.0,2.0,release from a dependency
+émancipation,2.0,2.0,release from a dependency
+self-determination,4.0,3.0,mostly of peoples
+Selbstbestimmung,2.5,3.0,"personal, data and national senses"
+autodétermination,4.5,3.0,of peoples
+autonomy,3.0,2.5,"self-rule, of persons or regions"
+Autonomie,3.0,2.5,self-rule
+autonomie,3.0,2.5,self-rule
+co-determination,3.0,4.0,workers' share in decisions
+Mitbestimmung,3.0,4.0,co-determination; also EU codecision
+cogestion,3.0,4.0,co-management
+decision-making power,4.0,5.0,formal power to decide
+Entscheidungsgewalt,4.0,5.0,authority to decide; top-down
+pouvoir de décision,4.0,5.0,power to decide
+sovereignty,5.0,4.0,final authority of a state
+Souveränität,5.0,4.0,final authority; also 'poise' as adjective
+souveraineté,5.0,4.0,final authority
+Eigenverantwortung,1.0,3.0,taking responsibility for oneself
+ownership,2.0,3.0,taking responsibility (development aid)
+agentic AI,1.0,5.0,a tool that acts for a person
+KI-Agent,1.0,5.0,a tool that acts for a person
+IA agentique,1.0,5.0,a tool that acts for a person
+digital sovereignty,4.5,3.5,a state's or firm's control of its stack
+digitale Souveränität,4.5,3.5,"same, often = Handlungsfähigkeit"
+souveraineté numérique,4.5,3.5,same

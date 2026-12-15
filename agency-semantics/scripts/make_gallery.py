@@ -55,7 +55,8 @@ def main():
 <a href="{fid}.svg"><img src="{fid}.png" alt="{html.escape(head)}" loading="lazy"></a>
 <div class="links"><a href="{fid}.svg">SVG</a> · <a href="{fid}.png">PNG</a> · <a href="{fid}.csv">data (CSV)</a></div></figure>""")
     doc = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The semantics of agency: figure gallery</title><style>{CSS}</style></head><body><main>
+<title>The semantics of agency: figure gallery</title>
+<meta name="claude:search" content="A scrolling gallery of research figures on how the words for agency, autonomy and sovereignty are used in English, German and French. Each figure has a one-line finding as its headline, a caption and links to its SVG, PNG and CSV data. Charts cover papers, Hacker News, Wikipedia, news, EU Parliament translations and the Swiss parliament."><style>{CSS}</style></head><body><main>
 <h1>The semantics of agency: figures</h1>
 <p class="lede">Draft figures for the think-tank post (EN / DE / FR, Swiss lens). Each headline states the finding; each figure links to its data. Numbers and caveats: FINDINGS.md. Argument skeleton: OUTLINE.md. Data pulled 15 Dec 2026; 2026 is year to date.</p>
 <nav>{nav}</nav>

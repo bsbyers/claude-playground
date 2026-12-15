@@ -58,6 +58,22 @@ def wiki():
     return out
 
 
+def gdelt():
+    p = C / "gdelt_terms.csv"
+    if not p.exists():
+        return {}
+    d = pd.read_csv(p)
+    d = d[(d.kind == "family") & d.slice.isin(["EN", "DE", "FR"])]
+    d["year"] = d.period.str[:4].astype(int)
+    out = {}
+    for (sl, term), g in d.groupby(["slice", "term"]):
+        if term not in ("agent", "sovereign_tech"):
+            continue
+        a = g.groupby("year").agg(c=("count", "sum"), t=("total", "sum"))
+        out[(sl.lower(), "agent" if term == "agent" else "sov")] = (a.c / a.t * 1e6).loc[2017:2026]
+    return out
+
+
 def swiss():
     d = pd.read_csv(C / "swiss_business_terms.csv")
     out = {}
@@ -72,16 +88,17 @@ def main():
     cols = [("Papers (OpenAlex), per 10k", openalex())]
     w = wiki()
     cols.append(("Online: HN comments (EN, per 100k) ·\nWikipedia daily views (DE, FR)", {**({k: v for k, v in w.items() if k[0] != "en"} if w else {}), **hn()}))
+    cols.append(("News (GDELT), per million articles\n(DE/FR slices rate-limited)", gdelt()))
     cols.append(("Swiss parliament items, per 1,000\n(AI vs digital sovereignty)", swiss()))
-    fig, axes = plt.subplots(3, 3, figsize=(13, 9.6), sharex=True)
+    fig, axes = plt.subplots(3, 4, figsize=(16.5, 9.6), sharex=True)
     rows = []
     for j, (title, data) in enumerate(cols):
         for i, l in enumerate(["en", "de", "fr"]):
             ax = axes[i, j]
-            keys = [(l, "agent"), (l, "sov")] if j < 2 else [(l, "ai"), (l, "sov")]
+            keys = [(l, "agent"), (l, "sov")] if j < 3 else [(l, "ai"), (l, "sov")]
             drawn = False
             labs = []
-            for key, col, lab in zip(keys, (AG, SOV), ("agent" if j < 2 else "'AI'", "sovereign-tech" if j < 2 else "digital sov.")):
+            for key, col, lab in zip(keys, (AG, SOV), ("agent" if j < 3 else "'AI'", "sovereign-tech" if j < 3 else "digital sov.")):
                 s = data.get(key) if data else None
                 if s is None or s.dropna().empty:
                     continue
@@ -102,7 +119,7 @@ def main():
                 for v, lab in labs:
                     ax.text(2026.3, v, lab, fontsize=7.5, color=TEXT, va="center")
             else:
-                ax.text(0.5, 0.5, {0: "", 1: "(pending)", 2: "no English-language\nparliament series"}[j], transform=ax.transAxes, ha="center", va="center",
+                ax.text(0.5, 0.5, {0: "", 1: "(pending)", 2: "rate-limited\n(HTTP 429)", 3: "no English-language\nparliament series"}[j], transform=ax.transAxes, ha="center", va="center",
                         fontsize=8, color=TEXT2)
                 ax.set_yticks([])
             ax.set_xlim(2016, 2026)
@@ -111,14 +128,14 @@ def main():
                 ax.set_title(title, fontsize=8.5)
             if j == 0:
                 ax.set_ylabel({"en": "ENGLISH", "de": "GERMAN", "fr": "FRENCH"}[l], fontsize=9, color=TEXT, fontweight="bold")
-    fig.subplots_adjust(wspace=0.5, hspace=0.3, left=0.07, right=0.94)
-    frame(fig, "No drift from 'agentic' to 'sovereign' in volume: the agent wave swamped everything in 2025–26. But in German and\n"
-               "French papers 'sovereign' came first, and Swiss parliament talks sovereignty, not agents (digital sovereignty ×7 in 2025)",
+    fig.subplots_adjust(wspace=0.55, hspace=0.3, left=0.06, right=0.95)
+    frame(fig, "No drift from 'agentic' to 'sovereign': the order was the reverse. 'Sovereign' led in German and French papers to 2024\n"
+               "and even in English news to 2023; the agent wave overtook it everywhere in 2024–26. Swiss parliament talks sovereignty, not agents",
           "Red = agent family (agentic, AI agent, KI-Agent, agentique…); violet = tech-sovereignty family (sovereign AI/cloud, digital/data sovereignty, "
           "digitale Souveränität, souveraineté numérique…). Swiss parliament has almost no agent vocabulary (≤7 items ever), so 'artificial intelligence' "
           "stands in. Grey rule = Feb 2024 (Huang's 'sovereign AI'). Log scales; compare shapes within a cell, not levels across cells.",
-          "Sources: OpenAlex exact phrase, language-filtered; Hacker News (Algolia); Wikipedia pageviews (user agents); Swiss Parliament business "
-          "items (DE / FR versions, ws.parlament.ch). 2026 = year to date. GDELT news (the planned news column) was rate-limited from this environment.")
+          "Sources: OpenAlex exact phrase, language-filtered; Hacker News (Algolia); Wikipedia pageviews (user agents); GDELT DOC 2.0 (English-language "
+          "sources; German/French slices refused with HTTP 429 from this environment); Swiss Parliament business items (DE / FR versions). 2026 = year to date.")
     save(fig, "F4_agentic_vs_sovereign_grid", pd.DataFrame(rows))
 
 

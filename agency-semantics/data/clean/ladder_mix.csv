@@ -1544,79 +1544,126 @@ swiss_parliament,de,sovereignty,2015,22,0.2268041237113402
 swiss_parliament,de,sovereignty,2002,18,0.1276595744680851
 swiss_parliament,de,sovereignty,2003,16,0.11764705882352941
 swiss_parliament,de,sovereignty,1999,1,0.07142857142857142
-swiss_parliament,fr,choice & maturity,2012,5,0.05434782608695652
-swiss_parliament,fr,choice & maturity,2001,2,0.04
-swiss_parliament,fr,choice & maturity,2002,2,0.03636363636363636
-swiss_parliament,fr,choice & maturity,2004,2,0.027777777777777776
-swiss_parliament,fr,choice & maturity,2008,2,0.029850746268656716
-swiss_parliament,fr,choice & maturity,2009,2,0.028985507246376812
-swiss_parliament,fr,choice & maturity,2014,2,0.03278688524590164
-swiss_parliament,fr,choice & maturity,2022,2,0.022727272727272728
-swiss_parliament,fr,choice & maturity,2025,2,0.015748031496062992
-swiss_parliament,fr,choice & maturity,1999,1,0.09090909090909091
-swiss_parliament,fr,choice & maturity,2003,1,0.017241379310344827
-swiss_parliament,fr,choice & maturity,2005,1,0.017241379310344827
-swiss_parliament,fr,choice & maturity,2006,1,0.0196078431372549
-swiss_parliament,fr,choice & maturity,2007,1,0.014925373134328358
-swiss_parliament,fr,choice & maturity,2011,1,0.012195121951219513
-swiss_parliament,fr,choice & maturity,2015,1,0.018518518518518517
-swiss_parliament,fr,choice & maturity,2017,1,0.014084507042253521
-swiss_parliament,fr,choice & maturity,2020,1,0.01282051282051282
-swiss_parliament,fr,choice & maturity,2021,1,0.02
-swiss_parliament,fr,choice & maturity,2024,1,0.010638297872340425
-swiss_parliament,fr,self-government,2026,88,0.5207100591715976
-swiss_parliament,fr,self-government,2025,62,0.4881889763779528
-swiss_parliament,fr,self-government,2020,57,0.7307692307692307
-swiss_parliament,fr,self-government,2022,52,0.5909090909090909
-swiss_parliament,fr,self-government,2024,49,0.5212765957446809
-swiss_parliament,fr,self-government,2011,48,0.5853658536585366
-swiss_parliament,fr,self-government,2023,47,0.6351351351351351
-swiss_parliament,fr,self-government,2018,45,0.5555555555555556
-swiss_parliament,fr,self-government,2004,42,0.5833333333333334
-swiss_parliament,fr,self-government,2012,42,0.45652173913043476
-swiss_parliament,fr,self-government,2007,38,0.5671641791044776
-swiss_parliament,fr,self-government,2010,38,0.5
-swiss_parliament,fr,self-government,2003,36,0.6206896551724138
-swiss_parliament,fr,self-government,2002,35,0.6363636363636364
-swiss_parliament,fr,self-government,2009,35,0.5072463768115942
-swiss_parliament,fr,self-government,2005,32,0.5517241379310345
-swiss_parliament,fr,self-government,2001,30,0.6
-swiss_parliament,fr,self-government,2006,30,0.5882352941176471
-swiss_parliament,fr,self-government,2008,30,0.44776119402985076
-swiss_parliament,fr,self-government,2014,30,0.4918032786885246
-swiss_parliament,fr,self-government,2017,28,0.39436619718309857
-swiss_parliament,fr,self-government,2019,28,0.6086956521739131
-swiss_parliament,fr,self-government,2021,28,0.56
-swiss_parliament,fr,self-government,2013,23,0.5111111111111111
-swiss_parliament,fr,self-government,2015,23,0.42592592592592593
-swiss_parliament,fr,self-government,2000,22,0.4489795918367347
-swiss_parliament,fr,self-government,2016,20,0.45454545454545453
-swiss_parliament,fr,self-government,1999,7,0.6363636363636364
-swiss_parliament,fr,sovereignty,2026,81,0.47928994082840237
-swiss_parliament,fr,sovereignty,2025,63,0.49606299212598426
-swiss_parliament,fr,sovereignty,2012,45,0.4891304347826087
-swiss_parliament,fr,sovereignty,2024,44,0.46808510638297873
-swiss_parliament,fr,sovereignty,2017,42,0.5915492957746479
-swiss_parliament,fr,sovereignty,2010,38,0.5
-swiss_parliament,fr,sovereignty,2018,36,0.4444444444444444
-swiss_parliament,fr,sovereignty,2008,35,0.5223880597014925
-swiss_parliament,fr,sovereignty,2022,34,0.38636363636363635
-swiss_parliament,fr,sovereignty,2011,33,0.4024390243902439
-swiss_parliament,fr,sovereignty,2009,32,0.463768115942029
-swiss_parliament,fr,sovereignty,2015,30,0.5555555555555556
-swiss_parliament,fr,sovereignty,2014,29,0.47540983606557374
-swiss_parliament,fr,sovereignty,2004,28,0.3888888888888889
-swiss_parliament,fr,sovereignty,2007,28,0.417910447761194
-swiss_parliament,fr,sovereignty,2000,27,0.5510204081632653
-swiss_parliament,fr,sovereignty,2023,27,0.36486486486486486
-swiss_parliament,fr,sovereignty,2005,25,0.43103448275862066
-swiss_parliament,fr,sovereignty,2016,24,0.5454545454545454
-swiss_parliament,fr,sovereignty,2013,22,0.4888888888888889
-swiss_parliament,fr,sovereignty,2003,21,0.3620689655172414
-swiss_parliament,fr,sovereignty,2021,21,0.42
-swiss_parliament,fr,sovereignty,2006,20,0.39215686274509803
-swiss_parliament,fr,sovereignty,2020,20,0.2564102564102564
-swiss_parliament,fr,sovereignty,2001,18,0.36
-swiss_parliament,fr,sovereignty,2002,18,0.32727272727272727
-swiss_parliament,fr,sovereignty,2019,18,0.391304347826087
-swiss_parliament,fr,sovereignty,1999,3,0.2727272727272727
+swiss_parliament,fr,capacity,2026,5,0.025380710659898477
+swiss_parliament,fr,capacity,2014,3,0.04
+swiss_parliament,fr,capacity,2008,2,0.02702702702702703
+swiss_parliament,fr,capacity,2016,2,0.037037037037037035
+swiss_parliament,fr,capacity,2025,2,0.013513513513513514
+swiss_parliament,fr,capacity,2001,1,0.015873015873015872
+swiss_parliament,fr,capacity,2002,1,0.013513513513513514
+swiss_parliament,fr,capacity,2009,1,0.013157894736842105
+swiss_parliament,fr,capacity,2010,1,0.012048192771084338
+swiss_parliament,fr,capacity,2012,1,0.010526315789473684
+swiss_parliament,fr,capacity,2015,1,0.016666666666666666
+swiss_parliament,fr,capacity,2018,1,0.011764705882352941
+swiss_parliament,fr,capacity,2022,1,0.01020408163265306
+swiss_parliament,fr,capacity,2020,1,0.011363636363636364
+swiss_parliament,fr,capacity,2023,1,0.012195121951219513
+swiss_parliament,fr,choice & maturity,2025,19,0.12837837837837837
+swiss_parliament,fr,choice & maturity,2002,17,0.22972972972972974
+swiss_parliament,fr,choice & maturity,2026,17,0.08629441624365482
+swiss_parliament,fr,choice & maturity,2001,13,0.20634920634920634
+swiss_parliament,fr,choice & maturity,2014,11,0.14666666666666667
+swiss_parliament,fr,choice & maturity,2005,10,0.14285714285714285
+swiss_parliament,fr,choice & maturity,2007,10,0.12658227848101267
+swiss_parliament,fr,choice & maturity,2024,10,0.09090909090909091
+swiss_parliament,fr,choice & maturity,2021,9,0.15
+swiss_parliament,fr,choice & maturity,2003,8,0.12121212121212122
+swiss_parliament,fr,choice & maturity,2013,8,0.1509433962264151
+swiss_parliament,fr,choice & maturity,2022,8,0.08163265306122448
+swiss_parliament,fr,choice & maturity,2016,7,0.12962962962962962
+swiss_parliament,fr,choice & maturity,2009,6,0.07894736842105263
+swiss_parliament,fr,choice & maturity,2010,6,0.07228915662650602
+swiss_parliament,fr,choice & maturity,2012,6,0.06315789473684211
+swiss_parliament,fr,choice & maturity,2017,6,0.07894736842105263
+swiss_parliament,fr,choice & maturity,2020,6,0.06818181818181818
+swiss_parliament,fr,choice & maturity,2023,6,0.07317073170731707
+swiss_parliament,fr,choice & maturity,2000,5,0.08771929824561403
+swiss_parliament,fr,choice & maturity,2004,5,0.06578947368421052
+swiss_parliament,fr,choice & maturity,2006,5,0.08333333333333333
+swiss_parliament,fr,choice & maturity,2011,5,0.05555555555555555
+swiss_parliament,fr,choice & maturity,2015,5,0.08333333333333333
+swiss_parliament,fr,choice & maturity,1999,4,0.2857142857142857
+swiss_parliament,fr,choice & maturity,2008,4,0.05405405405405406
+swiss_parliament,fr,choice & maturity,2019,4,0.0784313725490196
+swiss_parliament,fr,choice & maturity,2018,2,0.023529411764705882
+swiss_parliament,fr,self-government,2026,88,0.4467005076142132
+swiss_parliament,fr,self-government,2025,62,0.4189189189189189
+swiss_parliament,fr,self-government,2020,57,0.6477272727272727
+swiss_parliament,fr,self-government,2022,52,0.5306122448979592
+swiss_parliament,fr,self-government,2024,49,0.44545454545454544
+swiss_parliament,fr,self-government,2011,48,0.5333333333333333
+swiss_parliament,fr,self-government,2023,47,0.573170731707317
+swiss_parliament,fr,self-government,2018,45,0.5294117647058824
+swiss_parliament,fr,self-government,2004,42,0.5526315789473685
+swiss_parliament,fr,self-government,2012,42,0.4421052631578947
+swiss_parliament,fr,self-government,2007,38,0.4810126582278481
+swiss_parliament,fr,self-government,2010,38,0.4578313253012048
+swiss_parliament,fr,self-government,2003,36,0.5454545454545454
+swiss_parliament,fr,self-government,2002,35,0.47297297297297297
+swiss_parliament,fr,self-government,2009,35,0.4605263157894737
+swiss_parliament,fr,self-government,2005,32,0.45714285714285713
+swiss_parliament,fr,self-government,2001,30,0.47619047619047616
+swiss_parliament,fr,self-government,2006,30,0.5
+swiss_parliament,fr,self-government,2008,30,0.40540540540540543
+swiss_parliament,fr,self-government,2014,30,0.4
+swiss_parliament,fr,self-government,2017,28,0.3684210526315789
+swiss_parliament,fr,self-government,2019,28,0.5490196078431373
+swiss_parliament,fr,self-government,2021,28,0.4666666666666667
+swiss_parliament,fr,self-government,2013,23,0.4339622641509434
+swiss_parliament,fr,self-government,2015,23,0.38333333333333336
+swiss_parliament,fr,self-government,2000,22,0.38596491228070173
+swiss_parliament,fr,self-government,2016,20,0.37037037037037035
+swiss_parliament,fr,self-government,1999,7,0.5
+swiss_parliament,fr,co-decision & power,2024,7,0.06363636363636363
+swiss_parliament,fr,co-decision & power,2026,6,0.030456852791878174
+swiss_parliament,fr,co-decision & power,2006,5,0.08333333333333333
+swiss_parliament,fr,co-decision & power,2011,4,0.044444444444444446
+swiss_parliament,fr,co-decision & power,2020,4,0.045454545454545456
+swiss_parliament,fr,co-decision & power,2008,3,0.04054054054054054
+swiss_parliament,fr,co-decision & power,2002,3,0.04054054054054054
+swiss_parliament,fr,co-decision & power,2022,3,0.030612244897959183
+swiss_parliament,fr,co-decision & power,2000,3,0.05263157894736842
+swiss_parliament,fr,co-decision & power,2005,3,0.04285714285714286
+swiss_parliament,fr,co-decision & power,2007,3,0.0379746835443038
+swiss_parliament,fr,co-decision & power,2014,2,0.02666666666666667
+swiss_parliament,fr,co-decision & power,2025,2,0.013513513513513514
+swiss_parliament,fr,co-decision & power,2009,2,0.02631578947368421
+swiss_parliament,fr,co-decision & power,2021,2,0.03333333333333333
+swiss_parliament,fr,co-decision & power,2004,1,0.013157894736842105
+swiss_parliament,fr,co-decision & power,2001,1,0.015873015873015872
+swiss_parliament,fr,co-decision & power,2003,1,0.015151515151515152
+swiss_parliament,fr,co-decision & power,2012,1,0.010526315789473684
+swiss_parliament,fr,co-decision & power,2015,1,0.016666666666666666
+swiss_parliament,fr,co-decision & power,2016,1,0.018518518518518517
+swiss_parliament,fr,co-decision & power,2018,1,0.011764705882352941
+swiss_parliament,fr,co-decision & power,2019,1,0.0196078431372549
+swiss_parliament,fr,co-decision & power,2023,1,0.012195121951219513
+swiss_parliament,fr,sovereignty,2026,81,0.41116751269035534
+swiss_parliament,fr,sovereignty,2025,63,0.42567567567567566
+swiss_parliament,fr,sovereignty,2012,45,0.47368421052631576
+swiss_parliament,fr,sovereignty,2024,44,0.4
+swiss_parliament,fr,sovereignty,2017,42,0.5526315789473685
+swiss_parliament,fr,sovereignty,2010,38,0.4578313253012048
+swiss_parliament,fr,sovereignty,2018,36,0.4235294117647059
+swiss_parliament,fr,sovereignty,2008,35,0.47297297297297297
+swiss_parliament,fr,sovereignty,2022,34,0.3469387755102041
+swiss_parliament,fr,sovereignty,2011,33,0.36666666666666664
+swiss_parliament,fr,sovereignty,2009,32,0.42105263157894735
+swiss_parliament,fr,sovereignty,2015,30,0.5
+swiss_parliament,fr,sovereignty,2014,29,0.38666666666666666
+swiss_parliament,fr,sovereignty,2004,28,0.3684210526315789
+swiss_parliament,fr,sovereignty,2007,28,0.35443037974683544
+swiss_parliament,fr,sovereignty,2000,27,0.47368421052631576
+swiss_parliament,fr,sovereignty,2023,27,0.32926829268292684
+swiss_parliament,fr,sovereignty,2005,25,0.35714285714285715
+swiss_parliament,fr,sovereignty,2016,24,0.4444444444444444
+swiss_parliament,fr,sovereignty,2013,22,0.41509433962264153
+swiss_parliament,fr,sovereignty,2003,21,0.3181818181818182
+swiss_parliament,fr,sovereignty,2021,21,0.35
+swiss_parliament,fr,sovereignty,2006,20,0.3333333333333333
+swiss_parliament,fr,sovereignty,2020,20,0.22727272727272727
+swiss_parliament,fr,sovereignty,2001,18,0.2857142857142857
+swiss_parliament,fr,sovereignty,2002,18,0.24324324324324326
+swiss_parliament,fr,sovereignty,2019,18,0.35294117647058826
+swiss_parliament,fr,sovereignty,1999,3,0.21428571428571427

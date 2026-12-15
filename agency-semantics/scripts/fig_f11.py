@@ -44,8 +44,9 @@ def main():
     fig.subplots_adjust(right=0.81, wspace=0.12, left=0.06)
     frame(fig, "French has always talked sovereignty: a third of its ladder vocabulary is 'souveraineté',\n"
                "twice the English and German share. In 2026 all three tilt further toward the top rung",
-          "Share of mentions of each rung group per year (white figures: sovereignty share at start and end). Rungs from the agreed ladder; "
-          "English bare 'agency' excluded (mostly organisations).",
+          "Share of mentions of each rung group per year (white figures: sovereignty share at start and end). English bare 'agency' excluded (mostly "
+          "organisations). Swiss parliament 1999–2026: sovereignty is 27% of ladder mentions in German-language speeches (vs 12–17% in German papers) and "
+          "39% in French-language speeches; Swiss French barely uses the capacity rung (1%). Early Swiss years have small n.",
           "Source: OpenAlex exact-phrase counts (titles+abstracts, language-filtered); Swiss Parliament transcripts (Amtliches Bulletin, 1999–2026, "
           "speeches by spoken language, substring match). 2026 = year to date.", top=0.9, bottom=0.05, extra_bottom_pt=14)
     save(fig, "F11_ladder_mix", d)

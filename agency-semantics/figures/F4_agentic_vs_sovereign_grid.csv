@@ -99,6 +99,17 @@ column,lang,series,year,value
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",de,sovereign-tech,2024,11.027322404371585
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",de,sovereign-tech,2025,22.52054794520548
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",de,sovereign-tech,2026,28.311239193083573
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2016,5.398907103825136
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2017,6.3863013698630136
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2018,7.6136986301369864
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2019,8.673972602739726
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2020,6.300546448087432
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2021,5.909589041095891
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2022,4.923287671232877
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2023,6.64931506849315
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2024,11.117486338797814
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2025,40.706849315068496
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,agent,2026,38.6580459770115
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2016,8.07103825136612
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2017,7.945205479452055
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2018,8.271232876712329
@@ -109,7 +120,27 @@ column,lang,series,year,value
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2023,16.23835616438356
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2024,14.78415300546448
 "Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2025,16.506849315068493
-"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2026,20.138328530259365
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",fr,sovereign-tech,2026,20.080459770114942
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2017,5.807303682112779
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2018,5.502242264752758
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2019,5.341918932680141
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2020,4.602180478267597
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2021,4.188027963662143
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2022,7.469722643377689
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2023,23.911333719557184
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2024,112.21503666435618
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2025,687.8509208041228
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,agent,2026,1794.1704741411445
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2017,12.435443183239231
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2018,10.968217395933701
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2019,14.430804054144707
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2020,22.386631853276445
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2021,27.504707459765267
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2022,31.877283904076734
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2023,41.5363954293045
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2024,54.518307168923194
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2025,170.22672464609855
+"News (GDELT), per million articles (DE/FR slices rate-limited)",en,sovereign-tech,2026,334.22407573788547
 "Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2016,1.413760603204524
 "Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2017,2.967359050445104
 "Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2018,1.5754233950374164

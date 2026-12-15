@@ -1,0 +1,1 @@
+https://api.gdeltproject.org/api/v2/doc/doc?query=("agentic"+OR+"AI+agent"+OR+"AI+agents")+sourcelang:english+sourcecountry:US&mode=timelinevolraw&format=json&STARTDATETIME=20170101000000&ENDDATETIME=20261214235959

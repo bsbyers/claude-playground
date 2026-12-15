@@ -30,7 +30,7 @@ We tracked the words for agency across English, German and French in papers, for
 
 **(b) The Carlowitz round trip** (~115 words)
 
-> In 1713 a Saxon mining official, Hans Carl von Carlowitz, asked for forests to be used in a "continuous, steady and *nachhaltende*" way: cut only what grows back. English borrowed the idea as "sustained yield", generalised it as "sustainable development" in 1987, and exported it back to the world. By 2022 the German and French translations of the Brundtland phrase had fallen by half from their peaks, while English was still climbing. The word's home tired of it first. "Sovereignty" looks like it is on the same trip at higher speed: a European policy word in 2019, an American sales pitch by 2024, and by March 2026 European cloud firms were already complaining about "sovereignty-washing".
+> In 1713 a Saxon mining official, Hans Carl von Carlowitz, asked for forests to be used in a "continuous, steady and *nachhaltende*" way (our translation of *continuirliche beständige und nachhaltende Nutzung*): cut only what grows back. English borrowed the idea as "sustained yield", generalised it as "sustainable development" in 1987. By 2022 the German and French translations of the Brundtland phrase had fallen by half from their peaks, while English was still climbing. The word's home tired of it first. "Sovereignty" looks like it is on the same trip at higher speed: a European policy word in 2019, an American sales pitch by 2024, and by March 2026 European cloud firms were already complaining about "sovereignty-washing".
 
 ---
 
@@ -77,8 +77,9 @@ We tracked the words for agency across English, German and French in papers, for
 
 *Purpose:* test the "agentic → sovereign" drift and report the reversal honestly.
 
-- **Claim:** There was no drift from agentic to sovereign in volume: the agent wave swamped everything in 2025–26 in every source. *Evidence:* F4. *Confidence:* high.
-- **Claim:** In German and French the order was reversed. Tech-sovereignty vocabulary outnumbered agent vocabulary in papers every year 2016–2024 (German 5–55×, French 1.4–13×); agent terms only caught up in 2026. German-affiliated papers used "digital/data sovereignty" at 4× the US rate in 2018 and 8.5× in 2022; the US crossed each threshold 2–4 years later. *Evidence:* F6, FINDINGS §3–4. *Confidence:* high (papers); news confirmation pending (GDELT).
+- **Claim:** There was no drift from agentic to sovereign in volume: the agent wave swamped everything in 2024–26 in every source we have (papers, HN, English news, Wikipedia). *Evidence:* F4. *Confidence:* high.
+- **Claim:** In German and French the order was reversed. Tech-sovereignty vocabulary outnumbered agent vocabulary in papers every year 2016–2024 (German 5–55×, French 1.4–13×); agent terms only caught up in 2026. German-affiliated papers used "digital/data sovereignty" at 4× the US rate in 2018 and 8.5× in 2022; the US crossed each threshold 2–4 years later. *Evidence:* F6, FINDINGS §3–4. **EN too:** in English-language news (GDELT) tech-sovereignty phrases outnumbered agent phrases every year 2017–2023 (4.3× in 2022); agent overtook only in 2024 (F4). *Confidence:* high (papers, EN news); DE/FR news not available (rate-limited).
+- **Claim:** Even Wikipedia shows the order. German and French had articles on digital sovereignty by 2015; English Wikipedia got *Digital sovereignty* only in Sep 2021 and *Sovereign AI* in Jul 2026. Public attention broke in May 2019 (DE) and Oct 2019 (FR, the Gaia-X month), but only in Jun 2025 in English. *Evidence:* FINDINGS §4 (pageviews, PELT changepoints). *Confidence:* high for dates; month-to-month lead–lag is not significant.
 - **Claim:** France had a tech "souverain" a decade early: *cloud souverain* in *Le Monde* in 2011–12, twelve years before Nvidia's "every country needs sovereign AI" (Feb 2024). *Evidence:* F5 (Le Monde panel). *Confidence:* high.
 - **Claim:** In English, "sovereign" is turning from a finance word into a tech word: finance fell from 54–65% to 18% of paper-title collocates and tech rose from 0 to ~23%; on Hacker News 82% of "sovereign ___" is now tech. **DE:** *souverän* mostly means "confident" (*souverän auftreten*). **FR:** *souverain* stays legal/political. *Evidence:* F5. *Confidence:* high (EN), medium (DE/FR).
 - **Claim:** The direction of trade flipped: "sovereign" is now something US firms and the US government sell to states (OpenAI for Countries 2025; the White House "American AI stack" pitch, Feb 2026). Swiss parliament talks sovereignty, not agents: *digitale Souveränität* items rose sevenfold in 2025, and agent vocabulary is essentially absent. *Evidence:* FINDINGS §3, verification table. *Confidence:* high.
@@ -116,7 +117,7 @@ We tracked the words for agency across English, German and French in papers, for
 
 ## What surprised us (mandatory)
 
-1. **The direction was backwards in Europe.** German and French talked digital sovereignty first and are arriving at "agentic" now; the US moved from agentic to selling sovereignty (F4, F6).
+1. **The direction was backwards.** German and French talked digital sovereignty first and are arriving at "agentic" now. Even English-language news carried more sovereignty than agent vocabulary until 2023 (F4, F6).
 2. **"Agentic" changed hands in 2025, not with ChatGPT.** Even in 2024 three in four academic uses were still psychology (F3).
 3. **The European Parliament never says "agency" in the human sense** (99.3% organisations). The paradox is an Anglo-American import (F7).
 4. **German *souverän* mostly means "confident"**, so *souveräne KI* can read as "assured AI" (F5).

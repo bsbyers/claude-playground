@@ -1,0 +1,7 @@
+embedding_axis,hand_axis,spearman,p,n
+PC1,scale,-0.57,0.0,36
+PC1,mode,0.21,0.228,36
+PC2,scale,-0.59,0.0,36
+PC2,mode,-0.47,0.004,36
+ridge LOO (768-d),scale,0.9,0.0,36
+ridge LOO (768-d),mode,0.88,0.0,36

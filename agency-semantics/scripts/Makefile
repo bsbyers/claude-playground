@@ -34,6 +34,7 @@ tables:
 	$(PY) $(S)analysis_swiss.py
 	$(PY) $(S)analysis_ladder.py
 	$(PY) $(S)analysis_embed.py
+	$(PY) $(S)analysis_handmap.py
 	$(PY) $(S)analysis_timing.py
 
 figures:
