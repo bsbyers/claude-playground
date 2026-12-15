@@ -1,5 +1,8 @@
 """F4 — Is the drift from agentic to sovereign real, in each language? Grid: rows = language, columns = source.
 Each cell: agent family vs sovereign-tech family (same units within a cell, log scale)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import matplotlib.pyplot as plt

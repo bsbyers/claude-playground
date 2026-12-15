@@ -1,0 +1,231 @@
+# FINDINGS: the semantics of agency (EN / DE / FR, Swiss lens)
+
+*Numbers-first companion to `OUTLINE.md`. Every figure is in `figures/` (SVG + PNG + CSV); every number below traces to a CSV in `data/clean/` or `figures/`. Data pulled 15 Dec 2026, so **2026 is year-to-date** throughout. Reproduce: see `scripts/README.md` (`OFFLINE=1 make -C scripts all` rebuilds every figure from cached raw data).*
+
+---
+
+## 0. The short version
+
+1. **The thesis's direction is backwards in Europe.** There was no 2023→26 climb "from agentic to sovereign". In German and French papers the tech-sovereignty vocabulary (*digitale Souveränität*, *souveraineté numérique*) outnumbered agent vocabulary every year 2016–2024: **5–55 to 1 in German, 1.4–13 to 1 in French**. The agent wave arrived from the US in 2025–26 and caught up (DE ratio 0.68, FR 1.02 in 2026). Europe was "sovereign" first and became "agentic" second. *(RQ2, F4, F6)*
+2. **Europe named digital sovereignty years before the US.** German-affiliated papers used "digital/data sovereignty" at **4× the US rate in 2018 and 8.5× in 2022**. The US crossed each usage threshold 2–4 years after Germany and France. *(RQ3, F6)*
+3. **'Agentic' was a psychology word for 30 years, and AI took it over in 2025, not 2023.** The AI share of sampled English abstracts was 1–4% in 2018–22, 8% in 2023, 24% in 2024, **74% in 2025** and 84% in 2026. German *agentisch* and French *agentique* flipped in the same year. *(RQ1, F3)*
+4. **English 'sovereign' is turning from a finance word into a tech word.** Debt/bond/wealth-fund collocates fell from 54–65% of paper-title uses (2010–18) to 18% (2026), and tech rose from 0% to ~23%. On Hacker News the tech share of "sovereign ___" rose from **11% (2018) to 82% (2026)**. *(RQ4, F5)*
+5. **The ladder translates cleanly at the top and breaks apart at the bottom.** Professional translators render *sovereignty* one way (1.1–1.6 effective renderings) but *Mündigkeit* ~6.8 ways and "empowerment" ~6 ways. Swiss federal translation replicates this independently. **English "agency" in the capacity sense is essentially absent from 15 years of EU Parliament speech: 99.3% of 5,617 uses are organisations.** *(RQ5, F7, F1)*
+6. **The human trait rose with the machine.** "High agency" on Hacker News went from 7 comments (2022) to 128 (2026), and **51% of 2026's mention AI** (0% before 2023). It is now a hiring keyword. It barely exists in papers and never appears untranslated in German or French papers. *(RQ6b, F4b)*
+7. **Selbstbestimmung is three words in one coat.** It spikes for a Swiss sovereignty vote (2018, 157× baseline Wikipedia attention) and a German gender-identity law (2024–25, 39×), and its data-protection sense is fading (−78% Wikipedia views 2021→2026). In Swiss debate the personal/body sense (300 speeches) outnumbers the national one (258). *(RQ6, F8)*
+8. **The sustainability template holds for the Brundtland phrase but not for the root word.** *Développement durable* and *nachhaltige Entwicklung* are ~50% below peak, while "sustainable development" and "sustainability" are still at their maximum in 2022. German *Nachhaltigkeit* itself is only 5% below peak. Plain *sovereignty* shows the same split: FR/DE peaked 1994–2000, EN not until 2017. *(RQ9, F10)*
+
+**What surprised us** (details §11): the reversed direction (1); that agentic's AI takeover is a 2025 event; that the Europarl "agency" null is total; that German *souverän* mostly means "confident"; that "sovereignty-washing" is already a term of art (CISPE, Mar 2026); that German policy now *defines* digital sovereignty as *Handlungsfähigkeit*, so the top rung is defined by the bottom one.
+
+---
+
+## 1. Sources: what worked, what didn't
+
+| Source | Coverage used | Status | Used for |
+|---|---|---|---|
+| OpenAlex (api.openalex.org) | 1900–2026, `title_and_abstract.search.exact`, language-filtered; totals per language-year; author-country filters; 200-abstract samples/yr | ✅ | RQ1, RQ2, RQ3, RQ4, RQ8, F1 contexts, F3, F4, F5, F6, F11 |
+| Google Books Ngram (unofficial JSON) | en / de / fr 2022 corpora, 1800–2022, case-insensitive | ✅ (4-grams like *pouvoir d'agir* below threshold) | RQ9, F2, F10 |
+| Hacker News (Algolia) | monthly 2016-01 → 2026-12-15, story titles and comments; denominator from HN item-ID differences | ✅ | RQ2, RQ4, RQ6b, F4, F4b, timing |
+| Wikipedia pageviews | daily Jul 2015 → 14 Dec 2026; de complete; fr/en/it **partial** (MediaWiki API throttled this IP) | ⚠️ partial | RQ6, F8, F4 (DE/FR online) |
+| Europarl v8 (OPUS) | 1.82 M EN–DE–FR sentence triples (joined on identical English), 17,386 with ladder terms | ✅ | RQ5, F7, F1 contexts |
+| Swiss Parliament OData | 69,265 business items × DE/FR/IT (1970s → Dec 2026); transcripts 1999 → 2026 by spoken language | ✅ | RQ5 (Swiss), RQ6, F4, F8, F11 (Swiss) |
+| Le Monde via Gallicagram | 1945–2022 yearly phrase counts | ✅ (added; not in spec) | RQ3, RQ4 (FR press), F5 |
+| GDELT DOC 2.0 | 2017-01 → 2026-12 monthly | ⚠️ **rate-limited (HTTP 429) for ~90 min** from this shared egress IP, then began returning data; see §12 | news slices (pending at time of writing) |
+| arXiv API | — | ❌ internal server errors on date-range queries | dropped; OpenAlex covers CS preprints |
+| Sentence-transformers (HF) | `paraphrase-multilingual-mpnet-base-v2` | ✅ | F1 |
+
+---
+
+## 2. RQ1 · Did *agentic* get taken over by AI usage? — **Supported (but later than assumed)**
+
+- **EN (OpenAlex, 200 sampled abstracts/yr, rule labels):** AI/computing share of "agentic" = 1% (2018), 2% (2019), 4% (2020–21), 3% (2022), **8% (2023), 24% (2024), 74% (2025), 84% (2026)**. Psychology/social science was 70–88% every year 1996–2023 (Bandura's agentic perspective; "agentic vs communal" traits in gender and leadership research). `data/clean/sense_agentic_by_year.csv`
+- **Volume (EN, language-filtered):** 530 (2018) → 765 (2022) → 943 (2023) → 1,302 (2024) → 5,872 (2025) → 31,697 (2026 YTD). Any-language counts reproduce the spec's preliminary numbers exactly: 959 / 1,317 / 5,973 / 32,305.
+- **Rule precision (hand audit, 2 rounds):** initial rules mislabelled psychology as AI (13/25 correct), so they were fixed. Final rules: AI label 23/25 (92%), non-AI label 25/25 (100%) on a fresh sample. `data/clean/sense_samples/agentic_en_hand_audit.csv`
+- **EN vs DE vs FR:** same timing in all three. *agentique* (FR) AI share 7% (2024, n=15) → 79% (2025, n=14) → 87% (2026, n=98). *agentisch* (DE) had no AI uses before 2025 and then 65% (2025, n=17) → 72% (2026, n=145). DE/FR samples are tiny; the timing match, not the shares, is the finding. Milgram's "agentic state" (1974) is the ironic ancestor (verified, §13).
+- Figure: **F3**.
+
+## 3. RQ2 · Is there a drift from *agentic* toward *sovereign*? — **Not supported as stated; the data supports the reverse ordering in Europe**
+
+Ratio of sovereign-tech family to agent family (OpenAlex, own-language papers):
+
+| | 2016 | 2018 | 2020 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|
+| EN | 0.07 | 0.13 | 0.23 | 0.44 | **0.54** | 0.49 | 0.30 | 0.16 |
+| DE | 14 | 18 | **55** | 25 | 5.3 | 6.4 | 1.2 | 0.68 |
+| FR | — | 2.8 | 12.7 | 5.3 | 6.5 | 1.4 | 2.7 | 1.02 |
+
+- **EN:** sovereign-tech grew faster than agentic from 2016 to 2023, *before* the agentic wave, and then was swamped. 2025→26 growth: "agentic" ×4.2 (rate 6.2 → 26.0 per 10k), "sovereign AI" ×8.4 (0.10 → 0.84 per 10k; but 18% of 2026 "sovereign AI" works are one self-published serial record set, see §10), "digital sovereignty" ×1.9.
+- **HN (EN, comments per 100k items):** agent family 1.9 → 538 (2022 → 2026); sovereign-tech 1.8 → 20. PELT changepoints for **both** families fall in **March 2025** (agent also Feb 2023; sovereign also Aug 2020). They coincide; neither leads.
+- **Swiss parliament:** *digitale Souveränität* items 3 (2024) → 21 (2025) → 24 (2026); FR/IT versions mirror it. Agent vocabulary is essentially absent (7 DE items in all years combined). "Artificial intelligence" rose 27 → 49 (DE, 2023 → 2026).
+- **What differs EN/DE/FR:** English went agentic-heavy and has a rising but secondary sovereign strand. German and French were sovereign-heavy and are now becoming agentic. The Swiss parliament talks sovereignty, not agents.
+- Lead–lag on monthly differenced HN series (agent vs sovereign-tech): peak |r| = 0.25 at −9 months, permutation p = 0.72. **No lead–lag.** `data/clean/timing_leadlag.csv`
+- Figures: **F4**, F6.
+
+## 4. RQ3 · Did the AI sense of *sovereign* start in Europe and move to the US? — **Supported for "digital/data sovereignty"; not testable for the exact phrase "sovereign AI"**
+
+- Papers per 10k from each country (OpenAlex, author affiliation), digital/data-sovereignty family:
+
+| | 2018 | 2020 | 2022 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|
+| DE | 0.31 | 1.16 | 2.21 | 2.56 | 4.58 | 5.22 |
+| FR | 0.22 | 1.10 | 1.13 | 1.01 | 2.42 | 3.66 |
+| EU27 | 0.15 | 0.57 | 1.00 | 1.41 | 2.96 | 4.45 |
+| US | 0.08 | 0.13 | 0.26 | 0.65 | 1.33 | 3.05 |
+
+  First year above 0.25 / 1.0 / 2.0 per 10k: **DE 2017 / 2020 / 2022; FR 2019 / 2020 / 2025; US 2021 / 2025 / 2026**; CN 2025 / 2026 / –; IN 2023 / 2025 / 2025.
+- The agent family runs the other way: the US led at every point (2026: US 74.6 vs EU27 28.3 per 10k).
+- **"Sovereign AI" (exact phrase)** is too sparse in papers to rank (2026: US 28, EU27 27, IN 22, GB 13 papers). Highest 2026 rate: India 0.39 per 10k.
+- **French press was first with a tech "souverain":** *cloud souverain* appears in *Le Monde* in 2011–12 (the state-backed Andromède / Cloudwatt / Numergy project), 12 years before Nvidia's "sovereign AI" pitch (World Governments Summit, 12 Feb 2024, verified).
+- **US vendor language:** "sovereign" is now something US actors sell to states (OpenAI for Countries, May 2025; White House "American AI Exports Program", Feb 2026, pitches the "American AI stack" as a route to sovereignty; both verified).
+- Monthly lead–lag (Wikipedia DE *Digitale Souveränität* vs HN sovereign-tech): no significant lead (p = 0.78). DE vs FR Wikipedia: contemporaneous r = 0.45 (p = 0.064). German pageviews break in May 2019 and French in Oct 2019 (the Gaia-X month).
+- Figure: **F6**.
+
+## 5. RQ4 · Has the sense of *sovereign* shifted? — **Supported in English; partly in French and German**
+
+- **EN paper titles** (OpenAlex, ~190 collocations/yr): finance 54–65% (2010–18) → 41–47% (2021–24) → 36% (2025) → **18% (2026)**; tech 0–1% (≤2017) → 2–9% (2018–22) → 11–14% (2023–24) → **24% (2025), 23% (2026)**; state/legal 13–26% → 9%. 2026 "other" (50%) is swollen by "sovereign" as a generic brand word in self-published grey literature ("Sovereign Containment Architecture", "Sovereign Security Stack").
+- **HN comments:** tech share of *sovereign* phrases (tech vs sovereign debt / wealth fund) = 19% (2016), 11% (2018), 42% (2022), 60% (2024), 70% (2025), **82% (2026)**.
+- **FR paper titles** (`___ souverain(e)`, ~50–125/yr): state/legal 33–55% dominant through 2025 (*État/peuple/pouvoir/cour souverain*, *le souverain*), falling to 21% in 2026; finance 9–29%; tech 0–5% → **12% (2026)**. *Le Monde*: finance phrases peaked with the euro crisis (2011); *cloud souverain* from 2011.
+- **DE paper titles:** the largest sense of *souverän* (25–69% of collocates, median ~50%, every year) is **"confident, composed"** (*souverän auftreten*, *souverän meistern*, *souveräner Sieg*), not political. Tech uses appear only in 2026 (13%, n=85). Germans reach for *Souveränität* (the noun) for politics and tech, and use the adjective for poise.
+- Figure: **F5**. GDELT headline collocations (planned) pending, §12.
+
+## 6. RQ5 · Do the German and French words carve agency differently? — **Strongly supported**
+
+Europarl (1996–2011), 1.82 M EN–DE–FR triples; effective number of renderings = 2^entropy (higher = the concept does not map cleanly):
+
+| Source term | → DE | → FR | Top rendering |
+|---|---|---|---|
+| sovereignty | 1.60 | **1.13** | Souveränität 89% / souveraineté 98% |
+| self-determination | 1.31 | 1.78 | Selbstbestimmung 95% / autodétermination 85% |
+| autonomy | 2.35 | 1.21 | Autonomie 77% / autonomie 96% |
+| emancipation | 2.22 | 1.45 | Emanzipation 76% / émancipation 91% |
+| co-determination | 1.77 | 4.30 | Mitbestimmung 87% / participation 34% |
+| capacity to act | 2.16 | 2.76 | Handlungsfähigkeit 60% / capacité d'action 28% |
+| freedom of choice | 4.20 | 2.03 | Wahlfreiheit 46% / liberté de choix 80% |
+| decision-making power | 4.20 | 4.48 | Entscheidungsbefugnis 46% / pouvoir de décision 38% |
+| **empowerment** | **5.98** | **6.40** | Stärkung 22% / habiliter 15% (also *Empowerment* loan, *autonomisation*) |
+
+| German source → | EN | FR | Top rendering |
+|---|---|---|---|
+| Selbstbestimmung | 2.18 | 2.43 | self-determination 80% / autodétermination 76% |
+| Entscheidungsfreiheit | 4.52 | 4.53 | freedom of choice 38% |
+| Mitbestimmung | 4.95 | 4.10 | participation 29%, codecision 25%, co-determination 23% |
+| Eigenverantwortung | 4.55 | 4.48 | **ownership 30%** / appropriation |
+| Handlungsfähigkeit | 5.13 | 4.66 | ability to act 28% |
+| Entscheidungsgewalt | 5.35 | 4.18 | decision-making power 22% (n = 80) |
+| **Mündigkeit / mündig** | **6.81** | 5.36 | responsible 22%, mature 20%, informed, adult, grown-up… |
+
+- **Swiss replication** (business items, DE→FR document-level): *Souveränität* → *souveraineté* 98% (1.15 effective renderings); *digitale Souveränität* 95% (1.23); but *Selbstbestimmung* → *autodétermination* only 52% (*autonomie* 24%; 4.23); *Handlungsfähigkeit* 4.72 (no standard rendering in 51% of documents); *Mündigkeit* 4.72 (none in 46%); *Eigenverantwortung* 4.53; *Mitbestimmung* 4.49. `data/clean/swiss_alignment.csv`
+- **English "agency":** 5,617 Europarl uses, ≥5,579 (99.3%) mean an EU body or agency work; ≤8 match capacity-sense patterns, of which ~2 are genuine ("human agency" in environmental causation). The English capacity sense is absent from EU political speech.
+- **Ermächtigung ≠ empowerment:** *Ermächtigung* aligns with "authorisation" (legal delegation), never with "empowerment". In embeddings, cos(empowerment, Ermächtigung) = 0.64 vs cos(empowerment, autonomisation) = 0.91.
+- **Mündigkeit has no home in English:** its nearest embedding neighbour is *Entscheidungsfreiheit* (0.87), not "emancipation" (0.70). In Europarl it attaches to consumers and citizens (*der mündige Verbraucher*).
+- **What differs:** French maps the state rungs most cleanly (sovereignty 1.13, autonomy 1.21) but spreads *co-determination* over participation / cogestion / codécision. German maps co-determination cleanly (it is a German institution) but scatters choice and power words. English lacks a word for *Mündigkeit* and sends *Eigenverantwortung* to "ownership".
+- Figures: **F7**, **F1**.
+
+## 7. RQ6 · Do the ladder words spike on different kinds of events? — **Supported**
+
+- **Wikipedia (de), weekly views:** *Selbstbestimmungsinitiative* article: median 23/week; vote week (to 25 Nov 2018) **3,621 (157×)**. *Selbstbestimmungsgesetz* article: median 228/week; week of the Bundestag vote (12 Apr 2024) **8,955 (39×)**; also 6,196 (week to 27 Aug 2023), 5,287 (entry into force, Nov 2024), 8,672 (week to 26 Oct 2025, trigger UNVERIFIED). *Informationelle Selbstbestimmung*: no large spikes (max 1,861 vs median 812), with yearly views falling from 54.5k (2021) to 11.8k (2026 YTD, −78%).
+- German Wikipedia has **no article for bare *Selbstbestimmung*** (it redirects to *Autonomie*); *Entscheidungsfreiheit* redirects to *Freier Wille*; *Datensouveränität* to *Datenhoheit*.
+- **Swiss parliament** (German-language speeches with *Selbstbestimmung*, n = 633, 1999–2026; rules hand-audited 19/20 on a fresh sample): personal/body/identity **300**, national/political **258**, data **48**, other 27. National dominates only in 2018 (83 of 98 speeches, the initiative debate); personal senses (disability, care, assisted dying, reproduction, sexual criminal law) dominate every other year.
+- **Souveränität / digitale Souveränität** spike on geopolitics and tech: German Wikipedia *Digitale Souveränität* yearly views 731 (2015) → 7,093 (2020) → 3,568 (2023) → 8,196 (2026); Swiss parliament *Souveränität* items 30 (2024) → 71 (2025).
+- **What differs:** the national sense is Swiss, the identity sense German (federal law), and the data sense German-constitutional (1983 census ruling). French *autodétermination* is mostly about peoples (Western Sahara, Timor in Europarl) and rarely personal.
+- Figure: **F8**.
+
+## 8. RQ6b · Trait vs machine: did "high agency" rise with "agentic AI", in the same community? — **Supported on HN; not in papers; absent in DE/FR**
+
+- **HN comments:** "high agency" 3 (2018), 7 (2022), 10 (2023), 37 (2024), 103 (2025), **128 (2026)**; "agentic" 12 (2022), 98, 505, 4,807, **13,043**. Rate per 100k items: high agency 0.31 → 5.75 (×18); agentic 0.27 → 293 (×1,000). PELT changepoint for "high agency": May 2024.
+- **Same community:** share of "high agency" comments that also contain "AI": 0% (2019–22), 10% (2023), 8% (2024), **41% (2025), 51% (2026)**. In a 30-comment sample (2024–26), all use the trait sense, roughly a third are résumés / "who's hiring" posts, and one applies the trait to an AI model ("a high agency model").
+- **Papers (EN):** 0.04 → 0.08 per 10k (2022 → 2026); trait-sense precision ~61%; a third are principal–agent finance ("high agency costs").
+- **DE / FR papers:** untranslated "high agency": **0** works 2015–2026 in both languages. The trait sense has not been borrowed into German or French academic writing.
+- Origins: Eric Weinstein (Tim Ferriss podcast, Jan 2016) is the commonly cited origin; George Mack's "High Agency" essay is dated variously early 2024 / 2025 (exact date UNVERIFIED).
+- Figure: **F4b**.
+
+## 9. RQ8 · Borrow or translate? — **Translate, mostly; no naturalisation trend yet**
+
+- **German papers**, English loan share in the agent family (*agentic*, *AI agent* vs *agentisch*, *KI-Agent*, *agentische KI*): **17% (2025, n = 103), 26% (2026, n = 491)**. The calque *agentische KI* appears from 2026 (76 works). The loan share is rising, not falling.
+- **French papers:** **22% (2025, n = 23), 21% (2026, n = 188)**; native *agentique* and *agents IA* dominate. *IA agentique* has 10 works in 2026.
+- **Sovereign family:** native forms dominate in both languages (*digitale Souveränität* 200 vs *sovereign AI* 4 in German-language 2026 works; *souveraineté numérique* 133 vs 1 in French). *Souveräne KI* (6) and *IA souveraine* (4) are still rare: the European phrase is "digital sovereignty", not "sovereign AI".
+- **Trait sense:** "high agency" is not borrowed at all (0).
+- **Books (Ngram, to 2022):** German *Empowerment* (loan) peaked 2010 (1.79/M); the French loan *empowerment* peaked 2004 (0.41/M), when the native *autonomisation* took over.
+- **What differs:** French is not faster to naturalise than German for the agent terms (loan shares are similar and flat), contrary to the hypothesis that French terminology bodies would speed it up. Both prefer native forms from the start.
+- Figure: F3 (right panel).
+
+## 10. RQ9 · Do buzzwords have different life cycles by language? — **Mixed**
+
+Ngram (3-year centred mean; peak year · 2022 level as % of peak):
+
+| | EN | DE | FR |
+|---|---|---|---|
+| root word | sustainability 2022 · 100% | Nachhaltigkeit 2011 · 95% | (durabilité 2009 · 86%, polluted by "durability") |
+| Brundtland phrase | sustainable development 2022 · 100% | nachhaltige Entwicklung **2003 · 48%** | développement durable **2009 · 47%** |
+| sovereignty (plain) | 2017 · 97% | Souveränität 1994 · 50% | souveraineté 2000 · 54% |
+| digital sovereignty | 2022 · 100% | 2022 · 100% | 2021 · 100% (raw 2022 = 79%) |
+| greenwashing | 2022 · 100% | 2022 · 100% | 2022 · 100% (écoblanchiment 2022) |
+
+- **Supported:** the Brundtland-era phrase has halved in German and French while English is still at its maximum; plain sovereignty shows the same continental-first peak.
+- **Not supported:** German *Nachhaltigkeit* itself has not tired (−5%; the spec's preliminary "−20%" does not reproduce with case-insensitive smoothing; raw 2022 is −11%). "Origin language tires first" holds for the translated phrase, not the native root.
+- **Too early:** digital sovereignty is at its maximum in all three languages in the book data, which ends in 2022. The 2023–26 data (OpenAlex, Swiss parliament, Wikipedia) shows it still rising everywhere. There is no peak yet, so no "-washing" phase is visible in the data, but the word "sovereignty-washing" is already in industry use (CISPE letter, Mar 2026, verified).
+- *Nachhaltigkeit* in print through the 1800s at 2–5% of its 2011 peak; English and French sustainability terms ~0 before 1970. "Sustained yield" (the English rendering of *nachhaltiger Ertrag*) peaked 1986, the year before Brundtland.
+- Figures: **F10**, F2.
+
+## 11. Within-language ladders (§3b) and what surprised us
+
+**Ladder mix (F11, share of rung mentions in papers):**
+
+| | sovereignty share 2000 → 2025 → 2026 | biggest rung | notable shift |
+|---|---|---|---|
+| EN | 16% → 13% → 16% | self-government (~50%) | capacity rung (human agency + empowerment) 24% → 34% (2024) |
+| DE | 14% → 12% → 17% | self-government (~60%) | capacity (*Handlungsfähigkeit*) 9% → 22% (2026) |
+| FR | **35% → 34% → 41%** | self-government (32–45%) | capacity (*agentivité, pouvoir d'agir*) 1% → 15–19% |
+
+French has always talked sovereignty (about one-third of ladder mentions, twice EN/DE); all three tilt toward the top rung in 2026. The French capacity rung grew from nothing, which is the arrival of "agency" in French via calque (*agentivité*) and the Québec translation of empowerment (*pouvoir d'agir*).
+
+**Embedding map (F1):** ordering terms along the capacity → sovereignty direction recovers the hand-built ladder in English (Spearman ρ = 0.86, p = 0.003), partly in German (0.64, p = 0.06), not in French (0.41, p = 0.24). cos(agentic AI, human agency) = **0.59**; cos(KI-Agent, Handlungsfähigkeit) = 0.43. The machine sense is far from the human sense in all three languages.
+
+**What surprised us (complications to the thesis):**
+1. **Direction.** Europe started at "sovereign" and is arriving at "agentic". The US went the other way only in vendor marketing.
+2. **Timing.** Agentic's AI takeover is a 2025 event in all three languages, not a 2023–24 one.
+3. **The Europarl null.** English political speech has no "agency" in the human sense at all, so the paradox is mostly an Anglo-American academic and tech phenomenon.
+4. **German *souverän* = "confident".** The adjective's everyday sense is personal poise, which complicates any "sovereignty-washing" story in German: *souveräne KI* will also read as "assured AI".
+5. **The top rung defined by the bottom.** German-language papers ("*Digitale Souveränität ist gleichzusetzen mit Handlungsfähigkeit*") and the Swiss Federal Council's Nov 2025 report both define digital sovereignty as the *capacity to act*. The ladder folds.
+6. **The prediction partly happened already.** "Sovereignty-washing" was used by 25 European cloud CEOs (via CISPE) against the Commission in March 2026, months before the Cloud and AI Development Act proposal (3 Jun 2026).
+7. **Swiss parliament speaks sovereignty, not agents.** Seven agent-vocabulary items in all years combined.
+
+## 12. Not done / partial
+
+- **GDELT news series:** blocked by HTTP 429 from the shared egress IP for ~90 minutes; began returning data late in the session. Status at the time of writing: *see the update block at the end of this file*. BigQuery (the spec's fallback) needs a GCP project, which only Brandon can decide.
+- **RQ7 / F9 (grammatical agency in headlines):** skipped. It depended on GDELT multilingual headlines; EN-only HN titles would not answer the cross-language question.
+- **arXiv cross-check:** API returned internal errors; OpenAlex covers CS preprints.
+- **Wikipedia (fr / en / it):** partial; MediaWiki title resolution was throttled, so remaining titles are fetched without redirect-following.
+- **Italian:** only via Swiss business items (alignment DE→IT computed in `swiss_alignment.csv`, not discussed).
+- **LLM-assisted sense classification:** done as rules plus hand audits by the analyst (samples saved), not a separate model pass.
+
+## 13. Verification of anecdotes (§9) and events (§7)
+
+Full table with URLs: `data/clean/verification_notes.md`. Status summary:
+
+| Anecdote | Status |
+|---|---|
+| 1. Carlowitz 1713 → sustained yield → Brundtland 1987 | VERIFIED (FAO / Unasylva, Grober WZB 2007). "Re-import into German as greenwashing": the data shows the Brundtland calque fading, not the root word |
+| 2. "Liberal" transatlantic split, FDR 1930s | VERIFIED (US meaning shifted 1920s–30s; FDR claimed the label; Schlesinger 1956) |
+| 3. Robot / *robota* / R.U.R. | VERIFIED (1920; word suggested by Josef Čapek; *robota* = forced labour) |
+| 4. Informationelle Selbstbestimmung vs "right to be let alone" | VERIFIED (BVerfG 15 Dec 1983, BVerfGE 65, 1; Warren & Brandeis, HLR 15 Dec 1890, phrase from Cooley 1879) |
+| 5. Kant 1784 *Unmündigkeit* translations | VERIFIED ("immaturity" Schmidt; "minority" Gregor; "tutelage" older translations) |
+| 6. Agent etymology | VERIFIED via Etymonline (*agere*; "one who acts" late 15c; "deputy" 1590s); sociological "agency" first date UNVERIFIED |
+| 7. Bandura 2001 / Milgram "agentic state" 1974 | VERIFIED (Annu Rev Psychol 52:1–26; Milgram's agentic state = seeing oneself as the instrument of an authority). Bandura also names **proxy agency**: relying on others to act on one's behalf |
+| 7b. "High agency" meme | PARTLY VERIFIED (Weinstein 2016; Mack essay date conflicting) |
+| 8. *Souverain* = supreme / *remède souverain* | VERIFIED (Académie 5e éd.: "efficace, infaillible"); Bodin 1576 work/date verified |
+| 9. Swiss Selbstbestimmungsinitiative titles | VERIFIED (FR "initiative pour l'autodétermination", IT "Iniziativa per l'autodeterminazione"; 66.2% No) |
+
+Events verified: Huang "sovereign AI" (12 Feb 2024), Ng agentic workflows (Sequoia AI Ascent, 20 Mar 2024), Gaia-X (29 Oct 2019), German SBGG (12 Apr / 1 Nov 2024), AI Act in force (1 Aug 2024), OpenAI for Countries (7 May 2025), AI Continent Action Plan (9 Apr 2025), EuroStack (Bertelsmann, Feb 2025), Mistral "Sovereign AI" / Mistral Compute, Swiss e-ID vote (28 Sep 2025, 50.39% yes), Swiss digital-sovereignty report (Nov 2025), NIST AI Agent Standards Initiative (17 Feb 2026), White House AI Exports Program at the India AI Impact Summit (Feb 2026), CISPE "sovereignty washing" (Mar 2026), EU Cloud and AI Development Act (3 Jun 2026). UNVERIFIED: Bellanger 2014 (not found by search), DeepSeek-R1 exact date, "greenwashing" coined by Westerveld 1986, Schrems II exact day (year verified), the Oct 2025 SBGG pageview spike trigger, the "agency will be abundant" reel (private).
+
+## 14. Precision per term per source
+
+`data/clean/precision_summary.csv`. HN "agentic", "sovereign AI", "high agency": 30/30 each in the intended sense. OpenAlex DE *digitale Souveränität*, FR *souveraineté numérique*, DE *KI-Agenten*: 30/30. OpenAlex EN "high agency": ~61% trait sense. OpenAlex "sovereign AI": right sense, but 188 of 1,053 works in 2026 (18%) are one self-published serial record set, and only 366 are typed "article". Swiss *Selbstbestimmung* senses: 95% on the final audit. Europarl "agency": ≥99.3% organisation sense.
+
+## 15. Caveats that matter for the write-up
+
+- 2026 is year-to-date (15 Dec) and OpenAlex indexing lags; 2026 rates are normalised by 2026 totals, which are also partial.
+- OpenAlex language detection is imperfect: some "German" works have English abstracts, which inflates the loan share.
+- Grey literature: OpenAlex 2025–26 includes self-published repositories in which "sovereign" and "agentic" are brand words. Serial records were de-duplicated in collocation analyses but not in raw counts.
+- The F1 horizontal axis partly separates genre (parliament vs academic contexts); state-rung translations draw on overlapping (translated) Europarl sentences, which inflates their similarity.
+- Correlation language only: nothing here shows that an event *caused* a word's rise.

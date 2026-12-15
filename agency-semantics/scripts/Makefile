@@ -1,0 +1,43 @@
+# Rebuild everything from cached raw data (no network):   OFFLINE=1 make -C scripts all
+# Re-pull from the APIs (network, slow, rate-limited):      make -C scripts pull
+PY ?= python3 -I
+export OFFLINE ?= 1
+S := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
+
+.PHONY: all pull clean-tables tables figures gallery
+
+all: tables figures gallery
+
+pull:
+	OFFLINE=0 $(PY) $(S)pull_openalex.py
+	OFFLINE=0 $(PY) $(S)pull_openalex_regions.py
+	OFFLINE=0 $(PY) $(S)pull_ngram.py
+	OFFLINE=0 $(PY) $(S)pull_hn.py
+	OFFLINE=0 $(PY) $(S)pull_hn_overlap.py
+	OFFLINE=0 $(PY) $(S)pull_lemonde.py
+	OFFLINE=0 NORESOLVE=1 $(PY) $(S)pull_wikipedia.py
+	OFFLINE=0 $(PY) $(S)pull_europarl.py       # needs the two OPUS zips in data/raw/europarl (see README)
+	OFFLINE=0 $(PY) $(S)pull_swiss.py
+	OFFLINE=0 $(PY) $(S)build_contexts.py
+	OFFLINE=0 $(PY) $(S)pull_precision_samples.py
+	OFFLINE=0 $(PY) $(S)pull_gdelt.py          # 1 request / 20 s; hours; may be refused (HTTP 429)
+
+tables:
+	$(PY) $(S)pull_openalex.py
+	$(PY) $(S)pull_openalex_regions.py
+	$(PY) $(S)pull_ngram.py
+	$(PY) $(S)pull_hn.py
+	$(PY) $(S)pull_lemonde.py
+	$(PY) $(S)analysis_europarl.py
+	$(PY) $(S)analysis_senses.py
+	$(PY) $(S)analysis_colloc.py
+	$(PY) $(S)analysis_swiss.py
+	$(PY) $(S)analysis_ladder.py
+	$(PY) $(S)analysis_embed.py
+	$(PY) $(S)analysis_timing.py
+
+figures:
+	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11; do $(PY) $$f.py || exit 1; done
+
+gallery:
+	$(PY) $(S)make_gallery.py

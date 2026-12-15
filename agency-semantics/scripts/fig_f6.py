@@ -1,4 +1,7 @@
 """F6 — Who said it first, Europe or the US? Tech sense of 'sovereign' by author-institution country (OpenAlex)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import matplotlib.pyplot as plt

@@ -1,0 +1,5 @@
+a,b,start,end,n_months,peak_lag_months,r,r_lag0,perm_p,lag_ci95,reading
+HN agent family,HN sovereign-tech family,2018-01,2026-11,107,-9,0.249,-0.051,0.723,"[-12, 12]",HN sovereign-tech family leads HN agent family by 9 mo
+HN agent family,HN high agency,2018-01,2026-11,107,8,0.138,0.081,1.0,"[-12, 12]",HN agent family leads HN high agency by 8 mo
+Wiki DE Digitale Souveränität,Wiki FR Souveraineté numérique,2018-01,2026-11,107,0,0.452,0.452,0.064,"[0, 0]",contemporaneous
+Wiki DE Digitale Souveränität,HN sovereign-tech family,2018-01,2026-11,107,10,-0.205,0.142,0.776,"[-11, 12]",Wiki DE Digitale Souveränität leads HN sovereign-tech family by 10 mo

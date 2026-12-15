@@ -3,6 +3,9 @@ Five rung groups (validated 5-step ordinal ramp). English bare 'agency' is exclu
 'human agency' + 'empowerment' stand in for the capacity rung.
 Output: data/clean/ladder_mix.csv
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import pandas as pd

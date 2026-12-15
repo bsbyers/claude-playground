@@ -4,6 +4,9 @@
 (b) Usage over time in each language version (items per year containing the term), 1990–2026.
 Output: data/clean/swiss_alignment.csv, data/clean/swiss_business_terms.csv
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 import json
 import math
 import re
@@ -30,11 +33,22 @@ TGT = {
 }
 
 
+ANY = re.compile(r"selbstbestimm|souverän|mündig|eigenverantwort|selbstverantwort|entscheidungsfreiheit|wahlfreiheit|handlungsfähig|"
+                 r"handlungsspielraum|mitbestimm|mitsprache|datensouverän|künstliche[n]? intelligenz|autodétermin|souverain|"
+                 r"intelligence artificielle|autodetermin|sovran|intelligenza artificiale", re.I)
+
+
 def load(lang):
+    """Full business dump if present (gitignored, ~110–150 MB/language); else the committed compact subset."""
     p = RAW / f"business_{lang}.jsonl"
-    if not p.exists():
+    sub = RAW / f"business_{lang}_subset.jsonl.gz"
+    if p.exists():
+        rows = [json.loads(l) for l in p.read_text().split("\n") if l.strip()]
+    elif sub.exists():
+        import gzip
+        rows = [json.loads(l) for l in gzip.open(sub, "rt", encoding="utf-8").read().split("\n") if l.strip()]
+    else:
         return None
-    rows = [json.loads(l) for l in p.read_text().split("\n") if l.strip()]
     for r in rows:
         r["text"] = " ".join((r.get(f) or "") for f in FIELDS)
         r["text"] = re.sub(r"<[^>]+>", " ", r["text"])
@@ -43,12 +57,29 @@ def load(lang):
     return {r["ID"]: r for r in rows}
 
 
+def write_subsets(docs):
+    """Keep items where any language version mentions a tracked term, plus per-year totals → small committed cache."""
+    import gzip
+    keep = {i for d in docs.values() if d for i, r in d.items() if ANY.search(r["text"])}
+    for lang, d in docs.items():
+        if d is None or not (RAW / f"business_{lang}.jsonl").exists():
+            continue
+        with gzip.open(RAW / f"business_{lang}_subset.jsonl.gz", "wt", encoding="utf-8") as f:
+            for i in keep:
+                if i in d:
+                    r = d[i]
+                    f.write(json.dumps(dict(ID=i, SubmissionDate=r.get("SubmissionDate"), Title=r["text"]), ensure_ascii=False) + "\n")
+        tot = pd.Series([r["year"] for r in d.values()]).value_counts().sort_index()
+        tot.rename("items").to_csv(RAW / f"business_{lang}_totals.csv")
+
+
 def entropy(sh):
     return -sum(p * math.log2(p) for p in sh if p > 0)
 
 
 def main():
     de, fr, it = load("DE"), load("FR"), load("IT")
+    write_subsets({"DE": de, "FR": fr, "IT": it})
     other = {"fr": fr, "it": it}
     out = []
     for src, rx in SRC.items():
@@ -82,7 +113,8 @@ def main():
     for lang, docs in (("de", de), ("fr", fr), ("it", it)):
         if docs is None:
             continue
-        tot = pd.Series([r["year"] for r in docs.values()]).value_counts()
+        tp = RAW / f"business_{lang.upper()}_totals.csv"
+        tot = (pd.read_csv(tp, index_col=0)["items"] if tp.exists() else pd.Series([r["year"] for r in docs.values()]).value_counts())
         for t, rx in TERMS[lang].items():
             c = pd.Series([r["year"] for r in docs.values() if re.search(rx, r["text"], re.I)]).value_counts()
             for y in range(1990, 2027):

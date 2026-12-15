@@ -23,10 +23,26 @@ ARTICLES = {
 
 
 def resolve(lang, title):
+    import os
+    if os.environ.get("NORESOLVE") == "1":  # MediaWiki API throttles this egress IP; exact titles only
+        try:
+            return _resolve_cached_only(lang, title)
+        except Exception:
+            return title + " [unresolved]"
     try:
         return _resolve(lang, title)
     except RuntimeError:
         return title + " [unresolved]"
+
+
+def _resolve_cached_only(lang, title):
+    import common
+    old = common.OFFLINE
+    common.OFFLINE = True
+    try:
+        return _resolve(lang, title)
+    finally:
+        common.OFFLINE = old
 
 
 def _resolve(lang, title):

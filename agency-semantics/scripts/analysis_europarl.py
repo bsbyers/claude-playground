@@ -5,6 +5,9 @@ matching rendering category (ordered regexes; 'other / paraphrase' if none). Ent
 that distribution and its 'effective number of renderings' 2^H are the headline numbers.
 Output: data/clean/europarl_renderings.csv, data/clean/europarl_entropy.csv, data/clean/europarl_examples.csv
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 import gzip
 import math
 import re

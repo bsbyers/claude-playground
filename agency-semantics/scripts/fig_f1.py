@@ -1,4 +1,7 @@
 """F1 (hero) — Where do the ladder words sit, in three languages? Contextual-embedding map (PCA of term means)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import matplotlib.pyplot as plt

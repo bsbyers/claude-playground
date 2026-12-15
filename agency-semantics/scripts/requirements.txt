@@ -1,0 +1,12 @@
+adjustText==1.4.0
+matplotlib==3.11.2
+numpy==2.5.3
+pandas==3.0.5
+requests==2.34.2
+ruptures==1.1.10
+scikit-learn==1.10.0
+scipy==1.18.1
+sentence-transformers==6.3.0
+statsmodels==0.15.0
+torch==2.15.0+cpu
+umap-learn==0.6.0

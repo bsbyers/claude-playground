@@ -4,6 +4,9 @@ Each term = mean of its sentence embeddings (paraphrase-multilingual-mpnet-base-
 (3) measure cross-language similarity of translation equivalents and compare it with Europarl translation entropy.
 Output: data/clean/f1_term_vectors.npz, f1_coords.csv, f1_xling.csv
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import numpy as np

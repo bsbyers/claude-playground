@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"KI-Agenten",language:de,from_publication_date:2023-01-01&per_page=30&sample=30&seed=3&select=id,title,abstract_inverted_index&mailto=research-client%40example.org

@@ -1,4 +1,7 @@
 """F11 — How is each language's ladder mix changing? 100% stacked area per language (+ Swiss parliament by language)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -14,7 +17,7 @@ def main():
     d = pd.read_csv(C / "ladder_mix.csv")
     panels = [("openalex", "en", "English · papers"), ("openalex", "de", "German · papers"), ("openalex", "fr", "French · papers")]
     if (d.source == "swiss_parliament").any():
-        panels += [("swiss_parliament", "de", "Swiss parliament · German speeches"), ("swiss_parliament", "fr", "Swiss parliament · French speeches")]
+        panels += [("swiss_parliament", "de", "CH parliament · DE speeches"), ("swiss_parliament", "fr", "CH parliament · FR speeches")]
     fig, axes = plt.subplots(1, len(panels), figsize=(3.1 * len(panels) + 1.5, 5.2), sharey=True)
     for ax, (src, lang, title) in zip(np.atleast_1d(axes), panels):
         g = d[(d.source == src) & (d.lang == lang)].pivot(index="period", columns="group", values="share").reindex(columns=GROUPS).fillna(0)

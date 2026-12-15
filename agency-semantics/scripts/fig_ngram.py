@@ -1,4 +1,7 @@
 """F10 (sustainability round trip as a template for sovereignty) and F2 (a century of ladder words). Google Books Ngram."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 from pathlib import Path
 
 import matplotlib.pyplot as plt

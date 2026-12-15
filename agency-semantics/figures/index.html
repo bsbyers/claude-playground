@@ -1,0 +1,62 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The semantics of agency: figure gallery</title><style>
+:root{--surface:#fff;--text:#191919;--text2:#666;--rule:#ececec;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--surface:#191919;--text:#efefef;--text2:#9c9c9c;--rule:#2a2a2a}
+ figure img{background:#fff;border-radius:4px}}
+body{margin:0;background:var(--surface);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:26px;margin:0 0 6px} .lede{color:var(--text2);max-width:820px;margin:0 0 28px}
+figure{margin:0 0 44px;padding-top:20px;border-top:1px solid var(--rule)}
+.tag{font-size:12px;color:var(--text2);letter-spacing:.04em;text-transform:uppercase}
+h2{font-size:18px;margin:4px 0 6px;line-height:1.3} figcaption p{color:var(--text2);margin:0 0 12px}
+img{width:100%;height:auto;display:block} a{color:inherit} .links{font-size:13px;color:var(--text2);margin-top:8px}
+nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
+</style></head><body><main>
+<h1>The semantics of agency: figures</h1>
+<p class="lede">Draft figures for the think-tank post (EN / DE / FR, Swiss lens). Each headline states the finding; each figure links to its data. Numbers and caveats: FINDINGS.md. Argument skeleton: OUTLINE.md. Data pulled 15 Dec 2026; 2026 is year to date.</p>
+<nav><a href="#F1_semantic_map">F1 · hero — The agent in &#x27;agentic AI&#x27; is a long way from human agency; the state rungs coincide across…</a>
+<a href="#F3_agentic_senses">F3 — &#x27;Agentic&#x27; was a psychology word for 30 years. AI took it over in 2025, not 2023</a>
+<a href="#F4b_trait_vs_machine">F4b — The human trait rose with the machine: &#x27;high agency&#x27; on HN went from ~7 comments a year to…</a>
+<a href="#F7_translation_renderings">F7 — Translators agree at the top of the ladder and scatter at the bottom: &#x27;sovereignty&#x27; has on…</a>
+<a href="#F8_selbstbestimmung_spikes">F8 — &#x27;Selbstbestimmung&#x27; is three words wearing one coat: a Swiss sovereignty vote, a German gen…</a>
+<a href="#F4_agentic_vs_sovereign_grid">F4 — No drift from &#x27;agentic&#x27; to &#x27;sovereign&#x27; in volume. In German and French papers &#x27;sovereign&#x27; …</a>
+<a href="#F6_who_said_it_first">F6 — Europe named digital sovereignty years before the US did; the agent vocabulary runs the ot…</a>
+<a href="#F5_what_sovereign_modifies">F5 — English &#x27;sovereign&#x27; is turning from a finance word into a tech word; German &#x27;souverän&#x27; mos…</a>
+<a href="#F11_ladder_mix">F11 — French has always talked sovereignty: a third of its ladder vocabulary; in 2026 all three …</a>
+<a href="#F10_sustainability_template">F10 — The word&#x27;s home language tires of it first: the Brundtland phrase is down ~50% in German a…</a>
+<a href="#F2_century_of_ladder_words">F2 — Before AI, each language already leaned on different rungs</a></nav>
+<figure id="F1_semantic_map"><div class="tag">F1 · hero · RQ5</div>
+<h2>The agent in &#x27;agentic AI&#x27; is a long way from human agency; the state rungs coincide across languages, the person-scale words drift apart</h2><figcaption><p>Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.</p></figcaption>
+<a href="F1_semantic_map.svg"><img src="F1_semantic_map.png" alt="The agent in &#x27;agentic AI&#x27; is a long way from human agency; the state rungs coincide across languages, the person-scale words drift apart" loading="lazy"></a>
+<div class="links"><a href="F1_semantic_map.svg">SVG</a> · <a href="F1_semantic_map.png">PNG</a> · <a href="F1_semantic_map.csv">data (CSV)</a></div></figure><figure id="F3_agentic_senses"><div class="tag">F3 · RQ1 · RQ8</div>
+<h2>&#x27;Agentic&#x27; was a psychology word for 30 years. AI took it over in 2025, not 2023</h2><figcaption><p>OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.</p></figcaption>
+<a href="F3_agentic_senses.svg"><img src="F3_agentic_senses.png" alt="&#x27;Agentic&#x27; was a psychology word for 30 years. AI took it over in 2025, not 2023" loading="lazy"></a>
+<div class="links"><a href="F3_agentic_senses.svg">SVG</a> · <a href="F3_agentic_senses.png">PNG</a> · <a href="F3_agentic_senses.csv">data (CSV)</a></div></figure><figure id="F4b_trait_vs_machine"><div class="tag">F4b · RQ6b</div>
+<h2>The human trait rose with the machine: &#x27;high agency&#x27; on HN went from ~7 comments a year to 128, and half now mention AI</h2><figcaption><p>Hacker News comments and English papers; untranslated &#x27;high agency&#x27; appears 0 times in German and French papers.</p></figcaption>
+<a href="F4b_trait_vs_machine.svg"><img src="F4b_trait_vs_machine.png" alt="The human trait rose with the machine: &#x27;high agency&#x27; on HN went from ~7 comments a year to 128, and half now mention AI" loading="lazy"></a>
+<div class="links"><a href="F4b_trait_vs_machine.svg">SVG</a> · <a href="F4b_trait_vs_machine.png">PNG</a> · <a href="F4b_trait_vs_machine.csv">data (CSV)</a></div></figure><figure id="F7_translation_renderings"><div class="tag">F7 · RQ5</div>
+<h2>Translators agree at the top of the ladder and scatter at the bottom: &#x27;sovereignty&#x27; has one rendering, Mündigkeit and empowerment about six</h2><figcaption><p>Europarl, 1.82 M EN–DE–FR sentence triples. Effective renderings = 2^entropy.</p></figcaption>
+<a href="F7_translation_renderings.svg"><img src="F7_translation_renderings.png" alt="Translators agree at the top of the ladder and scatter at the bottom: &#x27;sovereignty&#x27; has one rendering, Mündigkeit and empowerment about six" loading="lazy"></a>
+<div class="links"><a href="F7_translation_renderings.svg">SVG</a> · <a href="F7_translation_renderings.png">PNG</a> · <a href="F7_translation_renderings.csv">data (CSV)</a></div></figure><figure id="F8_selbstbestimmung_spikes"><div class="tag">F8 · RQ6</div>
+<h2>&#x27;Selbstbestimmung&#x27; is three words wearing one coat: a Swiss sovereignty vote, a German gender-identity law, and a fading data-protection sense</h2><figcaption><p>German Wikipedia pageviews for three sense-specific articles; Swiss parliament speeches by sense.</p></figcaption>
+<a href="F8_selbstbestimmung_spikes.svg"><img src="F8_selbstbestimmung_spikes.png" alt="&#x27;Selbstbestimmung&#x27; is three words wearing one coat: a Swiss sovereignty vote, a German gender-identity law, and a fading data-protection sense" loading="lazy"></a>
+<div class="links"><a href="F8_selbstbestimmung_spikes.svg">SVG</a> · <a href="F8_selbstbestimmung_spikes.png">PNG</a> · <a href="F8_selbstbestimmung_spikes.csv">data (CSV)</a></div></figure><figure id="F4_agentic_vs_sovereign_grid"><div class="tag">F4 · RQ2</div>
+<h2>No drift from &#x27;agentic&#x27; to &#x27;sovereign&#x27; in volume. In German and French papers &#x27;sovereign&#x27; came first; Swiss parliament talks sovereignty, not agents</h2><figcaption><p>Rows = language, columns = source; agent family vs tech-sovereignty family, log scales.</p></figcaption>
+<a href="F4_agentic_vs_sovereign_grid.svg"><img src="F4_agentic_vs_sovereign_grid.png" alt="No drift from &#x27;agentic&#x27; to &#x27;sovereign&#x27; in volume. In German and French papers &#x27;sovereign&#x27; came first; Swiss parliament talks sovereignty, not agents" loading="lazy"></a>
+<div class="links"><a href="F4_agentic_vs_sovereign_grid.svg">SVG</a> · <a href="F4_agentic_vs_sovereign_grid.png">PNG</a> · <a href="F4_agentic_vs_sovereign_grid.csv">data (CSV)</a></div></figure><figure id="F6_who_said_it_first"><div class="tag">F6 · RQ3</div>
+<h2>Europe named digital sovereignty years before the US did; the agent vocabulary runs the other way</h2><figcaption><p>OpenAlex by author-institution country, per 10k papers; first year above thresholds.</p></figcaption>
+<a href="F6_who_said_it_first.svg"><img src="F6_who_said_it_first.png" alt="Europe named digital sovereignty years before the US did; the agent vocabulary runs the other way" loading="lazy"></a>
+<div class="links"><a href="F6_who_said_it_first.svg">SVG</a> · <a href="F6_who_said_it_first.png">PNG</a> · <a href="F6_who_said_it_first.csv">data (CSV)</a></div></figure><figure id="F5_what_sovereign_modifies"><div class="tag">F5 · RQ4 · RQ3</div>
+<h2>English &#x27;sovereign&#x27; is turning from a finance word into a tech word; German &#x27;souverän&#x27; mostly means &#x27;confident&#x27;</h2><figcaption><p>Collocates in OpenAlex titles (EN/DE/FR) and Le Monde phrases 1990–2022 (&#x27;cloud souverain&#x27; from 2011).</p></figcaption>
+<a href="F5_what_sovereign_modifies.svg"><img src="F5_what_sovereign_modifies.png" alt="English &#x27;sovereign&#x27; is turning from a finance word into a tech word; German &#x27;souverän&#x27; mostly means &#x27;confident&#x27;" loading="lazy"></a>
+<div class="links"><a href="F5_what_sovereign_modifies.svg">SVG</a> · <a href="F5_what_sovereign_modifies.png">PNG</a> · <a href="F5_what_sovereign_modifies.csv">data (CSV)</a></div></figure><figure id="F11_ladder_mix"><div class="tag">F11 · within-language</div>
+<h2>French has always talked sovereignty: a third of its ladder vocabulary; in 2026 all three languages tilt toward the top rung</h2><figcaption><p>Share of ladder-rung mentions per year, by language (OpenAlex; Swiss parliament where available).</p></figcaption>
+<a href="F11_ladder_mix.svg"><img src="F11_ladder_mix.png" alt="French has always talked sovereignty: a third of its ladder vocabulary; in 2026 all three languages tilt toward the top rung" loading="lazy"></a>
+<div class="links"><a href="F11_ladder_mix.svg">SVG</a> · <a href="F11_ladder_mix.png">PNG</a> · <a href="F11_ladder_mix.csv">data (CSV)</a></div></figure><figure id="F10_sustainability_template"><div class="tag">F10 · RQ9</div>
+<h2>The word&#x27;s home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English</h2><figcaption><p>Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.</p></figcaption>
+<a href="F10_sustainability_template.svg"><img src="F10_sustainability_template.png" alt="The word&#x27;s home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English" loading="lazy"></a>
+<div class="links"><a href="F10_sustainability_template.svg">SVG</a> · <a href="F10_sustainability_template.png">PNG</a> · <a href="F10_sustainability_template.csv">data (CSV)</a></div></figure><figure id="F2_century_of_ladder_words"><div class="tag">F2 · background</div>
+<h2>Before AI, each language already leaned on different rungs</h2><figcaption><p>Google Books Ngram, 1900–2022, per million words; one panel per concept.</p></figcaption>
+<a href="F2_century_of_ladder_words.svg"><img src="F2_century_of_ladder_words.png" alt="Before AI, each language already leaned on different rungs" loading="lazy"></a>
+<div class="links"><a href="F2_century_of_ladder_words.svg">SVG</a> · <a href="F2_century_of_ladder_words.png">PNG</a> · <a href="F2_century_of_ladder_words.csv">data (CSV)</a></div></figure>
+</main></body></html>

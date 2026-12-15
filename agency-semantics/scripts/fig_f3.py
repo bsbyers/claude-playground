@@ -1,4 +1,7 @@
 """F3 — When did 'agentic' stop being a psychology word? (+ RQ8 loan vs native in DE/FR)"""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt

@@ -1,0 +1,13 @@
+source,term,sample,precision,file
+openalex_en,agentic (AI sense vs other),50 (2 rounds of 25 AI + 25 non-AI),AI label 92% / non-AI label 100% (final rules),sense_samples/agentic_en_hand_audit.csv
+hn_comment,agentic,30 (2024–26),30/30 AI sense,
+hn_comment,sovereign AI,30 (2024–26),30/30 tech/AI-stack sense,
+hn_comment,high agency,30 (2024–26),30/30 trait sense; ~1/3 in hiring / CV posts; 1 applies the trait to an AI model,
+openalex_en,high agency,30 (2023–26),trait/psych sense ~61% of identifiable hits (11/18); ~1/3 principal–agent finance ('high agency costs'); 12 hits not identifiable from title,
+openalex_en,sovereign AI,30 (2023–26),"30/30 tech sense; but 188 of 1,053 works in 2026 (18%) are one self-published serial record set; only 366 typed 'article'",
+openalex_de,digitale Souveränität,30,30/30 digital sense,
+openalex_fr,souveraineté numérique,30,30/30 digital sense,
+openalex_de,KI-Agenten,30,30/30 AI sense,
+swiss_transcripts_de,Selbstbestimmung (sense rules),70 in 3 rounds,final rules 19/20 (95%) on fresh sample; earlier rounds 64%,sense_samples/selbstbestimmung_swiss_audit.csv
+europarl_en,agency,"all 5,617",≥99.3% organisation sense; ≤8 capacity-sense patterns (≈2 genuine 'human agency'),europarl_entropy.csv
+openalex_titles,sovereign collocates (buckets),spot checks,"serial self-published records de-duplicated (79 EN, 45 DE, 79 FR); 2026 'other' swollen by brand use",

@@ -4,6 +4,9 @@ Rules first (context window ±15 tokens around the match, plus a few fixed collo
 hand-labelled random sample (data/clean/sense_samples/agentic_hand.csv) measures rule precision.
 Output: data/clean/sense_agentic_by_year.csv, data/clean/sense_samples/agentic_rule_labels.csv
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 import json
 import re
 from pathlib import Path

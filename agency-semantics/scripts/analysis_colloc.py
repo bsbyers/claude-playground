@@ -2,6 +2,9 @@
 EN/DE: the noun after the adjective (sovereign AI, souveräne KI). FR: the noun before it (IA souveraine, dette souveraine).
 Buckets: finance · state / legal · tech · other. Output: data/clean/colloc_sovereign.csv, data/clean/sense_samples/colloc_*.csv
 """
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 import json
 import re
 from pathlib import Path
