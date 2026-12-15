@@ -1,0 +1,29 @@
+post_id,id_date_matches,oembed_found,text_matches,use
+2132846720140857499,True,True,yes,True
+2132846707948105865,True,True,yes,True
+2132846016688718228,True,True,yes,True
+2132844478008562156,True,True,yes,True
+2132846388988051565,True,True,yes,True
+2132845908102406418,True,True,yes,True
+2132846302824190030,True,True,yes,True
+2132845926259859501,True,True,yes,True
+2132819212263698603,True,True,yes,True
+2132794923011227714,True,True,yes,True
+2132841813052371053,True,True,yes,True
+2132809090539639252,True,True,yes,True
+2132789724767236225,True,True,yes,True
+2132767579244765226,True,True,yes,True
+2127809964651774454,True,True,yes,True
+2131378380323115236,True,True,yes,True
+2132844987268112512,True,True,yes,True
+2132834824880611738,True,True,yes,True
+2132760251355283909,True,True,yes,True
+2131711791440757201,True,True,partly (embed truncates the long post; quoted part not visible),False
+1741653676337328128,True,True,yes,True
+1741645297472692597,True,True,NO (real post is about a crypto project; Grok text and coding do not belong to it),False
+1741656429977899265,True,True,yes,True
+1741626228581314688,True,True,yes,True
+1739607150777737711,True,True,yes,True
+1736774703165931782,True,True,yes,True
+1741078145044824523,True,True,yes,True
+1740620412822966464,True,True,yes,True

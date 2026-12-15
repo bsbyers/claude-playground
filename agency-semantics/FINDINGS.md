@@ -43,7 +43,7 @@
 | Sentence-transformers (HF) | `paraphrase-multilingual-mpnet-base-v2` | ✅ | F1 |
 | Crypto-sovereignty probe (HN Algolia, OpenAlex) | 2010–2026 yearly: "self-sovereign", "sovereign individual", sovereignty AND crypto/bitcoin/blockchain, vs the AI/cloud/digital/data family | ✅ (added after review) | §11c, F13 inset |
 | Google Trends | 11 requests, monthly 2018-01 → 2026-11, US / worldwide / DE / FR / CH; via the Trends web endpoints (pytrends was refused with HTTP 429) | ✅ | §11e, T1 |
-| X / Twitter via Grok | — | ⏳ no API access here. Prompt for a Grok pull is in `social/GROK_PROMPT.md`; results go in `social/x/` and `scripts/load_social.py` reads them | social layer (pending) |
+| X / Twitter via Grok | 28 posts coded by Grok (prompt in `social/GROK_PROMPT.md`); no volume counts (Grok's X search returns at most 10 posts per query and no totals) | ⚠️ **qualitative only**: 26 posts verified (post-ID timestamp + X oEmbed text check), 1 text mismatch dropped, 1 truncated | §11f |
 
 ---
 
@@ -347,6 +347,21 @@ Trends values are 0–100 **within one request**, so only terms pulled together 
 - **The human-agency echo:** worldwide searches for "human agency" rose from 2.0–2.6 (2018–24) to 12.7 (2026), in the same request where "agentic AI" went from 0 to 65. US searches for "high agency" rose from 1.0 to 6.7 over the same years. Both coincide with the agent wave (consistent with RQ6b).
 - **Caveats:** Trends is a relative, sampled index; low values sit near Google's floor; "agency" and *Selbstbestimmung* are ambiguous plain words; *Energiesouveränität* and *Ernährungssouveränität* are at zero in German searches.
 
+## 11f. X (via Grok): what it can and cannot support
+
+**What came back:** 28 posts across 4 families × 3 languages, but 17 of them from a single day (15 Dec 2026) and 8 from 18 Dec 2023 – 1 Jan 2024; all 1,296 monthly volume cells are NA. Grok's X search returns at most 10 posts per query and no counts.
+
+**Verification** (`social/x/x_verification.csv`): every post ID decodes (X snowflake timestamp) to the date Grok gave; all 28 URLs resolve through X's public oEmbed endpoint; 26 texts match. One post's text and coding belong to a different post (the real post is about a crypto project), so it is dropped; one long post is truncated in the embed, so the quoted part could not be checked and it is set aside.
+
+**What it supports (illustration, not measurement):**
+- **Tech sovereignty on X is defined against US Big Tech:** 8 of 10 sovereign-tech posts name the US or Big Tech as the counterpart, and 8 of 10 give sovereignty to a state or the EU. This is the same picture as Swiss parliament and the German/French papers (U1). Examples: netzpolitik.org on the federal government standardising on Apple devices "contrary to the stated goal" of digital sovereignty (Dec 2023); Golem on Windows applications slowing the move to Linux (Dec 2026).
+- **Sovereignty as a customer product:** a Zeta Global / Palantir partnership post (Dec 2026) sells "Customer Data and AI Sovereignty" and "Sovereign AI Models Built on First-Party Data", the organisation/customer holder from HN (U1) in corporate form.
+- **The crypto/individual pole is alive, separately:** 3 of 6 sovereign-individual posts are crypto (a German Bitcoin explainer: Bitcoin "teaches you to be *selbstsouverän*"; a meme-coin "Sovereign Individual Movement"). None of the 10 sovereign-tech posts mention crypto, which matches HN (2–4%).
+- **"High agency" is a personal trait, also untranslated in German posts** ("high-agency Karriere"), and one English post uses it to cope with the pace of AI releases.
+- **Shares, timing and take-off months cannot be read from this sample.** A second Grok pass with dated windows would be needed (prompt: `social/GROK_PROMPT_v2.md`).
+
+**Quoting:** quote institutional accounts (media, companies, governments) by name; posts by private individuals should be paraphrased or anonymised.
+
 ## 12. Not done / partial
 
 - **GDELT news series:** blocked by HTTP 429 from the shared egress IP for ~90 minutes, then only the three English family series came through before the session ended. Missing: German / French / Swiss news slices, news rung shares (F11 news panels), headline collocations (F5 news panel) and monthly news lead–lag (F6). The puller (`pull_gdelt.py`) resumes from cache. BigQuery (the spec's fallback) needs a GCP project, which only Brandon can decide.
@@ -354,7 +369,7 @@ Trends values are 0–100 **within one request**, so only terms pulled together 
 - **arXiv cross-check:** API returned internal errors; OpenAlex covers CS preprints.
 - **Wikipedia (fr / en / it):** MediaWiki title resolution was throttled, so non-German titles were fetched as exact titles without redirect-following; *Agentivité* and *Sovranità digitale* returned no pageviews.
 - **Italian:** only via Swiss business items (alignment DE→IT computed in `swiss_alignment.csv`, not discussed).
-- **Social layer (X):** needs a pull outside this environment (Grok prompt in `social/GROK_PROMPT.md`; loader `scripts/load_social.py`). Google Trends is done (§11e).
+- **Social layer (X):** first Grok pass gave 28 posts and no volumes (§11f), enough for illustrations only. A dated second pass (`social/GROK_PROMPT_v2.md`) would allow shares by year. Google Trends is done (§11e).
 - **LLM-assisted sense classification:** done as rules plus hand audits by the analyst (samples saved), not a separate model pass.
 
 ## 13. Verification of anecdotes (§9) and events (§7)

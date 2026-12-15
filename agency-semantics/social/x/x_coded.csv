@@ -1,0 +1,29 @@
+post_id,holder,counterpart,mode,framing,agent_role,human_present,crypto_context,principal_explicit,coder_note
+2132846720140857499,NA,NA,descriptive,replacement-of-people,actor,no,no,NA,Replacement of apps by AI agents
+2132846707948105865,NA,NA,critique/scepticism,risk/security|assistance,actor,yes,no,NA,Skepticism about power of AI agents
+2132846016688718228,NA,NA,product/offer,assistance|technical-only,named-only,no,no,NA,Conference on integrating KI-Agenten
+2132844478008562156,NA,NA,descriptive,autonomy|assistance,named-only,yes,no,NA,Team of humans and KI-Agenten
+2132846388988051565,NA,NA,descriptive,oversight/control|assistance,actor,yes,no,NA,Agent IA directing work
+2132845908102406418,NA,NA,product/offer,assistance,named-only,yes,no,NA,Product offer of agent IA
+2132846302824190030,organisation/customer,US/Big Tech,product/offer,NA,NA,yes,no,NA,Customer data and AI sovereignty via partnership
+2132845926259859501,individual/user,none,product/offer,NA,NA,no,no,NA,Sovereign AI agent product
+2132819212263698603,state/nation|Europe/EU,US/Big Tech,goal/aspiration|critique/scepticism,NA,NA,yes,no,NA,Plea for digital sovereignty via competition not isolation
+2132794923011227714,state/nation,US/Big Tech,descriptive,NA,NA,no,no,NA,Windows hindering digital sovereignty
+2132841813052371053,state/nation|Europe/EU,US/Big Tech,critique/scepticism,NA,NA,yes,no,NA,France talking sovereignty but depending on US tech
+2132809090539639252,Europe/EU,US/Big Tech|dependence-generic,goal/aspiration,NA,NA,no,no,NA,Europe needs autonomous capacity
+2132789724767236225,individual/user,none,descriptive,NA,NA,yes,no,NA,SSI framework for credentials
+2132767579244765226,individual/user,none,descriptive,NA,NA,no,yes,NA,Sovereign Individual Movement in crypto/meme
+2127809964651774454,individual/user,none,goal/aspiration,NA,NA,yes,yes,NA,Bitcoin teaches being selbstsouverän
+2131378380323115236,individual/user,none,critique/scepticism,NA,NA,yes,no,NA,Ironic use of individu souverain for guru-like
+2132844987268112512,NA,NA,descriptive,NA,NA,yes,no,NA,Personal high agency in face of AI changes
+2132834824880611738,NA,NA,descriptive,NA,NA,yes,no,NA,Definition of high agency person
+2132760251355283909,NA,NA,descriptive,NA,NA,yes,no,NA,Observation on high-agency careers
+2131711791440757201,individual/user,none,descriptive,NA,NA,yes,no,NA,High agency as autonomy and responsibility
+1741653676337328128,NA,NA,descriptive,autonomy|technical-only,named-only,no,no,NA,Agentic behavior easier than models
+1741645297472692597,NA,NA,goal/aspiration,assistance|replacement-of-people,named-only,yes,no,NA,Prediction of AI Agents as employees
+1741656429977899265,state/nation,none,descriptive,NA,NA,no,yes,NA,Self sovereign country and Bitcoin mining
+1741626228581314688,individual/user,none,descriptive,NA,NA,yes,no,NA,Addressing as sovereign individual
+1739607150777737711,state/nation,US/Big Tech,critique/scepticism,NA,NA,no,no,NA,Bund contradicting digital sovereignty goal with Apple
+1736774703165931782,state/nation,none,goal/aspiration,NA,NA,no,no,NA,Party for digital sovereignty and local production
+1741078145044824523,state/nation|Europe/EU,US/Big Tech,critique/scepticism,NA,NA,no,no,NA,Souveraineté numérique in danger from US law
+1740620412822966464,Europe/EU,US/Big Tech,critique/scepticism,NA,NA,no,no,NA,US intelligence law threat to European data

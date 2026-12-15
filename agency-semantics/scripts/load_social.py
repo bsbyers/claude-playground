@@ -29,9 +29,12 @@ def x():
     for name in ("x_volume", "x_posts", "x_coded"):
         p = d / f"{name}.csv"
         if p.exists():
-            out[name] = pd.read_csv(p)
+            out[name] = pd.read_csv(p, dtype={"post_id": str})
     if "x_posts" in out and "x_coded" in out:
         m = out["x_posts"].merge(out["x_coded"], on="post_id", how="left")
+        ver = d / "x_verification.csv"  # post-ID timestamp + X oEmbed check, done once on 15 Dec 2026
+        if ver.exists():
+            m = m.merge(pd.read_csv(ver, dtype={"post_id": str}), on="post_id", how="left")
         m.to_csv(ROOT / "data/clean/x_posts_coded.csv", index=False)
     if "x_volume" in out:
         out["x_volume"].to_csv(ROOT / "data/clean/x_volume.csv", index=False)
