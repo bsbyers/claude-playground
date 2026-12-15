@@ -118,8 +118,40 @@ def main():
     doc.styles["Caption"].font.color.rgb = RGBColor(0x55, 0x55, 0x55)
     doc.styles["Caption"].font.size = Pt(9.5)
     done, cur_sec, pending_figs, num_id, in_numbered = set(), None, None, None, False
-    for line in md:
+    table_rows = []
+    for line in md + [""]:
         s = line.rstrip()
+        if s.startswith("|"):  # markdown table: collect, then emit as a Word table
+            cells = [c.strip() for c in s.strip("|").split("|")]
+            if not all(re.fullmatch(r":?-+:?", c) for c in cells):
+                table_rows.append(cells)
+            continue
+        if table_rows:
+            t = doc.add_table(rows=len(table_rows), cols=len(table_rows[0]))
+            t.style = "Light Grid Accent 1"
+            t.autofit = False
+            ncol = len(table_rows[0])
+            lens = [max(4, sum(len(r[j]) for r in table_rows if j < len(r)) / len(table_rows)) ** 0.8 for j in range(ncol)]
+            mins = [0.3 if len(table_rows[0][j]) <= 2 else 0.85 for j in range(ncol)]
+            widths = [max(m, 6.45 * l / sum(lens)) for m, l in zip(mins, lens)]
+            extra = sum(widths) - 6.45  # take the overflow from the widest column
+            widths[widths.index(max(widths))] -= extra
+            for j, col in enumerate(t.columns):
+                col.width = Inches(widths[j])
+            grid = t._tbl.tblGrid
+            for j, gc in enumerate(grid.findall(qn("w:gridCol"))):
+                gc.set(qn("w:w"), str(int(widths[j] * 1440)))
+            lay = OxmlElement("w:tblLayout"); lay.set(qn("w:type"), "fixed"); t._tbl.tblPr.append(lay)
+            for i, row in enumerate(table_rows):
+                for j, c in enumerate(row[:len(table_rows[0])]):
+                    cell = t.cell(i, j); cell.text = ""; cell.width = Inches(widths[j])
+                    inline(cell.paragraphs[0], c)
+                    for r_ in cell.paragraphs[0].runs:
+                        r_.font.size = Pt(9)
+                        if i == 0:
+                            r_.bold = True
+            doc.add_paragraph()
+            table_rows = []
         is_num = bool(re.match(r"^\d+\. ", s))
         if not is_num:
             in_numbered = False
