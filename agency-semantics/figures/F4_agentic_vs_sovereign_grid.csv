@@ -1,0 +1,126 @@
+column,lang,series,year,value
+"Papers (OpenAlex), per 10k",en,agent,2016,0.6200048136052112
+"Papers (OpenAlex), per 10k",en,agent,2017,0.8095745482979559
+"Papers (OpenAlex), per 10k",en,agent,2018,0.9213752508127534
+"Papers (OpenAlex), per 10k",en,agent,2019,1.0771732175493336
+"Papers (OpenAlex), per 10k",en,agent,2020,1.1177318571367116
+"Papers (OpenAlex), per 10k",en,agent,2021,1.2837819986831296
+"Papers (OpenAlex), per 10k",en,agent,2022,1.3828242726120257
+"Papers (OpenAlex), per 10k",en,agent,2023,1.722132739247682
+"Papers (OpenAlex), per 10k",en,agent,2024,2.7477836064332717
+"Papers (OpenAlex), per 10k",en,agent,2025,10.822575944090817
+"Papers (OpenAlex), per 10k",en,agent,2026,40.1242557597722
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2016,0.0405028270194359
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2017,0.0420558206908029
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2018,0.11644552932862602
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2019,0.12212537116164418
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2020,0.2586174161546568
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2021,0.3680773562657924
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2022,0.6017846371552334
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2023,0.9326714695436432
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2024,1.358704223759309
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2025,3.2144697375884257
+"Papers (OpenAlex), per 10k",en,sovereign-tech,2026,6.3512322357189435
+"Papers (OpenAlex), per 10k",de,agent,2016,0.06013319502698477
+"Papers (OpenAlex), per 10k",de,agent,2017,0.03502258957027282
+"Papers (OpenAlex), per 10k",de,agent,2018,0.03673917755677121
+"Papers (OpenAlex), per 10k",de,agent,2019,0.07438981752177762
+"Papers (OpenAlex), per 10k",de,agent,2020,0.03534230792339201
+"Papers (OpenAlex), per 10k",de,agent,2021,0.07927322309070442
+"Papers (OpenAlex), per 10k",de,agent,2022,0.1302496016533016
+"Papers (OpenAlex), per 10k",de,agent,2023,0.2943093190943682
+"Papers (OpenAlex), per 10k",de,agent,2024,0.2954870682195216
+"Papers (OpenAlex), per 10k",de,agent,2025,2.7445661586998753
+"Papers (OpenAlex), per 10k",de,agent,2026,17.924941588785046
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2016,0.8418647303777868
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2017,0.4202710748432739
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2018,0.6613051960218819
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2019,0.7067032664568874
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2020,1.9438269357865607
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2021,2.3385600811757805
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2022,3.2996565752169738
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2023,1.555634972355946
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2024,1.899559724268353
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2025,3.1975528062522813
+"Papers (OpenAlex), per 10k",de,sovereign-tech,2026,12.120327102803738
+"Papers (OpenAlex), per 10k",fr,agent,2017,0.03050547573289405
+"Papers (OpenAlex), per 10k",fr,agent,2018,0.1371826793149097
+"Papers (OpenAlex), per 10k",fr,agent,2019,0.07003536786076969
+"Papers (OpenAlex), per 10k",fr,agent,2020,0.10737140484746102
+"Papers (OpenAlex), per 10k",fr,agent,2021,0.19399921624316635
+"Papers (OpenAlex), per 10k",fr,agent,2022,0.27581424304751095
+"Papers (OpenAlex), per 10k",fr,agent,2023,0.1834222931455089
+"Papers (OpenAlex), per 10k",fr,agent,2024,1.0404990611860745
+"Papers (OpenAlex), per 10k",fr,agent,2025,1.0086613309944084
+"Papers (OpenAlex), per 10k",fr,agent,2026,7.20058217472902
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2016,0.2146771715362605
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2017,0.42707666026051677
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2018,0.37725236811600166
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2019,0.5252652589557727
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2020,1.3600377947345061
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2021,1.2027951407076314
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2022,1.4578752846797007
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2023,1.192244905445808
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2024,1.4661577680349231
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2025,2.6751452691590836
+"Papers (OpenAlex), per 10k",fr,sovereign-tech,2026,7.353786050787084
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2016,1.3745965660152022
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2017,1.818262482917424
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2018,1.2707901264690333
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2019,1.2149463984832354
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2020,1.1434358614155737
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2021,1.3236863075240977
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2022,1.865926231168477
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2023,12.8823335007028
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2024,41.13266946204574
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2025,244.284275373598
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,agent,2026,537.7622509644075
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2016,0.6468689722424481
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2017,0.4363829959001817
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2018,0.5083160505876134
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2019,0.4156395573758436
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2020,1.5518058119211358
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2021,1.5643565452557517
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2022,1.843445192238736
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2023,1.5562550537761772
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2024,2.8385826581880527
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2025,10.496891453652236
+"Online: HN comments (EN, per 100k) · Wikipedia daily views (DE, FR)",en,sovereign-tech,2026,19.77810761268352
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2016,1.413760603204524
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2017,2.967359050445104
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2018,1.5754233950374164
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2019,1.8511662347278783
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2020,0.9227929867733006
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2021,3.587443946188341
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2022,3.348961821835231
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2023,9.46704067321178
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2024,9.268136784915308
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2025,6.9696124895455815
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,'AI',2026,13.924410343847685
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2017,0.4239084357778719
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2019,1.1106997408367272
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2020,0.6151953245155337
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2021,0.5979073243647235
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2022,0.6697923643670461
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2024,0.9587727708533076
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2025,5.854474491218288
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",de,digital sov.,2026,6.820119352088661
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2016,1.413760603204524
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2017,2.967359050445104
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2018,1.9692792437967703
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2019,2.2213994816734544
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2020,0.9227929867733006
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2021,4.185351270553065
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2022,4.688546550569324
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2023,11.220196353436185
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2024,13.422818791946307
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2025,12.266517981600222
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,'AI',2026,23.870417732310315
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2017,0.8478168715557439
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2019,1.1106997408367272
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2020,0.9227929867733006
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2021,0.2989536621823617
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2022,0.6697923643670461
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2024,0.6391818472355385
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2025,5.854474491218288
+"Swiss parliament items, per 1,000 (AI vs digital sovereignty)",fr,digital sov.,2026,7.956805910770106

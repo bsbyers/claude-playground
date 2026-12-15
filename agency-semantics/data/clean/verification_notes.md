@@ -28,3 +28,14 @@
 | Swiss Federal Council digital-sovereignty report | VERIFIED (secondary) | Nov 2025; defines digital sovereignty as the state's "capacity to act" in digital space — i.e. *Handlungsfähigkeit* | https://www.deza.eda.admin.ch/en/newnsb/2VPWG78YrVs4eAVeiklQx |
 | Apertus (Swiss open LLM) | VERIFIED (secondary) | Sep 2025, 8B/70B, Apache 2.0 | https://www.swissinfo.ch/eng/swiss-ai/switzerlands-uphill-climb-to-ai-sovereignty/90288140 |
 | "Agency will be abundant" reel (Oct 2026) | UNVERIFIED (private chat) | | — |
+| Warren & Brandeis, "The Right to Privacy" | VERIFIED | Harvard Law Review 4, 15 Dec 1890; "right to be let alone" borrowed from Cooley's *Torts* (1879) | https://en.wikipedia.org/wiki/The_Right_to_Privacy_(article) ; https://journals.librarypublishing.arizona.edu/arizlrev/article/9025/galley/8248/download |
+| "Sustained yield" = English rendering of *nachhaltiger Ertrag* | VERIFIED | Grober (WZB 2007): doctrine of international forestry for ~2 centuries; Schmithüsen (FAO Unasylva) on Carlowitz | https://hdl.handle.net/10419/50254 ; https://fao.org/4/i3364e/i3364e01.pdf |
+| Brundtland *Our Common Future* 1987 | VERIFIED (standard; not re-searched) | | https://en.wikipedia.org/wiki/Our_Common_Future |
+| EU AI Act in force | VERIFIED | 1 Aug 2024 (Reg. (EU) 2024/1689) | https://www.wsgr.com/en/insights/2026-year-in-preview-european-digital-regulatory-developments-for-companies-to-watch-out-for.html |
+| Schrems II | PARTLY VERIFIED | CJEU C-311/18, 2020, invalidated Privacy Shield; exact day (16 Jul 2020) not confirmed by search | https://www.americanbar.org/groups/antitrust_law/resources/newsletters/ai-chatbots-meet-european-privacy-enforcement/ |
+| AI Continent Action Plan | VERIFIED | 9 Apr 2025 | https://digital-strategy.ec.europa.eu/en/factpages/ai-continent-action-plan |
+| EuroStack | VERIFIED | Bertelsmann Stiftung report, Feb 2025 (Bria, Timmers, Gernone) — a think-tank proposal, not EU policy | https://commission.europa.eu/topics/competitiveness/ai%2Dcontinent_en (context) |
+| Bellanger, *La souveraineté numérique* (2014) | UNVERIFIED by search (widely cited as Stock, 2014) | | — |
+| DeepSeek-R1 | UNVERIFIED exact date | release ~20 Jan 2025; market shock 27 Jan 2025 | https://ai-regulation.com/?p=7228 |
+| "Greenwashing" coined by Jay Westerveld (1986) | UNVERIFIED | | — |
+| Stargate announcement 21 Jan 2025 | PARTLY VERIFIED (January 2025) | | https://openai.com/global-affairs/openai-for-countries/ |

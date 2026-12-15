@@ -1,0 +1,43 @@
+panel,term,year,rate
+Hacker News comments,agentic,2017,0.07273049931669696
+Hacker News comments,agentic,2018,0.07261657865537334
+Hacker News comments,agentic,2019,0.06394454728859134
+Hacker News comments,agentic,2020,0.1633479802022248
+Hacker News comments,agentic,2021,0.2647372615048195
+Hacker News comments,agentic,2022,0.2697724671568882
+Hacker News comments,agentic,2023,2.1182360454175746
+Hacker News comments,agentic,2024,13.523436248914777
+Hacker News comments,agentic,2025,123.67293435712328
+Hacker News comments,agentic,2026,293.1430199911718
+Hacker News comments,high agency,2017,0.03636524965834848
+Hacker News comments,high agency,2018,0.10892486798306
+Hacker News comments,high agency,2019,0.09591682093288699
+Hacker News comments,high agency,2020,0.1633479802022248
+Hacker News comments,high agency,2021,0.14440214263899248
+Hacker News comments,high agency,2022,0.15736727250818477
+Hacker News comments,high agency,2023,0.2161465352466913
+Hacker News comments,high agency,2024,0.9908260221977164
+Hacker News comments,high agency,2025,2.6499505385445596
+Hacker News comments,high agency,2026,2.8768156527539666
+English papers (OpenAlex),agentic,2016,0.5639239761936845
+English papers (OpenAlex),agentic,2017,0.7134469581475492
+English papers (OpenAlex),agentic,2018,0.7714516318021474
+English papers (OpenAlex),agentic,2019,0.8397834511340028
+English papers (OpenAlex),agentic,2020,0.8616375377250272
+English papers (OpenAlex),agentic,2021,0.9349421349050964
+English papers (OpenAlex),agentic,2022,0.979500526433518
+English papers (OpenAlex),agentic,2023,1.1348505751995557
+English papers (OpenAlex),agentic,2024,1.521094496418418
+English papers (OpenAlex),agentic,2025,6.1988066663774175
+English papers (OpenAlex),agentic,2026,25.966078701868096
+English papers (OpenAlex),high agency,2016,0.0249248166273451
+English papers (OpenAlex),high agency,2017,0.0285378783259019
+English papers (OpenAlex),high agency,2018,0.0436670734982347
+English papers (OpenAlex),high agency,2019,0.0466546361741112
+English papers (OpenAlex),high agency,2020,0.0428926446305284
+English papers (OpenAlex),high agency,2021,0.0423224834730702
+English papers (OpenAlex),high agency,2022,0.0371313925053229
+English papers (OpenAlex),high agency,2023,0.0373068587817457
+English papers (OpenAlex),high agency,2024,0.0549089411149505
+English papers (OpenAlex),high agency,2025,0.0707288907778077
+English papers (OpenAlex),high agency,2026,0.0794620826602267

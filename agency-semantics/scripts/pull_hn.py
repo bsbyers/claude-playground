@@ -17,7 +17,7 @@ from common import get, write_tidy  # noqa: E402
 BASE = "https://hn.algolia.com/api/v1/search"
 TERMS = {
     "agentic": ['"agentic"'], "AI agent(s)": ['"AI agent"', '"AI agents"'], "agentic AI": ['"agentic AI"'],
-    "high agency": ['"high agency"', '"high-agency"'], "human agency": ['"human agency"'],
+    "high agency": ['"high agency"'], "human agency": ['"human agency"'],
     "sovereign AI": ['"sovereign AI"'], "sovereign cloud": ['"sovereign cloud"'],
     "digital sovereignty": ['"digital sovereignty"'], "data sovereignty": ['"data sovereignty"'],
     "tech sovereignty": ['"tech sovereignty"', '"technological sovereignty"'],

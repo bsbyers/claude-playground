@@ -1,0 +1,41 @@
+year,subset,count
+2019,all,3
+2019,with AI,0
+2019,with agent(s),0
+2019,with agentic,0
+2019,with LLM,0
+2020,all,6
+2020,with AI,0
+2020,with agent(s),0
+2020,with agentic,0
+2020,with LLM,0
+2021,all,6
+2021,with AI,0
+2021,with agent(s),0
+2021,with agentic,0
+2021,with LLM,0
+2022,all,7
+2022,with AI,0
+2022,with agent(s),0
+2022,with agentic,0
+2022,with LLM,0
+2023,all,10
+2023,with AI,1
+2023,with agent(s),0
+2023,with agentic,1
+2023,with LLM,0
+2024,all,37
+2024,with AI,3
+2024,with agent(s),0
+2024,with agentic,0
+2024,with LLM,0
+2025,all,103
+2025,with AI,42
+2025,with agent(s),7
+2025,with agentic,5
+2025,with LLM,16
+2026,all,128
+2026,with AI,65
+2026,with agent(s),25
+2026,with agentic,7
+2026,with LLM,22

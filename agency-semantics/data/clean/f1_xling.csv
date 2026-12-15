@@ -1,0 +1,37 @@
+concept,a,b,la,lb,cos,same_origin
+AI agent,agentic AI,KI-Agent,en,de,0.9390051364898682,True
+AI agent,agentic AI,IA agentique,en,fr,0.9152556657791138,True
+AI agent,KI-Agent,IA agentique,de,fr,0.9178142547607422,True
+autonomy,autonomy,Autonomie,en,de,0.973187267780304,True
+autonomy,autonomy,autonomie,en,fr,0.9711194634437561,True
+autonomy,Autonomie,autonomie,de,fr,0.9723504781723022,True
+capacity,agency (human),Handlungsfähigkeit,en,de,0.5455447435379028,False
+capacity,agency (human),pouvoir d'agir,en,fr,0.5881121754646301,False
+capacity,agency (human),agentivité,en,fr,0.900231122970581,True
+capacity,Handlungsfähigkeit,pouvoir d'agir,de,fr,0.9682738184928894,True
+capacity,Handlungsfähigkeit,agentivité,de,fr,0.603397011756897,False
+choice,freedom of choice,Entscheidungsfreiheit,en,de,0.9175957441329956,True
+choice,freedom of choice,libre arbitre,en,fr,0.7987706065177917,True
+choice,Entscheidungsfreiheit,libre arbitre,de,fr,0.8589768409729004,True
+co-determination,co-determination,Mitbestimmung,en,de,0.9393116235733032,True
+co-determination,co-determination,cogestion,en,fr,0.9664694666862488,True
+co-determination,Mitbestimmung,cogestion,de,fr,0.9411493539810181,True
+digital sovereignty,digital sovereignty,digitale Souveränität,en,de,0.9298360347747803,True
+digital sovereignty,digital sovereignty,souveraineté numérique,en,fr,0.9530187249183655,True
+digital sovereignty,digitale Souveränität,souveraineté numérique,de,fr,0.9633932709693909,True
+empowerment,empowerment,Ermächtigung,en,de,0.6437921524047852,True
+empowerment,empowerment,autonomisation,en,fr,0.9125319719314575,True
+empowerment,Ermächtigung,autonomisation,de,fr,0.7008236646652222,True
+maturity,Mündigkeit,emancipation,de,en,0.7020583152770996,True
+maturity,Mündigkeit,émancipation,de,fr,0.720327615737915,True
+maturity,emancipation,émancipation,en,fr,0.9729719161987305,True
+power to decide,decision-making power,Entscheidungsgewalt,en,de,0.9692546129226685,True
+power to decide,decision-making power,pouvoir de décision,en,fr,0.9813135862350464,True
+power to decide,Entscheidungsgewalt,pouvoir de décision,de,fr,0.9784953594207764,True
+responsibility,Eigenverantwortung,ownership,de,en,0.9008980989456177,True
+self-determination,self-determination,Selbstbestimmung,en,de,0.9702150821685791,True
+self-determination,self-determination,autodétermination,en,fr,0.9789734482765198,True
+self-determination,Selbstbestimmung,autodétermination,de,fr,0.9779279828071594,True
+sovereignty,sovereignty,Souveränität,en,de,0.9656870365142822,True
+sovereignty,sovereignty,souveraineté,en,fr,0.9715937376022339,True
+sovereignty,Souveränität,souveraineté,de,fr,0.9827378392219543,True

@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentic+AI",language:en&per_page=200&sample=200&seed=7&select=id,abstract_inverted_index,title&mailto=research-client%40example.org

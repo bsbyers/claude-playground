@@ -1,0 +1,630 @@
+source,lang,country,term,period,count,total,rate
+swiss_business,de,CH,Selbstbestimmung,1990,0,15,0.0
+swiss_business,de,CH,Selbstbestimmung,1991,0,31,0.0
+swiss_business,de,CH,Selbstbestimmung,1992,0,179,0.0
+swiss_business,de,CH,Selbstbestimmung,1993,2,514,3.8910505836575875
+swiss_business,de,CH,Selbstbestimmung,1994,1,745,1.3422818791946307
+swiss_business,de,CH,Selbstbestimmung,1995,2,839,2.3837902264600714
+swiss_business,de,CH,Selbstbestimmung,1996,2,1093,1.8298261665141813
+swiss_business,de,CH,Selbstbestimmung,1997,1,1090,0.9174311926605505
+swiss_business,de,CH,Selbstbestimmung,1998,1,1087,0.9199632014719411
+swiss_business,de,CH,Selbstbestimmung,1999,4,1108,3.6101083032490977
+swiss_business,de,CH,Selbstbestimmung,2000,5,1376,3.633720930232558
+swiss_business,de,CH,Selbstbestimmung,2001,3,1434,2.092050209205021
+swiss_business,de,CH,Selbstbestimmung,2002,1,1432,0.6983240223463687
+swiss_business,de,CH,Selbstbestimmung,2003,5,1322,3.7821482602118004
+swiss_business,de,CH,Selbstbestimmung,2004,8,1516,5.277044854881266
+swiss_business,de,CH,Selbstbestimmung,2005,3,1622,1.8495684340320593
+swiss_business,de,CH,Selbstbestimmung,2006,8,1644,4.866180048661801
+swiss_business,de,CH,Selbstbestimmung,2007,5,1700,2.941176470588235
+swiss_business,de,CH,Selbstbestimmung,2008,9,1959,4.594180704441042
+swiss_business,de,CH,Selbstbestimmung,2009,1,2488,0.40192926045016075
+swiss_business,de,CH,Selbstbestimmung,2010,8,2275,3.5164835164835164
+swiss_business,de,CH,Selbstbestimmung,2011,10,2139,4.675081813931744
+swiss_business,de,CH,Selbstbestimmung,2012,10,2271,4.4033465433729635
+swiss_business,de,CH,Selbstbestimmung,2013,8,2335,3.426124197002141
+swiss_business,de,CH,Selbstbestimmung,2014,3,2347,1.2782275244993608
+swiss_business,de,CH,Selbstbestimmung,2015,7,2299,3.044802087864289
+swiss_business,de,CH,Selbstbestimmung,2016,8,2122,3.770028275212064
+swiss_business,de,CH,Selbstbestimmung,2017,10,2359,4.23908435777872
+swiss_business,de,CH,Selbstbestimmung,2018,12,2539,4.726270185112249
+swiss_business,de,CH,Selbstbestimmung,2019,11,2701,4.072565716401333
+swiss_business,de,CH,Selbstbestimmung,2020,12,3251,3.6911719470932023
+swiss_business,de,CH,Selbstbestimmung,2021,9,3345,2.690582959641256
+swiss_business,de,CH,Selbstbestimmung,2022,16,2986,5.358338914936369
+swiss_business,de,CH,Selbstbestimmung,2023,18,2852,6.311360448807854
+swiss_business,de,CH,Selbstbestimmung,2024,18,3129,5.752636625119846
+swiss_business,de,CH,Selbstbestimmung,2025,20,3587,5.575689991636465
+swiss_business,de,CH,Selbstbestimmung,2026,18,3519,5.115089514066496
+swiss_business,de,CH,Souveränität,1990,0,15,0.0
+swiss_business,de,CH,Souveränität,1991,0,31,0.0
+swiss_business,de,CH,Souveränität,1992,0,179,0.0
+swiss_business,de,CH,Souveränität,1993,3,514,5.836575875486381
+swiss_business,de,CH,Souveränität,1994,2,745,2.6845637583892614
+swiss_business,de,CH,Souveränität,1995,0,839,0.0
+swiss_business,de,CH,Souveränität,1996,3,1093,2.7447392497712717
+swiss_business,de,CH,Souveränität,1997,2,1090,1.834862385321101
+swiss_business,de,CH,Souveränität,1998,7,1087,6.439742410303588
+swiss_business,de,CH,Souveränität,1999,1,1108,0.9025270758122744
+swiss_business,de,CH,Souveränität,2000,5,1376,3.633720930232558
+swiss_business,de,CH,Souveränität,2001,3,1434,2.092050209205021
+swiss_business,de,CH,Souveränität,2002,0,1432,0.0
+swiss_business,de,CH,Souveränität,2003,3,1322,2.26928895612708
+swiss_business,de,CH,Souveränität,2004,7,1516,4.617414248021109
+swiss_business,de,CH,Souveränität,2005,11,1622,6.781750924784217
+swiss_business,de,CH,Souveränität,2006,12,1644,7.299270072992701
+swiss_business,de,CH,Souveränität,2007,12,1700,7.058823529411765
+swiss_business,de,CH,Souveränität,2008,17,1959,8.677896886166412
+swiss_business,de,CH,Souveränität,2009,27,2488,10.852090032154342
+swiss_business,de,CH,Souveränität,2010,23,2275,10.109890109890111
+swiss_business,de,CH,Souveränität,2011,18,2139,8.415147265077138
+swiss_business,de,CH,Souveränität,2012,12,2271,5.284015852047556
+swiss_business,de,CH,Souveränität,2013,14,2335,5.995717344753747
+swiss_business,de,CH,Souveränität,2014,9,2347,3.8346825734980827
+swiss_business,de,CH,Souveränität,2015,4,2299,1.7398869073510221
+swiss_business,de,CH,Souveränität,2016,11,2122,5.183788878416588
+swiss_business,de,CH,Souveränität,2017,14,2359,5.934718100890208
+swiss_business,de,CH,Souveränität,2018,20,2539,7.877116975187082
+swiss_business,de,CH,Souveränität,2019,15,2701,5.553498704183635
+swiss_business,de,CH,Souveränität,2020,17,3251,5.229160258382036
+swiss_business,de,CH,Souveränität,2021,19,3345,5.680119581464873
+swiss_business,de,CH,Souveränität,2022,29,2986,9.71198928332217
+swiss_business,de,CH,Souveränität,2023,19,2852,6.661991584852735
+swiss_business,de,CH,Souveränität,2024,30,3129,9.587727708533079
+swiss_business,de,CH,Souveränität,2025,71,3587,19.793699470309452
+swiss_business,de,CH,Souveränität,2026,53,3519,15.061096902529128
+swiss_business,de,CH,Mündigkeit,1990,0,15,0.0
+swiss_business,de,CH,Mündigkeit,1991,0,31,0.0
+swiss_business,de,CH,Mündigkeit,1992,0,179,0.0
+swiss_business,de,CH,Mündigkeit,1993,1,514,1.9455252918287937
+swiss_business,de,CH,Mündigkeit,1994,2,745,2.6845637583892614
+swiss_business,de,CH,Mündigkeit,1995,1,839,1.1918951132300357
+swiss_business,de,CH,Mündigkeit,1996,0,1093,0.0
+swiss_business,de,CH,Mündigkeit,1997,1,1090,0.9174311926605505
+swiss_business,de,CH,Mündigkeit,1998,3,1087,2.7598896044158234
+swiss_business,de,CH,Mündigkeit,1999,2,1108,1.8050541516245489
+swiss_business,de,CH,Mündigkeit,2000,7,1376,5.087209302325582
+swiss_business,de,CH,Mündigkeit,2001,1,1434,0.6973500697350069
+swiss_business,de,CH,Mündigkeit,2002,1,1432,0.6983240223463687
+swiss_business,de,CH,Mündigkeit,2003,0,1322,0.0
+swiss_business,de,CH,Mündigkeit,2004,3,1516,1.978891820580475
+swiss_business,de,CH,Mündigkeit,2005,1,1622,0.6165228113440198
+swiss_business,de,CH,Mündigkeit,2006,1,1644,0.6082725060827251
+swiss_business,de,CH,Mündigkeit,2007,2,1700,1.176470588235294
+swiss_business,de,CH,Mündigkeit,2008,4,1959,2.0418580908626853
+swiss_business,de,CH,Mündigkeit,2009,1,2488,0.40192926045016075
+swiss_business,de,CH,Mündigkeit,2010,1,2275,0.43956043956043955
+swiss_business,de,CH,Mündigkeit,2011,2,2139,0.9350163627863488
+swiss_business,de,CH,Mündigkeit,2012,1,2271,0.44033465433729635
+swiss_business,de,CH,Mündigkeit,2013,1,2335,0.4282655246252676
+swiss_business,de,CH,Mündigkeit,2014,2,2347,0.8521516829995739
+swiss_business,de,CH,Mündigkeit,2015,2,2299,0.8699434536755111
+swiss_business,de,CH,Mündigkeit,2016,2,2122,0.942507068803016
+swiss_business,de,CH,Mündigkeit,2017,0,2359,0.0
+swiss_business,de,CH,Mündigkeit,2018,2,2539,0.7877116975187082
+swiss_business,de,CH,Mündigkeit,2019,2,2701,0.7404664938911515
+swiss_business,de,CH,Mündigkeit,2020,3,3251,0.9227929867733006
+swiss_business,de,CH,Mündigkeit,2021,0,3345,0.0
+swiss_business,de,CH,Mündigkeit,2022,1,2986,0.3348961821835231
+swiss_business,de,CH,Mündigkeit,2023,0,2852,0.0
+swiss_business,de,CH,Mündigkeit,2024,0,3129,0.0
+swiss_business,de,CH,Mündigkeit,2025,1,3587,0.2787844995818233
+swiss_business,de,CH,Mündigkeit,2026,1,3519,0.2841716396703609
+swiss_business,de,CH,Eigenverantwortung,1990,0,15,0.0
+swiss_business,de,CH,Eigenverantwortung,1991,0,31,0.0
+swiss_business,de,CH,Eigenverantwortung,1992,0,179,0.0
+swiss_business,de,CH,Eigenverantwortung,1993,2,514,3.8910505836575875
+swiss_business,de,CH,Eigenverantwortung,1994,4,745,5.369127516778523
+swiss_business,de,CH,Eigenverantwortung,1995,2,839,2.3837902264600714
+swiss_business,de,CH,Eigenverantwortung,1996,3,1093,2.7447392497712717
+swiss_business,de,CH,Eigenverantwortung,1997,1,1090,0.9174311926605505
+swiss_business,de,CH,Eigenverantwortung,1998,4,1087,3.6798528058877644
+swiss_business,de,CH,Eigenverantwortung,1999,6,1108,5.415162454873646
+swiss_business,de,CH,Eigenverantwortung,2000,8,1376,5.813953488372093
+swiss_business,de,CH,Eigenverantwortung,2001,10,1434,6.97350069735007
+swiss_business,de,CH,Eigenverantwortung,2002,4,1432,2.793296089385475
+swiss_business,de,CH,Eigenverantwortung,2003,7,1322,5.29500756429652
+swiss_business,de,CH,Eigenverantwortung,2004,14,1516,9.234828496042217
+swiss_business,de,CH,Eigenverantwortung,2005,9,1622,5.548705302096177
+swiss_business,de,CH,Eigenverantwortung,2006,7,1644,4.257907542579075
+swiss_business,de,CH,Eigenverantwortung,2007,10,1700,5.88235294117647
+swiss_business,de,CH,Eigenverantwortung,2008,9,1959,4.594180704441042
+swiss_business,de,CH,Eigenverantwortung,2009,14,2488,5.627009646302251
+swiss_business,de,CH,Eigenverantwortung,2010,8,2275,3.5164835164835164
+swiss_business,de,CH,Eigenverantwortung,2011,10,2139,4.675081813931744
+swiss_business,de,CH,Eigenverantwortung,2012,16,2271,7.045354469396742
+swiss_business,de,CH,Eigenverantwortung,2013,8,2335,3.426124197002141
+swiss_business,de,CH,Eigenverantwortung,2014,12,2347,5.112910097997443
+swiss_business,de,CH,Eigenverantwortung,2015,20,2299,8.699434536755112
+swiss_business,de,CH,Eigenverantwortung,2016,15,2122,7.0688030160226205
+swiss_business,de,CH,Eigenverantwortung,2017,16,2359,6.782534972445951
+swiss_business,de,CH,Eigenverantwortung,2018,11,2539,4.332414336352895
+swiss_business,de,CH,Eigenverantwortung,2019,14,2701,5.18326545723806
+swiss_business,de,CH,Eigenverantwortung,2020,13,3251,3.998769609350969
+swiss_business,de,CH,Eigenverantwortung,2021,16,3345,4.783258594917788
+swiss_business,de,CH,Eigenverantwortung,2022,18,2986,6.028131279303416
+swiss_business,de,CH,Eigenverantwortung,2023,9,2852,3.155680224403927
+swiss_business,de,CH,Eigenverantwortung,2024,9,3129,2.876318312559923
+swiss_business,de,CH,Eigenverantwortung,2025,19,3587,5.296905492054642
+swiss_business,de,CH,Eigenverantwortung,2026,32,3519,9.093492469451549
+swiss_business,de,CH,Entscheidungsfreiheit,1990,0,15,0.0
+swiss_business,de,CH,Entscheidungsfreiheit,1991,0,31,0.0
+swiss_business,de,CH,Entscheidungsfreiheit,1992,0,179,0.0
+swiss_business,de,CH,Entscheidungsfreiheit,1993,0,514,0.0
+swiss_business,de,CH,Entscheidungsfreiheit,1994,0,745,0.0
+swiss_business,de,CH,Entscheidungsfreiheit,1995,1,839,1.1918951132300357
+swiss_business,de,CH,Entscheidungsfreiheit,1996,3,1093,2.7447392497712717
+swiss_business,de,CH,Entscheidungsfreiheit,1997,6,1090,5.5045871559633035
+swiss_business,de,CH,Entscheidungsfreiheit,1998,3,1087,2.7598896044158234
+swiss_business,de,CH,Entscheidungsfreiheit,1999,4,1108,3.6101083032490977
+swiss_business,de,CH,Entscheidungsfreiheit,2000,2,1376,1.4534883720930232
+swiss_business,de,CH,Entscheidungsfreiheit,2001,2,1434,1.3947001394700138
+swiss_business,de,CH,Entscheidungsfreiheit,2002,4,1432,2.793296089385475
+swiss_business,de,CH,Entscheidungsfreiheit,2003,5,1322,3.7821482602118004
+swiss_business,de,CH,Entscheidungsfreiheit,2004,3,1516,1.978891820580475
+swiss_business,de,CH,Entscheidungsfreiheit,2005,2,1622,1.2330456226880395
+swiss_business,de,CH,Entscheidungsfreiheit,2006,7,1644,4.257907542579075
+swiss_business,de,CH,Entscheidungsfreiheit,2007,7,1700,4.11764705882353
+swiss_business,de,CH,Entscheidungsfreiheit,2008,8,1959,4.083716181725371
+swiss_business,de,CH,Entscheidungsfreiheit,2009,10,2488,4.019292604501607
+swiss_business,de,CH,Entscheidungsfreiheit,2010,8,2275,3.5164835164835164
+swiss_business,de,CH,Entscheidungsfreiheit,2011,5,2139,2.337540906965872
+swiss_business,de,CH,Entscheidungsfreiheit,2012,2,2271,0.8806693086745927
+swiss_business,de,CH,Entscheidungsfreiheit,2013,6,2335,2.569593147751606
+swiss_business,de,CH,Entscheidungsfreiheit,2014,7,2347,2.982530890498509
+swiss_business,de,CH,Entscheidungsfreiheit,2015,7,2299,3.044802087864289
+swiss_business,de,CH,Entscheidungsfreiheit,2016,11,2122,5.183788878416588
+swiss_business,de,CH,Entscheidungsfreiheit,2017,4,2359,1.6956337431114878
+swiss_business,de,CH,Entscheidungsfreiheit,2018,4,2539,1.5754233950374164
+swiss_business,de,CH,Entscheidungsfreiheit,2019,7,2701,2.59163272861903
+swiss_business,de,CH,Entscheidungsfreiheit,2020,7,3251,2.1531836358043677
+swiss_business,de,CH,Entscheidungsfreiheit,2021,10,3345,2.9895366218236172
+swiss_business,de,CH,Entscheidungsfreiheit,2022,5,2986,1.6744809109176155
+swiss_business,de,CH,Entscheidungsfreiheit,2023,9,2852,3.155680224403927
+swiss_business,de,CH,Entscheidungsfreiheit,2024,4,3129,1.278363694471077
+swiss_business,de,CH,Entscheidungsfreiheit,2025,13,3587,3.6241984945637022
+swiss_business,de,CH,Entscheidungsfreiheit,2026,16,3519,4.5467462347257745
+swiss_business,de,CH,Handlungsfähigkeit,1990,0,15,0.0
+swiss_business,de,CH,Handlungsfähigkeit,1991,0,31,0.0
+swiss_business,de,CH,Handlungsfähigkeit,1992,0,179,0.0
+swiss_business,de,CH,Handlungsfähigkeit,1993,6,514,11.673151750972762
+swiss_business,de,CH,Handlungsfähigkeit,1994,7,745,9.395973154362416
+swiss_business,de,CH,Handlungsfähigkeit,1995,12,839,14.302741358760429
+swiss_business,de,CH,Handlungsfähigkeit,1996,7,1093,6.404391582799634
+swiss_business,de,CH,Handlungsfähigkeit,1997,6,1090,5.5045871559633035
+swiss_business,de,CH,Handlungsfähigkeit,1998,6,1087,5.519779208831647
+swiss_business,de,CH,Handlungsfähigkeit,1999,6,1108,5.415162454873646
+swiss_business,de,CH,Handlungsfähigkeit,2000,11,1376,7.994186046511628
+swiss_business,de,CH,Handlungsfähigkeit,2001,14,1434,9.762900976290098
+swiss_business,de,CH,Handlungsfähigkeit,2002,14,1432,9.776536312849162
+swiss_business,de,CH,Handlungsfähigkeit,2003,12,1322,9.07715582450832
+swiss_business,de,CH,Handlungsfähigkeit,2004,19,1516,12.532981530343008
+swiss_business,de,CH,Handlungsfähigkeit,2005,18,1622,11.097410604192355
+swiss_business,de,CH,Handlungsfähigkeit,2006,15,1644,9.124087591240874
+swiss_business,de,CH,Handlungsfähigkeit,2007,15,1700,8.823529411764707
+swiss_business,de,CH,Handlungsfähigkeit,2008,13,1959,6.636038795303726
+swiss_business,de,CH,Handlungsfähigkeit,2009,23,2488,9.244372990353698
+swiss_business,de,CH,Handlungsfähigkeit,2010,26,2275,11.428571428571429
+swiss_business,de,CH,Handlungsfähigkeit,2011,16,2139,7.4801309022907905
+swiss_business,de,CH,Handlungsfähigkeit,2012,16,2271,7.045354469396742
+swiss_business,de,CH,Handlungsfähigkeit,2013,24,2335,10.278372591006423
+swiss_business,de,CH,Handlungsfähigkeit,2014,20,2347,8.521516829995738
+swiss_business,de,CH,Handlungsfähigkeit,2015,21,2299,9.134406263592865
+swiss_business,de,CH,Handlungsfähigkeit,2016,10,2122,4.7125353440150795
+swiss_business,de,CH,Handlungsfähigkeit,2017,20,2359,8.47816871555744
+swiss_business,de,CH,Handlungsfähigkeit,2018,26,2539,10.240252067743205
+swiss_business,de,CH,Handlungsfähigkeit,2019,20,2701,7.404664938911514
+swiss_business,de,CH,Handlungsfähigkeit,2020,29,3251,8.920332205475239
+swiss_business,de,CH,Handlungsfähigkeit,2021,34,3345,10.164424514200299
+swiss_business,de,CH,Handlungsfähigkeit,2022,25,2986,8.372404554588078
+swiss_business,de,CH,Handlungsfähigkeit,2023,15,2852,5.259467040673211
+swiss_business,de,CH,Handlungsfähigkeit,2024,30,3129,9.587727708533079
+swiss_business,de,CH,Handlungsfähigkeit,2025,51,3587,14.218009478672984
+swiss_business,de,CH,Handlungsfähigkeit,2026,62,3519,17.618641659562375
+swiss_business,de,CH,Mitbestimmung,1990,0,15,0.0
+swiss_business,de,CH,Mitbestimmung,1991,0,31,0.0
+swiss_business,de,CH,Mitbestimmung,1992,0,179,0.0
+swiss_business,de,CH,Mitbestimmung,1993,5,514,9.72762645914397
+swiss_business,de,CH,Mitbestimmung,1994,5,745,6.7114093959731544
+swiss_business,de,CH,Mitbestimmung,1995,5,839,5.959475566150179
+swiss_business,de,CH,Mitbestimmung,1996,6,1093,5.489478499542543
+swiss_business,de,CH,Mitbestimmung,1997,10,1090,9.174311926605505
+swiss_business,de,CH,Mitbestimmung,1998,2,1087,1.8399264029438822
+swiss_business,de,CH,Mitbestimmung,1999,7,1108,6.31768953068592
+swiss_business,de,CH,Mitbestimmung,2000,7,1376,5.087209302325582
+swiss_business,de,CH,Mitbestimmung,2001,13,1434,9.06555090655509
+swiss_business,de,CH,Mitbestimmung,2002,9,1432,6.284916201117319
+swiss_business,de,CH,Mitbestimmung,2003,9,1322,6.80786686838124
+swiss_business,de,CH,Mitbestimmung,2004,8,1516,5.277044854881266
+swiss_business,de,CH,Mitbestimmung,2005,7,1622,4.315659679408138
+swiss_business,de,CH,Mitbestimmung,2006,11,1644,6.690997566909975
+swiss_business,de,CH,Mitbestimmung,2007,4,1700,2.352941176470588
+swiss_business,de,CH,Mitbestimmung,2008,4,1959,2.0418580908626853
+swiss_business,de,CH,Mitbestimmung,2009,11,2488,4.421221864951769
+swiss_business,de,CH,Mitbestimmung,2010,14,2275,6.153846153846154
+swiss_business,de,CH,Mitbestimmung,2011,9,2139,4.207573632538569
+swiss_business,de,CH,Mitbestimmung,2012,12,2271,5.284015852047556
+swiss_business,de,CH,Mitbestimmung,2013,4,2335,1.7130620985010705
+swiss_business,de,CH,Mitbestimmung,2014,11,2347,4.686834256497656
+swiss_business,de,CH,Mitbestimmung,2015,4,2299,1.7398869073510221
+swiss_business,de,CH,Mitbestimmung,2016,9,2122,4.241281809613572
+swiss_business,de,CH,Mitbestimmung,2017,6,2359,2.543450614667232
+swiss_business,de,CH,Mitbestimmung,2018,18,2539,7.089405277668374
+swiss_business,de,CH,Mitbestimmung,2019,10,2701,3.702332469455757
+swiss_business,de,CH,Mitbestimmung,2020,14,3251,4.306367271608735
+swiss_business,de,CH,Mitbestimmung,2021,16,3345,4.783258594917788
+swiss_business,de,CH,Mitbestimmung,2022,10,2986,3.348961821835231
+swiss_business,de,CH,Mitbestimmung,2023,10,2852,3.506311360448808
+swiss_business,de,CH,Mitbestimmung,2024,4,3129,1.278363694471077
+swiss_business,de,CH,Mitbestimmung,2025,13,3587,3.6241984945637022
+swiss_business,de,CH,Mitbestimmung,2026,8,3519,2.2733731173628873
+swiss_business,de,CH,digitale Souveränität,1990,0,15,0.0
+swiss_business,de,CH,digitale Souveränität,1991,0,31,0.0
+swiss_business,de,CH,digitale Souveränität,1992,0,179,0.0
+swiss_business,de,CH,digitale Souveränität,1993,0,514,0.0
+swiss_business,de,CH,digitale Souveränität,1994,0,745,0.0
+swiss_business,de,CH,digitale Souveränität,1995,0,839,0.0
+swiss_business,de,CH,digitale Souveränität,1996,0,1093,0.0
+swiss_business,de,CH,digitale Souveränität,1997,0,1090,0.0
+swiss_business,de,CH,digitale Souveränität,1998,0,1087,0.0
+swiss_business,de,CH,digitale Souveränität,1999,0,1108,0.0
+swiss_business,de,CH,digitale Souveränität,2000,0,1376,0.0
+swiss_business,de,CH,digitale Souveränität,2001,0,1434,0.0
+swiss_business,de,CH,digitale Souveränität,2002,0,1432,0.0
+swiss_business,de,CH,digitale Souveränität,2003,0,1322,0.0
+swiss_business,de,CH,digitale Souveränität,2004,0,1516,0.0
+swiss_business,de,CH,digitale Souveränität,2005,0,1622,0.0
+swiss_business,de,CH,digitale Souveränität,2006,0,1644,0.0
+swiss_business,de,CH,digitale Souveränität,2007,0,1700,0.0
+swiss_business,de,CH,digitale Souveränität,2008,0,1959,0.0
+swiss_business,de,CH,digitale Souveränität,2009,0,2488,0.0
+swiss_business,de,CH,digitale Souveränität,2010,0,2275,0.0
+swiss_business,de,CH,digitale Souveränität,2011,0,2139,0.0
+swiss_business,de,CH,digitale Souveränität,2012,0,2271,0.0
+swiss_business,de,CH,digitale Souveränität,2013,0,2335,0.0
+swiss_business,de,CH,digitale Souveränität,2014,0,2347,0.0
+swiss_business,de,CH,digitale Souveränität,2015,0,2299,0.0
+swiss_business,de,CH,digitale Souveränität,2016,0,2122,0.0
+swiss_business,de,CH,digitale Souveränität,2017,1,2359,0.42390843577787196
+swiss_business,de,CH,digitale Souveränität,2018,0,2539,0.0
+swiss_business,de,CH,digitale Souveränität,2019,3,2701,1.1106997408367272
+swiss_business,de,CH,digitale Souveränität,2020,2,3251,0.6151953245155337
+swiss_business,de,CH,digitale Souveränität,2021,2,3345,0.5979073243647235
+swiss_business,de,CH,digitale Souveränität,2022,2,2986,0.6697923643670461
+swiss_business,de,CH,digitale Souveränität,2023,0,2852,0.0
+swiss_business,de,CH,digitale Souveränität,2024,3,3129,0.9587727708533077
+swiss_business,de,CH,digitale Souveränität,2025,21,3587,5.854474491218288
+swiss_business,de,CH,digitale Souveränität,2026,24,3519,6.820119352088661
+swiss_business,de,CH,künstliche Intelligenz,1990,0,15,0.0
+swiss_business,de,CH,künstliche Intelligenz,1991,0,31,0.0
+swiss_business,de,CH,künstliche Intelligenz,1992,0,179,0.0
+swiss_business,de,CH,künstliche Intelligenz,1993,0,514,0.0
+swiss_business,de,CH,künstliche Intelligenz,1994,0,745,0.0
+swiss_business,de,CH,künstliche Intelligenz,1995,0,839,0.0
+swiss_business,de,CH,künstliche Intelligenz,1996,0,1093,0.0
+swiss_business,de,CH,künstliche Intelligenz,1997,0,1090,0.0
+swiss_business,de,CH,künstliche Intelligenz,1998,0,1087,0.0
+swiss_business,de,CH,künstliche Intelligenz,1999,0,1108,0.0
+swiss_business,de,CH,künstliche Intelligenz,2000,1,1376,0.7267441860465116
+swiss_business,de,CH,künstliche Intelligenz,2001,0,1434,0.0
+swiss_business,de,CH,künstliche Intelligenz,2002,0,1432,0.0
+swiss_business,de,CH,künstliche Intelligenz,2003,0,1322,0.0
+swiss_business,de,CH,künstliche Intelligenz,2004,0,1516,0.0
+swiss_business,de,CH,künstliche Intelligenz,2005,0,1622,0.0
+swiss_business,de,CH,künstliche Intelligenz,2006,0,1644,0.0
+swiss_business,de,CH,künstliche Intelligenz,2007,0,1700,0.0
+swiss_business,de,CH,künstliche Intelligenz,2008,0,1959,0.0
+swiss_business,de,CH,künstliche Intelligenz,2009,0,2488,0.0
+swiss_business,de,CH,künstliche Intelligenz,2010,0,2275,0.0
+swiss_business,de,CH,künstliche Intelligenz,2011,0,2139,0.0
+swiss_business,de,CH,künstliche Intelligenz,2012,0,2271,0.0
+swiss_business,de,CH,künstliche Intelligenz,2013,0,2335,0.0
+swiss_business,de,CH,künstliche Intelligenz,2014,0,2347,0.0
+swiss_business,de,CH,künstliche Intelligenz,2015,3,2299,1.3049151805132666
+swiss_business,de,CH,künstliche Intelligenz,2016,3,2122,1.413760603204524
+swiss_business,de,CH,künstliche Intelligenz,2017,7,2359,2.967359050445104
+swiss_business,de,CH,künstliche Intelligenz,2018,4,2539,1.5754233950374164
+swiss_business,de,CH,künstliche Intelligenz,2019,5,2701,1.8511662347278786
+swiss_business,de,CH,künstliche Intelligenz,2020,3,3251,0.9227929867733006
+swiss_business,de,CH,künstliche Intelligenz,2021,12,3345,3.587443946188341
+swiss_business,de,CH,künstliche Intelligenz,2022,10,2986,3.348961821835231
+swiss_business,de,CH,künstliche Intelligenz,2023,27,2852,9.46704067321178
+swiss_business,de,CH,künstliche Intelligenz,2024,29,3129,9.268136784915308
+swiss_business,de,CH,künstliche Intelligenz,2025,25,3587,6.9696124895455815
+swiss_business,de,CH,künstliche Intelligenz,2026,49,3519,13.924410343847685
+swiss_business,fr,CH,autodétermination,1990,0,15,0.0
+swiss_business,fr,CH,autodétermination,1991,0,31,0.0
+swiss_business,fr,CH,autodétermination,1992,0,179,0.0
+swiss_business,fr,CH,autodétermination,1993,2,514,3.8910505836575875
+swiss_business,fr,CH,autodétermination,1994,1,745,1.3422818791946307
+swiss_business,fr,CH,autodétermination,1995,3,839,3.575685339690107
+swiss_business,fr,CH,autodétermination,1996,1,1093,0.9149130832570906
+swiss_business,fr,CH,autodétermination,1997,1,1090,0.9174311926605505
+swiss_business,fr,CH,autodétermination,1998,1,1087,0.9199632014719411
+swiss_business,fr,CH,autodétermination,1999,2,1108,1.8050541516245489
+swiss_business,fr,CH,autodétermination,2000,3,1376,2.1802325581395348
+swiss_business,fr,CH,autodétermination,2001,1,1434,0.6973500697350069
+swiss_business,fr,CH,autodétermination,2002,1,1432,0.6983240223463687
+swiss_business,fr,CH,autodétermination,2003,1,1322,0.7564296520423601
+swiss_business,fr,CH,autodétermination,2004,2,1516,1.3192612137203166
+swiss_business,fr,CH,autodétermination,2005,1,1622,0.6165228113440198
+swiss_business,fr,CH,autodétermination,2006,5,1644,3.0413625304136254
+swiss_business,fr,CH,autodétermination,2007,2,1700,1.176470588235294
+swiss_business,fr,CH,autodétermination,2008,5,1959,2.5523226135783563
+swiss_business,fr,CH,autodétermination,2009,1,2488,0.40192926045016075
+swiss_business,fr,CH,autodétermination,2010,4,2275,1.7582417582417582
+swiss_business,fr,CH,autodétermination,2011,2,2139,0.9350163627863488
+swiss_business,fr,CH,autodétermination,2012,3,2271,1.321003963011889
+swiss_business,fr,CH,autodétermination,2013,3,2335,1.284796573875803
+swiss_business,fr,CH,autodétermination,2014,2,2347,0.8521516829995739
+swiss_business,fr,CH,autodétermination,2015,3,2299,1.3049151805132666
+swiss_business,fr,CH,autodétermination,2016,4,2122,1.885014137606032
+swiss_business,fr,CH,autodétermination,2017,7,2359,2.967359050445104
+swiss_business,fr,CH,autodétermination,2018,10,2539,3.938558487593541
+swiss_business,fr,CH,autodétermination,2019,5,2701,1.8511662347278786
+swiss_business,fr,CH,autodétermination,2020,8,3251,2.460781298062135
+swiss_business,fr,CH,autodétermination,2021,6,3345,1.7937219730941705
+swiss_business,fr,CH,autodétermination,2022,10,2986,3.348961821835231
+swiss_business,fr,CH,autodétermination,2023,8,2852,2.805049088359046
+swiss_business,fr,CH,autodétermination,2024,11,3129,3.515500159795462
+swiss_business,fr,CH,autodétermination,2025,12,3587,3.3454139949818793
+swiss_business,fr,CH,autodétermination,2026,9,3519,2.557544757033248
+swiss_business,fr,CH,souveraineté,1990,0,15,0.0
+swiss_business,fr,CH,souveraineté,1991,0,31,0.0
+swiss_business,fr,CH,souveraineté,1992,0,179,0.0
+swiss_business,fr,CH,souveraineté,1993,6,514,11.673151750972762
+swiss_business,fr,CH,souveraineté,1994,6,745,8.053691275167786
+swiss_business,fr,CH,souveraineté,1995,4,839,4.767580452920143
+swiss_business,fr,CH,souveraineté,1996,5,1093,4.574565416285453
+swiss_business,fr,CH,souveraineté,1997,4,1090,3.669724770642202
+swiss_business,fr,CH,souveraineté,1998,10,1087,9.19963201471941
+swiss_business,fr,CH,souveraineté,1999,7,1108,6.31768953068592
+swiss_business,fr,CH,souveraineté,2000,8,1376,5.813953488372093
+swiss_business,fr,CH,souveraineté,2001,12,1434,8.368200836820083
+swiss_business,fr,CH,souveraineté,2002,7,1432,4.888268156424581
+swiss_business,fr,CH,souveraineté,2003,11,1322,8.32072617246596
+swiss_business,fr,CH,souveraineté,2004,12,1516,7.9155672823219
+swiss_business,fr,CH,souveraineté,2005,17,1622,10.480887792848335
+swiss_business,fr,CH,souveraineté,2006,22,1644,13.38199513381995
+swiss_business,fr,CH,souveraineté,2007,17,1700,10.0
+swiss_business,fr,CH,souveraineté,2008,28,1959,14.293006636038795
+swiss_business,fr,CH,souveraineté,2009,39,2488,15.67524115755627
+swiss_business,fr,CH,souveraineté,2010,32,2275,14.065934065934066
+swiss_business,fr,CH,souveraineté,2011,28,2139,13.090229079008882
+swiss_business,fr,CH,souveraineté,2012,17,2271,7.485689123734038
+swiss_business,fr,CH,souveraineté,2013,20,2335,8.565310492505354
+swiss_business,fr,CH,souveraineté,2014,17,2347,7.243289305496378
+swiss_business,fr,CH,souveraineté,2015,14,2299,6.089604175728578
+swiss_business,fr,CH,souveraineté,2016,22,2122,10.367577756833176
+swiss_business,fr,CH,souveraineté,2017,19,2359,8.054260279779568
+swiss_business,fr,CH,souveraineté,2018,32,2539,12.60338716029933
+swiss_business,fr,CH,souveraineté,2019,29,2701,10.736764161421696
+swiss_business,fr,CH,souveraineté,2020,24,3251,7.382343894186405
+swiss_business,fr,CH,souveraineté,2021,29,3345,8.66965620328849
+swiss_business,fr,CH,souveraineté,2022,33,2986,11.051574012056262
+swiss_business,fr,CH,souveraineté,2023,23,2852,8.064516129032258
+swiss_business,fr,CH,souveraineté,2024,32,3129,10.226909555768616
+swiss_business,fr,CH,souveraineté,2025,83,3587,23.13911346529133
+swiss_business,fr,CH,souveraineté,2026,61,3519,17.334470019892017
+swiss_business,fr,CH,souveraineté numérique,1990,0,15,0.0
+swiss_business,fr,CH,souveraineté numérique,1991,0,31,0.0
+swiss_business,fr,CH,souveraineté numérique,1992,0,179,0.0
+swiss_business,fr,CH,souveraineté numérique,1993,0,514,0.0
+swiss_business,fr,CH,souveraineté numérique,1994,0,745,0.0
+swiss_business,fr,CH,souveraineté numérique,1995,0,839,0.0
+swiss_business,fr,CH,souveraineté numérique,1996,0,1093,0.0
+swiss_business,fr,CH,souveraineté numérique,1997,0,1090,0.0
+swiss_business,fr,CH,souveraineté numérique,1998,0,1087,0.0
+swiss_business,fr,CH,souveraineté numérique,1999,0,1108,0.0
+swiss_business,fr,CH,souveraineté numérique,2000,0,1376,0.0
+swiss_business,fr,CH,souveraineté numérique,2001,0,1434,0.0
+swiss_business,fr,CH,souveraineté numérique,2002,0,1432,0.0
+swiss_business,fr,CH,souveraineté numérique,2003,0,1322,0.0
+swiss_business,fr,CH,souveraineté numérique,2004,0,1516,0.0
+swiss_business,fr,CH,souveraineté numérique,2005,0,1622,0.0
+swiss_business,fr,CH,souveraineté numérique,2006,0,1644,0.0
+swiss_business,fr,CH,souveraineté numérique,2007,0,1700,0.0
+swiss_business,fr,CH,souveraineté numérique,2008,0,1959,0.0
+swiss_business,fr,CH,souveraineté numérique,2009,0,2488,0.0
+swiss_business,fr,CH,souveraineté numérique,2010,0,2275,0.0
+swiss_business,fr,CH,souveraineté numérique,2011,0,2139,0.0
+swiss_business,fr,CH,souveraineté numérique,2012,0,2271,0.0
+swiss_business,fr,CH,souveraineté numérique,2013,1,2335,0.4282655246252676
+swiss_business,fr,CH,souveraineté numérique,2014,0,2347,0.0
+swiss_business,fr,CH,souveraineté numérique,2015,0,2299,0.0
+swiss_business,fr,CH,souveraineté numérique,2016,0,2122,0.0
+swiss_business,fr,CH,souveraineté numérique,2017,2,2359,0.8478168715557439
+swiss_business,fr,CH,souveraineté numérique,2018,0,2539,0.0
+swiss_business,fr,CH,souveraineté numérique,2019,3,2701,1.1106997408367272
+swiss_business,fr,CH,souveraineté numérique,2020,3,3251,0.9227929867733006
+swiss_business,fr,CH,souveraineté numérique,2021,1,3345,0.29895366218236175
+swiss_business,fr,CH,souveraineté numérique,2022,2,2986,0.6697923643670461
+swiss_business,fr,CH,souveraineté numérique,2023,0,2852,0.0
+swiss_business,fr,CH,souveraineté numérique,2024,2,3129,0.6391818472355385
+swiss_business,fr,CH,souveraineté numérique,2025,21,3587,5.854474491218288
+swiss_business,fr,CH,souveraineté numérique,2026,28,3519,7.956805910770106
+swiss_business,fr,CH,intelligence artificielle,1990,0,15,0.0
+swiss_business,fr,CH,intelligence artificielle,1991,0,31,0.0
+swiss_business,fr,CH,intelligence artificielle,1992,0,179,0.0
+swiss_business,fr,CH,intelligence artificielle,1993,0,514,0.0
+swiss_business,fr,CH,intelligence artificielle,1994,0,745,0.0
+swiss_business,fr,CH,intelligence artificielle,1995,0,839,0.0
+swiss_business,fr,CH,intelligence artificielle,1996,0,1093,0.0
+swiss_business,fr,CH,intelligence artificielle,1997,0,1090,0.0
+swiss_business,fr,CH,intelligence artificielle,1998,0,1087,0.0
+swiss_business,fr,CH,intelligence artificielle,1999,0,1108,0.0
+swiss_business,fr,CH,intelligence artificielle,2000,1,1376,0.7267441860465116
+swiss_business,fr,CH,intelligence artificielle,2001,0,1434,0.0
+swiss_business,fr,CH,intelligence artificielle,2002,0,1432,0.0
+swiss_business,fr,CH,intelligence artificielle,2003,0,1322,0.0
+swiss_business,fr,CH,intelligence artificielle,2004,0,1516,0.0
+swiss_business,fr,CH,intelligence artificielle,2005,0,1622,0.0
+swiss_business,fr,CH,intelligence artificielle,2006,0,1644,0.0
+swiss_business,fr,CH,intelligence artificielle,2007,0,1700,0.0
+swiss_business,fr,CH,intelligence artificielle,2008,0,1959,0.0
+swiss_business,fr,CH,intelligence artificielle,2009,0,2488,0.0
+swiss_business,fr,CH,intelligence artificielle,2010,0,2275,0.0
+swiss_business,fr,CH,intelligence artificielle,2011,0,2139,0.0
+swiss_business,fr,CH,intelligence artificielle,2012,0,2271,0.0
+swiss_business,fr,CH,intelligence artificielle,2013,0,2335,0.0
+swiss_business,fr,CH,intelligence artificielle,2014,0,2347,0.0
+swiss_business,fr,CH,intelligence artificielle,2015,2,2299,0.8699434536755111
+swiss_business,fr,CH,intelligence artificielle,2016,3,2122,1.413760603204524
+swiss_business,fr,CH,intelligence artificielle,2017,7,2359,2.967359050445104
+swiss_business,fr,CH,intelligence artificielle,2018,5,2539,1.9692792437967706
+swiss_business,fr,CH,intelligence artificielle,2019,6,2701,2.2213994816734544
+swiss_business,fr,CH,intelligence artificielle,2020,3,3251,0.9227929867733006
+swiss_business,fr,CH,intelligence artificielle,2021,14,3345,4.185351270553065
+swiss_business,fr,CH,intelligence artificielle,2022,14,2986,4.688546550569324
+swiss_business,fr,CH,intelligence artificielle,2023,32,2852,11.220196353436185
+swiss_business,fr,CH,intelligence artificielle,2024,42,3129,13.422818791946309
+swiss_business,fr,CH,intelligence artificielle,2025,44,3587,12.266517981600222
+swiss_business,fr,CH,intelligence artificielle,2026,84,3519,23.870417732310315
+swiss_business,it,CH,autodeterminazione,1990,0,15,0.0
+swiss_business,it,CH,autodeterminazione,1991,0,31,0.0
+swiss_business,it,CH,autodeterminazione,1992,0,179,0.0
+swiss_business,it,CH,autodeterminazione,1993,0,514,0.0
+swiss_business,it,CH,autodeterminazione,1994,0,745,0.0
+swiss_business,it,CH,autodeterminazione,1995,0,839,0.0
+swiss_business,it,CH,autodeterminazione,1996,0,1093,0.0
+swiss_business,it,CH,autodeterminazione,1997,0,1090,0.0
+swiss_business,it,CH,autodeterminazione,1998,0,1087,0.0
+swiss_business,it,CH,autodeterminazione,1999,0,1108,0.0
+swiss_business,it,CH,autodeterminazione,2000,0,1376,0.0
+swiss_business,it,CH,autodeterminazione,2001,0,1434,0.0
+swiss_business,it,CH,autodeterminazione,2002,0,1432,0.0
+swiss_business,it,CH,autodeterminazione,2003,0,1322,0.0
+swiss_business,it,CH,autodeterminazione,2004,1,1516,0.6596306068601583
+swiss_business,it,CH,autodeterminazione,2005,1,1622,0.6165228113440198
+swiss_business,it,CH,autodeterminazione,2006,7,1644,4.257907542579075
+swiss_business,it,CH,autodeterminazione,2007,5,1700,2.941176470588235
+swiss_business,it,CH,autodeterminazione,2008,7,1959,3.5732516590096988
+swiss_business,it,CH,autodeterminazione,2009,1,2488,0.40192926045016075
+swiss_business,it,CH,autodeterminazione,2010,5,2275,2.197802197802198
+swiss_business,it,CH,autodeterminazione,2011,3,2139,1.402524544179523
+swiss_business,it,CH,autodeterminazione,2012,3,2271,1.321003963011889
+swiss_business,it,CH,autodeterminazione,2013,5,2335,2.1413276231263385
+swiss_business,it,CH,autodeterminazione,2014,3,2347,1.2782275244993608
+swiss_business,it,CH,autodeterminazione,2015,4,2299,1.7398869073510221
+swiss_business,it,CH,autodeterminazione,2016,6,2122,2.827521206409048
+swiss_business,it,CH,autodeterminazione,2017,8,2359,3.3912674862229757
+swiss_business,it,CH,autodeterminazione,2018,9,2539,3.544702638834187
+swiss_business,it,CH,autodeterminazione,2019,7,2701,2.59163272861903
+swiss_business,it,CH,autodeterminazione,2020,10,3251,3.0759766225776684
+swiss_business,it,CH,autodeterminazione,2021,8,3345,2.391629297458894
+swiss_business,it,CH,autodeterminazione,2022,12,2986,4.018754186202277
+swiss_business,it,CH,autodeterminazione,2023,7,2852,2.4544179523141656
+swiss_business,it,CH,autodeterminazione,2024,15,3129,4.793863854266539
+swiss_business,it,CH,autodeterminazione,2025,18,3587,5.018120992472818
+swiss_business,it,CH,autodeterminazione,2026,13,3519,3.694231315714692
+swiss_business,it,CH,sovranità,1990,0,15,0.0
+swiss_business,it,CH,sovranità,1991,0,31,0.0
+swiss_business,it,CH,sovranità,1992,0,179,0.0
+swiss_business,it,CH,sovranità,1993,0,514,0.0
+swiss_business,it,CH,sovranità,1994,0,745,0.0
+swiss_business,it,CH,sovranità,1995,0,839,0.0
+swiss_business,it,CH,sovranità,1996,0,1093,0.0
+swiss_business,it,CH,sovranità,1997,0,1090,0.0
+swiss_business,it,CH,sovranità,1998,0,1087,0.0
+swiss_business,it,CH,sovranità,1999,0,1108,0.0
+swiss_business,it,CH,sovranità,2000,0,1376,0.0
+swiss_business,it,CH,sovranità,2001,0,1434,0.0
+swiss_business,it,CH,sovranità,2002,0,1432,0.0
+swiss_business,it,CH,sovranità,2003,1,1322,0.7564296520423601
+swiss_business,it,CH,sovranità,2004,5,1516,3.2981530343007917
+swiss_business,it,CH,sovranità,2005,10,1622,6.165228113440198
+swiss_business,it,CH,sovranità,2006,14,1644,8.51581508515815
+swiss_business,it,CH,sovranità,2007,16,1700,9.411764705882351
+swiss_business,it,CH,sovranità,2008,22,1959,11.230219499744768
+swiss_business,it,CH,sovranità,2009,30,2488,12.057877813504822
+swiss_business,it,CH,sovranità,2010,25,2275,10.989010989010989
+swiss_business,it,CH,sovranità,2011,25,2139,11.68770453482936
+swiss_business,it,CH,sovranità,2012,13,2271,5.7243505063848525
+swiss_business,it,CH,sovranità,2013,16,2335,6.852248394004282
+swiss_business,it,CH,sovranità,2014,11,2347,4.686834256497656
+swiss_business,it,CH,sovranità,2015,11,2299,4.784688995215311
+swiss_business,it,CH,sovranità,2016,18,2122,8.482563619227143
+swiss_business,it,CH,sovranità,2017,14,2359,5.934718100890208
+swiss_business,it,CH,sovranità,2018,19,2539,7.483261126427728
+swiss_business,it,CH,sovranità,2019,25,2701,9.255831173639393
+swiss_business,it,CH,sovranità,2020,24,3251,7.382343894186405
+swiss_business,it,CH,sovranità,2021,25,3345,7.473841554559043
+swiss_business,it,CH,sovranità,2022,22,2986,7.367716008037508
+swiss_business,it,CH,sovranità,2023,25,2852,8.76577840112202
+swiss_business,it,CH,sovranità,2024,31,3129,9.907318632150847
+swiss_business,it,CH,sovranità,2025,77,3587,21.46640646780039
+swiss_business,it,CH,sovranità,2026,51,3519,14.492753623188406
+swiss_business,it,CH,sovranità digitale,1990,0,15,0.0
+swiss_business,it,CH,sovranità digitale,1991,0,31,0.0
+swiss_business,it,CH,sovranità digitale,1992,0,179,0.0
+swiss_business,it,CH,sovranità digitale,1993,0,514,0.0
+swiss_business,it,CH,sovranità digitale,1994,0,745,0.0
+swiss_business,it,CH,sovranità digitale,1995,0,839,0.0
+swiss_business,it,CH,sovranità digitale,1996,0,1093,0.0
+swiss_business,it,CH,sovranità digitale,1997,0,1090,0.0
+swiss_business,it,CH,sovranità digitale,1998,0,1087,0.0
+swiss_business,it,CH,sovranità digitale,1999,0,1108,0.0
+swiss_business,it,CH,sovranità digitale,2000,0,1376,0.0
+swiss_business,it,CH,sovranità digitale,2001,0,1434,0.0
+swiss_business,it,CH,sovranità digitale,2002,0,1432,0.0
+swiss_business,it,CH,sovranità digitale,2003,0,1322,0.0
+swiss_business,it,CH,sovranità digitale,2004,0,1516,0.0
+swiss_business,it,CH,sovranità digitale,2005,0,1622,0.0
+swiss_business,it,CH,sovranità digitale,2006,0,1644,0.0
+swiss_business,it,CH,sovranità digitale,2007,0,1700,0.0
+swiss_business,it,CH,sovranità digitale,2008,0,1959,0.0
+swiss_business,it,CH,sovranità digitale,2009,0,2488,0.0
+swiss_business,it,CH,sovranità digitale,2010,0,2275,0.0
+swiss_business,it,CH,sovranità digitale,2011,0,2139,0.0
+swiss_business,it,CH,sovranità digitale,2012,0,2271,0.0
+swiss_business,it,CH,sovranità digitale,2013,1,2335,0.4282655246252676
+swiss_business,it,CH,sovranità digitale,2014,0,2347,0.0
+swiss_business,it,CH,sovranità digitale,2015,0,2299,0.0
+swiss_business,it,CH,sovranità digitale,2016,0,2122,0.0
+swiss_business,it,CH,sovranità digitale,2017,1,2359,0.42390843577787196
+swiss_business,it,CH,sovranità digitale,2018,0,2539,0.0
+swiss_business,it,CH,sovranità digitale,2019,2,2701,0.7404664938911515
+swiss_business,it,CH,sovranità digitale,2020,2,3251,0.6151953245155337
+swiss_business,it,CH,sovranità digitale,2021,1,3345,0.29895366218236175
+swiss_business,it,CH,sovranità digitale,2022,2,2986,0.6697923643670461
+swiss_business,it,CH,sovranità digitale,2023,0,2852,0.0
+swiss_business,it,CH,sovranità digitale,2024,1,3129,0.31959092361776925
+swiss_business,it,CH,sovranità digitale,2025,22,3587,6.133258990800111
+swiss_business,it,CH,sovranità digitale,2026,21,3519,5.967604433077579
+swiss_business,it,CH,intelligenza artificiale,1990,0,15,0.0
+swiss_business,it,CH,intelligenza artificiale,1991,0,31,0.0
+swiss_business,it,CH,intelligenza artificiale,1992,0,179,0.0
+swiss_business,it,CH,intelligenza artificiale,1993,0,514,0.0
+swiss_business,it,CH,intelligenza artificiale,1994,0,745,0.0
+swiss_business,it,CH,intelligenza artificiale,1995,0,839,0.0
+swiss_business,it,CH,intelligenza artificiale,1996,0,1093,0.0
+swiss_business,it,CH,intelligenza artificiale,1997,0,1090,0.0
+swiss_business,it,CH,intelligenza artificiale,1998,0,1087,0.0
+swiss_business,it,CH,intelligenza artificiale,1999,0,1108,0.0
+swiss_business,it,CH,intelligenza artificiale,2000,0,1376,0.0
+swiss_business,it,CH,intelligenza artificiale,2001,0,1434,0.0
+swiss_business,it,CH,intelligenza artificiale,2002,0,1432,0.0
+swiss_business,it,CH,intelligenza artificiale,2003,0,1322,0.0
+swiss_business,it,CH,intelligenza artificiale,2004,0,1516,0.0
+swiss_business,it,CH,intelligenza artificiale,2005,0,1622,0.0
+swiss_business,it,CH,intelligenza artificiale,2006,0,1644,0.0
+swiss_business,it,CH,intelligenza artificiale,2007,0,1700,0.0
+swiss_business,it,CH,intelligenza artificiale,2008,0,1959,0.0
+swiss_business,it,CH,intelligenza artificiale,2009,0,2488,0.0
+swiss_business,it,CH,intelligenza artificiale,2010,0,2275,0.0
+swiss_business,it,CH,intelligenza artificiale,2011,0,2139,0.0
+swiss_business,it,CH,intelligenza artificiale,2012,0,2271,0.0
+swiss_business,it,CH,intelligenza artificiale,2013,0,2335,0.0
+swiss_business,it,CH,intelligenza artificiale,2014,0,2347,0.0
+swiss_business,it,CH,intelligenza artificiale,2015,2,2299,0.8699434536755111
+swiss_business,it,CH,intelligenza artificiale,2016,3,2122,1.413760603204524
+swiss_business,it,CH,intelligenza artificiale,2017,7,2359,2.967359050445104
+swiss_business,it,CH,intelligenza artificiale,2018,5,2539,1.9692792437967706
+swiss_business,it,CH,intelligenza artificiale,2019,6,2701,2.2213994816734544
+swiss_business,it,CH,intelligenza artificiale,2020,3,3251,0.9227929867733006
+swiss_business,it,CH,intelligenza artificiale,2021,13,3345,3.8863976083707024
+swiss_business,it,CH,intelligenza artificiale,2022,14,2986,4.688546550569324
+swiss_business,it,CH,intelligenza artificiale,2023,27,2852,9.46704067321178
+swiss_business,it,CH,intelligenza artificiale,2024,44,3129,14.062000639181848
+swiss_business,it,CH,intelligenza artificiale,2025,46,3587,12.82408698076387
+swiss_business,it,CH,intelligenza artificiale,2026,85,3519,24.154589371980677
