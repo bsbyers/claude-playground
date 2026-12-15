@@ -135,5 +135,48 @@ def main():
         print("CAP:", r[0][:200])
 
 
+# Italian renderings for the English sources (Europarl EN–IT joined on the identical English sentence → quads)
+IT = {
+    "self-determination": [("autodeterminazione", r"autodetermin"), ("disporre di sé", r"disporre di s"), ("autonomia", r"autonom"), ("indipendenza", r"indipenden")],
+    "autonomy": [("autonomia", r"autonom"), ("indipendenza", r"indipenden"), ("autodeterminazione", r"autodetermin"), ("margine di manovra", r"margine")],
+    "sovereignty": [("sovranità", r"sovran"), ("indipendenza", r"indipenden"), ("autonomia", r"autonom")],
+    "empowerment / empower": [("empowerment (loan)", r"empowerment"), ("emancipazione", r"emancip"), ("responsabilizzazione", r"responsabilizz"),
+                              ("rafforzamento / potenziamento", r"rafforz|potenzi"), ("conferire / dare potere", r"conferi|dare (più )?pot|\bpoter[ei]\b"),
+                              ("capacità", r"capacit"), ("partecipazione", r"partecipazion"), ("autonomia", r"autonom")],
+    "freedom of choice": [("libertà di scelta / libera scelta", r"libertà di scelt|libera scelta"), ("scegliere liberamente", r"scegliere liberamente|liberamente scelt"), ("libertà", r"libertà")],
+    "co-determination": [("codecisione", r"codecision"), ("cogestione", r"cogestion"), ("codeterminazione", r"codetermin"), ("partecipazione", r"partecipazion"), ("consultazione", r"consultazion")],
+    "decision-making power": [("potere decisionale", r"poter\w* decisional|potere di decision"), ("competenze", r"competenz"), ("poteri", r"\bpoter[ei]\b")],
+    "capacity to act": [("capacità d'azione", r"capacità d.azione|capacità di azione"), ("capacità di agire", r"capacità d.agire|capac\w* di agire|capace di agire"),
+                        ("capacità d'intervento / intervenire", r"capacità d.intervento|intervenire"), ("agire", r"\bagire\b")],
+    "emancipation": [("emancipazione", r"emancip"), ("liberazione", r"liberazion"), ("parità", r"parità")],
+}
+
+
+def main_en4():
+    """English sources → DE, FR, IT on the same sentence set (quads), for the English-first translation fan."""
+    rows = [l.rstrip("\n").split("\t") for l in gzip.open(ROOT / "data/raw/europarl/quads_hits.tsv.gz", "rt", encoding="utf-8")]
+    out, ent = [], []
+    for src, (sl, srx, targets) in SPEC.items():
+        if sl != "en":
+            continue
+        sub = [r for r in rows if re.search(srx, r[0], re.I)]
+        for tl, cats, col in (("de", targets["de"], 1), ("fr", targets["fr"], 2), ("it", IT[src], 3)):
+            counts = {lab: 0 for lab, _ in cats}
+            counts["other / paraphrase"] = 0
+            for r in sub:
+                counts[next((lab for lab, rx in cats if re.search(rx, r[col], re.I)), "other / paraphrase")] += 1
+            n = len(sub)
+            for k, v in counts.items():
+                out.append(dict(source_term=src, target_lang=tl, rendering=k, count=v, n=n, share=v / n))
+            sh = [v / n for v in counts.values()]
+            top = max(((k, v) for k, v in counts.items() if k != "other / paraphrase"), key=lambda x: x[1])
+            ent.append(dict(source_term=src, target_lang=tl, n=n, effective_renderings=round(2 ** entropy(sh), 2),
+                            top_rendering=top[0], top_share=round(top[1] / n, 3), other_share=round(counts["other / paraphrase"] / n, 3)))
+    pd.DataFrame(out).to_csv(ROOT / "data/clean/europarl_renderings_en4.csv", index=False)
+    pd.DataFrame(ent).to_csv(ROOT / "data/clean/europarl_entropy_en4.csv", index=False)
+    print(pd.DataFrame(ent).to_string())
+
+
 if __name__ == "__main__":
     main()
+    main_en4()

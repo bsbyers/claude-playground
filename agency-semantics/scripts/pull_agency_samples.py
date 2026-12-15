@@ -71,9 +71,7 @@ def samples():
     for name, (_, filt, _ai) in B_JOBS.items():
         recs = []
         for y in range(2016, 2027):
-            d = fetch(f"{filt},publication_year:{y}", 120) if False else get(
-                "openalex", BASE, {"filter": f"{filt},publication_year:{y}", "per_page": 120, "sample": 120, "seed": 42,
-                                   "select": SEL, "mailto": MAILTO}, min_interval=0.12)
+            d = fetch(f"{filt},publication_year:{y}", 120)
             recs += [rec(w, str(y), d["meta"]["count"], y) for w in d.get("results", [])]
         (out / f"{name}.json").write_text(json.dumps(recs, ensure_ascii=False))
         print(name, len(recs), flush=True)

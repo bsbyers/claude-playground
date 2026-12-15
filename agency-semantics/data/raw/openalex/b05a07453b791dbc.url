@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentico"%7C"agentica"%7C"agentici"%7C"agentiche",language:it&group_by=publication_year&mailto=research-client%40example.org

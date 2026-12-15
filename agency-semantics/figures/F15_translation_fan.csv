@@ -1,0 +1,81 @@
+english,target_lang,rendering,share,n,effective_renderings
+sovereignty,fr,souveraineté,0.977,1959,
+sovereignty,fr,other / paraphrase,0.023,1959,1.13
+sovereignty,de,Souveränität,0.889,1959,
+sovereignty,de,Hoheit(srechte),0.061,1959,
+sovereignty,de,other / paraphrase,0.05,1959,1.59
+sovereignty,it,sovranità,0.971,1959,
+sovereignty,it,other / paraphrase,0.029,1959,1.16
+self-determination,fr,autodétermination,0.852,540,
+self-determination,fr,other / paraphrase,0.148,540,1.78
+self-determination,de,Selbstbestimmung,0.946,540,
+self-determination,de,other / paraphrase,0.054,540,1.31
+self-determination,it,autodeterminazione,0.948,540,
+self-determination,it,other / paraphrase,0.052,540,1.3
+autonomy,fr,autonomie,0.97,991,
+autonomy,fr,other / paraphrase,0.03,991,1.18
+autonomy,de,Autonomie,0.772,991,
+autonomy,de,Unabhängigkeit,0.081,991,
+autonomy,de,other / paraphrase,0.147,991,2.37
+autonomy,it,autonomia,0.952,991,
+autonomy,it,other / paraphrase,0.048,991,1.26
+emancipation,fr,émancipation,0.901,131,
+emancipation,fr,other / paraphrase,0.099,131,1.49
+emancipation,de,Emanzipation,0.748,131,
+emancipation,de,Gleichstellung,0.084,131,
+emancipation,de,other / paraphrase,0.168,131,2.28
+emancipation,it,emancipazione,0.962,131,
+emancipation,it,other / paraphrase,0.038,131,1.2
+freedom of choice,fr,liberté de choix,0.795,331,
+freedom of choice,fr,liberté,0.103,331,
+freedom of choice,fr,other / paraphrase,0.103,331,2.03
+freedom of choice,de,Wahlfreiheit,0.459,331,
+freedom of choice,de,Entscheidungsfreiheit,0.151,331,
+freedom of choice,de,Freiheit,0.118,331,
+freedom of choice,de,other / paraphrase,0.272,331,4.18
+freedom of choice,it,libertà di scelta,0.725,331,
+freedom of choice,it,libertà,0.157,331,
+freedom of choice,it,other / paraphrase,0.118,331,2.3
+capacity to act,fr,capacité d'action,0.268,280,
+capacity to act,fr,pouvoir d'agir,0.161,280,
+capacity to act,fr,other / paraphrase,0.571,280,2.77
+capacity to act,de,Handlungsfähigkeit,0.571,280,
+capacity to act,de,other / paraphrase,0.429,280,2.2
+capacity to act,it,capacità di agire,0.296,280,
+capacity to act,it,capacità d'azione,0.204,280,
+capacity to act,it,agire,0.136,280,
+capacity to act,it,other / paraphrase,0.364,280,4.48
+co-determination,fr,participation,0.326,95,
+co-determination,fr,cogestion,0.274,95,
+co-determination,fr,codécision,0.242,95,
+co-determination,fr,other / paraphrase,0.158,95,4.32
+co-determination,de,Mitbestimmung,0.853,95,
+co-determination,de,other / paraphrase,0.147,95,1.83
+co-determination,it,codecisione,0.484,95,
+co-determination,it,partecipazione,0.211,95,
+co-determination,it,cogestione,0.179,95,
+co-determination,it,other / paraphrase,0.126,95,3.69
+decision-making power,fr,pouvoir(s) de décision,0.371,143,
+decision-making power,fr,pouvoir décisionnel,0.175,143,
+decision-making power,fr,compétences,0.119,143,
+decision-making power,fr,other / paraphrase,0.336,143,4.49
+decision-making power,de,Entscheidungsbefugnis,0.462,143,
+decision-making power,de,Entscheidungsgewalt,0.119,143,
+decision-making power,de,Befugnisse,0.098,143,
+decision-making power,de,other / paraphrase,0.322,143,4.28
+decision-making power,it,potere decisionale,0.615,143,
+decision-making power,it,competenze,0.105,143,
+decision-making power,it,poteri,0.084,143,
+decision-making power,it,other / paraphrase,0.196,143,2.89
+empowerment / empower,fr,habiliter,0.155,400,
+empowerment / empower,fr,renforcement,0.117,400,
+empowerment / empower,fr,pouvoir,0.098,400,
+empowerment / empower,fr,other / paraphrase,0.63,400,6.42
+empowerment / empower,de,Stärkung,0.21,400,
+empowerment / empower,de,Ermächtigung,0.113,400,
+empowerment / empower,de,Befugnis,0.095,400,
+empowerment / empower,de,other / paraphrase,0.583,400,6.07
+empowerment / empower,it,dare potere,0.258,400,
+empowerment / empower,it,emancipazione,0.102,400,
+empowerment / empower,it,rafforzamento,0.09,400,
+empowerment / empower,it,other / paraphrase,0.55,400,4.77

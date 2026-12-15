@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentivit%C3%A9"%7C"pouvoir+d%27agir",title_and_abstract.search.exact:"intelligence+artificielle"%7C"IA"&group_by=publication_year&mailto=research-client%40example.org

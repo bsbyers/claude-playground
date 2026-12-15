@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"Handlungsf%C3%A4higkeit",title_and_abstract.search.exact:"k%C3%BCnstliche+Intelligenz"%7C"KI"%7C"Sprachmodell"&group_by=publication_year&mailto=research-client%40example.org

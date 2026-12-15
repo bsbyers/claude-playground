@@ -36,7 +36,7 @@ NOUN = {"en": ("human_agency_en", r"\b(human|personal|individual) agency\b|\bsen
         "de": ("handlungsfaehigkeit_de", r"\bhandlungsfähigkeit\b"),
         "fr": ("agentivite_fr", r"\bagentivité\b|\bpouvoir d'agir\b"),
         "it": ("agentivita_it", r"\bagentività\b")}
-IT_AI = re.compile(r"\b(intelligenza artificiale|ia|ai|modell[io] linguistic[io]|llm|agenti (ia|ai)|automazione)\b", re.I)
+IT_AI = re.compile(r"\b(intelligenza artificiale|ia|modell[io] linguistic[io]|llm|agenti ia|automazione)\b", re.I)
 IT_PSY = re.compile(r"\b(studenti|insegnanti|psicolog\w*|apprendimento|identità|bambini|donne|genere)\b", re.I)
 SPLIT = re.compile(r"(?<=[.!?])\s+(?=[A-ZÀ-ÖØ-Ý«\"(])")
 
@@ -46,9 +46,11 @@ def label(text, lang):
     if lang != "it":
         return label_base(text)
     t = text or ""
-    if re.search(r"\b(ia|ai)\s+agentic[ao]|agentic[ao]\s+(ia|ai)\b|sistemi agentici|agenti(ci)? (ia|ai)", t, re.I):
+    if re.search(r"\bia\s+agentic[ao]|agentic[ao]\s+ia\b|\bAI\s+agentic[ao]|sistemi agentici|agenti(ci)? IA", t):
         return "AI / computing"
-    a = len(IT_AI.findall(t)) + len(AI.findall(t)); p = len(IT_PSY.findall(t)) + len(PSY.findall(t))
+    # Italian 'ai' is also a preposition ('to the'): count only unambiguous AI cues, never bare 'ai'
+    t_ = re.sub(r"\bai\b", " ", t, flags=re.I)
+    a = len(IT_AI.findall(t_)) + len(AI.findall(t_)); p = len(IT_PSY.findall(t)) + len(PSY.findall(t))
     return "AI / computing" if a > p else ("psychology / social science" if p > a else "other / unclear")
 
 
@@ -69,7 +71,9 @@ def load():
     for lang, (name, rx) in ADJ.items():
         p = S / f"{name}.json"
         if p.exists():
-            rows += sentences(json.loads(p.read_text()), rx, lang, "adj_q")
+            recs = json.loads(p.read_text())
+            rows += sentences(recs, rx, lang, "adj_q")
+            rows += sentences([dict(r, period=str(r["year"])) for r in recs], rx, lang, "adj_qy")  # same papers, pooled by year
         if lang in ADJ_BASE:  # yearly baseline sentences (also feed the human pole, 2010–2019 only)
             recs = [r for r in json.loads((S / f"{ADJ_BASE[lang]}.json").read_text()) if 2010 <= r["year"] <= 2021]
             rows += sentences(recs, rx, lang, "adj_y")
@@ -80,11 +84,22 @@ def load():
     return pd.DataFrame(rows)
 
 
+CACHE = ROOT / "data/raw/embed_cache.npz"  # sentence → embedding, so reruns don't re-encode
+
+
 def embed(texts):
-    from sentence_transformers import SentenceTransformer
-    m = SentenceTransformer(MODEL, device="cpu")
-    e = m.encode(list(texts), batch_size=64, show_progress_bar=False, normalize_embeddings=True)
-    return np.asarray(e)
+    import hashlib
+    texts = list(texts)
+    keys = [hashlib.sha1(t.encode()).hexdigest() for t in texts]
+    cache = dict(np.load(CACHE)) if CACHE.exists() else {}
+    todo = sorted({k: t for k, t in zip(keys, texts) if k not in cache}.items())
+    if todo:
+        from sentence_transformers import SentenceTransformer
+        m = SentenceTransformer(MODEL, device="cpu")
+        e = m.encode([t for _, t in todo], batch_size=64, show_progress_bar=False, normalize_embeddings=True)
+        cache.update({k: v for (k, _), v in zip(todo, np.asarray(e, dtype=np.float32))})
+        np.savez_compressed(CACHE, **cache)
+    return np.stack([cache[k] for k in keys])
 
 
 def unit(v):
@@ -107,7 +122,7 @@ def main():
     d["s"] = (E - human) @ axis / (axis @ axis)
     d["ai"] = d.sense.eq("AI / computing").astype(float)
     out = []
-    for (kind, lang, per), g in d[d.kind.isin(["adj_q", "noun_y", "adj_y"])].groupby(["kind", "lang", "period"]):
+    for (kind, lang, per), g in d[d.kind.isin(["adj_q", "adj_qy", "noun_y", "adj_y"])].groupby(["kind", "lang", "period"]):
         idx = g.index.values
         cen = unit(E[idx].mean(0))
         boot = [d.s.values[rng.choice(idx, len(idx))].mean() for _ in range(300)]
