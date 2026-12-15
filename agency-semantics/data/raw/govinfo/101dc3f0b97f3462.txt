@@ -1,0 +1,114 @@
+<html>
+<head>
+<title>Federal Register, Volume 90 Issue 180 (Friday, September 19, 2025)</title>
+</head>
+<body><pre>
+[Federal Register Volume 90, Number 180 (Friday, September 19, 2025)]
+[Notices]
+[Page 45190]
+From the Federal Register Online via the Government Publishing Office [<a href="http://www.gpo.gov">www.gpo.gov</a>]
+[FR Doc No: 2025-18229]
+
+
+-----------------------------------------------------------------------
+
+DEPARTMENT OF COMMERCE
+
+National Institute of Standards and Technology
+
+
+Information Security and Privacy Advisory Board
+
+AGENCY: National Institute of Standards and Technology, Department of 
+Commerce.
+
+ACTION: Notice of open meeting.
+
+-----------------------------------------------------------------------
+
+SUMMARY: National Institute of Standards and Technology (NIST)'s 
+Information Security and Privacy Advisory Board (ISPAB) will hold an 
+open meeting on Wednesday, October 22, 2025, from 10:00 a.m. until 4:30 
+p.m., Eastern Time and Thursday, October 23, 2025, from 10:00 a.m. 
+until 4:30 p.m., Eastern Time.
+
+DATES: The ISPAB will meet on Wednesday, October 22, 2025, from 10:00 
+a.m. until 4:30 p.m., Eastern Time and Thursday, October 23, 2025, from 
+10:00 a.m. until 4:30 p.m., Eastern Time.
+
+ADDRESSES: The meeting will be held at the National Cybersecurity 
+Center of Excellence, 9700 Great Seneca Highway, Rockville, Maryland 
+20850 with an option to join virtually. Please note admittance 
+instructions under the SUPPLEMENTARY INFORMATION section of this 
+notice.
+
+FOR FURTHER INFORMATION CONTACT: Jeff Brewer, ISPAB Designated Federal 
+Official, National Institute of Standards and Technology, Telephone 
+(301) 975-2489. Mr. Brewer's email address is <a href="/cdn-cgi/l/email-protection#9bf1fefdfde9fee2b5f9e9feecfee9dbf5f2e8efb5fcf4ed"><span class="__cf_email__" data-cfemail="cda7a8ababbfa8b4e3afbfa8baa8bf8da3a4beb9e3aaa2bb">[email&#160;protected]</span></a>.
+
+SUPPLEMENTARY INFORMATION: 
+    Authority: The ISPAB was established to function solely as an 
+advisory body, in accordance with the provisions of the Federal 
+Advisory Committee Act, as amended, 5 U.S.C. 1001 et seq. The Board 
+reports to the Director of NIST and reports its findings annually to 
+the Secretary of Commerce, the Secretary of Homeland Security, the 
+Director of the Office of Management and Budget, the Director of the 
+National Security Agency, and appropriate committees of Congress. The 
+Board is authorized under 15 U.S.C. 278g-4 and tasked with identifying 
+emerging managerial, technical, administrative, and physical safeguard 
+issues relative to information security and privacy.
+    Pursuant to the Federal Advisory Committee Act, as amended, 5 
+U.S.C. 1001 et seq., notice is hereby given that the ISPAB will hold an 
+open meeting Wednesday, October 22, 2025, from 10:00 a.m. until 4:30 
+p.m., Eastern Time and Thursday, October 23, 2025, from 10:00 a.m. 
+until 4:30 p.m., Eastern Time and will be open to the public. The 
+primary purpose of this meeting is to discuss and deliberate potential 
+recommendations. The agenda may change to accommodate ISPAB business. 
+The final agenda will be posted on the NIST website at <a href="https://csrc.nist.gov/Events/2025/ispab-october-2025-meeting">https://csrc.nist.gov/Events/2025/ispab-october-2025-meeting</a>, and is expected 
+to include the following items:
+
+--Board Introductions and Member Activities,
+--Discussion on NIST's Secure Software Development Framework (SSDF),
+--Discussion on Agentic Artificial Intelligence (AI) Security,
+--Update on NIST's National Vulnerability Database (NVD) by a member of 
+NIST's NVD Team,
+--Update from NIST's Computer Security Division (CSD) Activities by 
+CSD's Division Chief,
+--Update from NIST's Applied Security Division (ACD) Activities by 
+ACD's Division Chief,
+--Public comments,
+--Board Discussions and Recommendations.
+
+    Individuals and representatives of organizations who would like to 
+offer comments and suggestions related to the Board's business are 
+invited to request a place on the agenda. Approximately thirty minutes 
+will be reserved for public comments and speaking times will be 
+assigned on a first-come, first-serve basis. The amount of time per 
+speaker will be determined by the number of requests received but is 
+likely to be about five minutes each. Speakers who wish to expand upon 
+their oral statements, those who had wished to speak but could not be 
+accommodated on the agenda, and those who were unable to participate 
+are invited to submit written statements by email to 
+<a href="/cdn-cgi/l/email-protection#2e444b48485c4b57004c5c4b594b5c6e40475d5a00494158"><span class="__cf_email__" data-cfemail="5a303f3c3c283f237438283f2d3f281a3433292e743d352c">[email&#160;protected]</span></a>.
+    All in-person attendees, including NIST staff, are required to pre-
+register to be admitted. Please register via the ISPAB website at 
+<a href="https://csrc.nist.gov/Events/2025/ispab-october-2025-meeting">https://csrc.nist.gov/Events/2025/ispab-october-2025-meeting</a> by 5:00 
+p.m. Eastern Time, October 15, 2025. There is no deadline to register 
+for the virtual only option. For attending in person, please note that 
+federal agencies, including NIST, can only accept a state-issued 
+driver's license or identification card for access to federal 
+facilities if such license or identification card is issued by a state 
+that is compliant with the REAL ID Act of 2005 (Pub.L. 109-13), or by a 
+state that has an extension for REAL ID compliance. NIST currently 
+accepts other forms of federal-issued identification in lieu of a 
+state-issued driver's license. Non-U.S. citizens must submit additional 
+information. For detailed information please visit: <a href="http://nist.gov/public_affairs/visitor/">http://nist.gov/public_affairs/visitor/</a>.
+
+Alicia Chambers,
+NIST Executive Secretariat.
+[FR Doc. 2025-18229 Filed 9-18-25; 8:45 am]
+BILLING CODE 3510-13-P
+
+
+</pre><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>

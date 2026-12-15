@@ -1,0 +1,26 @@
+row,role,share,n
+Papers · German,actor,11.8,254
+Papers · German,described,2.4,254
+Papers · German,acted on / used,8.3,254
+Papers · German,named only,77.6,254
+Papers · French,actor,10.6,189
+Papers · French,described,1.6,189
+Papers · French,acted on / used,9.0,189
+Papers · French,named only,78.8,189
+Papers · English,actor,17.9,402
+Papers · English,described,1.7,402
+Papers · English,acted on / used,26.1,402
+Papers · English,named only,54.2,402
+Hacker News · English,actor,23.9,1487
+Hacker News · English,described,4.3,1487
+Hacker News · English,acted on / used,31.7,1487
+Hacker News · English,named only,40.1,1487
+US Federal Register,actor,9.7,72
+US Federal Register,described,2.8,72
+US Federal Register,acted on / used,23.6,72
+US Federal Register,named only,63.9,72
+Papers · German,human mentioned,9.8,254
+Papers · French,human mentioned,6.3,189
+Papers · English,human mentioned,16.9,402
+Hacker News · English,human mentioned,20.8,1487
+US Federal Register,human mentioned,20.8,72

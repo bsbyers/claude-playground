@@ -46,11 +46,11 @@ def main():
             ys[i] = max(ys[i], ys[i - 1] + 0.11)
         for (y0, t, c), y in zip(lg, ys):
             ax.plot([2026, 2026.35, 2026.6], [10 ** y0, 10 ** y, 10 ** y], color=c, lw=0.8, clip_on=False)
-            ax.text(2026.75, 10 ** y, t, fontsize=7.5, va="center", color=TEXT, fontweight="bold" if t in COL else "normal", clip_on=False)
-        ax.set_title(title, fontsize=9)
+            ax.text(2026.75, 10 ** y, t, fontsize=9.5, va="center", color=TEXT, fontweight="bold" if t in COL else "normal", clip_on=False)
+        ax.set_title(title, fontsize=11)
         ax.set_ylabel("papers per 10,000 from that region (log)")
-    axes[0].axvline(2019.8, color="#9a9a9a", lw=0.7); axes[0].text(2019.9, 0.025, "Gaia-X", fontsize=7, color=TEXT2)
-    axes[0].axvline(2024.1, color="#9a9a9a", lw=0.7); axes[0].text(2024.2, 0.025, "Huang:\n'sovereign AI'", fontsize=7, color=TEXT2)
+    axes[0].axvline(2019.8, color="#9a9a9a", lw=0.7); axes[0].text(2019.9, 0.025, "Gaia-X", fontsize=9, color=TEXT2)
+    axes[0].axvline(2024.1, color="#9a9a9a", lw=0.7); axes[0].text(2024.2, 0.025, "Huang:\n'sovereign AI'", fontsize=9, color=TEXT2)
     cr = pd.concat([crossings(d, "data/digital sovereignty"), crossings(d, "agent", (1.0, 5.0, 20.0))])
     ax = axes[2]
     sub = cr[cr.family == "data/digital sovereignty"]
@@ -61,10 +61,10 @@ def main():
             if pd.notna(y):
                 ax.plot([y], [i], "o", ms=[5, 7.5, 10][j], color=COL.get(reg, "#8f8f8f"), mfc=["white", COL.get(reg, "#8f8f8f"), COL.get(reg, "#8f8f8f")][j],
                         mew=1.4, alpha=[1, 0.75, 1][j])
-        ax.text(2015.6, i, reg, va="center", ha="right", fontsize=8.5, color=TEXT)
+        ax.text(2015.6, i, reg, va="center", ha="right", fontsize=10.5, color=TEXT)
     ax.set_yticks([]); ax.set_ylim(len(regs) - 0.4, -0.8); ax.set_xlim(2016, 2027); ax.spines["left"].set_visible(False)
-    ax.set_title("First year above 0.25 / 1 / 2 per 10k\n(digital / data sovereignty)", fontsize=9)
-    ax.text(2016.1, -0.75, "○ 0.25   ● 1.0   ⬤ 2.0", fontsize=7.5, color=TEXT2)
+    ax.set_title("First year above 0.25 / 1 / 2 per 10k\n(digital / data sovereignty)", fontsize=11)
+    ax.text(2016.1, -0.75, "○ 0.25   ● 1.0   ⬤ 2.0", fontsize=9.5, color=TEXT2)
     frame(fig, "Europe named digital sovereignty years before the US did: German-affiliated papers used it at 4× the US rate\n"
                "in 2018 and 8× in 2022. The agent vocabulary runs the other way, led by the US",
           "Exact-phrase matches in titles+abstracts by author-institution country, per 10,000 papers from that country. The US crossed each "

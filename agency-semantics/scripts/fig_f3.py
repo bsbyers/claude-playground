@@ -25,7 +25,7 @@ def main():
     loan = {"de": (series("de", ["agentisch", "KI-Agent(en)"]), series("de", ["agentic (loan)", "AI agent (loan)"])),
             "fr": (series("fr", ["agentique", "agent(s) IA"]), series("fr", ["agentic (loan)", "AI agent (loan)"]))}
 
-    fig = plt.figure(figsize=(13, 5.6))
+    fig = plt.figure(figsize=(15, 6.6))
     gs = fig.add_gridspec(1, 3, width_ratios=[1.3, 1, 0.62], wspace=0.55)
     ax = fig.add_subplot(gs[0])
     bottom = np.zeros(len(en))
@@ -35,11 +35,11 @@ def main():
         ax.plot(en.index, bottom + v, color="white", lw=1.2)  # 2px surface gap between fills
         bottom += v
     ax.set_xlim(1995, 2026); ax.set_ylim(0, 100); ax.set_ylabel("share of sampled English abstracts, %")
-    ax.set_title("What 'agentic' means in English papers, 1995–2026")
-    ax.text(2003, 40, "psychology /\nsocial science\n(Bandura, gender\n'agentic vs communal')", color="white", fontsize=8.5, fontweight="bold")
-    ax.text(2025.55, 50, "AI / computing", color="white", fontsize=8.5, fontweight="bold", ha="center", va="center", rotation=90)
-    ax.text(2003, 12, "AI share of sampled abstracts:\n2018–22: 1–4%  ·  2023: 8%  ·  2024: 24%\n2025: 74%  ·  2026: 84%", color="white", fontsize=8)
-    ax.text(2012, 93, "other / unclear", color="#191919", fontsize=7.5, ha="center")
+    ax.set_title("What 'agentic' means\nin English papers, 1995–2026")
+    ax.text(2003, 40, "psychology /\nsocial science\n(Bandura, gender\n'agentic vs communal')", color="white", fontsize=10.5, fontweight="bold")
+    ax.text(2025.55, 50, "AI / computing", color="white", fontsize=10.5, fontweight="bold", ha="center", va="center", rotation=90)
+    ax.text(2003, 12, "AI share of sampled abstracts:\n2018–22: 1–4%  ·  2023: 8%  ·  2024: 24%\n2025: 74%  ·  2026: 84%", color="white", fontsize=10)
+    ax.text(2012, 93, "other / unclear", color="#191919", fontsize=9.5, ha="center")
     ax.grid(False)
 
     ax2 = fig.add_subplot(gs[1])
@@ -48,10 +48,10 @@ def main():
         r = x["count"] / x["total"] * 1e4
         ax2.plot(r.index, r.values, color=LANG[l], marker="o", ms=3.5)
         end_label(ax2, 2026, r.iloc[-1], {"en": "EN", "de": "DE", "fr": "FR"}[l], color=LANG[l], fontweight="bold")
-    ax2.set_yscale("log"); ax2.set_xlim(2010, 2026); ax2.set_title("Papers per 10k in each language (log)")
-    ax2.text(0.02, 0.97, "EN agentic · DE agentisch, KI-Agent ·\nFR agentique, agents IA", transform=ax2.transAxes, fontsize=7.5, color=TEXT2, va="top")
+    ax2.set_yscale("log"); ax2.set_xlim(2010, 2026); ax2.set_title("Papers per 10k\nin each language (log)")
+    ax2.text(0.02, 0.97, "EN agentic · DE agentisch, KI-Agent ·\nFR agentique, agents IA", transform=ax2.transAxes, fontsize=9.5, color=TEXT2, va="top")
     ax2.set_ylabel("")
-    ax2.text(2026, ax2.get_ylim()[0], "2026 = YTD", fontsize=7, color=TEXT2, ha="right", va="bottom")
+    ax2.text(2026, ax2.get_ylim()[0], "2026 = YTD", fontsize=9, color=TEXT2, ha="right", va="bottom")
 
     ax3 = fig.add_subplot(gs[2])
     yrs = [2025, 2026]
@@ -64,14 +64,14 @@ def main():
         xs = np.arange(len(yrs)) + (i - 0.5) * w
         ax3.bar(xs, sh, width=w - 0.04, color=LANG[l])
         for xx, v, n in zip(xs, sh, ns):
-            ax3.text(xx, v + 1.5, f"{v:.0f}%\nn={n}", ha="center", fontsize=7, color=TEXT2)
+            ax3.text(xx, v + 1.5, f"{v:.0f}%\nn={n}", ha="center", fontsize=9, color=TEXT2)
         for y, v, n in zip(yrs, sh, ns):
             rows.append(dict(lang=l, year=y, loan_share_pct=round(v, 1), n_works=n))
     ax3.set_xticks(range(len(yrs)), [str(y) for y in yrs]); ax3.set_ylim(0, 45)
-    ax3.set_title("Share as English loanword")
+    ax3.set_title("Share as English\nloanword")
     ax3.set_ylabel("% of agent-family papers using\n'agentic' / 'AI agent' untranslated")
-    ax3.text(0.14, 0.97, "German", color=TEXT2, transform=ax3.transAxes, fontsize=8, va="top")
-    ax3.text(0.14, 0.91, "French", color=TEXT2, transform=ax3.transAxes, fontsize=8, va="top")
+    ax3.text(0.14, 0.97, "German", color=TEXT2, transform=ax3.transAxes, fontsize=10, va="top")
+    ax3.text(0.14, 0.91, "French", color=TEXT2, transform=ax3.transAxes, fontsize=10, va="top")
     ax3.plot([0.03, 0.10], [0.955, 0.955], color=LANG["de"], lw=6, transform=ax3.transAxes, solid_capstyle="butt")
     ax3.plot([0.03, 0.10], [0.895, 0.895], color=LANG["fr"], lw=6, transform=ax3.transAxes, solid_capstyle="butt")
     frame(fig, "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",

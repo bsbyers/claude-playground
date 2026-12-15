@@ -5,29 +5,35 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 
 FIG = Path(__file__).parents[1] / "figures"
-ITEMS = [
+ITEMS = [  # (file id, tag, headline, caption, RQ, section)
     ("F1_semantic_map", "F1 · hero", "The agent in 'agentic AI' is a long way from human agency; the state rungs coincide across languages, the person-scale words drift apart",
-     "Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.", "RQ5"),
+     "Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.", "RQ5", "main"),
     ("F3_agentic_senses", "F3", "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",
-     "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8"),
-    ("F4b_trait_vs_machine", "F4b", "The human trait rose with the machine: 'high agency' on HN went from ~7 comments a year to 128, and half now mention AI",
-     "Hacker News comments and English papers; untranslated 'high agency' appears 0 times in German and French papers.", "RQ6b"),
+     "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8", "main"),
+    ("U2_agent_framing", "U2 · usage", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
+     "Framing of every AI-agent sentence in papers (EN/DE/FR), Hacker News and the US Federal Register. Multi-label; hand-audited.", "beyond frequency", "main"),
     ("F7_translation_renderings", "F7", "Translators agree at the top of the ladder and scatter at the bottom: 'sovereignty' has one rendering, Mündigkeit and empowerment about six",
-     "Europarl, 1.82 M EN–DE–FR sentence triples. Effective renderings = 2^entropy.", "RQ5"),
+     "Europarl, 1.82 M EN–DE–FR sentence triples. Effective renderings = 2^entropy.", "RQ5", "main"),
     ("F8_selbstbestimmung_spikes", "F8", "'Selbstbestimmung' is three words wearing one coat: a Swiss sovereignty vote, a German gender-identity law, and a fading data-protection sense",
-     "German Wikipedia pageviews for three sense-specific articles; Swiss parliament speeches by sense.", "RQ6"),
-    ("F4_agentic_vs_sovereign_grid", "F4", "No drift from 'agentic' to 'sovereign' in volume. In German and French papers 'sovereign' came first; Swiss parliament talks sovereignty, not agents",
-     "Rows = language, columns = source; agent family vs tech-sovereignty family, log scales.", "RQ2"),
-    ("F6_who_said_it_first", "F6", "Europe named digital sovereignty years before the US did; the agent vocabulary runs the other way",
-     "OpenAlex by author-institution country, per 10k papers; first year above thresholds.", "RQ3"),
-    ("F5_what_sovereign_modifies", "F5", "English 'sovereign' is turning from a finance word into a tech word; German 'souverän' mostly means 'confident'",
-     "Collocates in OpenAlex titles (EN/DE/FR) and Le Monde phrases 1990–2022 ('cloud souverain' from 2011).", "RQ4 · RQ3"),
-    ("F11_ladder_mix", "F11", "French has always talked sovereignty: a third of its ladder vocabulary; in 2026 all three languages tilt toward the top rung",
-     "Share of ladder-rung mentions per year, by language (OpenAlex; Swiss parliament where available).", "within-language"),
+     "German Wikipedia pageviews for three sense-specific articles; Swiss parliament speeches by sense.", "RQ6", "main"),
+    ("F4_agentic_vs_sovereign_grid", "F4", "No drift from 'agentic' to 'sovereign': the order was the reverse, and Swiss parliament talks sovereignty, not agents",
+     "Rows = language, columns = source (papers, online, English news, Swiss parliament); agent family vs tech-sovereignty family, log scales.", "RQ2 · RQ3", "main"),
+    ("U1_whose_sovereignty", "U1 · usage", "Whose sovereignty? The state's in Swiss parliament, Indigenous nations' in US federal text, Europe's or the customer's on Hacker News",
+     "Holder, counterpart and goal-vs-product framing of every tech-sovereignty sentence, by venue and language. Hand-audited.", "beyond frequency", "main"),
     ("F10_sustainability_template", "F10", "The word's home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English",
-     "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9"),
+     "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9", "main"),
+    ("U3_who_acts", "U3 · usage", "Who acts? In German and French papers the AI agent is the actor in half its clauses; a human appears in only 6–21% of sentences about agents",
+     "Dependency parses (spaCy EN/DE/FR) of every AI-agent sentence: actor, described, used/acted on, or named only.", "beyond frequency", "main"),
+    ("F4b_trait_vs_machine", "F4b", "The human trait rose with the machine: 'high agency' on HN went from ~7 comments a year to 128, and half now mention AI",
+     "Hacker News comments and English papers; untranslated 'high agency' appears 0 times in German and French papers.", "RQ6b", "appendix"),
+    ("F5_what_sovereign_modifies", "F5", "English 'sovereign' is turning from a finance word into a tech word; German 'souverän' mostly means 'confident'",
+     "Collocates in OpenAlex titles (EN/DE/FR) and Le Monde phrases 1990–2022 ('cloud souverain' from 2011).", "RQ4", "appendix"),
+    ("F6_who_said_it_first", "F6", "Europe named digital sovereignty years before the US did; the agent vocabulary runs the other way",
+     "OpenAlex by author-institution country, per 10k papers; first year above thresholds.", "RQ3", "appendix"),
+    ("F11_ladder_mix", "F11", "French has always talked sovereignty: a third of its ladder vocabulary; in 2026 all three languages tilt toward the top rung",
+     "Share of ladder-rung mentions per year, by language (OpenAlex; Swiss parliament by spoken language).", "within-language", "appendix"),
     ("F2_century_of_ladder_words", "F2", "Before AI, each language already leaned on different rungs",
-     "Google Books Ngram, 1900–2022, per million words; one panel per concept.", "background"),
+     "Google Books Ngram, 1900–2022, per million words; one panel per concept.", "background", "appendix"),
 ]
 CSS = """
 :root{--surface:#fff;--text:#191919;--text2:#666;--rule:#ececec;color-scheme:light}
@@ -40,16 +46,21 @@ figure{margin:0 0 44px;padding-top:20px;border-top:1px solid var(--rule)}
 .tag{font-size:12px;color:var(--text2);letter-spacing:.04em;text-transform:uppercase}
 h2{font-size:18px;margin:4px 0 6px;line-height:1.3} figcaption p{color:var(--text2);margin:0 0 12px}
 img{width:100%;height:auto;display:block} a{color:inherit} .links{font-size:13px;color:var(--text2);margin-top:8px}
+h2.sec{font-size:22px;margin:40px 0 8px}
 nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
 """
 
 
 def main():
-    nav = "\n".join(f'<a href="#{fid}">{html.escape(tag)} — {html.escape(h[:90])}{"…" if len(h) > 90 else ""}</a>' for fid, tag, h, _, _ in ITEMS)
+    nav = "\n".join(f'<a href="#{fid}">{html.escape(tag)} — {html.escape(h[:90])}{"…" if len(h) > 90 else ""}</a>' for fid, tag, h, _, _, _ in ITEMS)
     body = []
-    for fid, tag, head, cap, rq in ITEMS:
+    last = None
+    for fid, tag, head, cap, rq, sec in ITEMS:
         if not (FIG / f"{fid}.png").exists():
             continue
+        if sec != last:
+            body.append("<h2 class='sec'>Main figures</h2>" if sec == "main" else "<h2 class='sec'>Appendix: supporting frequency figures</h2>")
+            last = sec
         body.append(f"""<figure id="{fid}"><div class="tag">{html.escape(tag)} · {html.escape(rq)}</div>
 <h2>{html.escape(head)}</h2><figcaption><p>{html.escape(cap)}</p></figcaption>
 <a href="{fid}.svg"><img src="{fid}.png" alt="{html.escape(head)}" loading="lazy"></a>

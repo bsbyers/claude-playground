@@ -117,17 +117,17 @@ def main():
                         hi = (lo[0] * 10 ** 0.25, hi[1])
                     labs = [lo, hi]
                 for v, lab in labs:
-                    ax.text(2026.3, v, lab, fontsize=7.5, color=TEXT, va="center")
+                    ax.text(2026.3, v, lab, fontsize=9.5, color=TEXT, va="center")
             else:
                 ax.text(0.5, 0.5, {0: "", 1: "(pending)", 2: "rate-limited\n(HTTP 429)", 3: "no English-language\nparliament series"}[j], transform=ax.transAxes, ha="center", va="center",
-                        fontsize=8, color=TEXT2)
+                        fontsize=10, color=TEXT2)
                 ax.set_yticks([])
             ax.set_xlim(2016, 2026)
             ax.axvline(2024.1, color="#cccccc", lw=0.6)
             if i == 0:
-                ax.set_title(title, fontsize=8.5)
+                ax.set_title(title, fontsize=10.5)
             if j == 0:
-                ax.set_ylabel({"en": "ENGLISH", "de": "GERMAN", "fr": "FRENCH"}[l], fontsize=9, color=TEXT, fontweight="bold")
+                ax.set_ylabel({"en": "ENGLISH", "de": "GERMAN", "fr": "FRENCH"}[l], fontsize=11, color=TEXT, fontweight="bold")
     fig.subplots_adjust(wspace=0.55, hspace=0.3, left=0.06, right=0.95)
     frame(fig, "No drift from 'agentic' to 'sovereign': the order was the reverse. 'Sovereign' led in German and French papers to 2024\n"
                "and even in English news to 2023; the agent wave overtook it everywhere in 2024–26. Swiss parliament talks sovereignty, not agents",

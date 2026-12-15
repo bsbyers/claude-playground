@@ -63,24 +63,24 @@ def main():
           ("2024-04-12", "Bundestag passes\nSelbstbestimmungsgesetz", 0.97), ("2024-11-01", "in force", 0.65)]
     for d, lab, yy in ev:
         ax.axvline(pd.Timestamp(d), color="#bdbdbd", lw=0.7, zorder=0)
-        ax.text(pd.Timestamp(d), yy, " " + lab, transform=ax.get_xaxis_transform(), fontsize=7, color=TEXT2, va="top")
-    ax.set_title("German Wikipedia: three articles, three senses of 'Selbstbestimmung' (the bare word redirects to 'Autonomie')", fontsize=9)
+        ax.text(pd.Timestamp(d), yy, " " + lab, transform=ax.get_xaxis_transform(), fontsize=9, color=TEXT2, va="top")
+    ax.set_title("German Wikipedia: three articles, three senses of 'Selbstbestimmung' (the bare word redirects to 'Autonomie')", fontsize=11)
     for i, (s, c) in enumerate(list(SENSE_COL.items())[:3]):
         ax.text(0.62, 0.22 - i * 0.065, "━ " + {"national / political": "national: Selbstbestimmungsinitiative (CH)",
                                               "data / informational": "data: Informationelle Selbstbestimmung",
-                                              "personal / body / identity": "identity: Selbstbestimmungsgesetz (DE)"}[s], color=c, transform=ax.transAxes, fontsize=8, va="top")
+                                              "personal / body / identity": "identity: Selbstbestimmungsgesetz (DE)"}[s], color=c, transform=ax.transAxes, fontsize=10, va="top")
     ax = axes[1]
     pv = sp.groupby(["year", "sense"]).size().unstack(fill_value=0).reindex(columns=list(SENSE_COL), fill_value=0).loc[1999:2026]
     bottom = np.zeros(len(pv))
     for s in SENSE_COL:
         ax.bar(pv.index, pv[s].values, bottom=bottom, color=SENSE_COL[s], width=0.8, edgecolor="white", linewidth=0.8, label=s)
         bottom += pv[s].values
-    ax.set_title("Swiss parliament: German-language speeches using 'Selbstbestimmung', by sense of the surrounding text", fontsize=9)
+    ax.set_title("Swiss parliament: German-language speeches using 'Selbstbestimmung', by sense of the surrounding text", fontsize=11)
     ax.set_ylabel("speeches per year"); ax.set_xlim(1998.4, 2026.6)
-    ax.legend(loc="upper left", fontsize=8, ncols=4)
+    ax.legend(loc="upper left", fontsize=10, ncols=4)
     for y, lab in [(2018, "initiative\ndebate + vote"), (2014, "")]:
         if lab:
-            ax.annotate(lab, (y, pv.loc[y].sum()), xytext=(y - 9, pv.values.sum(1).max() * 0.7), fontsize=7.5, color=TEXT2,
+            ax.annotate(lab, (y, pv.loc[y].sum()), xytext=(y - 9, pv.values.sum(1).max() * 0.7), fontsize=9.5, color=TEXT2,
                         arrowprops=dict(arrowstyle="-", color="#9a9a9a", lw=0.6))
     rows += [dict(series=f"swiss_speeches:{s}", date=str(y), value=int(v)) for y, r in pv.iterrows() for s, v in r.items()]
     tot = pv.sum()

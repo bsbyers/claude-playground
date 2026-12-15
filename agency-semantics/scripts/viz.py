@@ -22,11 +22,11 @@ BUCKET = {"finance": "#f2a600", "state / legal": "#6a4ce2", "tech": "#ec4647", "
 TEXT, TEXT2, GRID, AXIS = "#191919", "#666666", "#ececec", "#cfcfcf"
 
 plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 9, "text.color": TEXT, "axes.labelcolor": TEXT2,
+    "font.family": "DejaVu Sans", "font.size": 11, "text.color": TEXT, "axes.labelcolor": TEXT2,
     "xtick.color": TEXT2, "ytick.color": TEXT2, "axes.edgecolor": AXIS, "axes.linewidth": 0.6,
     "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": GRID,
     "grid.linewidth": 0.6, "axes.axisbelow": True, "lines.linewidth": 2, "lines.solid_capstyle": "round",
-    "svg.fonttype": "none", "axes.titlesize": 9.5, "axes.titleweight": "bold", "axes.titlelocation": "left",
+    "svg.fonttype": "none", "axes.titlesize": 12, "axes.titleweight": "bold", "axes.titlelocation": "left",
     "legend.frameon": False, "xtick.major.size": 0, "ytick.major.size": 0,
 })
 
@@ -37,19 +37,21 @@ def frame(fig, headline, sub=None, source=None, top=0.86, bottom=0.11, extra_bot
     h_pt = fig.get_figheight() * 72
     width_chars = lambda fs: int(fig.get_figwidth() * 72 * 0.97 / (fs * 0.56))
     wrap = lambda t, fs: "\n".join(textwrap.fill(par, width=width_chars(fs)) for par in t.split("\n"))
-    fig.text(0.012, 0.985, headline, ha="left", va="top", fontsize=13, fontweight="bold", color=TEXT, linespacing=1.25)
-    used = 0.015 * h_pt + (headline.count("\n") + 1) * 13 * 1.3
+    hw = int(fig.get_figwidth() * 72 * 0.97 / (16 * 0.62))  # bold 16 pt ≈ 0.62 em per character
+    headline = textwrap.fill(" ".join(headline.split()), width=hw)
+    fig.text(0.012, 0.985, headline, ha="left", va="top", fontsize=16, fontweight="bold", color=TEXT, linespacing=1.25)
+    used = 0.015 * h_pt + (headline.count("\n") + 1) * 16 * 1.3
     if sub:
-        sub = wrap(sub, 9.5)
-        fig.text(0.012, 1 - (used + 6) / h_pt, sub, ha="left", va="top", fontsize=9.5, color=TEXT2, linespacing=1.3)
-        used += 6 + (sub.count("\n") + 1) * 9.5 * 1.3
-    used += 30  # room for panel titles
+        sub = wrap(sub, 12)
+        fig.text(0.012, 1 - (used + 6) / h_pt, sub, ha="left", va="top", fontsize=12, color=TEXT2, linespacing=1.3)
+        used += 6 + (sub.count("\n") + 1) * 12 * 1.3
+    used += 36  # room for panel titles
     foot = 8
     if source:
-        source = wrap(source, 7.5)
-        fig.text(0.012, 0.012, source, ha="left", va="bottom", fontsize=7.5, color=TEXT2, linespacing=1.3)
-        foot += (source.count("\n") + 1) * 7.5 * 1.3
-    foot += 28 + extra_bottom_pt  # tick labels
+        source = wrap(source, 9.5)
+        fig.text(0.012, 0.012, source, ha="left", va="bottom", fontsize=9.5, color=TEXT2, linespacing=1.3)
+        foot += (source.count("\n") + 1) * 9.5 * 1.3
+    foot += 34 + extra_bottom_pt  # tick labels
     fig.subplots_adjust(top=min(top, 1 - used / h_pt), bottom=max(bottom, foot / h_pt))
 
 
@@ -65,11 +67,11 @@ def save(fig, fid, data=None, meta=None):
 
 
 def end_label(ax, x, y, text, color=TEXT, dx=4, **kw):
-    kw.setdefault("fontsize", 8.5)
+    kw.setdefault("fontsize", 10.5)
     ax.annotate(text, (x, y), xytext=(dx, 0), textcoords="offset points", va="center", color=color, **kw)
 
 
-def stack_labels(ax, x, items, min_gap, hi=None, fontsize=7.5, dx_frac=0.015):
+def stack_labels(ax, x, items, min_gap, hi=None, fontsize=9.5, dx_frac=0.015):
     """items: list of (y, text, color). Labels sit right of x, spread >= min_gap apart (data units),
     with a short coloured leader from the line end to the label (identity never by colour alone)."""
     import matplotlib.transforms as mt
@@ -91,4 +93,4 @@ def stack_labels(ax, x, items, min_gap, hi=None, fontsize=7.5, dx_frac=0.015):
 def vline(ax, x, label=None, y=1.0, color="#9a9a9a"):
     ax.axvline(x, color=color, lw=0.7, zorder=0)
     if label:
-        ax.text(x, y, f" {label}", transform=ax.get_xaxis_transform(), fontsize=7.5, color=TEXT2, va="top", ha="left")
+        ax.text(x, y, f" {label}", transform=ax.get_xaxis_transform(), fontsize=9.5, color=TEXT2, va="top", ha="left")

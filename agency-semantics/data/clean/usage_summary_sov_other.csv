@@ -1,0 +1,92 @@
+source,lang,dim,code,share,n
+ch_parl,de,counterpart,US / Big Tech,0.07389162561576355,203
+ch_parl,de,counterpart,China,0.024630541871921183,203
+ch_parl,de,counterpart,dependence (generic),0.10837438423645321,203
+ch_parl,de,counterpart,none,0.8374384236453202,203
+ch_parl,de,object,data,0.10837438423645321,203
+ch_parl,de,object,infrastructure / cloud / compute,0.08866995073891626,203
+ch_parl,de,object,AI / models,0.024630541871921183,203
+ch_parl,de,object,software / open source,0.014778325123152709,203
+ch_parl,de,object,security / defence,0.12315270935960591,203
+ch_parl,de,mode,goal / aspiration,0.4433497536945813,203
+ch_parl,de,mode,product / offer,0.03940886699507389,203
+ch_parl,de,mode,critique / scepticism,0.019704433497536946,203
+ch_parl,de,mode,descriptive / other,0.4975369458128079,203
+ch_parl,fr,counterpart,US / Big Tech,0.058823529411764705,187
+ch_parl,fr,counterpart,China,0.0053475935828877,187
+ch_parl,fr,counterpart,dependence (generic),0.11229946524064172,187
+ch_parl,fr,counterpart,none,0.8342245989304813,187
+ch_parl,fr,object,data,0.12299465240641712,187
+ch_parl,fr,object,infrastructure / cloud / compute,0.22459893048128343,187
+ch_parl,fr,object,AI / models,0.0481283422459893,187
+ch_parl,fr,object,software / open source,0.0481283422459893,187
+ch_parl,fr,object,security / defence,0.1711229946524064,187
+ch_parl,fr,mode,goal / aspiration,0.5668449197860963,187
+ch_parl,fr,mode,product / offer,0.09090909090909091,187
+ch_parl,fr,mode,critique / scepticism,0.0106951871657754,187
+ch_parl,fr,mode,descriptive / other,0.3315508021390374,187
+online,en,counterpart,US / Big Tech,0.31365313653136534,1355
+online,en,counterpart,China,0.04870848708487085,1355
+online,en,counterpart,dependence (generic),0.03099630996309963,1355
+online,en,counterpart,none,0.6568265682656826,1355
+online,en,object,data,0.3992619926199262,1355
+online,en,object,infrastructure / cloud / compute,0.22804428044280442,1355
+online,en,object,AI / models,0.2199261992619926,1355
+online,en,object,software / open source,0.07896678966789668,1355
+online,en,object,security / defence,0.043542435424354244,1355
+online,en,mode,goal / aspiration,0.11439114391143912,1355
+online,en,mode,product / offer,0.1033210332103321,1355
+online,en,mode,critique / scepticism,0.02214022140221402,1355
+online,en,mode,descriptive / other,0.7601476014760148,1355
+papers,de,counterpart,US / Big Tech,0.02247191011235955,445
+papers,de,counterpart,China,0.006741573033707865,445
+papers,de,counterpart,dependence (generic),0.02247191011235955,445
+papers,de,counterpart,none,0.9550561797752809,445
+papers,de,object,data,0.32134831460674157,445
+papers,de,object,infrastructure / cloud / compute,0.056179775280898875,445
+papers,de,object,AI / models,0.08089887640449438,445
+papers,de,object,software / open source,0.04719101123595506,445
+papers,de,object,security / defence,0.02247191011235955,445
+papers,de,mode,goal / aspiration,0.1842696629213483,445
+papers,de,mode,product / offer,0.033707865168539325,445
+papers,de,mode,critique / scepticism,0.008988764044943821,445
+papers,de,mode,descriptive / other,0.7730337078651686,445
+papers,en,counterpart,US / Big Tech,0.03747870528109029,587
+papers,en,counterpart,China,0.03236797274275979,587
+papers,en,counterpart,dependence (generic),0.054514480408858604,587
+papers,en,counterpart,none,0.8875638841567292,587
+papers,en,object,data,0.393526405451448,587
+papers,en,object,infrastructure / cloud / compute,0.11243611584327087,587
+papers,en,object,AI / models,0.20442930153321975,587
+papers,en,object,software / open source,0.044293015332197615,587
+papers,en,object,security / defence,0.10051107325383304,587
+papers,en,mode,goal / aspiration,0.24361158432708688,587
+papers,en,mode,product / offer,0.07155025553662692,587
+papers,en,mode,critique / scepticism,0.013628620102214651,587
+papers,en,mode,descriptive / other,0.6712095400340715,587
+papers,fr,counterpart,US / Big Tech,0.06775700934579439,428
+papers,fr,counterpart,China,0.03271028037383177,428
+papers,fr,counterpart,dependence (generic),0.0514018691588785,428
+papers,fr,counterpart,none,0.8878504672897196,428
+papers,fr,object,data,0.18691588785046728,428
+papers,fr,object,infrastructure / cloud / compute,0.08177570093457943,428
+papers,fr,object,AI / models,0.1658878504672897,428
+papers,fr,object,software / open source,0.02336448598130841,428
+papers,fr,object,security / defence,0.10981308411214953,428
+papers,fr,mode,goal / aspiration,0.39485981308411217,428
+papers,fr,mode,product / offer,0.014018691588785047,428
+papers,fr,mode,critique / scepticism,0.007009345794392523,428
+papers,fr,mode,descriptive / other,0.5841121495327103,428
+us_fed,en,counterpart,US / Big Tech,0.15384615384615385,26
+us_fed,en,counterpart,China,0.0,26
+us_fed,en,counterpart,dependence (generic),0.0,26
+us_fed,en,counterpart,none,0.8461538461538461,26
+us_fed,en,object,data,0.9615384615384616,26
+us_fed,en,object,infrastructure / cloud / compute,0.038461538461538464,26
+us_fed,en,object,AI / models,0.038461538461538464,26
+us_fed,en,object,software / open source,0.0,26
+us_fed,en,object,security / defence,0.038461538461538464,26
+us_fed,en,mode,goal / aspiration,0.38461538461538464,26
+us_fed,en,mode,product / offer,0.038461538461538464,26
+us_fed,en,mode,critique / scepticism,0.0,26
+us_fed,en,mode,descriptive / other,0.5769230769230769,26

@@ -1,0 +1,38 @@
+source,lang,holder,share,n,n_sentences
+ch_parl,de,state / nation,0.6354679802955665,5,203
+ch_parl,de,unspecified,0.3054187192118227,5,203
+ch_parl,de,Europe / EU,0.034482758620689655,5,203
+ch_parl,de,organisation / customer,0.019704433497536946,5,203
+ch_parl,de,individual / citizen,0.0049261083743842365,5,203
+ch_parl,fr,state / nation,0.6524064171122995,5,187
+ch_parl,fr,unspecified,0.27807486631016043,5,187
+ch_parl,fr,Europe / EU,0.03208556149732621,5,187
+ch_parl,fr,organisation / customer,0.0213903743315508,5,187
+ch_parl,fr,individual / citizen,0.016042780748663103,5,187
+online,en,unspecified,0.36900369003690037,6,1355
+online,en,Europe / EU,0.2029520295202952,6,1355
+online,en,state / nation,0.17490774907749077,6,1355
+online,en,organisation / customer,0.17121771217712178,6,1355
+online,en,individual / citizen,0.07306273062730627,6,1355
+online,en,community / Indigenous,0.008856088560885609,6,1355
+papers,de,unspecified,0.6764044943820224,6,445
+papers,de,individual / citizen,0.09213483146067415,6,445
+papers,de,state / nation,0.0898876404494382,6,445
+papers,de,Europe / EU,0.07865168539325842,6,445
+papers,de,organisation / customer,0.058426966292134834,6,445
+papers,de,community / Indigenous,0.0044943820224719105,6,445
+papers,en,unspecified,0.514480408858603,6,587
+papers,en,state / nation,0.21465076660988075,6,587
+papers,en,community / Indigenous,0.10902896081771721,6,587
+papers,en,Europe / EU,0.06814310051107325,6,587
+papers,en,organisation / customer,0.06303236797274275,6,587
+papers,en,individual / citizen,0.030664395229982964,6,587
+papers,fr,unspecified,0.6121495327102804,6,428
+papers,fr,Europe / EU,0.17289719626168223,6,428
+papers,fr,state / nation,0.1378504672897196,6,428
+papers,fr,individual / citizen,0.03271028037383177,6,428
+papers,fr,community / Indigenous,0.02570093457943925,6,428
+papers,fr,organisation / customer,0.018691588785046728,6,428
+us_fed,en,community / Indigenous,0.9230769230769231,3,26
+us_fed,en,unspecified,0.038461538461538464,3,26
+us_fed,en,state / nation,0.038461538461538464,3,26

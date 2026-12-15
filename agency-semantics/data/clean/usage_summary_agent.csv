@@ -1,0 +1,85 @@
+source,lang,dim,code,share,n
+ch_parl,de,framing,autonomy,0.3333333333333333,3
+ch_parl,de,framing,delegation (acts for someone),0.0,3
+ch_parl,de,framing,oversight / control,0.0,3
+ch_parl,de,framing,replacement (instead of people),0.0,3
+ch_parl,de,framing,assistance / collaboration,0.0,3
+ch_parl,de,framing,risk / security,0.6666666666666666,3
+ch_parl,de,framing,technical / descriptive only,0.3333333333333333,3
+ch_parl,de,principal,user / individual,0.0,3
+ch_parl,de,principal,organisation / employer,0.0,3
+ch_parl,de,principal,developer / engineer,0.0,3
+ch_parl,de,principal,state / public sector,0.3333333333333333,3
+ch_parl,de,principal,unspecified,0.6666666666666666,3
+ch_parl,fr,framing,autonomy,0.3333333333333333,3
+ch_parl,fr,framing,delegation (acts for someone),0.0,3
+ch_parl,fr,framing,oversight / control,0.0,3
+ch_parl,fr,framing,replacement (instead of people),0.0,3
+ch_parl,fr,framing,assistance / collaboration,0.0,3
+ch_parl,fr,framing,risk / security,0.6666666666666666,3
+ch_parl,fr,framing,technical / descriptive only,0.3333333333333333,3
+ch_parl,fr,principal,user / individual,0.0,3
+ch_parl,fr,principal,organisation / employer,0.3333333333333333,3
+ch_parl,fr,principal,developer / engineer,0.0,3
+ch_parl,fr,principal,state / public sector,0.3333333333333333,3
+ch_parl,fr,principal,unspecified,0.3333333333333333,3
+online,en,framing,autonomy,0.019502353732347006,1487
+online,en,framing,delegation (acts for someone),0.01546738399462004,1487
+online,en,framing,oversight / control,0.04371217215870881,1487
+online,en,framing,replacement (instead of people),0.03967720242098184,1487
+online,en,framing,assistance / collaboration,0.06590450571620712,1487
+online,en,framing,risk / security,0.04371217215870881,1487
+online,en,framing,technical / descriptive only,0.796906523201076,1487
+online,en,principal,user / individual,0.34431741761936785,1487
+online,en,principal,organisation / employer,0.05581708137188971,1487
+online,en,principal,developer / engineer,0.03967720242098184,1487
+online,en,principal,state / public sector,0.005379959650302623,1487
+online,en,principal,unspecified,0.554808338937458,1487
+papers,de,framing,autonomy,0.1220472440944882,254
+papers,de,framing,delegation (acts for someone),0.01968503937007874,254
+papers,de,framing,oversight / control,0.07086614173228346,254
+papers,de,framing,replacement (instead of people),0.051181102362204724,254
+papers,de,framing,assistance / collaboration,0.1062992125984252,254
+papers,de,framing,risk / security,0.03543307086614173,254
+papers,de,framing,technical / descriptive only,0.6811023622047244,254
+papers,de,principal,user / individual,0.05905511811023622,254
+papers,de,principal,organisation / employer,0.1220472440944882,254
+papers,de,principal,developer / engineer,0.0,254
+papers,de,principal,state / public sector,0.003937007874015748,254
+papers,de,principal,unspecified,0.8149606299212598,254
+papers,en,framing,autonomy,0.08706467661691543,402
+papers,en,framing,delegation (acts for someone),0.03731343283582089,402
+papers,en,framing,oversight / control,0.14676616915422885,402
+papers,en,framing,replacement (instead of people),0.012437810945273632,402
+papers,en,framing,assistance / collaboration,0.08706467661691543,402
+papers,en,framing,risk / security,0.05223880597014925,402
+papers,en,framing,technical / descriptive only,0.654228855721393,402
+papers,en,principal,user / individual,0.21641791044776118,402
+papers,en,principal,organisation / employer,0.09701492537313433,402
+papers,en,principal,developer / engineer,0.012437810945273632,402
+papers,en,principal,state / public sector,0.0024875621890547263,402
+papers,en,principal,unspecified,0.6716417910447762,402
+papers,fr,framing,autonomy,0.042328042328042326,189
+papers,fr,framing,delegation (acts for someone),0.010582010582010581,189
+papers,fr,framing,oversight / control,0.15343915343915343,189
+papers,fr,framing,replacement (instead of people),0.031746031746031744,189
+papers,fr,framing,assistance / collaboration,0.08994708994708994,189
+papers,fr,framing,risk / security,0.09523809523809523,189
+papers,fr,framing,technical / descriptive only,0.6507936507936508,189
+papers,fr,principal,user / individual,0.07407407407407407,189
+papers,fr,principal,organisation / employer,0.1164021164021164,189
+papers,fr,principal,developer / engineer,0.010582010582010581,189
+papers,fr,principal,state / public sector,0.005291005291005291,189
+papers,fr,principal,unspecified,0.7936507936507936,189
+us_fed,en,framing,autonomy,0.125,72
+us_fed,en,framing,delegation (acts for someone),0.0,72
+us_fed,en,framing,oversight / control,0.05555555555555555,72
+us_fed,en,framing,replacement (instead of people),0.013888888888888888,72
+us_fed,en,framing,assistance / collaboration,0.1388888888888889,72
+us_fed,en,framing,risk / security,0.5833333333333334,72
+us_fed,en,framing,technical / descriptive only,0.2638888888888889,72
+us_fed,en,principal,user / individual,0.041666666666666664,72
+us_fed,en,principal,organisation / employer,0.05555555555555555,72
+us_fed,en,principal,developer / engineer,0.05555555555555555,72
+us_fed,en,principal,state / public sector,0.05555555555555555,72
+us_fed,en,principal,unspecified,0.7916666666666666,72

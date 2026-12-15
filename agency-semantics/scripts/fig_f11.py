@@ -29,18 +29,18 @@ def main():
             ax.plot(g.index, bottom + v, color="white", lw=1)
             bottom += v
         n = d[(d.source == src) & (d.lang == lang)].groupby("period")["count"].sum()
-        ax.set_title(title, fontsize=9)
+        ax.set_title(title, fontsize=11)
         ax.set_xlim(g.index.min(), 2026); ax.set_ylim(0, 100); ax.grid(False)
         sov = g["sovereignty"] * 100
-        ax.text(2025.6, 100 - sov.iloc[-1] / 2, f"{sov.iloc[-1]:.0f}%", color="white", fontsize=8, ha="right", va="center", fontweight="bold")
-        ax.text(g.index.min() + 0.5, 100 - sov.iloc[0] / 2, f"{sov.iloc[0]:.0f}%", color="white", fontsize=8, ha="left", va="center", fontweight="bold")
-        ax.text(0.0, -0.11, f"n = {int(n.loc[g.index.min():].min()):,}–{int(n.loc[g.index.min():].max()):,} mentions/yr", transform=ax.transAxes, fontsize=7, color=TEXT2)
+        ax.text(2025.6, 100 - sov.iloc[-1] / 2, f"{sov.iloc[-1]:.0f}%", color="white", fontsize=10, ha="right", va="center", fontweight="bold")
+        ax.text(g.index.min() + 0.5, 100 - sov.iloc[0] / 2, f"{sov.iloc[0]:.0f}%", color="white", fontsize=10, ha="left", va="center", fontweight="bold")
+        ax.text(0.0, -0.11, f"n = {int(n.loc[g.index.min():].min()):,}–{int(n.loc[g.index.min():].max()):,} mentions/yr", transform=ax.transAxes, fontsize=9, color=TEXT2)
     axes[0].set_ylabel("share of ladder-rung mentions, %")
     # legend: rung order bottom → top, ordinal ramp
     for i, grp in enumerate(GROUPS):
         fig.patches.append(plt.Rectangle((0.83 + 0.0, 0.2 + i * 0.07), 0.012, 0.035, transform=fig.transFigure, color=RUNG5[i]))
-        fig.text(0.847, 0.218 + i * 0.07, grp, fontsize=8, va="center", color=TEXT)
-    fig.text(0.83, 0.2 + 5 * 0.07, "ladder rung (bottom → top)", fontsize=8, color=TEXT2)
+        fig.text(0.847, 0.218 + i * 0.07, grp, fontsize=10, va="center", color=TEXT)
+    fig.text(0.83, 0.2 + 5 * 0.07, "ladder rung (bottom → top)", fontsize=10, color=TEXT2)
     fig.subplots_adjust(right=0.81, wspace=0.12, left=0.06)
     frame(fig, "French has always talked sovereignty: a third of its ladder vocabulary is 'souveraineté',\n"
                "twice the English and German share. In 2026 all three tilt further toward the top rung",

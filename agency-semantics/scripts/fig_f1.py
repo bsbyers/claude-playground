@@ -27,7 +27,7 @@ def main():
     for _, r in d.iterrows():
         ax.plot(r.x, r.y, "o", ms=8, color=LANG[r.lang], mec="white", mew=1.5, zorder=3)
         bold = r.term in ("Mündigkeit", "agentic AI", "agency (human)", "Ermächtigung", "empowerment", "digital sovereignty")
-        texts.append(ax.text(r.x, r.y, r.term, fontsize=8.3, color=TEXT, zorder=4, fontweight="bold" if bold else "normal"))
+        texts.append(ax.text(r.x, r.y, r.term, fontsize=10.5, color=TEXT, zorder=4, fontweight="bold" if bold else "normal"))
     adjust_text(texts, ax=ax, expand=(1.15, 1.35), force_text=(0.4, 0.6), arrowprops=dict(arrowstyle="-", color="#aaaaaa", lw=0.5))
     ax.set_xlabel("← parliamentary / political usage            academic / technical usage →   (PC1; partly source genre)", color=TEXT2)
     ax.set_ylabel("← institutional power            individual emancipation →   (PC2)", color=TEXT2)
@@ -36,8 +36,8 @@ def main():
         ax.spines[sp].set_color("#e0e0e0")
     for i, (l, n) in enumerate([("en", "English"), ("de", "German"), ("fr", "French")]):
         ax.plot([0.015], [0.97 - i * 0.04], "o", transform=ax.transAxes, color=LANG[l], ms=8, mec="white")
-        ax.text(0.035, 0.97 - i * 0.04, n, transform=ax.transAxes, va="center", fontsize=9, color=TEXT)
-    ax.text(0.015, 0.84, "grey lines join translations of the\nsame concept; darker = long distance\n(the concept does not travel)", transform=ax.transAxes, fontsize=7.5, color=TEXT2, va="top")
+        ax.text(0.035, 0.97 - i * 0.04, n, transform=ax.transAxes, va="center", fontsize=11, color=TEXT)
+    ax.text(0.015, 0.84, "grey lines join translations of the\nsame concept; darker = long distance\n(the concept does not travel)", transform=ax.transAxes, fontsize=9.5, color=TEXT2, va="top")
     ax.grid(False)
     frame(fig, "The agent in 'agentic AI' is a long way from human agency. Translators' words for the state rungs\n"
                "coincide across languages; the person-scale words (Mündigkeit, empowerment) drift apart",

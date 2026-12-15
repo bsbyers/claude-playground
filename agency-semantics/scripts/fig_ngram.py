@@ -23,10 +23,10 @@ def ser(d, lang, term):
 
 
 def f10(d):
-    fig, axes = plt.subplots(1, 3, figsize=(14, 5.4), gridspec_kw=dict(width_ratios=[1.5, 1, 1], wspace=0.62))
+    fig, axes = plt.subplots(1, 3, figsize=(16, 6.6), gridspec_kw=dict(width_ratios=[1.4, 1, 1], wspace=0.75))
     rows = []
     panels = [
-        ("Sustainability: the root word vs the Brundtland phrase", 1940, [("de", "Nachhaltigkeit", "Nachhaltigkeit", "-"), ("en", "sustainability", "sustainability", "-"),
+        ("Sustainability: root word vs Brundtland phrase", 1940, [("de", "Nachhaltigkeit", "Nachhaltigkeit", "-"), ("en", "sustainability", "sustainability", "-"),
                                                                        ("fr", "développement durable", "développement durable", "-"),
                                                                        ("de", "nachhaltige Entwicklung", "nachhaltige Entwicklung", ":"), ("en", "sustainable development", "sustainable development", ":")]),
         ("Sovereignty (plain)", 1900, [("fr", "souveraineté", "souveraineté", "-"), ("de", "Souveränität", "Souveränität", "-"), ("en", "sovereignty", "sovereignty", "-")]),
@@ -46,10 +46,10 @@ def f10(d):
                 rows.append(dict(panel=title, lang=lang, term=term, year=y, index_peak100=round(v, 2), per_million=s.loc[y]))
             labs.append((idx.iloc[-1], f"{lab}\npeak {pk} · now {idx.iloc[-1]:.0f}", LANG[lang]))
         ax.set_title(title); ax.set_ylim(0, 108)
-        stack_labels(ax, 2022, labs, min_gap=12, hi=104, fontsize=7)
+        stack_labels(ax, 2022, labs, min_gap=12, hi=104, fontsize=11)
     axes[0].set_ylabel("index, each term's own 3-yr peak = 100")
     vline(axes[0], 1987, "Brundtland", y=0.62); vline(axes[0], 1992, "Rio", y=0.55)
-    axes[0].text(1942, 88, "German forestry word since Carlowitz (1713):\n'Nachhaltigkeit' in print throughout the 1800s\n(index 2–5 of its 2011 peak); English and\nFrench terms ~0 before 1970", fontsize=7.5, color=TEXT2)
+    axes[0].text(1942, 88, "German forestry word since Carlowitz (1713):\n'Nachhaltigkeit' in print throughout the 1800s\n(index 2–5 of its 2011 peak); English and\nFrench terms ~0 before 1970", fontsize=9.5, color=TEXT2)
     vline(axes[2], 2014, "Bellanger,\nLa souveraineté\nnumérique", y=0.45); vline(axes[2], 2019.8, "Gaia-X", y=0.6)
     vline(axes[1], 1992, "Maastricht", y=0.25)
     for ax in axes:
@@ -84,7 +84,7 @@ def f2(d):
             rows += [dict(concept=c, lang=lang, term=term, year=y, per_million=v) for y, v in s.items()]
         ax.set_title(c); ax.set_xlim(1900, 2022); ax.set_ylim(bottom=0)
         top = ax.get_ylim()[1]
-        stack_labels(ax, 2022, labs, min_gap=top * 0.11, hi=top * 0.98, fontsize=7, dx_frac=0.03)
+        stack_labels(ax, 2022, labs, min_gap=top * 0.11, hi=top * 0.98, fontsize=11, dx_frac=0.03)
         for x in (1918, 1968, 1976, 1983, 1987):
             ax.axvline(x, color="#e0e0e0", lw=0.7, zorder=0)
     for ax in axes[:, 0]:

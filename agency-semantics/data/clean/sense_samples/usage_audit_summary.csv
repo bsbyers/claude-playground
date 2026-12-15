@@ -1,0 +1,6 @@
+coding,round,n,correct,main errors
+agent role (spaCy + rules),round 1,50,35,"compound heads ('AI agent systems'), obliques lumped as 'acted on'"
+agent role (spaCy + rules),"round 2 (fresh sample, agent-sense items)",30,26,German modal subjects; one parse error on an English title
+sovereignty holder (rules),round 1,56,43,"implicit state (Conseil fédéral, Bund, canton); 'Europas'; Indigenous context"
+agent principal (rules),round 1 (assigned only),18,8,"nearest noun is often an affected sector, not the principal → dropped from figures"
+agent framing labels (rules),round 1 (label-level),30,26,'job' idioms → replacement; fixed

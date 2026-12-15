@@ -30,18 +30,18 @@ def main():
                 s = oa[oa.term == term].set_index("period").rate.loc[2016:2026]
             s = s.where(s > 0).dropna()
             ax.plot(s.index, s.values, color=col, marker="o", ms=3.5)
-            ax.text(2026.3, s.iloc[-1], lab, color=TEXT, fontsize=8, va="center")
+            ax.text(2026.3, s.iloc[-1], lab, color=TEXT, fontsize=10, va="center")
             rows += [dict(panel=title, term=term, year=k, rate=v) for k, v in s.items()]
-        ax.set_yscale("log"); ax.set_xlim(2016, 2026); ax.set_title(title, fontsize=9); ax.set_ylabel(unit + " (log)")
-        ax.axvline(2022.9, color="#bbbbbb", lw=0.7); ax.text(2022.95, 0.97, " ChatGPT", transform=ax.get_xaxis_transform(), fontsize=7, color=TEXT2, va="top")
+        ax.set_yscale("log"); ax.set_xlim(2016, 2026); ax.set_title(title, fontsize=11); ax.set_ylabel(unit + " (log)")
+        ax.axvline(2022.9, color="#bbbbbb", lw=0.7); ax.text(2022.95, 0.97, " ChatGPT", transform=ax.get_xaxis_transform(), fontsize=9, color=TEXT2, va="top")
     a = axes[0]
-    a.text(2016.2, 0.9 * a.get_ylim()[1], "2026: 'agentic' ×51 more frequent", fontsize=7.5, color=TEXT2, va="top")
+    a.text(2016.2, 0.9 * a.get_ylim()[1], "2026: 'agentic' ×51 more frequent", fontsize=9.5, color=TEXT2, va="top")
     ax = axes[2]
     share = (ov["with AI"] / ov["all"] * 100).loc[2019:2026]
     ax.bar(share.index, share.values, color=TRAIT, width=0.7)
     for k, v in share.items():
-        ax.text(k, v + 1.5, f"{v:.0f}%\nn={int(ov.loc[k, 'all'])}", ha="center", fontsize=6.8, color=TEXT2)
-    ax.set_ylim(0, 70); ax.set_title("Share of 'high agency' HN comments\nthat also mention 'AI'", fontsize=9)
+        ax.text(k, v + 1.5, f"{v:.0f}%\nn={int(ov.loc[k, 'all'])}", ha="center", fontsize=8.5, color=TEXT2)
+    ax.set_ylim(0, 70); ax.set_title("Share of 'high agency' HN comments\nthat also mention 'AI'", fontsize=11)
     ax.set_ylabel("%"); ax.set_xticks(list(share.index), [str(x)[2:] if x != 2019 else "2019" for x in share.index])
     frame(fig, "The human trait rose with the machine: 'high agency' on Hacker News went from ~7 comments a year to 128\n"
                "as 'agentic' exploded, and half of those comments are now about AI. In papers it barely moved",

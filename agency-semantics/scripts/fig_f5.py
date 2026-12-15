@@ -30,13 +30,13 @@ def main():
             ax.plot(pv.index, bottom + v, color="white", lw=1)
             mid = bottom[-1] + v[-1] / 2
             if v[-1] >= 7:
-                ax.text(2025.7, mid, f"{v[-1]:.0f}%", ha="right", va="center", fontsize=7.5, color=TEXT if b in ("other", "finance") else "white",
+                ax.text(2025.7, mid, f"{v[-1]:.0f}%", ha="right", va="center", fontsize=9.5, color=TEXT if b in ("other", "finance") else "white",
                         fontweight="bold")
             bottom += v
         n = g[g.lang == lang].groupby("year").n.first().loc[2010:2026]
-        ax.set_title(titles[lang], fontsize=9); ax.set_xlim(2010, 2026); ax.set_ylim(0, 100); ax.grid(False)
+        ax.set_title(titles[lang], fontsize=11); ax.set_xlim(2010, 2026); ax.set_ylim(0, 100); ax.grid(False)
         ax.set_xticks([2010, 2014, 2018, 2022, 2026])
-        ax.text(0, -0.1, f"n = {n.min()}–{n.max()} collocations/yr", transform=ax.transAxes, fontsize=7, color=TEXT2)
+        ax.text(0, -0.1, f"n = {n.min()}–{n.max()} collocations/yr", transform=ax.transAxes, fontsize=9, color=TEXT2)
     axes[0].set_ylabel("share of collocates, %")
     # Le Monde phrase counts
     ax = axes[3]
@@ -48,11 +48,11 @@ def main():
         r = (x["count"].rolling(3, center=True, min_periods=1).sum() / x["total"].rolling(3, center=True, min_periods=1).sum() * 1e6)
         r = r.where(r > 0)
         ax.plot(r.index, r.values, color=COLS[b], lw=2)
-        ax.text(2022.4, r.dropna().iloc[-1], b, fontsize=7.5, va="center", color=TEXT)
+        ax.text(2022.4, r.dropna().iloc[-1], b, fontsize=9.5, va="center", color=TEXT)
     ax.set_yscale("log"); ax.set_xlim(1990, 2022); ax.set_ylim(0.01, 30)
-    ax.set_title("Le Monde: '___ souverain(e)', per million words", fontsize=9)
-    ax.text(2010.5, 0.012, "'cloud souverain' appears 2011–12\n(state-backed Andromède project)", fontsize=7, color=TEXT2, ha="right")
-    ax.text(2009, 14, "euro debt crisis", fontsize=7, color=TEXT2, ha="right")
+    ax.set_title("Le Monde: '___ souverain(e)', per million words", fontsize=11)
+    ax.text(2010.5, 0.012, "'cloud souverain' appears 2011–12\n(state-backed Andromède project)", fontsize=9, color=TEXT2, ha="right")
+    ax.text(2009, 14, "euro debt crisis", fontsize=9, color=TEXT2, ha="right")
     frame(fig, "English 'sovereign' is turning from a finance word into a tech word: debt / bond / wealth-fund fell from\n"
                "~60% of title collocates (2010–18) to 18% (2026), tech rose from 0% to ~23%. In German, 'souverän' mostly means 'confident'",
           "Word modified by the adjective in OpenAlex paper titles (200 sampled/yr/language; serial self-published records de-duplicated). 'Other' in 2026 "
@@ -64,7 +64,7 @@ def main():
     yb = fig.subplotpars.bottom - 0.105
     for i, b in enumerate(ORDER):
         fig.patches.append(plt.Rectangle((0.05 + i * 0.13, yb - 0.011), 0.01, 0.022, transform=fig.transFigure, color=COLS[b]))
-        fig.text(0.063 + i * 0.13, yb, b, fontsize=8, va="center", color=TEXT)
+        fig.text(0.063 + i * 0.13, yb, b, fontsize=10, va="center", color=TEXT)
     save(fig, "F5_what_sovereign_modifies", g)
 
 

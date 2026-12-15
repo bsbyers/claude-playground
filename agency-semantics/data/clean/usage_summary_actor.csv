@@ -1,0 +1,64 @@
+source,lang,who,role,share,n
+ch_parl,de,agent,actor,0.0,3
+ch_parl,de,agent,described,0.0,3
+ch_parl,de,agent,acted on / used,0.0,3
+ch_parl,de,agent,named only,1.0,3
+ch_parl,de,human (when present),actor,,0
+ch_parl,de,human (when present),described,,0
+ch_parl,de,human (when present),acted on / used,,0
+ch_parl,de,human (when present),named only,,0
+ch_parl,de,human,present,0.0,3
+ch_parl,fr,agent,actor,0.0,3
+ch_parl,fr,agent,described,0.0,3
+ch_parl,fr,agent,acted on / used,0.0,3
+ch_parl,fr,agent,named only,1.0,3
+ch_parl,fr,human (when present),actor,,0
+ch_parl,fr,human (when present),described,,0
+ch_parl,fr,human (when present),acted on / used,,0
+ch_parl,fr,human (when present),named only,,0
+ch_parl,fr,human,present,0.0,3
+online,en,agent,actor,0.23873570948217887,1487
+online,en,agent,described,0.04303967720242098,1487
+online,en,agent,acted on / used,0.31741761936785473,1487
+online,en,agent,named only,0.4008069939475454,1487
+online,en,human (when present),actor,0.34516129032258064,310
+online,en,human (when present),described,0.02258064516129032,310
+online,en,human (when present),acted on / used,0.14838709677419354,310
+online,en,human (when present),named only,0.4838709677419355,310
+online,en,human,present,0.20847343644922664,1487
+papers,de,agent,actor,0.11811023622047244,254
+papers,de,agent,described,0.023622047244094488,254
+papers,de,agent,acted on / used,0.08267716535433071,254
+papers,de,agent,named only,0.7755905511811023,254
+papers,de,human (when present),actor,0.2,25
+papers,de,human (when present),described,0.0,25
+papers,de,human (when present),acted on / used,0.28,25
+papers,de,human (when present),named only,0.52,25
+papers,de,human,present,0.0984251968503937,254
+papers,en,agent,actor,0.1791044776119403,402
+papers,en,agent,described,0.017412935323383085,402
+papers,en,agent,acted on / used,0.26119402985074625,402
+papers,en,agent,named only,0.5422885572139303,402
+papers,en,human (when present),actor,0.20588235294117646,68
+papers,en,human (when present),described,0.014705882352941176,68
+papers,en,human (when present),acted on / used,0.19117647058823528,68
+papers,en,human (when present),named only,0.5882352941176471,68
+papers,en,human,present,0.1691542288557214,402
+papers,fr,agent,actor,0.10582010582010581,189
+papers,fr,agent,described,0.015873015873015872,189
+papers,fr,agent,acted on / used,0.08994708994708994,189
+papers,fr,agent,named only,0.7883597883597884,189
+papers,fr,human (when present),actor,0.08333333333333333,12
+papers,fr,human (when present),described,0.0,12
+papers,fr,human (when present),acted on / used,0.16666666666666666,12
+papers,fr,human (when present),named only,0.75,12
+papers,fr,human,present,0.06349206349206349,189
+us_fed,en,agent,actor,0.09722222222222222,72
+us_fed,en,agent,described,0.027777777777777776,72
+us_fed,en,agent,acted on / used,0.2361111111111111,72
+us_fed,en,agent,named only,0.6388888888888888,72
+us_fed,en,human (when present),actor,0.13333333333333333,15
+us_fed,en,human (when present),described,0.0,15
+us_fed,en,human (when present),acted on / used,0.13333333333333333,15
+us_fed,en,human (when present),named only,0.7333333333333333,15
+us_fed,en,human,present,0.20833333333333334,72

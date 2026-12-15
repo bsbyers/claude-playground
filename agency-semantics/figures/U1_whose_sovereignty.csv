@@ -1,0 +1,64 @@
+row,dim,code,share,n
+Swiss parliament · German,holder,state / nation,63.5,203
+Swiss parliament · German,holder,Europe / EU,3.4,203
+Swiss parliament · German,holder,organisation / customer,2.0,203
+Swiss parliament · German,holder,individual / citizen,0.5,203
+Swiss parliament · German,holder,community / Indigenous,0.0,203
+Swiss parliament · German,holder,unspecified,30.5,203
+Swiss parliament · French,holder,state / nation,65.2,187
+Swiss parliament · French,holder,Europe / EU,3.2,187
+Swiss parliament · French,holder,organisation / customer,2.1,187
+Swiss parliament · French,holder,individual / citizen,1.6,187
+Swiss parliament · French,holder,community / Indigenous,0.0,187
+Swiss parliament · French,holder,unspecified,27.8,187
+Papers · German,holder,state / nation,9.0,445
+Papers · German,holder,Europe / EU,7.9,445
+Papers · German,holder,organisation / customer,5.8,445
+Papers · German,holder,individual / citizen,9.2,445
+Papers · German,holder,community / Indigenous,0.4,445
+Papers · German,holder,unspecified,67.6,445
+Papers · French,holder,state / nation,13.8,428
+Papers · French,holder,Europe / EU,17.3,428
+Papers · French,holder,organisation / customer,1.9,428
+Papers · French,holder,individual / citizen,3.3,428
+Papers · French,holder,community / Indigenous,2.6,428
+Papers · French,holder,unspecified,61.2,428
+Papers · English,holder,state / nation,21.5,587
+Papers · English,holder,Europe / EU,6.8,587
+Papers · English,holder,organisation / customer,6.3,587
+Papers · English,holder,individual / citizen,3.1,587
+Papers · English,holder,community / Indigenous,10.9,587
+Papers · English,holder,unspecified,51.4,587
+Hacker News · English,holder,state / nation,17.5,1355
+Hacker News · English,holder,Europe / EU,20.3,1355
+Hacker News · English,holder,organisation / customer,17.1,1355
+Hacker News · English,holder,individual / citizen,7.3,1355
+Hacker News · English,holder,community / Indigenous,0.9,1355
+Hacker News · English,holder,unspecified,36.9,1355
+US Federal Register,holder,state / nation,3.8,26
+US Federal Register,holder,Europe / EU,0.0,26
+US Federal Register,holder,organisation / customer,0.0,26
+US Federal Register,holder,individual / citizen,0.0,26
+US Federal Register,holder,community / Indigenous,92.3,26
+US Federal Register,holder,unspecified,3.8,26
+Swiss parliament · German,counterpart,US / Big Tech,7.4,203
+Swiss parliament · French,counterpart,US / Big Tech,5.9,187
+Papers · German,counterpart,US / Big Tech,2.2,445
+Papers · French,counterpart,US / Big Tech,6.8,428
+Papers · English,counterpart,US / Big Tech,3.7,587
+Hacker News · English,counterpart,US / Big Tech,31.4,1355
+US Federal Register,counterpart,US / Big Tech,15.4,26
+Swiss parliament · German,mode,goal / aspiration,44.3,203
+Swiss parliament · French,mode,goal / aspiration,56.7,187
+Papers · German,mode,goal / aspiration,18.4,445
+Papers · French,mode,goal / aspiration,39.5,428
+Papers · English,mode,goal / aspiration,24.4,587
+Hacker News · English,mode,goal / aspiration,11.4,1355
+US Federal Register,mode,goal / aspiration,38.5,26
+Swiss parliament · German,mode,product / offer,3.9,203
+Swiss parliament · French,mode,product / offer,9.1,187
+Papers · German,mode,product / offer,3.4,445
+Papers · French,mode,product / offer,1.4,428
+Papers · English,mode,product / offer,7.2,587
+Hacker News · English,mode,product / offer,10.3,1355
+US Federal Register,mode,product / offer,3.8,26

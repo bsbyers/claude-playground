@@ -15,6 +15,8 @@
 7. **Selbstbestimmung is three words in one coat.** It spikes for a Swiss sovereignty vote (2018, 157× baseline Wikipedia attention) and a German gender-identity law (2024–25, 39×), and its data-protection sense is fading (−78% Wikipedia views 2021→2026). In Swiss debate the personal/body sense (300 speeches) outnumbers the national one (258). *(RQ6, F8)*
 8. **The sustainability template holds for the Brundtland phrase but not for the root word.** *Développement durable* and *nachhaltige Entwicklung* are ~50% below peak, while "sustainable development" and "sustainability" are still at their maximum in 2022. German *Nachhaltigkeit* itself is only 5% below peak. Plain *sovereignty* shows the same split: FR/DE peaked 1994–2000, EN not until 2017. *(RQ9, F10)*
 
+9. **Beyond frequency (U1–U3):** sovereignty belongs to **the state** in Swiss parliament (64–65% of sentences), to **Indigenous nations** in US federal text (92%), and to Europe or **the customer** on Hacker News, where 31% of sentences aim it at US Big Tech. The "agent" almost never acts **on someone's behalf** (≤4% of sentences in any venue). US regulators frame it as a security risk (58%), and a human appears in only 6–21% of sentences about agents. *(§11b, U1, U2, U3)*
+
 **What surprised us** (details §11): the reversed direction (1); that agentic's AI takeover is a 2025 event; that the Europarl "agency" null is total; that German *souverän* mostly means "confident"; that "sovereignty-washing" is already a term of art (CISPE, Mar 2026); that German policy now *defines* digital sovereignty as *Handlungsfähigkeit*, so the top rung is defined by the bottom one.
 
 ---
@@ -195,6 +197,61 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 5. **The top rung defined by the bottom.** German-language papers ("*Digitale Souveränität ist gleichzusetzen mit Handlungsfähigkeit*") and the Swiss Federal Council's Nov 2025 report both define digital sovereignty as the *capacity to act*. The ladder folds.
 6. **The prediction partly happened already.** "Sovereignty-washing" was used by 25 European cloud CEOs (via CISPE) against the Commission in March 2026, months before the Cloud and AI Development Act proposal (3 Jun 2026).
 7. **Swiss parliament speaks sovereignty, not agents.** Seven agent-vocabulary items in all years combined.
+
+
+## 11b. Beyond frequency: what the words imply (U1–U3)
+
+*Added after review: the question is not only how often the words appear but how they are used: whose sovereignty, on whose behalf the agent acts, and who acts in the sentence.* Corpus: every sentence mentioning a tech-sovereignty term or an AI-agent term (with its preceding sentence as context) from OpenAlex abstracts (EN / DE / FR, sampled 2018–23 and 2024–26), Hacker News comments, Swiss Parliament speeches and business items (DE / FR), and US Federal Register documents (full text via GovInfo). 3,231 sovereignty and 2,410 AI-agent sentences after removing 694 psychology-sense "agentic" sentences. `data/clean/usage_sentences.csv`, `usage_coded.csv`, `usage_actor.csv`.
+
+**Whose sovereignty? (U1)** Holder = explicit possessive form first ("European digital sovereignty", "*Souveränität der Schweiz*"), else the nearest holder word.
+
+| Venue | n | state / nation | Europe / EU | organisation / customer | individual | community / Indigenous | unspecified | against US / Big Tech | framed as goal | framed as product |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Swiss parliament · DE | 203 | **64%** | 3% | 2% | 0% | 0% | 30% | 7% | 44% | 4% |
+| Swiss parliament · FR | 187 | **65%** | 3% | 2% | 2% | 0% | 28% | 6% | **57%** | 9% |
+| Papers · DE | 445 | 9% | 8% | 6% | 9% | 0% | 68% | 2% | 18% | 3% |
+| Papers · FR | 428 | 14% | **17%** | 2% | 3% | 3% | 61% | 7% | 40% | 1% |
+| Papers · EN | 587 | 22% | 7% | 6% | 3% | 11% | 51% | 4% | 24% | 7% |
+| Hacker News · EN | 1,355 | 18% | **20%** | **17%** | 7% | 1% | 37% | **31%** | 11% | 10% |
+| US Federal Register | 26 | 4% | 0% | 0% | 0% | **92%** | 4% | 15% | 38% | 4% |
+
+- Swiss parliament, in both languages, treats digital sovereignty as **the state's** and as **a policy goal** (44–57% of sentences carry goal language: *stärken*, *renforcer*, strategy).
+- In **US federal text**, "data sovereignty" is almost entirely **Indigenous / tribal data sovereignty** (NIH tribal consultations, Native American programme policy). The European sense of the phrase is absent from US federal regulation.
+- On **Hacker News** the holder is split between Europe, the state and **the customer** (17%; "your sovereign cloud"), and 31% of sentences define sovereignty **against US Big Tech** (hyperscalers, the CLOUD Act, Microsoft / AWS / Google). The sovereignty debate is staged in US tech forums, with the US as the counterpart.
+- **French papers** name Europe as the holder more than any other venue (17%) and frame sovereignty as a goal 40% of the time; German papers mostly leave the holder unstated (68%) and sometimes make it the individual's (9%, digital competence: *digitale Souveränität* of teachers and learners).
+- Over what? Data dominates everywhere (US federal 96%, papers EN/DE ~32–39%); Swiss French speeches stress infrastructure / cloud (22%) and security (17%).
+- "Sovereignty-washing" or open scepticism is rare (≤2% of sentences in any venue).
+
+**How is the agent framed? (U2)** Multi-label share of AI-agent sentences.
+
+| Venue | n | acts on someone's behalf | acts autonomously | assists | is overseen / controlled | replaces people | risk / security | no framing (technical only) |
+|---|---|---|---|---|---|---|---|---|
+| Papers · DE | 254 | 2% | 12% | 11% | 7% | 5% | 4% | 68% |
+| Papers · FR | 189 | 1% | 4% | 9% | **15%** | 3% | 10% | 65% |
+| Papers · EN | 402 | 4% | 9% | 9% | **15%** | 1% | 5% | 65% |
+| Hacker News · EN | 1,487 | 2% | 2% | 7% | 4% | 4% | 4% | **80%** |
+| US Federal Register | 72 | **0%** | 12% | 14% | 6% | 1% | **58%** | 26% |
+
+- **The principal–agent meaning is gone:** acting *on someone's behalf* (the original sense of "agent") appears in **at most 4%** of sentences in any venue. The industry's agent is framed as a capability, not as a representative.
+- US regulators frame agents as a **security problem** (58%: NIST's RFI on AI-agent security, FDIC IT exams); papers in English and French frame them through **oversight** (15%); online talk mostly carries no framing at all (80%).
+- Swiss parliament has only 6 AI-agent sentences in all its records (3 DE, 3 FR; 2024–26; about cybersecurity risk, recent agent incidents and affected professions).
+
+**Who acts? (U3)** Dependency parse of each AI-agent sentence.
+
+| Venue | n | AI is the actor | described | used / acted on | named only | actor share of clause mentions | a human appears at all |
+|---|---|---|---|---|---|---|---|
+| Papers · DE | 254 | 12% | 2% | 8% | 78% | **53%** | 10% |
+| Papers · FR | 189 | 11% | 2% | 9% | 79% | **50%** | 6% |
+| Papers · EN | 402 | 18% | 2% | 26% | 54% | 39% | 17% |
+| Hacker News · EN | 1,487 | 24% | 4% | 32% | 40% | 40% | 21% |
+| US Federal Register | 72 | 10% | 3% | 24% | 64% | 27% | 21% |
+
+- When the AI agent appears in a clause, it is the grammatical actor in **half** of German and French paper sentences, against about 40% in English papers and online and 27% in US federal text, where it is mostly the object of security measures.
+- **Humans are mostly absent:** a user, worker, developer or other person appears in only **6–21%** of sentences about agents. Where both appear in a clause online, the AI is the sole actor in 22% and the human in 18% (both act: 20%; n = 176).
+- Most paper mentions name the agent only in a title or list (54–79%): in academic writing the agent is still a topic more than an actor.
+- An earlier version of this analysis showed English papers moving from 22% to 36% "AI as actor" between 2018–23 and 2024–26; that trend disappeared once psychology-sense "agentic" sentences were removed (37% → 40%), so it is not reported as a finding.
+
+**Audits** (`data/clean/sense_samples/usage_audit_summary.csv`): sovereignty holder 43/56 agreement on the first pass (implicit-state and Indigenous-context errors fixed afterwards); agent framing ~85% label precision; agent grammatical role 35/50 first pass, 26/30 (87%) on a fresh sample after fixes; **agent principal ("on whose behalf") only 8/18 correct, so it is not reported**, and the delegation framing (explicit "on behalf of / for you / *im Auftrag* / *pour le compte de*") is used instead. Caveats: dictionaries can miss implicit holders; US Federal Register n is small (26 sovereignty, 72 agent sentences); HN is English-only and US-centred; papers are sampled (≤200 per language × family × period).
 
 ## 12. Not done / partial
 

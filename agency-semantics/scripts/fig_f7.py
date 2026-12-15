@@ -48,12 +48,12 @@ def main():
                 room = s.share * 100 - 1.5
                 full, short = s.rendering, s.rendering.split(" / ")[0].split(" (")[0]
                 for cand in (f"{full} {s.share*100:.0f}%", f"{short} {s.share*100:.0f}%", f"{s.share*100:.0f}%"):
-                    if s.share >= 0.10 and len(cand) * 1.18 <= room:
-                        ax.text(left + 0.8, yy, cand, va="center", fontsize=7.2, color="white" if k < 3 else TEXT)
+                    if s.share >= 0.10 and len(cand) * 1.5 <= room:
+                        ax.text(left + 0.8, yy, cand, va="center", fontsize=9, color="white" if k < 3 else TEXT)
                         break
                 left += s.share * 100
             ax.barh(yy, oth * 100, left=left, color=OTHER, height=0.72, edgecolor="white", linewidth=1)
-            ax.text(101, yy, f"n={n}", va="center", fontsize=6.8, color=TEXT2)
+            ax.text(101, yy, f"n={n}", va="center", fontsize=8.5, color=TEXT2)
         ax.set_xlim(0, 108); ax.set_ylim(ny - 0.4, -0.6); ax.grid(False)
         ax.set_xticks([0, 25, 50, 75, 100], ["0", "25", "50", "75", "100%"])
         ax.spines["left"].set_visible(False)
@@ -61,10 +61,10 @@ def main():
     axes[0].set_title("→ German  (for German sources: → English)")
     axes[1].set_title("→ French")
     for (sl, term), yy in ypos.items():
-        axes[0].text(-1.5, yy, ("EN  " if sl == "en" else "DE  ") + term, ha="right", va="center", fontsize=8.5, color=TEXT,
+        axes[0].text(-1.5, yy, ("EN  " if sl == "en" else "DE  ") + term, ha="right", va="center", fontsize=10.5, color=TEXT,
                      fontweight="bold" if term.startswith("Mündig") or term.startswith("empower") else "normal")
-    axes[0].text(-1.5, -0.95, "English source term", ha="right", fontsize=8, color=TEXT2)
-    axes[0].text(-1.5, ypos[("de", order_de[0])] - 0.95, "German source term", ha="right", fontsize=8, color=TEXT2)
+    axes[0].text(-1.5, -0.95, "English source term", ha="right", fontsize=10, color=TEXT2)
+    axes[0].text(-1.5, ypos[("de", order_de[0])] - 0.95, "German source term", ha="right", fontsize=10, color=TEXT2)
     ax = axes[2]
     for (sl, term), yy in ypos.items():
         for j, tl in enumerate(["de", "fr"] if sl == "en" else ["en", "fr"]):
@@ -77,7 +77,7 @@ def main():
     gap = ypos[("de", order_de[0])] - 1
     for i, (tl, lab) in enumerate([("en", "into English"), ("de", "into German"), ("fr", "into French")]):
         ax.plot([1.2], [gap - 0.35 + i * 0.35], "o", color=LANG[tl], ms=6, mec="white")
-        ax.text(1.4, gap - 0.35 + i * 0.35, lab, fontsize=7.5, color=TEXT2, va="center")
+        ax.text(1.4, gap - 0.35 + i * 0.35, lab, fontsize=9.5, color=TEXT2, va="center")
     frame(fig, "Translators agree at the top of the ladder and scatter at the bottom: 'sovereignty' has one rendering,\n"
                "'Mündigkeit' and 'empowerment' have about six",
           "How EU Parliament translators rendered each term, 1996–2011 (segments = renderings ranked by share; grey = other wording or paraphrase).\n"

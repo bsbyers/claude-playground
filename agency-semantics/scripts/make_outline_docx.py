@@ -20,8 +20,9 @@ from make_gallery import ITEMS
 
 ROOT = Path(__file__).parents[1]
 FIG = ROOT / "figures"
-HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _ in ITEMS}
-PLACE = {"1.": ["F1"], "2.": ["F3", "F4b"], "3.": ["F7", "F8"], "4.": ["F4", "F6", "F5", "F11"], "5.": ["F10"]}
+HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
+PLACE = {"1.": ["F1"], "2.": ["F3", "U2"], "3.": ["F7", "F8"], "4.": ["F4", "U1"], "5.": ["F10"], "6.": ["U3"]}
+APPENDIX = ["F4b", "F5", "F6", "F11", "F2"]
 TOKEN = re.compile(r"(\*\*.+?\*\*|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*])|`[^`]+`|https?://(?:[^\s()·]|\([^\s()]*\))+)")  # URLs may contain balanced parentheses
 
 
@@ -165,8 +166,11 @@ def main():
     if pending_figs:
         for f in pending_figs:
             figure(doc, f, done)
-    doc.add_heading("Appendix: background figure", level=1)
-    figure(doc, "F2", done)
+    doc.add_heading("Appendix: supporting figures", level=1)
+    p = doc.add_paragraph()
+    inline(p, "Frequency charts that back the claims above but are not needed in the main text.")
+    for f in APPENDIX:
+        figure(doc, f, done)
     out = ROOT / "OUTLINE.docx"
     doc.save(out)
     print(out, round(out.stat().st_size / 1e6, 2), "MB; figures:", sorted(done))
