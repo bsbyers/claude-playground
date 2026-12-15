@@ -6,23 +6,42 @@
 
 ## Working title options
 
-1. **The Agent Has No Agency**
-2. **From Agentic to Sovereign, and Back Again**: what three languages say about who decides
-3. **Lost in Agency**: why "agency" doesn't translate, and why that matters for AI
-4. **Europe Said "Sovereign" First**
+1. **The Vocabulary of Dependence**: how "sovereign" and "agentic" took over three languages
+2. **Sovereign States, Agentic Machines, and the Missing Person**
+3. **Who Gets to Be Sovereign?** States, stacks, Bitcoiners, and the rest of us
+4. **The Agent Has No Agency** (original title; still works as the AI section)
 5. **Sovereignty-Washing Is Next**: lessons from the life of a buzzword
 
-## One-sentence thesis
+## One-sentence thesis (agreed 15 Dec 2026)
 
-AI's vocabulary of agency means different things on each side of the Atlantic: English sells machines that act *for* us, while German and French debate who holds the power to decide. The words that translate cleanly are the ones about states, not people.
+Since 2020 the West has been building a vocabulary of dependence (*sovereignty*, *resilience*, *strategic autonomy*), and AI is its newest and loudest dialect: in it, sovereignty moves up to states and stacks, agency moves over to machines, and the person-scale words (*Mündigkeit*, the agent's principal, a person's own sovereignty) are going missing.
 
 ## Abstract (three sentences)
 
-We tracked the words for agency across English, German and French in papers, forums, parliaments, translations and books, with Switzerland as the place where the three meet. "Agentic" stopped being a psychology word only in 2025, while Europe had been talking about "digital sovereignty" for years before Silicon Valley started selling "sovereign AI" to governments. Professional translators agree on *sovereignty* but scatter on the person-scale words (*Mündigkeit*, "empowerment", *Handlungsfähigkeit*), which suggests the hard question in AI is not who owns the stack but who is still able to decide.
+Across papers, parliaments, translations, searches and forums in English, German and French, "sovereignty" nearly tripled in English-language papers after 2022 alongside *resilience*, *dependency* and *strategic autonomy*, a sector-by-sector grammar that ran from food (1996) to energy, data and finally AI, with Europe ahead of the US on the digital steps. As the word spread, its holder moved from persons and customers to states and the EU, while "agentic" passed from psychology to software in a single year and the AI "agent" lost the person it was supposed to act for. Professional translators agree on the state words and scatter on the person words, which suggests the open question of the AI era is not who owns the stack but who is still able to decide.
 
 ---
 
-## Two alternative opening hooks (pick one)
+## Proposed 2,000-word spine (new thesis; nothing below has been cut yet)
+
+Ranked by what the post cannot do without. **Support** = how well the data carries it; **Provocation** = how much it should make a TT reader argue. Everything else in this outline stays available.
+
+| # | Section (words) | The claim that carries it | Support | Provocation | Figure |
+|---|---|---|---|---|---|
+| 0 | Hook (≈130) | Hook (c) below: sovereignty ×2.7 in papers while *democracy* fell; German searches peaked the month Russia invaded Ukraine; "agentic" changed hands in 2025 | high | high | none or F1 |
+| 1 | **A vocabulary of dependence** (≈400) | "Sovereignty" rose with resilience, dependency and strategic autonomy, not just with AI; the sector template runs food (1996) → Indigenous, energy → data, digital → AI; AI is the largest single strand, about a quarter of the rise. Europe said it first, and Germany still searches *digitale Souveränität* more than *KI-Agent* | high (papers + books + controls + Trends) | high | **F14**; T1 as an inset |
+| 2 | **Whose sovereignty?** (≈400) | The holder is being collectivised: on HN, private holders fell 61% → 33%; Swiss parliament 64–65% state; In US federal text the word means tribal nations (92%), while the US promotes "sovereign AI" abroad and never uses the phrase about itself in federal regulation. The individual sense survives mostly at the edges (crypto's "self-sovereign", the US sovereign-citizen movement, the most-searched of the five senses we compared worldwide). German papers are the exception (49% persons and organisations) | medium-high (coded, audited; HN and US federal n small) | **very high** | **F13** (compass) |
+| 3 | **Agency without a principal** (≈400) | "Agentic" was psychology for 30 years and became software in 2025 (24% → 74% AI); an agent is defined by acting for someone, yet ≤4% of AI-agent sentences say whom it acts for, and a human appears in only 6–21%. Meanwhile people are told to be "high agency" (HN 7 → 128 comments a year; US searches ×6.7) | high (F3); medium-high (U2, audited ~85%) | high | **U2** (or F3) |
+| 4 | **The person-scale words don't travel** (≈350) | Translators render *Souveränität* as "sovereignty" 95% of the time but scatter *Mündigkeit* over six renderings; the human sense of "agency" is absent from 15 years of EU Parliament speech (99.3% organisations). Lucas's origin story belongs here | high | medium | **F12** (rope) |
+| 5 | **Implication and prediction** (≈300) | Dependence is being answered at the level of states and stacks, not persons: a country can own its whole AI stack while its citizens delegate more of their judgment. Kant's *Unmündigkeit* as the counter-word; link lightly to "The Material Anchor". Close on one prediction | argument (flagged) + medium | high | none, or F1 as closing image |
+
+**Main figures for the 2k version:** F14, F13, U2, F12, with T1 as a small inset and F1 as the hero image if the layout allows. Everything else moves to an appendix or a link to the gallery.
+
+**What drops from the main text (still in this outline):** the *Nachhaltigkeit* round trip (two sentences at most, or a footnote), the *Selbstbestimmung* box (F8), the collocation and who-said-it-first figures (F5, F6), the translation bars (F7), the ladder mix (F11), and crypto detail beyond one line.
+
+**Where it could go wrong:** (1) correlation, not cause: the dependence words rose together, and we should not say Ukraine or AI *caused* anything; (2) German 2026 paper counts are inflated (all control words ×1.6–1.9); (3) the HN and US federal samples are small; (4) X is illustration only until the second Grok pass.
+
+## Opening hooks (pick one; (c) fits the new thesis best)
 
 **(a) The agent/agency paradox** (~110 words)
 
@@ -32,9 +51,13 @@ We tracked the words for agency across English, German and French in papers, for
 
 > In 1713 a Saxon mining official, Hans Carl von Carlowitz, asked for forests to be used in a "continuous, steady and *nachhaltende*" way (our translation of *continuirliche beständige und nachhaltende Nutzung*): cut only what grows back. English borrowed the idea as "sustained yield", generalised it as "sustainable development" in 1987. By 2022 the German and French translations of the Brundtland phrase had fallen by half from their peaks, while English was still climbing. The word's home tired of it first. "Sovereignty" looks like it is on the same trip at higher speed: a European policy word in 2019, an American sales pitch by 2024, and by March 2026 European cloud firms were already complaining about "sovereignty-washing".
 
+**(c) The vocabulary of dependence** (~110 words)
+
+> Since 2022, English-language research papers have used the word "sovereignty" almost three times as often, alongside "resilience", "dependency" and "strategic autonomy". In the same papers, "democracy" became rarer. Germans searched for *Souveränität* more in February 2022, the month Russia invaded Ukraine, than in any other month since 2018. Farmers' movements had claimed "food sovereignty" in 1996; by 2026 the same grammar was selling "sovereign AI". Meanwhile the machines got the other word: in 2025 "agentic" stopped meaning a person who takes charge of their life and started meaning software. We followed both words through English, German and French to ask who is left holding them.
+
 ---
 
-## Sections (≈1,850 words total)
+## Sections (earlier structure, ≈1,850 words; kept in full until the spine above is agreed)
 
 ### 1. The agent has no agency (≈250 words)
 
