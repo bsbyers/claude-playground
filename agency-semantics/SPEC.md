@@ -90,6 +90,23 @@ You are the research and data partner for a co-authored think-tank post by **Bra
 | RQ6 | Do the ladder words spike on *different kinds* of events? | *Selbstbestimmung* spikes for national (2018 CH initiative), data (GDPR) and identity (2024 *Selbstbestimmungsgesetz*) events; *Souveränität* for geopolitics and tech. | Spikes are noise or all the same kind of event. |
 | RQ6b | Did the human-trait sense ("high agency") rise alongside the machine sense ("agentic AI"), and in the same communities? | "high-agency" / "high agency" climbs on HN and in English news from ~2022–23, overlapping in time and in source with "agentic AI"; in DE/FR it shows up mostly as an untranslated English loanword. | "high agency" is flat or niche; or it shows up in completely different communities from "agentic AI". |
 | RQ7 (stretch) | Is AI increasingly the grammatical *subject* (the one acting) in headlines? | Share of headlines where "AI/KI/IA" is the subject of an action verb rises 2018–2026. | Flat. |
+| RQ8 | Borrow or translate? When the AI vocabulary arrives in German and French, does it come in as an English loanword or a native coinage, and does that change over time? | Ratios such as *KI-Agent* vs "AI agent", *agentisch* vs "agentic", *IA agentique* vs "agentic AI", *souveräne KI* vs "sovereign AI" inside DE/FR text. Loanwords dominate early and get "naturalised" later, faster in French (official terminology bodies) than in German. | No trend, or native forms from day one. |
+| RQ9 | Do buzzwords have different life cycles in different languages? The sustainability round trip as a template for sovereignty. | *Nachhaltigkeit / sustainability / développement durable* rise and peak at different times by language (see the preliminary numbers in §9.1). *Souveränität*-family terms are on a comparable but compressed curve. | Life cycles are identical across languages, or sovereignty follows a different shape entirely. |
+
+### 3b. Every question runs in all three languages
+
+Brandon wants to see **evolution within each language and between languages**. Unless a question is inherently English-only (e.g. HN), run it for **EN, DE and FR in parallel**, with Swiss sources (CH-DE, CH-FR) as a fourth and fifth slice wherever the data allows.
+
+| Comparison | What it shows | How |
+|---|---|---|
+| **Within a language: the ladder over time** | Which rungs each language talks about, and how the mix shifts (does German AI talk move from *Agent* toward *Souveränität* the way English moves from *agentic* toward *sovereign*?) | For each language, the share of ladder-rung mentions per year (rungs from §2, terms from §4). Same sources and normalisation across years. |
+| **Within a language: sense drift of one word** | E.g. *souveraineté* moving from state/finance toward tech; *Selbstbestimmung* moving between national, data and identity senses | The sense audits and collocations (§6 steps 3–4) run separately per language. |
+| **Between languages: same concept, different timing** | Who adopted *agentic / agentisch / agentique* or *sovereign AI / souveräne KI / IA souveraine* first, and how fast | Per-language series indexed to each one's own first-mention year or to 2023 = 100. Compare **shape and timing, not levels**: corpus sizes differ, so raw levels mislead. Lead–lag between language pairs (§6 step 5). |
+| **Between languages: borrow vs translate** | RQ8 | Loanword share per year per language. |
+| **Between languages: life-cycle template** | RQ9 | Sustainability terms 1800–2022 vs sovereignty terms, per language. |
+| **Swiss centre** | Whether CH-DE behaves like Germany and CH-FR like France, or whether Swiss usage converges across its own languages | GDELT `sourcecountry:SZ` split by `sourcelang`, Swiss parliament records by language. |
+
+Make every RQ1–RQ9 answer in FINDINGS.md say explicitly **what differs between EN, DE and FR**, even when the answer is "no difference".
 
 ---
 
@@ -143,7 +160,7 @@ Brandon's session already checked reachability from the cloud container on 15 De
 ## 6. Analysis plan
 
 1. **Ingest.** One script per source in `agency-semantics/scripts/`. Raw pulls go to `data/raw/` (gitignore anything over about 20 MB), tidy long-format CSVs to `data/clean/` with columns `source, lang, country, term, period, count, total, rate`. Cache all API responses; make the scripts re-runnable.
-2. **Normalise.** Every series is a **rate** (per million tokens, per 10k papers, or GDELT's normalised volume), never a raw count, unless the chart is explicitly about absolute volume.
+2. **Normalise, per language.** Every series is computed **per language (and per country where possible)**, and is a **rate** (per million tokens, per 10k papers, or GDELT's normalised volume), never a raw count, unless the chart is explicitly about absolute volume.
 3. **Sense audits** (RQ1, RQ4). Sample hits and classify senses. Use rules first, then LLM-assisted classification on samples you can show. Report each sense's share with its sample size, and keep the labelled samples in `data/clean/sense_samples/`.
 4. **Collocations** (RQ4). In GDELT headlines and OpenAlex titles, find the word that follows *sovereign / souverän(e) / souverain(e)*. Bucket into: finance (debt, bond, wealth fund, rating), state/legal (state, immunity, nation), tech (AI, cloud, compute, data, tech, digital), other. Compute shares by year, US vs EU sources.
 5. **Timing.** Series that trend together correlate spuriously. Use **first differences or growth rates**, then **cross-correlation with lags** (US vs EU *sovereign AI*; *agentic* vs *sovereign*). Use **changepoint detection** (`ruptures`, PELT) to date the breaks and compare them with the event timeline. Use the language "coincides with", never "caused by". Report correlation and lag with uncertainty (block bootstrap or a simple permutation test).
@@ -189,20 +206,26 @@ Use the **`dataviz` skill** before writing any chart code. Export each figure as
 |---|---|---|---|---|
 | **F1 – hero** | Where do the ladder words sit, in three languages? | Contextual embeddings plus the hand-built ladder | Labelled 2D map, colour = language, faint connectors linking translations of the same concept | The image people screenshot. Keep it readable on mobile. |
 | F2 | What did a century of these words look like before AI? | Ngram EN/DE/FR, 1900–2022 | Small multiples (one panel per concept, three language lines) | Annotate Kant, 1918, 1968, 1976, 1983, 1987. Shared y-scale only within a panel. |
-| F3 | When did "agentic" stop being a psychology word? | OpenAlex exact matches plus the sense audit | Stacked area: share psych/social vs AI vs other, with total volume as a line | Preliminary numbers: ~550–780 papers/yr in 2018–22 (mostly pre-AI senses) → 959 (2023) → 1,317 (2024) → 5,973 (2025) → 32,305 (2026). Recheck them. |
-| F4 | Is the drift from agentic to sovereign real? | OpenAlex, HN, GDELT | Indexed lines (2023 = 100 or log scale) with *agentic* vs *sovereign AI/cloud*, one panel per source | Preliminary OpenAlex counts for "sovereign AI": 2 (2022) → 7 (2024) → 98 (2025) → 1,053 (2026). |
-| F4b | Trait vs machine: did "high agency" and "agentic AI" rise together? | HN (titles plus comments), GDELT EN, OpenAlex | Two lines on a log scale, one panel per source, with a small inset of where each term appears (which domains or communities overlap) | Ties to the "agency will be abundant" claim. If the trait sense is flat, that is itself a finding. Preliminary HN comment counts (Algolia `nbHits`, approximate): "high agency" 7 (2022) → 10 → 37 → 103 → 128 (2026); "agentic" 12 (2022) → 98 → 505 → 4,807 → 13,043 (2026). Both rise from 2023–24, but the machine sense is ~100× larger. Recheck these and normalise by total comments. |
-| F5 | What does "sovereign" modify now? | GDELT headline collocations, US vs EU sources | 100% stacked area by year, two panels | Probably the clearest picture of the drift. |
+| F3 | When did "agentic" stop being a psychology word, and when did *agentisch / agentique* appear? | OpenAlex exact matches (EN, DE, FR) plus the sense audit | EN: stacked area of senses with total volume as a line. DE/FR: small panels alongside showing first appearance and growth, with a loanword-vs-native split (RQ8) | Preliminary numbers: ~550–780 papers/yr in 2018–22 (mostly pre-AI senses) → 959 (2023) → 1,317 (2024) → 5,973 (2025) → 32,305 (2026). Recheck them. |
+| F4 | Is the drift from agentic to sovereign real, in each language? | OpenAlex, GDELT (EN/DE/FR + CH), HN (EN only) | Grid: rows = language (EN, DE, FR), columns = source. Each cell has two indexed lines (2023 = 100, or log scale): the agent family vs the sovereign family in that language | Preliminary OpenAlex counts for "sovereign AI": 2 (2022) → 7 (2024) → 98 (2025) → 1,053 (2026). |
+| F4b | Trait vs machine: did "high agency" and "agentic AI" rise together? | HN (titles plus comments), GDELT EN, OpenAlex; DE/FR counts of untranslated "high agency" | Two lines on a log scale, one panel per source, with a small inset of where each term appears (which domains or communities overlap) | Ties to the "agency will be abundant" claim. If the trait sense is flat, that is itself a finding. Preliminary HN comment counts (Algolia `nbHits`, approximate): "high agency" 7 (2022) → 10 → 37 → 103 → 128 (2026); "agentic" 12 (2022) → 98 → 505 → 4,807 → 13,043 (2026). Both rise from 2023–24, but the machine sense is ~100× larger. Recheck these and normalise by total comments. |
+| F5 | What does "sovereign / souverän / souverain" modify now? | GDELT headline collocations, US, DE, FR and CH sources | 100% stacked area by year, one panel per language or country | Probably the clearest picture of the drift. The between-language comparison is the point: did French *souverain* turn tech first? |
 | F6 | Who said it first, Europe or the US? | Differenced monthly series | Lead–lag bar or line of cross-correlation by lag, plus the two series overlaid with event markers | Show the uncertainty. |
 | F7 | How do translators render "agency" words? | Europarl plus Swiss trilingual data | Heatmap: EN term × DE/FR rendering, cell = share; side bar = entropy | The data answer to Matthias's original question. |
 | F8 | Why does *Selbstbestimmung* spike? | Wikipedia pageviews (de/fr), GDELT DE/CH | Line with annotated spikes, colour-coded by sense (national / data / identity) | Supports "very different notions". |
 | F9 (stretch) | Is AI becoming the grammatical actor? | spaCy on headlines | Line per language | Include only if the signal is clear. |
+| **F10** | The template: how did "sustainability" travel and age in each language? | Ngram EN/DE/FR 1800–2022: *sustainability, sustainable development / Nachhaltigkeit, nachhaltige Entwicklung / développement durable* (plus *durabilité*, flagged as ambiguous) | Three lines per panel on a shared index (each language's own peak = 100), with the Carlowitz → Brundtland → peak timeline annotated. Optional overlay: the sovereignty family in each language on the same index | Main analogy, made visual. Preliminary numbers in §9.1. Strong candidate for the closing figure. |
+| **F11** | How is each language's ladder mix changing? | GDELT or OpenAlex per language, rung terms from §2/§4 | Small multiples, one panel per language (plus CH): 100% stacked area of rung shares by year | The "within language" view of the whole thesis. Pairs with F1. |
 
 ---
 
 ## 9. Anecdotes to verify (sources required; mark anything unconfirmed)
 
-1. **Nachhaltigkeit → sustainability → greenwashing**: Carlowitz 1713, "sustained yield", Brundtland 1987, re-import into German. *Main analogy.*
+1. **Nachhaltigkeit → sustainability → greenwashing**: Carlowitz 1713, "sustained yield", Brundtland 1987, re-import into German. *Main analogy; Brandon's favourite; give it real space and F10.* Preliminary Ngram check (smoothing 0, 1800–2022; recheck):
+   - German *Nachhaltigkeit* is already present in 1812 (forestry), peaks in **2010** and is ~20% below its peak by 2022.
+   - English *sustainability* barely registers until ~1980, then rises every year to its maximum in **2022** (no peak yet).
+   - French *développement durable* takes off ~1970s–80s and peaks in **2010**. *Durabilité* is polluted by the "durability of materials" sense, so don't use it as the main French series without a sense audit.
+   - Reading to test: the word's origin language got tired of it first, while English is still riding it. Does *souveraineté / Souveränität* show the same "origin peaks first" pattern?
 2. **"Liberal"**: meaning split across the Atlantic (US left-of-centre vs French/Swiss *libéral* = pro-market). When and why (FDR in the 1930s?).
 3. **"Robot"**: Czech *robota* (forced labour), Čapek's *R.U.R.* (1920). Machines named for unfree labour.
 4. **Informationelle Selbstbestimmung vs "the right to be let alone"**: Germany's 1983 census ruling vs Warren & Brandeis (1890). The same problem framed as a power to exercise vs a space to retreat into.
@@ -224,7 +247,7 @@ Use the **`dataviz` skill** before writing any chart code. Export each figure as
 - **Two alternative opening hooks** (≤120 words each, drafted as prose): (a) the agent/agency paradox, (b) the Carlowitz sustainability round trip. The authors pick one.
 - **Sections** (aim for 5–7). For each give:
   - Purpose (one line) and a word budget (the budgets add up to about 1,800–2,200).
-  - 2–5 bullet **claims**, each tagged with its **evidence** (figure ID or source URL) and a confidence level (high / medium / speculative).
+  - 2–5 bullet **claims**, each tagged with its **evidence**. Where the evidence differs by language, say how (EN vs DE vs FR vs CH) (figure ID or source URL) and a confidence level (high / medium / speculative).
   - The **figure placement** and its proposed headline.
   - An `[MB?]` hook: a specific question for Matthias where his German/Swiss/policy knowledge should decide it (e.g. "Is *Entscheidungsgewalt* ever used positively for communities, or does it always read top-down?").
   - A `[BB?]` hook where Brandon's US/tech-transfer angle fits.
@@ -265,14 +288,14 @@ agency-semantics/
 - **The current year is partial.** Mark 2026 as year-to-date, or annualise and say so.
 - **Correlation language:** "coincides with" or "leads by ~N months (r=…, CI …)". Never causal.
 - **Privacy:** don't send Brandon's or the group's names, email or chat content to any external service. API `mailto` / User-Agent fields get a generic client name.
-- **Timebox:** aim to finish in one long session. If a source fights you for more than about 20 minutes, drop it, note it under "Not done" in FINDINGS.md, and move on. Priority order: F3, F4, F4b, F5, F7 > F1, F8 > F2, F6 > F9.
+- **Timebox:** aim to finish in one long session. If a source fights you for more than about 20 minutes, drop it, note it under "Not done" in FINDINGS.md, and move on. Priority order: F4, F5, F11, F10, F3, F4b, F7 > F1, F8 > F2, F6 > F9.
 - **Don't stop to ask** unless blocked on something only Brandon can decide (e.g. paying for an API or enabling BigQuery). At the end, ask whether to also create a Google Doc version of OUTLINE.md for Matthias to comment on.
 
 ---
 
 ## 13. Definition of done
 
-- [ ] FINDINGS.md answers RQ1–RQ6b (RQ7 optional), each with *supported / mixed / not supported* and the numbers behind it.
+- [ ] FINDINGS.md answers RQ1–RQ9 (RQ7 optional), each stating what differs between EN, DE and FR, each with *supported / mixed / not supported* and the numbers behind it.
 - [ ] At least six figures exported (SVG + PNG + CSV), each with a finding headline and a source line.
 - [ ] Every anecdote in §9 is verified with a source or marked UNVERIFIED.
 - [ ] OUTLINE.md follows §10, including the `[MB?]` hooks, a prediction and "what surprised us".
