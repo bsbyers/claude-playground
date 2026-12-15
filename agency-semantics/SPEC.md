@@ -23,6 +23,8 @@ You are the research and data partner for a co-authored think-tank post by **Bra
 **Brandon, 9 Dec 2026** (sharing a screenshot): *"We will/are seeing a semantic drift from agentic to sovereign…"*
 **Marc:** *"Yeah I noticed Mistral leaned into that branding a few months ago. Makes more sense for them tbf but interesting it's bleeding into US semantics."*
 
+**Lucas (French, Zurich-based), about a year earlier (late 2025):** when the group tried to define "agency" for the TT, Lucas kept insisting that **in French it's different**: the English concept doesn't map onto one French word. That was the first appearance of this piece's question, from the French side, a year before Matthias raised it from the German side. Treat it as a hypothesis to test (RQ5, F7), and quote it as the origin story if it holds.
+
 **Related TT thread.** Matthias proposed a piece in Nov 2026, *"The Material Anchor: Why Physical Sovereignty Beats Digital Abundance."* Its thesis: as software marginal costs approach zero, human agency moves back to physical systems, and virtualization causes "agency decay" in local communities. This post is a cousin of that one. Link to it lightly and don't absorb it.
 
 **The group:** US and European members (Zurich, Paris, NYC, DC). TT languages are **English, German and French**, with **Switzerland as the centre of the Venn diagram**. Italian appears only where it comes for free through Swiss data. The TT's stated pillars include *predict* and *provoke*, so one falsifiable prediction at the end is welcome.
@@ -251,6 +253,7 @@ Use the **`dataviz` skill** before writing any chart code. Export each figure as
   - The **figure placement** and its proposed headline.
   - An `[MB?]` hook: a specific question for Matthias where his German/Swiss/policy knowledge should decide it (e.g. "Is *Entscheidungsgewalt* ever used positively for communities, or does it always read top-down?").
   - A `[BB?]` hook where Brandon's US/tech-transfer angle fits.
+  - An `[LF?]` hook wherever a French-language reading needs a native check, for Lucas (Froissart, French, Zurich-based). E.g. "Does *IA souveraine* sound like marketing or like policy to a French ear?", "What's the everyday French for a 'high-agency' person: *débrouillard*? *entreprenant*? *qui se prend en main*?" Brandon may pull Lucas in as a reviewer.
 - **The prediction**: one falsifiable, dated forecast (e.g. "By end of 2027, ≥X% of 'sovereign AI' mentions in US news will be in vendor/product context" or "a major EU institution will publicly criticise 'sovereignty-washing'"). Include how it would be checked.
 - **What surprised us**: 3–5 findings that contradicted or complicated the thesis. This section is mandatory.
 - **Cut list**: interesting findings that didn't fit.
