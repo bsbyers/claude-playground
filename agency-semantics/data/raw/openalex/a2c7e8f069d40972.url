@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"staatliche+Souver%C3%A4nit%C3%A4t"%7C"staatlichen+Souver%C3%A4nit%C3%A4t"%7C"staatlicher+Souver%C3%A4nit%C3%A4t",language:de&group_by=publication_year&mailto=research-client%40example.org

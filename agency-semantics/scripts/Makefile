@@ -22,6 +22,9 @@ pull:
 	OFFLINE=0 $(PY) $(S)pull_precision_samples.py
 	OFFLINE=0 $(PY) $(S)build_usage_corpus.py
 	OFFLINE=0 $(PY) $(S)pull_crypto.py
+	OFFLINE=0 $(PY) $(S)pull_broad_senses.py
+	OFFLINE=0 $(PY) $(S)pull_ngram_senses.py
+	OFFLINE=0 $(PY) $(S)pull_controls.py
 	OFFLINE=0 $(PY) $(S)pull_gdelt.py          # 1 request / 20 s; hours; may be refused (HTTP 429)
 
 tables:
@@ -42,9 +45,12 @@ tables:
 	$(PY) $(S)analysis_usage.py
 	$(PY) $(S)analysis_actor.py
 	$(PY) $(S)pull_crypto.py
+	$(PY) $(S)pull_broad_senses.py
+	$(PY) $(S)pull_ngram_senses.py
+	$(PY) $(S)pull_controls.py
 
 figures:
-	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative; do $(PY) $$f.py || exit 1; done
+	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy; do $(PY) $$f.py || exit 1; done
 
 gallery:
 	$(PY) $(S)make_gallery.py

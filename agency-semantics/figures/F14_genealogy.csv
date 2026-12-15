@@ -1,0 +1,38 @@
+panel,term,lang,domain,quarter_peak_year,books_2022_per_million,papers_growth_2022_2026
+Sovereign / sovereignty,Volkssouveränität,de,state/legal,1950,0.5999,×1.0
+Sovereign / sovereignty,national sovereignty,en,state/legal,1950,0.4465,×2.0
+Sovereign / sovereignty,souveraineté nationale,fr,state/legal,1950,0.8552,×1.4
+Sovereign / sovereignty,state sovereignty,en,state/legal,1958,0.5005,×1.7
+Sovereign / sovereignty,popular sovereignty,en,state/legal,1961,0.4259,×1.8
+Sovereign / sovereignty,sovereign immunity,en,state/legal,1962,0.2615,×1.7
+Sovereign / sovereignty,tribal sovereignty,en,indigenous,1974,0.0576,×1.6
+Sovereign / sovereignty,technological sovereignty,en,tech/AI,1975,0.0166,×9.2
+Sovereign / sovereignty,autonomie stratégique,fr,Europe,1992,0.08,×2.3
+Sovereign / sovereignty,sovereign debt,en,finance,1998,0.4401,×1.4
+Sovereign / sovereignty,souveraineté alimentaire,fr,food,2003,0.3207,×2.6
+Sovereign / sovereignty,Ernährungssouveränität,de,food,2005,0.0365,
+Sovereign / sovereignty,sovereign wealth fund,en,finance,2007,0.0682,×2.6
+Sovereign / sovereignty,dette souveraine,fr,finance,2008,0.2192,
+Sovereign / sovereignty,food sovereignty,en,food,2011,0.3413,×1.5
+Sovereign / sovereignty,Indigenous sovereignty,en,indigenous,2013,0.0839,×2.1
+Sovereign / sovereignty,energy sovereignty,en,energy,2013,0.0084,×4.7
+Sovereign / sovereignty,strategic autonomy,en,Europe,2016,0.1311,×5.9
+Sovereign / sovereignty,Datensouveränität,de,data/digital,2017,0.0888,×3.1
+Sovereign / sovereignty,digitale Souveränität,de,data/digital,2017,0.1133,×3.6
+Sovereign / sovereignty,souveraineté numérique,fr,data/digital,2017,0.0967,×4.5
+Sovereign / sovereignty,data sovereignty,en,data/digital,2018,0.0945,×9.6
+Sovereign / sovereignty,self-sovereign,en,crypto/individual,2018,0.0548,×1.5
+Sovereign / sovereignty,digital sovereignty,en,data/digital,2019,0.0599,×8.3
+Agency / agentic,agentivité,fr,human,1989,0.1547,×3.3
+Agency / agentic,human agency,en,human,1992,0.7402,×4.1
+Agency / agentic,autonomous agents,en,machine,1993,0.1696,×7.0
+Agency / agentic,intelligent agents,en,machine,1993,0.1185,
+Agency / agentic,moral agency,en,human,1994,0.2796,×3.9
+Agency / agentic,software agents,en,machine,1995,0.0643,
+Agency / agentic,political agency,en,human,1998,0.2334,×2.2
+Agency / agentic,Handlungsmacht,de,human,2002,0.6157,×2.0
+Agency / agentic,Selbstwirksamkeit,de,human,2003,2.0519,×2.9
+Agency / agentic,collective agency,en,human,2004,0.1047,×3.3
+Agency / agentic,sense of agency,en,human,2004,0.3264,×1.7
+Agency / agentic,agentic,en,plain,2006,0.346,×26.5
+Agency / agentic,bodily autonomy,en,body,2014,0.085,×3.6

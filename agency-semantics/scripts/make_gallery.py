@@ -22,6 +22,8 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "Holder, counterpart and goal-vs-product framing of every tech-sovereignty sentence, by venue and language. Hand-audited.", "beyond frequency", "main"),
     ("F10_sustainability_template", "F10", "The word's home language tires of it first: the Brundtland phrase is down ~50% in German and French, still at its maximum in English",
      "Google Books Ngram 1800–2022, each term indexed to its own peak; sustainability vs sovereignty vs digital sovereignty.", "RQ9", "main"),
+    ("F14_genealogy", "F14 · beyond AI", "AI is the newest branch, not the root: food, Indigenous and energy sovereignty came first, and machine 'agents' had their first boom around 2003",
+     "Google Books 1950–2022, one ribbon per phrase (height ∝ √frequency), EN/DE/FR; right column = growth in OpenAlex papers per 10k, 2022→2026.", "lens check", "main"),
     ("F13_agency_compass", "F13 · usage", "Whose sovereignty, and who acts? Hacker News moved from the customer's sovereignty to the state's; German papers leave the most room for the person",
      "x: share of named sovereignty holders that are private (person, firm, customer) vs collective (state, EU, community). y: share of AI-agent clauses with the agent as grammatical subject. Crosshairs = 95% Wilson intervals; inset = crypto-style vs AI/state sovereignty on HN.", "beyond frequency · crypto", "main"),
     ("F4b_trait_vs_machine", "F4b", "The human trait rose with the machine: 'high agency' on HN went from ~7 comments a year to 128, and half now mention AI",

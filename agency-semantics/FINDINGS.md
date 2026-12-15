@@ -19,6 +19,8 @@
 
 10. **Crypto got to tech sovereignty first, at least on Hacker News, but the two vocabularies barely touch.** Crypto-style sovereignty ("self-sovereign", "sovereign individual") outnumbered the AI/cloud/digital/data family on HN until 2023 (2018: 60 vs 14 comments; 2022: 163 vs 76). The AI/state family overtook it in 2024 and leads 821 to 75 in 2026. Inside the AI/digital sentences, though, only 2–4% mention crypto, keys or wallets, and "sovereign individual" itself stays under 30 comments a year. Over the same years HN's sovereignty holders moved from private (customer, person) to collective (state, EU): **61% → 33%** private. *(§11c, F13)*
 
+11. **Check on our own AI lens: AI is the newest branch of both words, not the root.** In books to 2022, "food sovereignty" (credited to La Vía Campesina, 1996) built the "sovereignty over a sector" template. French *souveraineté alimentaire* was still 3× *souveraineté numérique* in 2022. Machine "agents" had a first boom around 2003, and human-agency vocabulary (*sense of agency*, *Selbstwirksamkeit*, *agentivité*) grew for 30 years without AI. In 2022–26 papers, data, digital and tech/AI compounds account for about a quarter of the rise in English "sovereign(ty)". The word rose together with *resilience*, *dependency*, *autonomy* and *strategic autonomy*, while *democracy* fell: a vocabulary of dependence, not just of AI. *(§11d, F14)*
+
 **What surprised us** (details §11): the reversed direction (1); that agentic's AI takeover is a 2025 event; that the Europarl "agency" null is total; that German *souverän* mostly means "confident"; that "sovereignty-washing" is already a term of art (CISPE, Mar 2026); that German policy now *defines* digital sovereignty as *Handlungsfähigkeit*, so the top rung is defined by the bottom one.
 
 ---
@@ -292,6 +294,38 @@ French has always talked sovereignty (about one-third of ladder mentions, twice 
 - The x-axis separates venues clearly: German papers give sovereignty to persons and organisations far more than any other venue (8 read out of 37 such sentences: data sovereignty that "stays with the users", patients and practitioners, firms, universities and libraries); governance texts almost never do.
 - The y-axis does not: most intervals overlap, so "who acts" differs less between venues than the point estimates suggest. Only the US Federal Register (27%) is clearly lower than German papers.
 
+## 11d. Check on our own lens: the non-AI senses (F14)
+
+**Why:** the study was framed by the AI question ("agentic → sovereign"), and three choices narrowed it toward AI: (1) the term families were AI and tech compounds; (2) the usage corpora (U1–U3, F13) code only tech-sovereignty and AI-agent sentences; (3) the main social source, Hacker News, is a tech venue. This section measures everything else the two words do. Scripts: `pull_broad_senses.py` (OpenAlex, 2010–2026), `pull_ngram_senses.py` (Google Books, 1950–2022), `pull_controls.py` (control words). Compound counts overlap (e.g. "AI agent" / "AI agents"), so domain sums are upper bounds.
+
+**Books, 1950–2022 (before ChatGPT; per million n-grams in 2022):**
+- **Sovereignty is mostly about states, money and land.** In 2022: state 0.50, national 0.45, popular 0.43, sovereign debt 0.44, *souveraineté nationale* 0.86, *Volkssouveränität* 0.60. Data sovereignty was 0.09 and digital sovereignty 0.06.
+- **The sector template came from food.** "Food sovereignty" (usually credited to La Vía Campesina, 1996; the exact origin is contested, Edelman 2013) reached 0.34 in English and 0.32 in French books by 2022: 3.6× data sovereignty and 5.7× digital sovereignty in English, 3.3× *souveraineté numérique* in French. Indigenous (0.08) and energy sovereignty (0.01) took off around 2013; the data and digital compounds around 2017–19 (F14 ticks).
+- **"Strategic autonomy" is the EU's other word:** English 0.038 → 0.131 and French 0.024 → 0.080 between 2019 and 2022 (×3.4 each).
+- **Machine agents are a revival:** "intelligent agents", "software agents" and "autonomous agents" peaked in 2003, the multi-agent-systems era.
+- **Human agency grew by itself:** "sense of agency" 0.013 (1990) → 0.33 (2022); *Selbstwirksamkeit* (self-efficacy) 0.01 → 2.05; *agentivité* and *Handlungsmacht* rising; "bodily autonomy" 0.019 (2015) → 0.085 (2022). "Agentic" itself went 0.002 (1970) → 0.35 (2022) in books, all before the AI sense.
+
+**Papers, per 10k English-language papers:**
+
+| | 2018 | 2022 | 2024 | 2025 | 2026* |
+|---|---|---|---|---|---|
+| "sovereignty" (exact) | 8.7 | 8.5 | 10.5 | 16.4 | 23.3 |
+| resilience | 33 | 50 | 97 | 179 | 175 |
+| autonomy | 24 | 25 | 33 | 54 | 66 |
+| dependency | 22 | 22 | 25 | 35 | 48 |
+| independence | 31 | 33 | 40 | 49 | 57 |
+| security | 129 | 148 | 203 | 239 | 207 |
+| **democracy** (control) | 25 | 20 | 21 | 22 | **18** |
+| agency | 50 | 48 | 54 | 70 | 85 |
+
+- **Not a corpus artefact in English:** *democracy* fell while the dependence words rose. Some of the rise in *autonomy* and *dependency* will be AI and software uses ("autonomous agents", "software dependency"); we did not sample to split them.
+- **German 2026 is inflated:** every German control word rose ×1.6–1.9 in 2026 (*Demokratie* 43 → 72), so German 2026 rates are only comparable with each other. French 2026 looks clean (*démocratie* 50 → 44).
+- **What drove the rise in English "sovereign(ty)"** (root 13.1 → 36.8 per 10k, 2022 → 2026): the named compounds explain about 10.8 of the 23.7 points. Of those, data/digital + tech/AI give 5.9 (data sovereignty ×9.6, digital ×8.3, technological ×9.2, sovereign AI 0.003 → 0.84). The rest is strategic autonomy (×5.9), state/national (×1.7–2.0), finance (monetary ×4.6), Indigenous (×2.1), energy (×4.7), health (×7.8, from a tiny base) and food (×1.5). More than half the rise is in uses outside our compound list (plain "sovereignty", other "sovereign ___"). **So AI/tech is the largest single strand of the 2025–26 sovereignty wave, but about a quarter of it, not the whole.**
+- **Data/digital + tech/AI share of all named sovereignty compounds:** EN 1% (2016) → 12% (2022) → 41% (2026); FR 6% → 18% → 39%; DE 24% → 57% → 79% (German had digital sovereignty early; 2026 inflated).
+- **Agency:** human-agency compounds also grew 2022 → 2026 (human agency ×4.1, moral ×3.9, student ×5.0, collective ×3.3, bodily autonomy ×3.6), but machine compounds grew faster (AI agents ×37, "agentic" ×26). Summed counts: English human 1,774 → 11,635 and machine 317 → 41,845 (2016 → 2026, upper bounds). Part of the human-agency growth is probably inside AI papers ("human agency" versus AI); not yet sampled.
+
+**What this changes in the argument:** the post should not say the sovereignty wave *is* about AI. It is a wider vocabulary of dependence (pandemic supply chains, energy after 2022, strategic autonomy, tariffs) that AI joined late and now leads. The European "sovereign first" finding (§3–4) still holds, but its roots are food, energy and strategic-autonomy talk as much as data. Likewise "agency": the human sense was growing on its own, and the AI sense overtook it only in 2025.
+
 ## 12. Not done / partial
 
 - **GDELT news series:** blocked by HTTP 429 from the shared egress IP for ~90 minutes, then only the three English family series came through before the session ended. Missing: German / French / Swiss news slices, news rung shares (F11 news panels), headline collocations (F5 news panel) and monthly news lead–lag (F6). The puller (`pull_gdelt.py`) resumes from cache. BigQuery (the spec's fallback) needs a GCP project, which only Brandon can decide.
@@ -308,6 +342,7 @@ Full table with URLs: `data/clean/verification_notes.md`. Status summary:
 
 | Anecdote | Status |
 |---|---|
+| 0. "Food sovereignty" coined by La Vía Campesina, 1996 (added) | VERIFIED as the usual attribution (NGO forum at the FAO World Food Summit, Rome, and the Tlaxcala conference, 1996); origin contested (Edelman 2013, https://www.iss.nl/sites/corporate/files/72_Edelman_2013.pdf) |
 | 1. Carlowitz 1713 → sustained yield → Brundtland 1987 | VERIFIED (FAO / Unasylva, Grober WZB 2007). "Re-import into German as greenwashing": the data shows the Brundtland calque fading, not the root word |
 | 2. "Liberal" transatlantic split, FDR 1930s | VERIFIED (US meaning shifted 1920s–30s; FDR claimed the label; Schlesinger 1956) |
 | 3. Robot / *robota* / R.U.R. | VERIFIED (1920; word suggested by Josef Čapek; *robota* = forced labour) |
