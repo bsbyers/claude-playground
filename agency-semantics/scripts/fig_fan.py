@@ -30,33 +30,61 @@ def ribbon(ax, x0, ya, yb, x1, za, zb, color):
 
 
 def short(lab):
-    lab = {"capacité / pouvoir d'agir": "pouvoir d'agir", "conferire / dare potere": "dare potere"}.get(lab, lab)
-    lab = lab.split(" / ")[0]
+    lab = {"capacité / pouvoir d'agir": "pouvoir d'agir", "conferire / dare potere": "dare potere",
+           "pouvoir (power)": "pouvoir / contrôle (power)", "potere / controllo (power)": "potere / controllo (power)",
+           "agentic AI (English loan)": "'agentic AI' (as is)", "handeln / aktiv sein (acting)": "handeln / aktiv (acting)",
+           "agire / azione / protagonisti (acting)": "agire / azione (acting)"}.get(lab, lab)
+    if " / " in lab and not lab.endswith(")"):
+        lab = lab.split(" / ")[0]
     return lab.replace(" (loan)", " (English loan)").replace("Selbstbestimmung(srecht)", "Selbstbestimmung").replace("Entscheidungsbefugnis(se)", "Entscheidungsbefugnis")
 
 
 def main():
     r = pd.read_csv(C / "europarl_renderings_en4.csv")
-    e = pd.read_csv(C / "europarl_entropy_en4.csv")
-    order = e.groupby("source_term").effective_renderings.mean().sort_values().index.tolist()
+    r["note"] = "EU Parliament speeches"
+    # 'agency' in the human sense: TED talks and Project Syndicate op-eds (OPUS), coded in build step (FINDINGS §11h)
+    o = pd.read_csv(C / "opus_agency_renderings.csv")
+    o["rendering"] = o.rendering.replace({"rephrased / dropped": "other / paraphrase"})
+    o["note"] = "TED talks and op-eds"
+    # 'agentic': what people search in 2026 (Google Trends, Sep–Nov 2026, loanword vs local word on one scale)
+    t = pd.read_csv(C / "trends.csv"); t["period"] = pd.to_datetime(t.period)
+    win = (t.period >= "2026-09-01") & (t.period < "2026-12-01")
+    loan = t[win & (t.file == "xc_agentic_loan") & (t.term == "agentic AI")].groupby("geo").interest.mean()
+    nat = t[win & (t.file == "xc_agentic_native")].groupby(["geo", "term"]).interest.mean()
+    ag = []
+    for tl, geo, native in (("fr", "FR", "IA agentique"), ("de", "DE", "agentische KI"), ("it", "IT", "IA agentica")):
+        a_, n_ = loan[geo], nat[(geo, native)]
+        tot = a_ + n_
+        ag += [dict(source_term="agentic", target_lang=tl, rendering="agentic AI (English loan)", share=a_ / tot, n=0),
+               dict(source_term="agentic", target_lang=tl, rendering=native, share=n_ / tot, n=0),
+               dict(source_term="agentic", target_lang=tl, rendering="other / paraphrase", share=0.0, n=0)]
+    ag = pd.DataFrame(ag); ag["note"] = "Google searches, autumn 2026"
+    r = pd.concat([o.rename(columns={"source_term": "source_term"}).assign(source_term="agency (human sense)"), ag, r], ignore_index=True)
+    order = ["agency (human sense)", "agentic", "empowerment / empower", "capacity to act", "freedom of choice",
+             "self-determination", "autonomy", "sovereignty"]
     langs = ["fr", "de", "it"]
-    fig, ax = plt.subplots(figsize=(17, 15.5))
+    fig, ax = plt.subplots(figsize=(17, 14.5))
     ROWH, T, W = 1.0, 0.42, 1.8          # row height, ribbon thickness at source, ribbon length
     COLX = {"fr": 3.2, "de": 9.4, "it": 15.6}  # x where each language's ribbons start
     rows = []
     for i, src in enumerate(order):
         y = -i * ROWH
-        n = int(r[r.source_term == src].n.iloc[0])
+        rr = r[r.source_term == src]
+        note = rr.note.iloc[0]
+        ns = "/".join(str(int(rr[rr.target_lang == l].n.iloc[0])) for l in langs) if src.startswith("agency") else str(int(rr.n.iloc[0]))
+        sub_note = note if src == "agentic" else f"{note}, n = {ns}"
         ax.text(2.9, y + 0.05, src.replace("empowerment / empower", "empowerment"), ha="right", va="center", fontsize=14,
                 fontweight="bold", color=INK["en"])
-        ax.text(2.9, y - 0.25, f"n = {n} sentences", ha="right", va="center", fontsize=9.5, color=TEXT2)
+        ax.text(2.9, y - 0.25, sub_note, ha="right", va="center", fontsize=9.5, color=TEXT2)
         if i:
             ax.plot([0.2, 21.4], [y + ROWH / 2] * 2, color="#eeeeee", lw=0.8, zorder=0)
         for tl in langs:
             sub = r[(r.source_term == src) & (r.target_lang == tl)]
-            named = sub[(sub.rendering != "other / paraphrase") & (sub.share >= MIN)].sort_values("share", ascending=False).head(MAXLAB)
+            named = sub[(sub.rendering != "other / paraphrase") & (sub.share >= (0.0 if src == "agentic" else MIN))].sort_values("share", ascending=False).head(MAXLAB)
             parts = [(short(s.rendering), s.share, RANK[k]) for k, (_, s) in enumerate(named.iterrows())]
-            parts.append(("other / paraphrase", 1 - sum(p[1] for p in parts), GREY))
+            rest = 1 - sum(p[1] for p in parts)
+            if rest > 0.005:
+                parts.append(("other / paraphrase" if src != "agency (human sense)" else "rephrased or other", rest, GREY))
             x0 = COLX[tl]
             tops = y + T / 2 - np.cumsum([0] + [p[1] * T for p in parts])
             k = len(parts)
@@ -69,22 +97,22 @@ def main():
                 grey = col == GREY
                 ax.text(x0 + W + 0.1, ty[j], f"{lab}  {sh*100:.0f}%", va="center", ha="left", fontsize=11 if not grey else 10,
                         color=TEXT2 if grey else INK[tl], style="italic" if grey else "normal", fontweight="bold" if j == 0 and not grey else "normal")
-                rows.append(dict(english=src, target_lang=tl, rendering=lab, share=round(sh, 3), n=n))
-            eff = float(e[(e.source_term == src) & (e.target_lang == tl)].effective_renderings.iloc[0])
-            rows[-1]["effective_renderings"] = eff
+                rows.append(dict(english=src, source=note, target_lang=tl, rendering=lab, share=round(sh, 3)))
     for tl in langs:
         ax.text(COLX[tl], 0.75, f"→ {LNAME[tl]}", fontsize=15, fontweight="bold", color=INK[tl], va="bottom")
     ax.text(2.9, 0.75, "English source", fontsize=13, color=INK["en"], ha="right", va="bottom")
     ax.set_xlim(0, 21.6); ax.set_ylim(-(len(order) - 1) * ROWH - 0.6, 1.25)
     ax.axis("off")
-    frame(fig, "The state words cross every border as one word; the person words fray in every language",
-          sub="How EU Parliament translators rendered each English word in French, German and Italian, on the same sentences. "
-              "Ribbon width = share of sentences; the three most common renderings are named, renderings under 6% fold into the "
-              "grey strand. Rows run from the cleanest translation (top) to the most scattered (bottom).",
-          source="Source: Europarl v8 via OPUS (speeches 1996–2011), EN–FR–DE–IT sentence sets joined on the identical English "
-                 "sentence (15,633 sets with a term of interest); renderings matched by ordered rules, see FINDINGS §6.",
+    frame(fig, "Agency doesn't translate to European: translators rephrase it, the public imports 'agentic' whole, "
+               "and only the state word 'sovereignty' crosses every border intact",
+          sub="How each English word comes out in French, German and Italian. Ribbon width = share; the three most common "
+              "renderings are named, renderings under 6% fold into the grey strand. Each row names its source: human-sense "
+              "'agency' from TED talks and op-eds, 'agentic' from what people search, the rest from EU Parliament speeches.",
+          source="Sources: OPUS TED2020 and News-Commentary v16 (human-sense 'agency', organisation senses removed); Google Trends "
+                 "(Sep–Nov 2026, one shared scale); Europarl v8 via OPUS (speeches 1996–2011, EN–FR–DE–IT sentence sets joined on "
+                 "the identical English sentence). Renderings matched by ordered rules, see FINDINGS §6 and §11h.",
           top=0.9, bottom=0.05)
-    save(fig, "F15_translation_fan", pd.DataFrame(rows))
+    save(fig, "F20_agency_does_not_translate", pd.DataFrame(rows))
 
 
 if __name__ == "__main__":

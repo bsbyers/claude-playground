@@ -1,0 +1,70 @@
+english,source,target_lang,rendering,share
+agency (human sense),TED talks and op-eds,fr,pouvoir / contrôle (power),0.385
+agency (human sense),TED talks and op-eds,fr,pouvoir d'agir,0.115
+agency (human sense),TED talks and op-eds,fr,agir / action (acting),0.077
+agency (human sense),TED talks and op-eds,fr,rephrased or other,0.423
+agency (human sense),TED talks and op-eds,de,handeln / aktiv (acting),0.156
+agency (human sense),TED talks and op-eds,de,Handlungsfähigkeit,0.125
+agency (human sense),TED talks and op-eds,de,Selbstbestimmung,0.109
+agency (human sense),TED talks and op-eds,de,rephrased or other,0.609
+agency (human sense),TED talks and op-eds,it,agire / azione (acting),0.273
+agency (human sense),TED talks and op-eds,it,potere / controllo (power),0.212
+agency (human sense),TED talks and op-eds,it,scelta / decidere (choice),0.061
+agency (human sense),TED talks and op-eds,it,rephrased or other,0.455
+agentic,"Google searches, autumn 2026",fr,'agentic AI' (as is),0.633
+agentic,"Google searches, autumn 2026",fr,IA agentique,0.367
+agentic,"Google searches, autumn 2026",de,'agentic AI' (as is),0.982
+agentic,"Google searches, autumn 2026",de,agentische KI,0.018
+agentic,"Google searches, autumn 2026",it,'agentic AI' (as is),0.971
+agentic,"Google searches, autumn 2026",it,IA agentica,0.029
+empowerment / empower,EU Parliament speeches,fr,habiliter,0.155
+empowerment / empower,EU Parliament speeches,fr,renforcement,0.117
+empowerment / empower,EU Parliament speeches,fr,pouvoir,0.098
+empowerment / empower,EU Parliament speeches,fr,other / paraphrase,0.63
+empowerment / empower,EU Parliament speeches,de,Stärkung,0.21
+empowerment / empower,EU Parliament speeches,de,Ermächtigung,0.113
+empowerment / empower,EU Parliament speeches,de,Befugnis,0.095
+empowerment / empower,EU Parliament speeches,de,other / paraphrase,0.583
+empowerment / empower,EU Parliament speeches,it,dare potere,0.258
+empowerment / empower,EU Parliament speeches,it,emancipazione,0.102
+empowerment / empower,EU Parliament speeches,it,rafforzamento,0.09
+empowerment / empower,EU Parliament speeches,it,other / paraphrase,0.55
+capacity to act,EU Parliament speeches,fr,capacité d'action,0.268
+capacity to act,EU Parliament speeches,fr,pouvoir d'agir,0.161
+capacity to act,EU Parliament speeches,fr,other / paraphrase,0.571
+capacity to act,EU Parliament speeches,de,Handlungsfähigkeit,0.571
+capacity to act,EU Parliament speeches,de,other / paraphrase,0.429
+capacity to act,EU Parliament speeches,it,capacità di agire,0.296
+capacity to act,EU Parliament speeches,it,capacità d'azione,0.204
+capacity to act,EU Parliament speeches,it,agire,0.136
+capacity to act,EU Parliament speeches,it,other / paraphrase,0.364
+freedom of choice,EU Parliament speeches,fr,liberté de choix,0.795
+freedom of choice,EU Parliament speeches,fr,liberté,0.103
+freedom of choice,EU Parliament speeches,fr,other / paraphrase,0.103
+freedom of choice,EU Parliament speeches,de,Wahlfreiheit,0.459
+freedom of choice,EU Parliament speeches,de,Entscheidungsfreiheit,0.151
+freedom of choice,EU Parliament speeches,de,Freiheit,0.118
+freedom of choice,EU Parliament speeches,de,other / paraphrase,0.272
+freedom of choice,EU Parliament speeches,it,libertà di scelta,0.725
+freedom of choice,EU Parliament speeches,it,libertà,0.157
+freedom of choice,EU Parliament speeches,it,other / paraphrase,0.118
+self-determination,EU Parliament speeches,fr,autodétermination,0.852
+self-determination,EU Parliament speeches,fr,other / paraphrase,0.148
+self-determination,EU Parliament speeches,de,Selbstbestimmung,0.946
+self-determination,EU Parliament speeches,de,other / paraphrase,0.054
+self-determination,EU Parliament speeches,it,autodeterminazione,0.948
+self-determination,EU Parliament speeches,it,other / paraphrase,0.052
+autonomy,EU Parliament speeches,fr,autonomie,0.97
+autonomy,EU Parliament speeches,fr,other / paraphrase,0.03
+autonomy,EU Parliament speeches,de,Autonomie,0.772
+autonomy,EU Parliament speeches,de,Unabhängigkeit,0.081
+autonomy,EU Parliament speeches,de,other / paraphrase,0.147
+autonomy,EU Parliament speeches,it,autonomia,0.952
+autonomy,EU Parliament speeches,it,other / paraphrase,0.048
+sovereignty,EU Parliament speeches,fr,souveraineté,0.977
+sovereignty,EU Parliament speeches,fr,other / paraphrase,0.023
+sovereignty,EU Parliament speeches,de,Souveränität,0.889
+sovereignty,EU Parliament speeches,de,Hoheit(srechte),0.061
+sovereignty,EU Parliament speeches,de,other / paraphrase,0.05
+sovereignty,EU Parliament speeches,it,sovranità,0.971
+sovereignty,EU Parliament speeches,it,other / paraphrase,0.029

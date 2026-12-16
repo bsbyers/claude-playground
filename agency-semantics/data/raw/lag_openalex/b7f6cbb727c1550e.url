@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:agentisch%7Cagentische%7Cagentischen%7Cagentischer%7Cagentisches,from_publication_date:2025-08-01,to_publication_date:2025-08-31,language:de&per_page=1&mailto=research-client%40example.org

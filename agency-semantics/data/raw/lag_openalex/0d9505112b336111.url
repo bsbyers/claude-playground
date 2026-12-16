@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentic",from_publication_date:2026-02-01,to_publication_date:2026-02-28,language:en&per_page=1&mailto=research-client%40example.org
