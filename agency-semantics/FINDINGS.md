@@ -492,3 +492,11 @@ Events verified: Huang "sovereign AI" (12 Feb 2024), Ng agentic workflows (Sequo
 - Grey literature: OpenAlex 2025–26 includes self-published repositories in which "sovereign" and "agentic" are brand words. Serial records were de-duplicated in collocation analyses but not in raw counts.
 - The F1 horizontal axis partly separates genre (parliament vs academic contexts); state-rung translations draw on overlapping (translated) Europarl sentences, which inflates their similarity.
 - Correlation language only: nothing here shows that an event *caused* a word's rise.
+
+## 11j. Story figures (outline v8)
+
+The outline is now told as a story (agency first, sovereignty second); the hypothesis table moved to the addendum (section G). Three figures were redrawn for it from data already reported above; no new numbers.
+
+- `S1_handover`: yearly sense shares of English "agentic" (§11 sense audit), 2011–2026, plotted at mid-year. AI share 8% (2023), 24% (2024), 74% (2025), 84% (2026); psychology 6% in 2026. Moments marked are the verified dates in §11h. The earlier draft mixed yearly and quarterly samples and showed a false spike in 2022; it now uses the yearly sample only.
+- `S2_one_way_mirror`: human-agency papers mentioning AI vs AI-agent papers mentioning human agency or oversight (§11i, T2).
+- `S3_atlantic_crossing`: EU-27 vs US author rates for digital sovereignty and AI-agent vocabulary, with the lag arrows from §11i (1.8 and 3.0 years west; 5 and 7 months east).

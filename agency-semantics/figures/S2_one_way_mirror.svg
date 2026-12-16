@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="936pt" height="518.4pt" viewBox="0 0 936 518.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T14:00:23.777959</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 518.4 
+L 936 518.4 
+L 936 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 502.152857 161.031541 
+L 510.531236 161.031541 
+L 510.531236 139.551869 
+L 502.152857 139.551869 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 502.152857 195.676173 
+L 520.168143 195.676173 
+L 520.168143 174.196501 
+L 502.152857 174.196501 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 502.152857 230.320804 
+L 527.506362 230.320804 
+L 527.506362 208.841133 
+L 502.152857 208.841133 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 502.152857 264.965436 
+L 526.746477 264.965436 
+L 526.746477 243.485764 
+L 502.152857 243.485764 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 502.152857 299.610067 
+L 536.233602 299.610067 
+L 536.233602 278.130396 
+L 502.152857 278.130396 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 502.152857 334.254699 
+L 562.379969 334.254699 
+L 562.379969 312.775027 
+L 502.152857 312.775027 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 502.152857 368.899331 
+L 585.870622 368.899331 
+L 585.870622 347.419659 
+L 502.152857 347.419659 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 502.152857 403.543962 
+L 696.19645 403.543962 
+L 696.19645 382.064291 
+L 502.152857 382.064291 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 502.152857 438.188594 
+L 831.171688 438.188594 
+L 831.171688 416.708922 
+L 502.152857 416.708922 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #6a4ce2"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 457.247143 161.031541 
+L 451.615155 161.031541 
+L 451.615155 139.551869 
+L 457.247143 139.551869 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 457.247143 195.676173 
+L 449.069383 195.676173 
+L 449.069383 174.196501 
+L 457.247143 174.196501 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 457.247143 230.320804 
+L 452.863532 230.320804 
+L 452.863532 208.841133 
+L 457.247143 208.841133 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 457.247143 264.965436 
+L 449.513667 264.965436 
+L 449.513667 243.485764 
+L 457.247143 243.485764 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 457.247143 299.610067 
+L 447.584805 299.610067 
+L 447.584805 278.130396 
+L 457.247143 278.130396 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 457.247143 334.254699 
+L 443.947788 334.254699 
+L 443.947788 312.775027 
+L 457.247143 312.775027 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 457.247143 368.899331 
+L 440.139019 368.899331 
+L 440.139019 347.419659 
+L 457.247143 347.419659 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 457.247143 403.543962 
+L 423.291827 403.543962 
+L 423.291827 382.064291 
+L 457.247143 382.064291 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 457.247143 438.188594 
+L 411.939282 438.188594 
+L 411.939282 416.708922 
+L 457.247143 416.708922 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #f6caca"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 457.247143 161.031541 
+L 457.247143 161.031541 
+L 457.247143 139.551869 
+L 457.247143 139.551869 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 457.247143 195.676173 
+L 457.247143 195.676173 
+L 457.247143 174.196501 
+L 457.247143 174.196501 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 457.247143 230.320804 
+L 455.785939 230.320804 
+L 455.785939 208.841133 
+L 457.247143 208.841133 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 457.247143 264.965436 
+L 457.247143 264.965436 
+L 457.247143 243.485764 
+L 457.247143 243.485764 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 457.247143 299.610067 
+L 452.415974 299.610067 
+L 452.415974 278.130396 
+L 457.247143 278.130396 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 457.247143 334.254699 
+L 454.587272 334.254699 
+L 454.587272 312.775027 
+L 457.247143 312.775027 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 457.247143 368.899331 
+L 455.691859 368.899331 
+L 455.691859 347.419659 
+L 457.247143 347.419659 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 457.247143 403.543962 
+L 453.718079 403.543962 
+L 453.718079 382.064291 
+L 457.247143 382.064291 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 457.247143 438.188594 
+L 453.26527 438.188594 
+L 453.26527 416.708922 
+L 457.247143 416.708922 
+z
+" clip-path="url(#p893fe9bc52)" style="fill: #ec4647"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="153.27901" transform="rotate(-0 479.7 153.27901)">2018</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="515.712664" y="153.27901" transform="rotate(-0 515.712664 153.27901)">1%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="187.923642" transform="rotate(-0 479.7 187.923642)">2019</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="525.349571" y="187.923642" transform="rotate(-0 525.349571 187.923642)">2%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="222.568273" transform="rotate(-0 479.7 222.568273)">2020</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="532.687791" y="222.568273" transform="rotate(-0 532.687791 222.568273)">3%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="257.212905" transform="rotate(-0 479.7 257.212905)">2021</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="531.927906" y="257.212905" transform="rotate(-0 531.927906 257.212905)">3%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="291.857536" transform="rotate(-0 479.7 291.857536)">2022</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="541.415031" y="291.857536" transform="rotate(-0 541.415031 291.857536)">4%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="326.502168" transform="rotate(-0 479.7 326.502168)">2023</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="567.561398" y="326.502168" transform="rotate(-0 567.561398 326.502168)">7%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="361.146799" transform="rotate(-0 479.7 361.146799)">2024</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="591.052051" y="361.146799" transform="rotate(-0 591.052051 361.146799)">10%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ec4647" x="434.957591" y="361.017346" transform="rotate(-0 434.957591 361.017346)">0.2% human agency · 2% 'oversight'</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="395.791431" transform="rotate(-0 479.7 395.791431)">2025</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="701.377879" y="395.791431" transform="rotate(-0 701.377879 395.791431)">22%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="479.7" y="430.436063" transform="rotate(-0 479.7 430.436063)">2026*</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6a4ce2" x="836.353117" y="430.436063" transform="rotate(-0 836.353117 430.436063)">38%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #ec4647" x="406.757853" y="430.306609" transform="rotate(-0 406.757853 430.306609)">0.5% human agency · 5% 'oversight'</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #ec4647" transform="translate(282.161205 98.121737)">papers on AI agents that</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #ec4647" transform="translate(277.094799 113.125155)">mention human agency ←</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #6a4ce2" transform="translate(502.152857 98.121737)">→ papers on human agency</text>
+    <text style="font-weight: 700; font-size: 12.5px; font-family: 'DejaVu Sans'; fill: #6a4ce2" transform="translate(502.152857 113.125155)">that mention AI</text>
+   </g>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(11.232 22.1285)">A one-way mirror: research on human agency now looks at AI, research on AI agents barely</text>
+   <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; fill: #191919" transform="translate(11.232 43.741)">looks back</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(11.232 66.48725)">Share of research papers in each group that mention the other side, by year. Light coral: AI-agent papers that mention human oversight</text>
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(11.232 82.08725)">or 'in the loop', the role the human is given instead.</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(11.232 496.275606)">Source: OpenAlex exact phrases in titles and abstracts. Human agency: English papers using 'human / personal / individual agency' or 'sense of agency'. AI agents: 'AI</text>
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(11.232 508.625606)">agent(s)', 'agentic AI', 'LLM agents', 'autonomous agents' (38,387 papers in 2026). *2026 = to 15 Dec.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p893fe9bc52">
+   <rect x="117" y="122.576" width="725.4" height="329.124"/>
+  </clipPath>
+ </defs>
+</svg>

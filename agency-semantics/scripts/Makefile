@@ -62,7 +62,7 @@ tables:
 	$(PY) $(S)pull_hypotheses.py
 
 figures:
-	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy fig_trends fig_fan fig_human_agency fig_drift fig_pca_drift fig_trends_lang fig_holders fig_lag fig_tests; do $(PY) $$f.py || exit 1; done
+	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy fig_trends fig_fan fig_human_agency fig_drift fig_pca_drift fig_trends_lang fig_holders fig_lag fig_tests fig_story; do $(PY) $$f.py || exit 1; done
 
 gallery:
 	$(PY) $(S)make_gallery.py

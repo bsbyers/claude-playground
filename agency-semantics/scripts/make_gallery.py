@@ -6,15 +6,21 @@ sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 
 FIG = Path(__file__).parents[1] / "figures"
 ITEMS = [  # (file id, tag, headline, caption, RQ, section)
-    ("F23_one_way_mirror", "Figure 2 · one-way mirror", "Human-agency research now writes about AI, but AI-agent research almost never writes about human agency; the human appears as an overseer",
-     "Share of papers mentioning each phrase: human-agency papers mentioning AI vs AI-agent papers mentioning human agency, oversight, a principal, sovereignty.", "H2", "main"),
-    ("F24_sovereignty_by_country", "Figure 7 · sovereignty by country", "Authors in Europe weigh sovereignty against agents 1.7 to 6 times more than US authors, whatever language they write in",
-     "Tech-sovereignty ÷ AI-agent papers by author country, 2022 vs 2026.", "H3", "main"),
-    ("F22_cultural_lag", "Figure 1 · lag", "When 'agentic' took off in forums, papers, search, news and policy",
-     "Monthly uses of 'agentic' by source type, each scaled to its own peak; dots mark the month each reached half its peak.", "agency", "main"),
-    ("F18_pca_drift", "Figure 3 · drift", "English walked from the psychology sense to the AI-agent sense over three years; German, French and Italian arrived at the end of the path",
+    ("S1_handover", "Figure 1 · handover", "In one year, 'agentic' changed owners: a psychology word for decades became a software word in 2025",
+     "Share of English research-paper uses of 'agentic' by sense, 2011–2026, with the moments that coincide with the crossing.", "agency", "main"),
+    ("S2_one_way_mirror", "Figure 2 · one-way mirror", "A one-way mirror: research on human agency now looks at AI, research on AI agents barely looks back",
+     "Human-agency papers that mention AI (right) vs AI-agent papers that mention human agency or human oversight (left), by year.", "agency", "main"),
+    ("S3_atlantic_crossing", "Figure 7 · two words crossed the Atlantic", "Two words crossed the Atlantic in opposite directions: sovereignty went west over years, agents went east within months",
+     "Papers per 10,000 by EU-27 vs US author institutions; arrows show how long the follower took to reach the leader's level.", "sovereignty", "main"),
+    ("F23_one_way_mirror", "A · hypothesis panel", "Human-agency research now writes about AI, but AI-agent research almost never writes about human agency; the human appears as an overseer",
+     "Share of papers mentioning each phrase: human-agency papers mentioning AI vs AI-agent papers mentioning human agency, oversight, a principal, sovereignty.", "H2", "appendix"),
+    ("F24_sovereignty_by_country", "A · sovereignty by country", "Authors in Europe weigh sovereignty against agents 1.7 to 6 times more than US authors, whatever language they write in",
+     "Tech-sovereignty ÷ AI-agent papers by author country, 2022 vs 2026.", "H3", "appendix"),
+    ("F22_cultural_lag", "A · lag", "When 'agentic' took off in forums, papers, search, news and policy",
+     "Monthly uses of 'agentic' by source type, each scaled to its own peak; dots mark the month each reached half its peak.", "agency", "appendix"),
+    ("F18_pca_drift", "Figure 4 · drift", "English walked from the psychology sense to the AI-agent sense over three years; German, French and Italian arrived at the end of the path",
      "Yearly average of research-paper sentences using the word, multilingual sentence embeddings projected with PCA.", "agency", "main"),
-    ("F19_trends_by_country", "Figure 4 · search", "Europe searches the English word: Germany and Italy type 'agentic AI', only France also searches its own word, and Germany arrived four months late",
+    ("F19_trends_by_country", "Figure 3 · search", "Europe searches the English word: Germany and Italy type 'agentic AI', only France also searches its own word, and Germany arrived four months late",
      "Google Trends weekly, US / Germany / France / Italy / Switzerland on one shared scale, loanword vs local word.", "agency", "main"),
     ("F20_agency_does_not_translate", "Figure 5 · translation", "Agency doesn't translate to European: translators rephrase it, the public imports 'agentic' whole, and only 'sovereignty' crosses intact",
      "English words fanning into French, German and Italian: human-sense 'agency' (TED, op-eds), 'agentic' (search), the rest (EU Parliament).", "agency", "main"),
@@ -78,7 +84,7 @@ h2.sec{font-size:22px;margin:40px 0 8px}
 nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
 """
 
-ORDER = ["F22", "F23", "F18", "F19", "F20", "F21", "F24"]  # outline order for the main figures; appendix keeps file order
+ORDER = ["S1", "S2", "F19", "F18", "F20", "F21", "S3"]  # outline order for the main figures; appendix keeps file order
 ITEMS = sorted(ITEMS, key=lambda x: (x[5] != "main", ORDER.index(x[0].split("_")[0]) if x[0].split("_")[0] in ORDER else 99))
 
 
