@@ -403,6 +403,26 @@ Spot check: 30 of 40 sampled 2026 English titles name AI or a related technology
 
 **Caveats.** The human pole is built from 2010–19 psychology-sense "agentic" sentences, which overlap with the English 2016–19 baseline, so English starts near 0.25 rather than 0; read positions as relative. German, French and Italian adjective samples are small (n = 17–147 a year) and only exist from 2024–25. The rule labeller is audited for EN/DE/FR (§13–14), not for Italian. Trends values are relative within one request.
 
+## 11h. Lucas and Matthias rounds: agency in translation, German holders, drift map, search by country (16 Dec)
+
+**Human-sense "agency" in translation (TED2020 + News-Commentary v16, OPUS; organisation senses removed; `analysis_opus_agency.py`).** German n = 64, French 52, Italian 33.
+
+| | rephrased / dropped | power / control | capacity to act | acting | self-determination | *agentivité* / *agentività* |
+|---|---|---|---|---|---|---|
+| German | 44% | 9% | 13% (*Handlungsfähigkeit*) | 16% | 11% | – |
+| French | 38% | 38% (*pouvoir*, *contrôle*) | 12% (*pouvoir d'agir*) | 8% | – | **0** |
+| Italian | 42% | 21% (*potere*, *controllo*) | 0% | 27% (*agire*, *protagonisti*) | – | **0** |
+
+Example: "We have agency" → *Wir sind selbstbewusst* (DE, "we are self-confident"), *Nous avons la capacité d'agir* (FR), *Abbiamo voglia di fare* (IT, "we feel like doing things"). An economics op-ed's "agency problems" becomes "délégation de pouvoir" in French.
+
+**Whose agency each German word names (`analysis_holders.py`; German side of Europarl, Swiss Parliament business texts).** Share of sentences naming each holder (multi-label), EU / Swiss: *Selbstbestimmung* nation/state 57% / 42%, person 30% / 54%; *Entscheidungsfreiheit* person 48% / 23%, nation/state 27% / 47%; *Entscheidungsgewalt* nation/state 59%, EU 48% (Swiss n = 4, not read); *Mündigkeit* person 73% / 70%; *Handlungsfähigkeit* EU 64% / nation 58%. **Local community at most 15% for any word in either parliament.**
+
+**PCA drift map (F18).** Sentence embeddings (multilingual MPNet) of every sentence using the adjective, 2-D PCA fitted on all sentences plus AI-agent reference sentences (PC1 9% and PC2 4% of variance; embeddings are high-dimensional, so the share is low by construction). English yearly averages sit with the psychology sense through 2023, move in 2024 and reach the AI-agent cloud in 2025–26; German, French and Italian 2026 averages sit next to English 2025–26.
+
+**Search by country (F19, Google Trends weekly, one shared scale via the common US series).** Half-peak of "agentic AI": Nov 2025 in the US, France, Italy and Switzerland; Mar 2026 in Germany. Loanword vs local word, Sep–Nov 2026: Germany and Italy more than 30 to 1 (exact ratios unstable near Google's floor: 38–75); France *IA agentique* about 60% of the loanword.
+
+**Verified moments.** AutoGPT 30 Mar 2023; Andrew Ng, "agentic workflows", Sequoia AI Ascent, 20 Mar 2024; Gartner names agentic AI the top trend for 2025, 21 Oct 2024; Anthropic computer use, Oct 2024; OpenAI Operator, 23 Jan 2025. Macron's "start-up nation" (VivaTech, 15 Jun 2017) popularised a phrase coined earlier (*Start-up Nation*, 2009, about Israel).
+
 ## 12. Not done / partial
 
 - **GDELT news series:** blocked by HTTP 429 from the shared egress IP for ~90 minutes, then only the three English family series came through before the session ended. Missing: German / French / Swiss news slices, news rung shares (F11 news panels), headline collocations (F5 news panel) and monthly news lead–lag (F6). The puller (`pull_gdelt.py`) resumes from cache. BigQuery (the spec's fallback) needs a GCP project, which only Brandon can decide.

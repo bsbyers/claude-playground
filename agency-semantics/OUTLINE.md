@@ -1,76 +1,96 @@
-# OUTLINE: Agents Without Principals
+# OUTLINE: Agency Doesn't Translate to European
 
-*Brandon Byers & Matthias Brenner, for comment; plans a ~2,000-word post. Numbers: `FINDINGS.md`; everything else, including red-team notes: `OUTLINE_ADDENDUM.md`. **[MB?]** Matthias, **[BB?]** Brandon, **[LF?]** Lucas.*
+*Brandon Byers & Matthias Brenner, with Lucas Froissart. ~2,000-word post. Bullets are notes to write from, not sentences to keep. Source type in brackets: **[academic]** papers, **[policy]** parliaments and law, **[pop]** news, forums, talks, search. Numbers: `FINDINGS.md`. Everything else: `OUTLINE_ADDENDUM.md`.*
 
-## Working titles
+## Titles
 
-1. **Agents Without Principals**
-2. **The Agency Inversion**
-3. **Who Is the Agent Working For?**
-4. **Sovereign States, Agentic Machines**
-5. **Lost in Agency**
+1. **Agency Doesn't Translate to European**: cultural diversity of a buzzword in the age of AI *(Lucas)*
+2. **The Agent Has No Agency**
+3. **Lost in Agency**
+4. **Agents Without Principals**
 
 ## Thesis
 
-Europe answered its dependence on US technology with a state-sized word, *sovereignty*. The more consequential shift is in *agency* itself: within two years the word moved from people to software, at different speeds in each language, and human agency is now increasingly written about against the machine. We call this the *agency inversion*.
+"Agentic" moved from people to software in English within two years; the other European languages imported the finished meaning without ever having a good word for agency, and the one agency word that does cross every border, *sovereignty*, belongs to states.
 
 ## Abstract
 
-"Digital sovereignty" is, at its core, Europe's policy move to depend less on US technology. Agency is the harder case: in 2025 "agentic" stopped meaning a person who takes charge and started meaning software, English drifted while German and Italian imported the finished meaning, and by 2026 38% of English papers on human agency mention AI (German 9%, French 4%). The question is no longer whether agents act, more so on whose behalf.
+- Agency and agentic: rise in English alongside AI, with a measurable lag from tech forums to papers, search, news and policy
+- The paradox: an agent acts for a principal, and AI agents are described without one
+- Other languages: imported meaning, loanword in search, no stable translation for agency
+- Sovereignty: Europe's agency word at the scale of the state, and where that leaves the person
 
 ## Hooks (pick one)
 
-**(a) Imperative.** Read the next AI agent launch you see and look for the principal, the person the agent acts for. A travel agent knows exactly who the client is; in research papers on AI agents, fewer than 4% of sentences say.
-
-**(b) Stat cold open.** In 2016, 2 of 1,211 English-language papers on human agency mentioned AI. In 2026, 2,795 of 7,336 did. Over the same years, "agentic" passed from psychologists to software vendors, and Europe started calling its own capacity to act "sovereignty".
+- **(a) The TED sentence.** "We have agency" comes out as "we are self-confident" in German, "we have the capacity to act" in French, "we feel like doing things" in Italian *[pop]*
+- **(b) The paradox.** A travel agent knows who the client is; fewer than 4% of sentences about AI agents say *[academic, pop]*
 
 ## Sections (≈2,000 words)
 
-### 1. Premise: sovereignty is agency at the scale of the state (≈300 words)
+### 1. Agentic arrives in English (≈350 words)
 
-- **Claim:** "Digital sovereignty" is Europe's word for depending less on US platforms: Le Maire (2019), "La souveraineté numérique est vitale pour notre pays"; the European Council (2021), "key to achieving European strategic autonomy". By 2025 Microsoft sold "sovereignty solutions" back to Europe. *Confidence:* high.
-- **Claim (the relation):** The state words cross every border intact, the person words do not. EU translators render "sovereignty" as one word in French (98%), German (89%) and Italian (97%), while no single rendering of "empowerment" covers more than 26% in any of the three. Even the EU's AI Act cannot keep it: its first ethical principle, "human agency and oversight" (recital 27), becomes "human acting" in German (*menschliches Handeln*), "human action" in French (*action humaine*) and "human intervention" in Italian (*intervento e sorveglianza umani*). A capacity becomes an act. *Confidence:* high (official texts).
-- **Figure:** translation fan (Figure 1).
-- **[MB?]** German policy now defines digital sovereignty as *Handlungsfähigkeit*, the capacity to act. Is that the bridge sentence?
+- "Agentic": a psychology word for 30 years (Bandura; "agentic vs communal" traits) *[academic]*
+- AI share of uses: 8% (2023), 24% (2024), 74% (2025) *[academic]*
+- Steepest move: two quarters to 2025Q1, 26% → 70% *[academic]*
+- Moments: AutoGPT (Mar 2023), Andrew Ng's "agentic workflows" (Mar 2024), Gartner's top trend for 2025 (Oct 2024), OpenAI Operator (Jan 2025) *[pop]*
+- Cultural lag: [[from lag data: forums → papers → search → news → policy]] *[pop, academic, policy]*
+- **Figure 1:** cultural lag by source type
+- **[BB?]** Which moment leads the section?
 
-### 2. The frame: agents and principals (≈250 words)
+### 2. Agents without principals (≈300 words)
 
-- **Frame:** In economics, an agent acts on behalf of a principal whose interests it may not share; the cost of that gap is called agency cost (Jensen & Meckling, 1976). Much of a VC term sheet is an answer to it: board seats, information rights, vesting.
-- **Claim:** The AI "agent" is described without its principal. In 2,410 coded sentences about AI agents, explicit acting on someone's behalf ("on behalf of", "for you") appears in at most 4%, and a person appears at all in only 6–21%. *Confidence:* medium-high (hand-audited, ~85% precision).
-- **Figure:** agent framing by venue (Figure 2).
+- Frame: the principal–agent problem (Jensen & Meckling, 1976); agency costs; term sheets as the answer
+- Explicit "on behalf of / for you" in ≤4% of AI-agent sentences *[academic, policy, pop]*
+- A person present in only 6–21% of them *[academic, policy, pop]*
+- Line to keep: the industry named its products after a word whose defining feature, acting for someone, it no longer mentions
+- Meanwhile people told to be "high agency": Hacker News 7 → 128 comments a year, half about AI *[pop]*
+- **Figure 2:** agent framing by venue
 
-### 3. The handover (≈350 words)
+### 3. Do other languages follow? (≈400 words)
 
-- **Claim:** "Agentic" was a psychology word for 30 years (Bandura's agentic perspective; "agentic versus communal" traits). The AI share of English uses was 8% in 2023, 24% in 2024 and 74% in 2025. The flip coincides with the 2025 wave of agent products, not with ChatGPT's launch in late 2022. *Confidence:* high.
-- **Figure:** who uses "agentic" (Figure 3).
+- English drifted; French flipped in a year; German and Italian imported the finished meaning *[academic]*
+- Public search imports the English word: "agentic AI" over local words by more than 30 to 1 in Germany and Italy *[pop]*
+- France the exception: *IA agentique* at about 60% of the loanword *[pop]*
+- Germany four months behind (half-peak Mar 2026 vs Nov 2025 in US, France, Italy, Switzerland) *[pop]*
+- Human agency now written against AI: 38% of English papers, 9% German, 4% French *[academic]*
+- **Figures 3 and 4:** PCA drift map; search by country
+- **[LF?]** Does France's habit of translating tech terms (*courriel*, *logiciel*) keep *IA agentique* alive?
 
-### 4. Three ways to arrive: drift, flip, import (≈400 words)
+### 4. Agency doesn't translate (≈350 words)
 
-- **Claim:** English *drifted*: the AI share of "agentic" went from 26% to 70% in the two quarters to 2025Q1, after three years of mixed use, and the word narrowed to one meaning. French *flipped*: *agentique* had a small life in education research and jumped to the machine sense within a year. German and Italian *imported*: *agentisch* and *agentico* barely existed before 2025 and arrived with the finished meaning. *Confidence:* medium (multilingual embeddings; German, French and Italian samples of 17–147 papers a year).
-- **Claim:** The public imported the English word itself. Searches for "agentic AI" reached half their peak in November 2025 in the US, France, Italy and Switzerland, and four months later in Germany. Germans search the loanword about 57 times as often as *agentische KI*, Italians 38 times as often as *IA agentica*; only France searches its own word (*IA agentique*, at about 60% of the loanword). *Confidence:* medium (Google Trends, relative index).
-- **Figure:** drift tracks (Figure 4).
-- **[LF?]** Is France's habit of translating tech terms (*courriel*, *logiciel*) what keeps *IA agentique* alive?
+- Human-sense "agency" rephrased or dropped in 38–44% of translations, more with minor renderings *[pop: TED, op-eds]*
+- French: *pouvoir / contrôle* 38%, *pouvoir d'agir* 12%, *agentivité* 0% (Lucas: "no one would understand it") *[pop]*
+- Italian: *agire / potere*, *agentività* 0% *[pop]*
+- EU AI Act, "human agency and oversight" → *menschliches Handeln*, *action humaine*, *intervento e sorveglianza umani*: a capacity becomes an act *[policy]*
+- Matthias's words: *Entscheidungsgewalt* for states and the EU, *Mündigkeit* for the person, local community at most 15% *[policy]*
+- **Figures 5 and 6:** the translation fan; whose agency each German word names
+- **[MB?]** Which German word would you put in our title?
 
-### 5. The backflow (≈350 words)
+### 5. Where agency meets sovereignty (≈400 words)
 
-- **Claim:** Human agency is now written about against the machine: the share of human-agency papers that mention AI went from 0% (2016) to 10% (2024) and 38% (2026) in English, but only to 9% in German (*Handlungsfähigkeit*) and 4% in French (*agentivité*). *Confidence:* medium-high (counts; abbreviations can over-match).
-- **Claim:** People are told to be "high agency" just as software is sold as agentic: Hacker News mentions went from 7 a year (2022) to 128 (2026), half of them now about AI. *Confidence:* medium.
-- **Figure:** human agency against AI (Figure 5).
-- **[BB?]** Link to "The Material Anchor": is agency decay visible in language before it is visible socially?
+- Bridge: German papers and the Swiss Federal Council (Nov 2025) define *digitale Souveränität* as *Handlungsfähigkeit*, capacity to act *[policy, academic]*
+- European digital sovereignty: capacity to act at the scale of the state (Le Maire 2019; European Council 2021) *[policy, pop]*
+- Older roots: Bodin (1576) for the state, Rousseau (1762) for the people, Kant (1784) for the person's *Mündigkeit* *[academic]*
+- Recent English: "sovereignty" ×2.7 in papers 2022–26 while "democracy" got rarer; moved together, no cause claimed *[academic]*
+- Individuals claiming sovereignty: mostly Bitcoiners and sovereign citizens; Germany the honest exception *[pop, academic]*
+- Translation gap: "sovereignty" one word in every language, "agency" none *[policy]*
 
-### 6. So What (≈350 words)
+### 6. So What (≈200 words)
 
-1. **For builders and investors: name the principal.** An agent spec without a principal is a term sheet without a counterparty.
-2. **For policymakers: sovereignty secures the state's capacity to act, not the citizen's.** Kant called the citizen's version *Mündigkeit*, and translators scatter it over six renderings (paraphrase Kant until we pick a published translation).
-3. **Prediction:** by 31 December 2027 an EU institutional text uses "sovereignty-washing" (European cloud CEOs already did, via CISPE, in March 2026). Second, quantitative: in 2027 papers, sovereign-tech vocabulary grows faster than agent vocabulary (2026: agent ×3.7, sovereign ×2.0).
+1. Builders and investors: name the principal
+2. Policymakers: state capacity is not citizen capacity
+3. Predictions:
+   - **Sovereignty-washing:** an EU institutional text uses the term by 31 Dec 2027 *[policy]*
+   - **The lag closes:** in 2027 papers, *agentisch*, *agentique* and *agentico* at least triple (2026: 145, 98, 40) while English "agentic" grows less than 2× *[academic]*
 
 ## What surprised us
 
-1. "Agentic" changed hands in 2025, not with ChatGPT.
-2. The AI "agent" has lost its principal.
-3. English papers write about human agency against AI four times as often as German ones.
-4. Microsoft now sells "sovereignty solutions" to the continent that took up the word to depend less on firms like Microsoft.
+1. *Agentivité* and *agentività*: zero uses by translators
+2. The local community owns none of the German agency words
+3. France the only country searching its own word for agentic
+4. "Sovereignty" tripled in papers as "democracy" got rarer
+5. [[the lag: which source moved first]]
 
 ## Guardrails
 
-Correlation only; small non-English samples. Red-team notes: addendum.
+Correlation only; small non-English samples; X for quotes only. Red-team notes in the addendum.

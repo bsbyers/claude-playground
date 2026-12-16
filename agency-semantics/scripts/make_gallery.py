@@ -6,16 +6,26 @@ sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 
 FIG = Path(__file__).parents[1] / "figures"
 ITEMS = [  # (file id, tag, headline, caption, RQ, section)
-    ("F15_translation_fan", "Figure 1 · translation", "The state words cross every border as one word; the person words fray in every language",
-     "How EU Parliament translators rendered each English word in French, German and Italian, on the same Europarl sentences (EN–FR–DE–IT). Ribbon width = share.", "agency", "main"),
-    ("F17_drift_tracks", "Figure 4 · drift", "English drifted, French flipped, German and Italian imported: 'agentic' reached the machine sense three ways",
-     "Each dot is one year of research-paper sentences placed on a human ↔ machine meaning axis (multilingual embeddings); top: agentic/agentique/agentisch/agentico; bottom: the human-agency nouns.", "agency", "main"),
-    ("F16_human_agency_vs_ai", "Figure 5 · backflow", "Human agency is now written about against the machine: in English, 38% of papers on it mention AI, four times the German share",
-     "Share of research papers using each language's human-agency words that also mention AI, 2016–2026 (OpenAlex).", "agency", "main"),
+    ("F22_cultural_lag", "Figure 1 · lag", "When 'agentic' took off in forums, papers, search, news and policy",
+     "Monthly uses of 'agentic' by source type, each scaled to its own peak; dots mark the month each reached half its peak.", "agency", "main"),
+    ("F18_pca_drift", "Figure 3 · drift", "English walked from the psychology sense to the AI-agent sense over three years; German, French and Italian arrived at the end of the path",
+     "Yearly average of research-paper sentences using the word, multilingual sentence embeddings projected with PCA.", "agency", "main"),
+    ("F19_trends_by_country", "Figure 4 · search", "Europe searches the English word: Germany and Italy type 'agentic AI', only France also searches its own word, and Germany arrived four months late",
+     "Google Trends weekly, US / Germany / France / Italy / Switzerland on one shared scale, loanword vs local word.", "agency", "main"),
+    ("F20_agency_does_not_translate", "Figure 5 · translation", "Agency doesn't translate to European: translators rephrase it, the public imports 'agentic' whole, and only 'sovereignty' crosses intact",
+     "English words fanning into French, German and Italian: human-sense 'agency' (TED, op-eds), 'agentic' (search), the rest (EU Parliament).", "agency", "main"),
+    ("F21_german_words_holders", "Figure 6 · Matthias's words", "Matthias's three words name three different agents, and none of them is the local community",
+     "Share of sentences using each German agency word that also name a person, local community, nation or state, EU, or firm (EU and Swiss Parliament).", "agency", "main"),
+    ("F15_translation_fan", "A · translation (Europarl)", "The state words cross every border as one word; the person words fray in every language",
+     "How EU Parliament translators rendered each English word in French, German and Italian, on the same Europarl sentences (EN–FR–DE–IT). Ribbon width = share.", "agency", "appendix"),
+    ("F17_drift_tracks", "A4 · drift tracks", "English drifted, French flipped, German and Italian imported: 'agentic' reached the machine sense three ways",
+     "Each dot is one year of research-paper sentences placed on a human ↔ machine meaning axis (multilingual embeddings); top: agentic/agentique/agentisch/agentico; bottom: the human-agency nouns.", "agency", "appendix"),
+    ("F16_human_agency_vs_ai", "A1 · human agency vs AI", "Human agency is now written about against the machine: in English, 38% of papers on it mention AI, four times the German share",
+     "Share of research papers using each language's human-agency words that also mention AI, 2016–2026 (OpenAlex).", "agency", "appendix"),
     ("F1_semantic_map", "F1 · hero", "The agent in 'agentic AI' is a long way from human agency; the state rungs coincide across languages, the person-scale words drift apart",
      "Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.", "RQ5", "appendix"),
-    ("F3_agentic_senses", "Figure 3", "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",
-     "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8", "main"),
+    ("F3_agentic_senses", "A2 · agentic senses", "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",
+     "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8", "appendix"),
     ("U2_agent_framing", "Figure 2 · usage", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
      "Framing of every AI-agent sentence in papers (EN/DE/FR), Hacker News and the US Federal Register. Multi-label; hand-audited.", "beyond frequency", "main"),
     ("F12_translation_rope", "F12 · translation", "Souveränität crosses into English as one word; Mündigkeit and Entscheidungsgewalt fray into five or more",
@@ -64,7 +74,7 @@ h2.sec{font-size:22px;margin:40px 0 8px}
 nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
 """
 
-ORDER = ["F15", "U2", "F3", "F17", "F16"]  # outline order for the main figures; appendix keeps file order
+ORDER = ["F22", "U2", "F18", "F19", "F20", "F21"]  # outline order for the main figures; appendix keeps file order
 ITEMS = sorted(ITEMS, key=lambda x: (x[5] != "main", ORDER.index(x[0].split("_")[0]) if x[0].split("_")[0] in ORDER else 99))
 
 

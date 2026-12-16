@@ -23,14 +23,14 @@ FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
 # (markdown source, output, figure placement by section number, figures for the closing appendix, title, subtitle, how-to note)
 DOCS = [
-    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F15"], "2.": ["U2"], "3.": ["F3"], "4.": ["F17"], "5.": ["F16"]}, [],
-     "Agents Without Principals", "Outline for comments (~1,000 words) · EN / DE / FR / IT, with Switzerland at the centre · 15 Dec 2026",
+    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F22"], "2.": ["U2"], "3.": ["F18", "F19"], "4.": ["F20", "F21"]}, [],
+     "Agency Doesn't Translate to European", "Outline for comments (~1,000 words) · EN / DE / FR / IT, with Switzerland at the centre · 16 Dec 2026",
      "How to use this doc: comment anywhere. Each section lists its claims with confidence, its figure, and questions for each of us. "
      "Numbers come from FINDINGS.md; everything that did not fit, including both red-team passes, is in the companion addendum.", ""),
     ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {},
-     ["F1", "F12", "T1", "F14", "F13", "F7", "F4", "U1", "U3", "F8", "F10", "F4b", "F5", "F6", "F11", "F2"],
-     "Agents Without Principals: addendum", "Red-team notes, full claims, earlier structure, cut list and sources · 15 Dec 2026",
-     "Companion to the ~1,000-word outline. Nothing here is lost; it is the reservoir we draw on while writing.", "A"),
+     ["F16", "F3", "U1", "F17"],
+     "Agency Doesn't Translate to European: addendum", "Input, red-team notes, methods, sources, figure index · 16 Dec 2026",
+     "Companion to the ~1,000-word outline.", "A"),
 ]
 TOKEN = re.compile(r"(\*\*.+?\*\*|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*])|`[^`]+`|https?://(?:[^\s()·]|\([^\s()]*\))+)")  # URLs may contain balanced parentheses
 

@@ -1,0 +1,81 @@
+corpus,word,holder,share,n
+EU Parliament (DE),Selbstbestimmung,person,0.2991452991452991,702
+EU Parliament (DE),Selbstbestimmung,local / community,0.1381766381766381,702
+EU Parliament (DE),Selbstbestimmung,people / nation / state,0.5669515669515669,702
+EU Parliament (DE),Selbstbestimmung,EU / institution,0.2435897435897435,702
+EU Parliament (DE),Selbstbestimmung,firm / market,0.0356125356125356,702
+EU Parliament (DE),Entscheidungsfreiheit,person,0.4755244755244755,143
+EU Parliament (DE),Entscheidungsfreiheit,local / community,0.0349650349650349,143
+EU Parliament (DE),Entscheidungsfreiheit,people / nation / state,0.2727272727272727,143
+EU Parliament (DE),Entscheidungsfreiheit,EU / institution,0.2447552447552447,143
+EU Parliament (DE),Entscheidungsfreiheit,firm / market,0.0769230769230769,143
+EU Parliament (DE),Entscheidungsgewalt,person,0.15,80
+EU Parliament (DE),Entscheidungsgewalt,local / community,0.125,80
+EU Parliament (DE),Entscheidungsgewalt,people / nation / state,0.5875,80
+EU Parliament (DE),Entscheidungsgewalt,EU / institution,0.475,80
+EU Parliament (DE),Entscheidungsgewalt,firm / market,0.05,80
+EU Parliament (DE),Mündigkeit,person,0.7327586206896551,116
+EU Parliament (DE),Mündigkeit,local / community,0.0517241379310344,116
+EU Parliament (DE),Mündigkeit,people / nation / state,0.1637931034482758,116
+EU Parliament (DE),Mündigkeit,EU / institution,0.2844827586206896,116
+EU Parliament (DE),Mündigkeit,firm / market,0.0517241379310344,116
+EU Parliament (DE),Eigenverantwortung,person,0.1642857142857142,280
+EU Parliament (DE),Eigenverantwortung,local / community,0.1035714285714285,280
+EU Parliament (DE),Eigenverantwortung,people / nation / state,0.3142857142857143,280
+EU Parliament (DE),Eigenverantwortung,EU / institution,0.225,280
+EU Parliament (DE),Eigenverantwortung,firm / market,0.0821428571428571,280
+EU Parliament (DE),Handlungsfähigkeit,person,0.1269113149847094,654
+EU Parliament (DE),Handlungsfähigkeit,local / community,0.0519877675840978,654
+EU Parliament (DE),Handlungsfähigkeit,people / nation / state,0.1880733944954128,654
+EU Parliament (DE),Handlungsfähigkeit,EU / institution,0.6437308868501529,654
+EU Parliament (DE),Handlungsfähigkeit,firm / market,0.0382262996941896,654
+EU Parliament (DE),Mitbestimmung,person,0.3069767441860465,430
+EU Parliament (DE),Mitbestimmung,local / community,0.0465116279069767,430
+EU Parliament (DE),Mitbestimmung,people / nation / state,0.1372093023255814,430
+EU Parliament (DE),Mitbestimmung,EU / institution,0.4837209302325581,430
+EU Parliament (DE),Mitbestimmung,firm / market,0.1395348837209302,430
+EU Parliament (DE),Souveränität,person,0.1632584646329198,2983
+EU Parliament (DE),Souveränität,local / community,0.0921890714046262,2983
+EU Parliament (DE),Souveränität,people / nation / state,0.7214213878645659,2983
+EU Parliament (DE),Souveränität,EU / institution,0.3650687227623198,2983
+EU Parliament (DE),Souveränität,firm / market,0.0650351994636272,2983
+Swiss Parliament (DE),Selbstbestimmung,person,0.5373563218390804,348
+Swiss Parliament (DE),Selbstbestimmung,local / community,0.057471264367816,348
+Swiss Parliament (DE),Selbstbestimmung,people / nation / state,0.4195402298850574,348
+Swiss Parliament (DE),Selbstbestimmung,EU / institution,0.1034482758620689,348
+Swiss Parliament (DE),Selbstbestimmung,firm / market,0.0488505747126436,348
+Swiss Parliament (DE),Entscheidungsfreiheit,person,0.2325581395348837,43
+Swiss Parliament (DE),Entscheidungsfreiheit,local / community,0.0465116279069767,43
+Swiss Parliament (DE),Entscheidungsfreiheit,people / nation / state,0.4651162790697674,43
+Swiss Parliament (DE),Entscheidungsfreiheit,EU / institution,0.2325581395348837,43
+Swiss Parliament (DE),Entscheidungsfreiheit,firm / market,0.1627906976744186,43
+Swiss Parliament (DE),Entscheidungsgewalt,person,0.0,4
+Swiss Parliament (DE),Entscheidungsgewalt,local / community,0.0,4
+Swiss Parliament (DE),Entscheidungsgewalt,people / nation / state,0.75,4
+Swiss Parliament (DE),Entscheidungsgewalt,EU / institution,0.0,4
+Swiss Parliament (DE),Entscheidungsgewalt,firm / market,0.25,4
+Swiss Parliament (DE),Mündigkeit,person,0.7009345794392523,107
+Swiss Parliament (DE),Mündigkeit,local / community,0.0093457943925233,107
+Swiss Parliament (DE),Mündigkeit,people / nation / state,0.308411214953271,107
+Swiss Parliament (DE),Mündigkeit,EU / institution,0.0560747663551401,107
+Swiss Parliament (DE),Mündigkeit,firm / market,0.02803738317757,107
+Swiss Parliament (DE),Eigenverantwortung,person,0.3205479452054794,365
+Swiss Parliament (DE),Eigenverantwortung,local / community,0.0684931506849315,365
+Swiss Parliament (DE),Eigenverantwortung,people / nation / state,0.3123287671232876,365
+Swiss Parliament (DE),Eigenverantwortung,EU / institution,0.084931506849315,365
+Swiss Parliament (DE),Eigenverantwortung,firm / market,0.1178082191780822,365
+Swiss Parliament (DE),Handlungsfähigkeit,person,0.1409090909090909,220
+Swiss Parliament (DE),Handlungsfähigkeit,local / community,0.0545454545454545,220
+Swiss Parliament (DE),Handlungsfähigkeit,people / nation / state,0.5772727272727273,220
+Swiss Parliament (DE),Handlungsfähigkeit,EU / institution,0.2863636363636364,220
+Swiss Parliament (DE),Handlungsfähigkeit,firm / market,0.0681818181818181,220
+Swiss Parliament (DE),Mitbestimmung,person,0.1946308724832214,149
+Swiss Parliament (DE),Mitbestimmung,local / community,0.1543624161073825,149
+Swiss Parliament (DE),Mitbestimmung,people / nation / state,0.4496644295302013,149
+Swiss Parliament (DE),Mitbestimmung,EU / institution,0.1812080536912751,149
+Swiss Parliament (DE),Mitbestimmung,firm / market,0.087248322147651,149
+Swiss Parliament (DE),Souveränität,person,0.0974155069582504,1006
+Swiss Parliament (DE),Souveränität,local / community,0.0506958250497017,1006
+Swiss Parliament (DE),Souveränität,people / nation / state,0.7465208747514911,1006
+Swiss Parliament (DE),Souveränität,EU / institution,0.1749502982107356,1006
+Swiss Parliament (DE),Souveränität,firm / market,0.1063618290258449,1006
