@@ -94,13 +94,13 @@ def wiki():
     targets = {}
     for title in ("Agentic_AI", "AI_agent"):
         d = None
-        for i in range(6):
+        for i in range(3):
             try:
                 d = get("lag_wiki", api.format("en"), {"action": "query", "titles": title, "redirects": 1,
                         "prop": "langlinks", "lllimit": 500, "format": "json"}, retries=1, backoff=0, min_interval=2)
                 break
             except RuntimeError:
-                time.sleep(20 * (i + 1))
+                time.sleep(10 * (i + 1))
         if d is None:
             raise RuntimeError(f"wiki API unavailable for {title}")
         page = next(iter(d["query"]["pages"].values()))

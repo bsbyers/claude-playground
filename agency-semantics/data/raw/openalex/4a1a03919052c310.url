@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"generative+KI"%7C"generativer+KI"%7C"generativen+KI"%7C"generative+k%C3%BCnstliche+Intelligenz",language:de&group_by=publication_year&mailto=research-client%40example.org

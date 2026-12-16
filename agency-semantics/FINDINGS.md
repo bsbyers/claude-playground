@@ -4,6 +4,18 @@
 
 ---
 
+## Hypotheses (draft v2, 16 Dec) and where they stand
+
+| | Hypothesis | Evidence (sections) | Verdict |
+|---|---|---|---|
+| H1 | "Agentic" and "agency" drifted with AI | §2, §11g, §11h, §11i T1 | Supported for "agentic"; partly for "agency" |
+| H2 | The agent framing sidelines human agency | §11b, §11i T2 | Supported, reframed: one-way mirror; human as overseer |
+| H3 | Europe says sovereignty where English says agency | §3, §4, §11e, §11i T3 | Supported by language and by author country |
+| H4 | The European lag is about the word, not the culture | §11h, §11i T4 | Supported: controls show no general lag |
+| H5 | (Lucas) France has no working concept of agency | §11h, §11i T5 | Supported for France; the phrase lives in Québec |
+| H6 | (Matthias) German agency words name different holders, none the local community | §11h, §11i T6 | Supported in German and French |
+| H7 | English should name the principal and the level | follows from H2–H6 | Recommendation |
+
 ## 0. The short version
 
 1. **The thesis's direction is backwards in Europe, and in English news too.** There was no 2023→26 climb "from agentic to sovereign". In German and French papers the tech-sovereignty vocabulary (*digitale Souveränität*, *souveraineté numérique*) outnumbered agent vocabulary every year 2016–2024: **5–55 to 1 in German, 1.4–13 to 1 in French**. The agent wave arrived from the US in 2025–26 and caught up (DE ratio 0.68, FR 1.02 in 2026). In English-language news, too, the tech-sovereignty family led every year to 2023 and was overtaken in 2024. Europe was "sovereign" first and became "agentic" second. *(RQ2, F4, F6)*
@@ -421,7 +433,23 @@ Example: "We have agency" → *Wir sind selbstbewusst* (DE, "we are self-confide
 
 **Search by country (F19, Google Trends weekly, one shared scale via the common US series).** Half-peak of "agentic AI": Nov 2025 in the US, France, Italy and Switzerland; Mar 2026 in Germany. Loanword vs local word, Sep–Nov 2026: Germany and Italy more than 30 to 1 (exact ratios unstable near Google's floor: 38–75); France *IA agentique* about 60% of the loanword.
 
+**Cultural lag (F22; `pull_lag.py`, `fig_lag.py`; quarterly sums, each series scaled to its own peak).** First signal (5% of peak) → half of peak: Hacker News 2024 Q4 → 2026 Q1; GDELT English news 2024 Q4 → 2025 Q4; US Google searches 2025 Q1 → 2025 Q4; papers (all fields) 2024 Q4 → 2026 Q1; computer-science papers 2025 Q1 → 2026 Q1; English Wikipedia ("AI agent") 2025 Q4 → 2026 Q1. Other languages: searches in France, Italy and Switzerland 2025 Q1 → 2025 Q4, Germany → 2026 Q1; German papers (*agentisch*) 2025 Q1 → 2026 Q3; French Wikipedia 2026 Q1 → Q2; German Wikipedia (*KI-Agent*) already at half-peak in 2025 Q1. At a 2% threshold Hacker News shows a faint first signal in 2024 Q2, after Andrew Ng's March 2024 talk, but on a handful of posts. **Reading: no long tech-to-mainstream lag in English; the lag sits between languages, in research and reference more than in search.** Dropped: US Federal Register (its search matches "agent" and "agency" too); The Guardian (test API key refused); GDELT German/French/Italian (HTTP 429).
+
 **Verified moments.** AutoGPT 30 Mar 2023; Andrew Ng, "agentic workflows", Sequoia AI Ascent, 20 Mar 2024; Gartner names agentic AI the top trend for 2025, 21 Oct 2024; Anthropic computer use, Oct 2024; OpenAI Operator, 23 Jan 2025. Macron's "start-up nation" (VivaTech, 15 Jun 2017) popularised a phrase coined earlier (*Start-up Nation*, 2009, about Israel).
+
+## 11i. Hypothesis tests, draft v2 (16 Dec; `pull_hypotheses.py`, `fig_tests.py`, Trends controls)
+
+**T1, "agency" drifting toward machines (H1).** English papers with machine-agency phrases (machine / AI / artificial / algorithmic / technological agency, agency of AI, of machines, of algorithms) as a share of human-plus-machine agency phrases: 1.7% (2016), 2.7% (2022), 3.1% (2024), 5.7% (2025), **9.5% (2026)**.
+
+**T2, the one-way mirror (H2; F23).** Among papers using AI-agent phrases (715 in 2022 → 38,387 in 2026), the share also mentioning: an explicit principal ("on behalf of") 0.3–1.0%; human agency 0.2–0.6%; "loss of agency" and similar 0% every year; **human oversight / "in the loop" 1.1% (2022) → 5.2% (2026)**; sovereignty 0.3% → 1.8%. Mirror: 38% of English human-agency papers mention AI (§11g).
+
+**T3, sovereignty by author country (H3; F24).** Papers with tech-sovereignty phrases ÷ papers with AI-agent phrases, all languages: 2022 / 2026: Germany 1.25 / 0.19, Netherlands 0.55 / 0.22, France 0.44 / 0.24, UK 0.43 / 0.13, Italy 0.43 / 0.22, Switzerland 0.33 / 0.14, US 0.20 / 0.06, China 0.17 / 0.05. Every European country above the US every year (1.7–6×); every ratio fell with the agent wave.
+
+**T4, word-specific vs general lag (H4).** Google Trends (weekly, 4-week mean, shared US series): "ChatGPT" reached 10% of its peak on 25 Dec 2022 (US), 15 Jan 2023 (DE, FR, CH), 26 Mar 2023 (IT); "generative AI" 23 Apr – 11 Jun 2023 across all five; "agentic AI" half-peak Nov 2025 (US, FR, IT, CH) vs Mar 2026 (DE). Local term ÷ loanword, Sep–Nov 2026: generative AI DE 0.29, FR 0.91, IT 0.19; agentic AI DE ≈0.02, FR ≈0.6, IT ≈0.03 (local terms near Google's floor). Papers, 2026, local vs loan: generative AI DE 88% local, FR 74%, IT 42%; agentic AI DE 78% local (*KI-Agent*, *agentische KI*), FR 72%, IT 18%. **Reading: no general techno-cultural lag; the delay and the loanword are specific to "agentic" in German and Italian search, while German academia translates.**
+
+**T5, Lucas: France and agency (H5).** Papers using *pouvoir d'agir*, *agentivité* or *capacité d'agir* per 10k French-language papers, 2016–26, by author country: France 12.8, Belgium 14.3, Switzerland 17.2, **Canada (Québec) 41.9**. Titles show the empowerment sense (*développement du pouvoir d'agir*, neighbourhoods, social work).
+
+**T6, Matthias, community holders across languages (H6).** Sentences with *pouvoir d'agir* (503 from 383 sampled French abstracts): person 33%, local community 9%, nation or state 2%. German words in parliament: local community ≤15% (§11h). Same cue-word method; papers vs parliament genres differ.
 
 ## 12. Not done / partial
 

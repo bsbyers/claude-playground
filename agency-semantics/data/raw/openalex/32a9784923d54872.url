@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"machine+agency"%7C"AI+agency"%7C"artificial+agency"%7C"algorithmic+agency"%7C"agency+of+AI"%7C"agency+of+machines"%7C"technological+agency"%7C"agency+of+algorithms",language:en&group_by=publication_year&mailto=research-client%40example.org

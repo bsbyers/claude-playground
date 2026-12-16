@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"pouvoir+d%27agir",language:fr&sample=200&per_page=200&seed=2&select=id,title,abstract_inverted_index&mailto=research-client%40example.org

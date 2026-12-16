@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"digital+sovereignty"%7C"data+sovereignty"%7C"technological+sovereignty"%7C"sovereign+AI"%7C"AI+sovereignty"%7C"sovereign+cloud",authorships.institutions.country_code:DE&group_by=publication_year&mailto=research-client%40example.org

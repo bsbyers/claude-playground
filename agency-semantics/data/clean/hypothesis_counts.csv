@@ -1,0 +1,466 @@
+test,group,measure,year,count
+T1,en,human agency,2026,7336
+T1,en,human agency,2025,3903
+T1,en,human agency,2024,2094
+T1,en,human agency,2023,1821
+T1,en,human agency,2020,1669
+T1,en,human agency,2021,1545
+T1,en,human agency,2022,1495
+T1,en,human agency,2019,1486
+T1,en,human agency,2018,1443
+T1,en,human agency,2017,1418
+T1,en,human agency,2016,1211
+T1,en,machine agency,2026,774
+T1,en,machine agency,2025,235
+T1,en,machine agency,2024,67
+T1,en,machine agency,2023,60
+T1,en,machine agency,2022,42
+T1,en,machine agency,2021,37
+T1,en,machine agency,2020,36
+T1,en,machine agency,2019,31
+T1,en,machine agency,2018,29
+T1,en,machine agency,2017,27
+T1,en,machine agency,2016,21
+T2,agent papers,all,2026,38387
+T2,agent papers,all,2025,9054
+T2,agent papers,all,2024,2221
+T2,agent papers,all,2023,974
+T2,agent papers,all,2022,715
+T2,agent papers,all,2021,670
+T2,agent papers,all,2020,591
+T2,agent papers,all,2019,528
+T2,agent papers,all,2018,460
+T2,agent papers,all,2017,368
+T2,agent papers,all,2016,323
+T2,agent papers,human agency,2026,177
+T2,agent papers,human agency,2025,37
+T2,agent papers,human agency,2022,4
+T2,agent papers,human agency,2024,4
+T2,agent papers,human agency,2023,3
+T2,agent papers,human agency,2020,1
+T2,agent papers,loss of agency,2026,5
+T2,agent papers,loss of agency,2025,2
+T2,agent papers,human oversight / in the loop,2026,2014
+T2,agent papers,human oversight / in the loop,2025,356
+T2,agent papers,human oversight / in the loop,2024,44
+T2,agent papers,human oversight / in the loop,2023,15
+T2,agent papers,human oversight / in the loop,2022,8
+T2,agent papers,human oversight / in the loop,2021,6
+T2,agent papers,human oversight / in the loop,2019,5
+T2,agent papers,human oversight / in the loop,2018,3
+T2,agent papers,human oversight / in the loop,2020,3
+T2,agent papers,human oversight / in the loop,2016,2
+T2,agent papers,human oversight / in the loop,2017,1
+T2,agent papers,explicit principal,2026,311
+T2,agent papers,explicit principal,2025,47
+T2,agent papers,explicit principal,2019,7
+T2,agent papers,explicit principal,2021,7
+T2,agent papers,explicit principal,2022,7
+T2,agent papers,explicit principal,2024,7
+T2,agent papers,explicit principal,2018,6
+T2,agent papers,explicit principal,2017,3
+T2,agent papers,explicit principal,2023,3
+T2,agent papers,explicit principal,2020,2
+T2,agent papers,sovereignty,2026,700
+T2,agent papers,sovereignty,2025,80
+T2,agent papers,sovereignty,2017,15
+T2,agent papers,sovereignty,2024,6
+T2,agent papers,sovereignty,2023,3
+T2,agent papers,sovereignty,2022,2
+T2,agent papers,sovereignty,2016,1
+T2,agent papers,sovereignty,2021,1
+T2,all papers,human agency,2026,7626
+T2,all papers,human agency,2025,4076
+T2,all papers,human agency,2024,2164
+T2,all papers,human agency,2023,1866
+T2,all papers,human agency,2020,1721
+T2,all papers,human agency,2021,1588
+T2,all papers,human agency,2022,1543
+T2,all papers,human agency,2019,1540
+T2,all papers,human agency,2018,1499
+T2,all papers,human agency,2017,1471
+T2,all papers,human agency,2016,1275
+T3,US,sovereign-tech,2026,447
+T3,US,sovereign-tech,2025,196
+T3,US,sovereign-tech,2024,90
+T3,US,sovereign-tech,2023,66
+T3,US,sovereign-tech,2022,46
+T3,US,sovereign-tech,2021,33
+T3,US,sovereign-tech,2020,18
+T3,US,sovereign-tech,2019,14
+T3,US,sovereign-tech,2018,8
+T3,US,sovereign-tech,2016,5
+T3,US,sovereign-tech,2017,2
+T3,US,agent,2026,7316
+T3,US,agent,2025,2421
+T3,US,agent,2024,684
+T3,US,agent,2023,308
+T3,US,agent,2022,227
+T3,US,agent,2021,221
+T3,US,agent,2020,199
+T3,US,agent,2019,169
+T3,US,agent,2018,142
+T3,US,agent,2017,97
+T3,US,agent,2016,95
+T3,US,all papers,2022,1703792
+T3,US,all papers,2020,1352371
+T3,US,all papers,2021,1341306
+T3,US,all papers,2025,1310175
+T3,US,all papers,2024,1307526
+T3,US,all papers,2023,1234848
+T3,US,all papers,2026,1234078
+T3,US,all papers,2019,1214012
+T3,US,all papers,2018,1033631
+T3,US,all papers,2017,1003445
+T3,US,all papers,2016,980181
+T3,GB,sovereign-tech,2026,200
+T3,GB,sovereign-tech,2025,95
+T3,GB,sovereign-tech,2024,48
+T3,GB,sovereign-tech,2023,41
+T3,GB,sovereign-tech,2022,25
+T3,GB,sovereign-tech,2020,15
+T3,GB,sovereign-tech,2021,14
+T3,GB,sovereign-tech,2019,7
+T3,GB,sovereign-tech,2016,2
+T3,GB,sovereign-tech,2018,2
+T3,GB,agent,2026,1570
+T3,GB,agent,2025,500
+T3,GB,agent,2024,150
+T3,GB,agent,2023,86
+T3,GB,agent,2021,73
+T3,GB,agent,2022,58
+T3,GB,agent,2018,49
+T3,GB,agent,2020,43
+T3,GB,agent,2017,40
+T3,GB,agent,2019,34
+T3,GB,agent,2016,26
+T3,GB,all papers,2026,414032
+T3,GB,all papers,2025,355885
+T3,GB,all papers,2020,328726
+T3,GB,all papers,2021,328440
+T3,GB,all papers,2024,323252
+T3,GB,all papers,2023,321425
+T3,GB,all papers,2018,319595
+T3,GB,all papers,2022,311277
+T3,GB,all papers,2019,309401
+T3,GB,all papers,2017,299109
+T3,GB,all papers,2016,294659
+T3,DE,sovereign-tech,2026,203
+T3,DE,sovereign-tech,2025,125
+T3,DE,sovereign-tech,2024,72
+T3,DE,sovereign-tech,2023,55
+T3,DE,sovereign-tech,2022,45
+T3,DE,sovereign-tech,2021,31
+T3,DE,sovereign-tech,2020,28
+T3,DE,sovereign-tech,2019,15
+T3,DE,sovereign-tech,2017,5
+T3,DE,sovereign-tech,2018,5
+T3,DE,agent,2026,1055
+T3,DE,agent,2025,296
+T3,DE,agent,2024,79
+T3,DE,agent,2023,56
+T3,DE,agent,2021,36
+T3,DE,agent,2022,36
+T3,DE,agent,2018,28
+T3,DE,agent,2019,28
+T3,DE,agent,2020,26
+T3,DE,agent,2017,23
+T3,DE,agent,2016,18
+T3,DE,all papers,2026,425213
+T3,DE,all papers,2025,305540
+T3,DE,all papers,2021,288218
+T3,DE,all papers,2023,281821
+T3,DE,all papers,2020,275571
+T3,DE,all papers,2022,272058
+T3,DE,all papers,2019,271428
+T3,DE,all papers,2024,269902
+T3,DE,all papers,2018,262237
+T3,DE,all papers,2017,253791
+T3,DE,all papers,2016,250260
+T3,FR,sovereign-tech,2026,96
+T3,FR,sovereign-tech,2025,57
+T3,FR,sovereign-tech,2024,22
+T3,FR,sovereign-tech,2023,21
+T3,FR,sovereign-tech,2021,14
+T3,FR,sovereign-tech,2022,14
+T3,FR,sovereign-tech,2020,11
+T3,FR,sovereign-tech,2019,4
+T3,FR,sovereign-tech,2016,3
+T3,FR,sovereign-tech,2017,1
+T3,FR,sovereign-tech,2018,1
+T3,FR,agent,2026,394
+T3,FR,agent,2025,122
+T3,FR,agent,2024,45
+T3,FR,agent,2021,32
+T3,FR,agent,2022,32
+T3,FR,agent,2023,26
+T3,FR,agent,2020,17
+T3,FR,agent,2019,16
+T3,FR,agent,2016,15
+T3,FR,agent,2018,10
+T3,FR,agent,2017,9
+T3,FR,all papers,2026,291972
+T3,FR,all papers,2019,276912
+T3,FR,all papers,2022,274341
+T3,FR,all papers,2023,273212
+T3,FR,all papers,2021,273116
+T3,FR,all papers,2018,270860
+T3,FR,all papers,2025,264291
+T3,FR,all papers,2017,259557
+T3,FR,all papers,2024,258143
+T3,FR,all papers,2016,255345
+T3,FR,all papers,2020,254663
+T3,IT,sovereign-tech,2026,134
+T3,IT,sovereign-tech,2025,58
+T3,IT,sovereign-tech,2023,30
+T3,IT,sovereign-tech,2024,29
+T3,IT,sovereign-tech,2022,12
+T3,IT,sovereign-tech,2020,9
+T3,IT,sovereign-tech,2021,9
+T3,IT,sovereign-tech,2016,3
+T3,IT,sovereign-tech,2018,2
+T3,IT,agent,2026,604
+T3,IT,agent,2025,207
+T3,IT,agent,2024,56
+T3,IT,agent,2023,42
+T3,IT,agent,2021,32
+T3,IT,agent,2022,28
+T3,IT,agent,2019,21
+T3,IT,agent,2018,20
+T3,IT,agent,2020,17
+T3,IT,agent,2017,14
+T3,IT,agent,2016,6
+T3,IT,all papers,2026,243743
+T3,IT,all papers,2025,224934
+T3,IT,all papers,2024,195597
+T3,IT,all papers,2023,191476
+T3,IT,all papers,2021,187405
+T3,IT,all papers,2022,186830
+T3,IT,all papers,2020,186828
+T3,IT,all papers,2019,164632
+T3,IT,all papers,2018,150233
+T3,IT,all papers,2017,144381
+T3,IT,all papers,2016,140760
+T3,CH,sovereign-tech,2026,50
+T3,CH,sovereign-tech,2025,18
+T3,CH,sovereign-tech,2024,16
+T3,CH,sovereign-tech,2022,6
+T3,CH,sovereign-tech,2023,5
+T3,CH,sovereign-tech,2019,2
+T3,CH,sovereign-tech,2021,2
+T3,CH,sovereign-tech,2020,1
+T3,CH,agent,2026,350
+T3,CH,agent,2025,94
+T3,CH,agent,2024,41
+T3,CH,agent,2022,18
+T3,CH,agent,2023,18
+T3,CH,agent,2019,14
+T3,CH,agent,2020,13
+T3,CH,agent,2021,10
+T3,CH,agent,2016,3
+T3,CH,agent,2018,3
+T3,CH,agent,2017,2
+T3,CH,all papers,2026,98483
+T3,CH,all papers,2025,86999
+T3,CH,all papers,2021,85248
+T3,CH,all papers,2022,84311
+T3,CH,all papers,2023,83820
+T3,CH,all papers,2020,80465
+T3,CH,all papers,2024,78303
+T3,CH,all papers,2019,71826
+T3,CH,all papers,2018,69659
+T3,CH,all papers,2017,68478
+T3,CH,all papers,2016,65845
+T3,NL,sovereign-tech,2026,70
+T3,NL,sovereign-tech,2025,44
+T3,NL,sovereign-tech,2024,27
+T3,NL,sovereign-tech,2023,18
+T3,NL,sovereign-tech,2022,12
+T3,NL,sovereign-tech,2020,7
+T3,NL,sovereign-tech,2021,4
+T3,NL,sovereign-tech,2019,1
+T3,NL,agent,2026,316
+T3,NL,agent,2025,96
+T3,NL,agent,2024,38
+T3,NL,agent,2022,22
+T3,NL,agent,2023,22
+T3,NL,agent,2018,21
+T3,NL,agent,2021,19
+T3,NL,agent,2020,16
+T3,NL,agent,2017,13
+T3,NL,agent,2016,12
+T3,NL,agent,2019,6
+T3,NL,all papers,2026,117370
+T3,NL,all papers,2025,105796
+T3,NL,all papers,2020,100275
+T3,NL,all papers,2024,97840
+T3,NL,all papers,2021,96463
+T3,NL,all papers,2023,96415
+T3,NL,all papers,2019,94344
+T3,NL,all papers,2022,93518
+T3,NL,all papers,2018,91806
+T3,NL,all papers,2017,86944
+T3,NL,all papers,2016,85761
+T3,CN,sovereign-tech,2026,216
+T3,CN,sovereign-tech,2025,133
+T3,CN,sovereign-tech,2024,34
+T3,CN,sovereign-tech,2023,13
+T3,CN,sovereign-tech,2022,9
+T3,CN,sovereign-tech,2021,5
+T3,CN,sovereign-tech,2020,3
+T3,CN,sovereign-tech,2018,2
+T3,CN,sovereign-tech,2019,1
+T3,CN,agent,2026,4457
+T3,CN,agent,2025,1211
+T3,CN,agent,2024,387
+T3,CN,agent,2023,88
+T3,CN,agent,2022,54
+T3,CN,agent,2021,34
+T3,CN,agent,2019,33
+T3,CN,agent,2020,30
+T3,CN,agent,2017,16
+T3,CN,agent,2018,16
+T3,CN,agent,2016,11
+T3,CN,all papers,2026,1541221
+T3,CN,all papers,2025,1433474
+T3,CN,all papers,2024,1251027
+T3,CN,all papers,2023,1071028
+T3,CN,all papers,2022,1001604
+T3,CN,all papers,2021,867762
+T3,CN,all papers,2020,772143
+T3,CN,all papers,2019,697780
+T3,CN,all papers,2018,606770
+T3,CN,all papers,2017,520779
+T3,CN,all papers,2016,471686
+T4,de|generative AI,native,2026,869
+T4,de|generative AI,native,2025,435
+T4,de|generative AI,native,2024,233
+T4,de|generative AI,native,2023,41
+T4,de|generative AI,loan,2026,118
+T4,de|generative AI,loan,2025,59
+T4,de|generative AI,loan,2024,39
+T4,de|generative AI,loan,2023,3
+T4,fr|generative AI,native,2026,214
+T4,fr|generative AI,native,2025,81
+T4,fr|generative AI,native,2024,54
+T4,fr|generative AI,native,2023,9
+T4,fr|generative AI,native,2021,1
+T4,fr|generative AI,loan,2026,76
+T4,fr|generative AI,loan,2025,37
+T4,fr|generative AI,loan,2024,15
+T4,fr|generative AI,loan,2023,5
+T4,it|generative AI,native,2026,141
+T4,it|generative AI,native,2025,74
+T4,it|generative AI,native,2024,23
+T4,it|generative AI,native,2023,7
+T4,it|generative AI,loan,2026,197
+T4,it|generative AI,loan,2025,52
+T4,it|generative AI,loan,2024,9
+T4,it|generative AI,loan,2023,4
+T4,de|agentic AI,native,2026,286
+T4,de|agentic AI,native,2025,74
+T4,de|agentic AI,native,2024,4
+T4,de|agentic AI,native,2017,1
+T4,de|agentic AI,native,2022,1
+T4,de|agentic AI,native,2023,1
+T4,de|agentic AI,loan,2026,79
+T4,de|agentic AI,loan,2025,9
+T4,de|agentic AI,loan,2023,1
+T4,de|agentic AI,loan,2024,1
+T4,fr|agentic AI,native,2026,71
+T4,fr|agentic AI,native,2025,5
+T4,fr|agentic AI,native,2024,2
+T4,fr|agentic AI,loan,2026,27
+T4,fr|agentic AI,loan,2025,1
+T4,it|agentic AI,native,2026,7
+T4,it|agentic AI,loan,2026,31
+T4,it|agentic AI,loan,2025,14
+T4,it|agentic AI,loan,2023,1
+T5,en,agency concept,2026,11834
+T5,en,agency concept,2025,8037
+T5,en,agency concept,2024,5403
+T5,en,agency concept,2023,4844
+T5,en,agency concept,2022,4351
+T5,en,agency concept,2020,4346
+T5,en,agency concept,2021,4317
+T5,en,agency concept,2019,4045
+T5,en,agency concept,2018,3826
+T5,en,agency concept,2017,3412
+T5,en,agency concept,2016,2911
+T5,en,all papers,2026,12207080
+T5,en,all papers,2025,9472791
+T5,en,all papers,2024,8559626
+T5,en,all papers,2023,8309464
+T5,en,all papers,2020,7926767
+T5,en,all papers,2022,7810103
+T5,en,all papers,2021,7797274
+T5,en,all papers,2019,7287593
+T5,en,all papers,2018,6870165
+T5,en,all papers,2017,6657818
+T5,en,all papers,2016,6419305
+T5,fr,agency concept,2026,460
+T5,fr,agency concept,2024,317
+T5,fr,agency concept,2025,288
+T5,fr,agency concept,2023,257
+T5,fr,agency concept,2022,236
+T5,fr,agency concept,2021,229
+T5,fr,agency concept,2018,182
+T5,fr,agency concept,2020,176
+T5,fr,agency concept,2019,166
+T5,fr,agency concept,2016,146
+T5,fr,agency concept,2017,143
+T5,fr,all papers,2017,327810
+T5,fr,all papers,2016,326071
+T5,fr,all papers,2018,291582
+T5,fr,all papers,2019,285570
+T5,fr,all papers,2020,279404
+T5,fr,all papers,2026,261090
+T5,fr,all papers,2021,257733
+T5,fr,all papers,2022,253794
+T5,fr,all papers,2025,228025
+T5,fr,all papers,2023,218076
+T5,fr,all papers,2024,211437
+T5,de,agency concept,2026,1245
+T5,de,agency concept,2025,673
+T5,de,agency concept,2023,373
+T5,de,agency concept,2022,354
+T5,de,agency concept,2024,351
+T5,de,agency concept,2020,309
+T5,de,agency concept,2021,303
+T5,de,agency concept,2019,275
+T5,de,agency concept,2018,268
+T5,de,agency concept,2016,256
+T5,de,agency concept,2017,231
+T5,de,all papers,2025,375287
+T5,de,all papers,2016,332595
+T5,de,all papers,2017,285530
+T5,de,all papers,2020,282947
+T5,de,all papers,2026,273920
+T5,de,all papers,2018,272189
+T5,de,all papers,2019,268854
+T5,de,all papers,2021,252292
+T5,de,all papers,2023,237845
+T5,de,all papers,2024,236897
+T5,de,all papers,2022,230327
+T5,it,agency concept,2025,38
+T5,it,agency concept,2026,32
+T5,it,agency concept,2016,16
+T5,it,agency concept,2024,16
+T5,it,agency concept,2017,14
+T5,it,agency concept,2018,13
+T5,it,agency concept,2019,13
+T5,it,agency concept,2020,13
+T5,it,agency concept,2023,11
+T5,it,agency concept,2022,10
+T5,it,agency concept,2021,6
+T5,it,all papers,2016,90583
+T5,it,all papers,2017,90043
+T5,it,all papers,2018,83244
+T5,it,all papers,2019,82655
+T5,it,all papers,2026,80433
+T5,it,all papers,2025,74498
+T5,it,all papers,2020,68860
+T5,it,all papers,2022,54854
+T5,it,all papers,2021,52045
+T5,it,all papers,2023,48731
+T5,it,all papers,2024,47507

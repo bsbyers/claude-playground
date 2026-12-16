@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentic+AI"%7C"AI+agent"%7C"AI+agents",language:it&group_by=publication_year&mailto=research-client%40example.org

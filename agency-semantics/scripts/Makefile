@@ -26,6 +26,9 @@ pull:
 	OFFLINE=0 $(PY) $(S)pull_ngram_senses.py
 	OFFLINE=0 $(PY) $(S)pull_controls.py
 	OFFLINE=0 $(PY) $(S)pull_agency_samples.py
+	OFFLINE=0 $(PY) $(S)pull_lag.py
+	OFFLINE=0 $(PY) $(S)pull_hypotheses.py
+	$(PY) $(S)build_opus_agency.py   # needs OPUS TED2020/News-Commentary zips in data/raw/opus
 	$(PY) $(S)build_europarl_quads.py   # needs en-it.txt.zip in data/raw/europarl
 	$(PY) $(S)pull_trends.py              # Google Trends web endpoints; may answer HTTP 429
 	OFFLINE=0 $(PY) $(S)pull_gdelt.py          # 1 request / 20 s; hours; may be refused (HTTP 429)
@@ -54,9 +57,12 @@ tables:
 	$(PY) $(S)clean_trends.py
 	$(PY) $(S)pull_agency_samples.py
 	$(PY) $(S)analysis_drift.py
+	$(PY) $(S)analysis_opus_agency.py
+	$(PY) $(S)analysis_holders.py
+	$(PY) $(S)pull_hypotheses.py
 
 figures:
-	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy fig_trends fig_fan fig_human_agency fig_drift; do $(PY) $$f.py || exit 1; done
+	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy fig_trends fig_fan fig_human_agency fig_drift fig_pca_drift fig_trends_lang fig_holders fig_lag fig_tests; do $(PY) $$f.py || exit 1; done
 
 gallery:
 	$(PY) $(S)make_gallery.py

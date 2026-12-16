@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"AI+agent"%7C"AI+agents"%7C"agentic+AI"%7C"LLM+agents"%7C"LLM-based+agents"%7C"autonomous+agents",authorships.institutions.country_code:CH&group_by=publication_year&mailto=research-client%40example.org

@@ -29,7 +29,8 @@
 - **Sense of "agentic":** rule labeller (AI vs psychology cues around the word), hand-audited at 92–100% precision on English samples.
 - **Drift (Figures 3 and A4):** every sentence using the word is encoded with a multilingual transformer (sentence-transformers *paraphrase-multilingual-mpnet-base-v2*), which puts EN, DE, FR and IT in one space; yearly averages are projected with PCA. German, French and Italian look "partial" because the words barely existed before 2025 (German *agentisch*: 1 paper in 2022, 0 in 2024, 145 in 2026). That absence is the finding.
 - **Translation (Figure 5):** aligned sentences from EU Parliament speeches (Europarl), TED talks and Project Syndicate op-eds (OPUS); renderings matched by ordered rules per language.
-- **Holders (Figure 6):** German cue words for person, local community, nation or state, EU, firm, in the sentence with the word.
+- **Holders (Figure 6):** German cue words for person, local community, nation or state, EU, firm, in the sentence with the word; the same method on French *pouvoir d'agir* sentences.
+- **Hypothesis tests (H1–H6):** OpenAlex exact-phrase counts (machine vs human agency; AI-agent papers mentioning principal, human agency, oversight; sovereignty vs agent words by author country; local vs loan terms) and Google Trends controls ("ChatGPT", "generative AI"). Draft hypotheses; verdicts are "so far".
 
 ## D. Sources by type
 
@@ -41,13 +42,14 @@
 
 | Outline | File | Shows |
 |---|---|---|
-| Figure 1 | `F22_cultural_lag` | When "agentic" took off in forums, papers, search, news and policy |
-| Figure 2 | `U2_agent_framing` | How AI-agent sentences frame the agent |
+| Figure 1 | `F22_cultural_lag` | When "agentic" took off by source type and language |
+| Figure 2 | `F23_one_way_mirror` | Human-agency papers mention AI; AI-agent papers don't mention human agency |
 | Figure 3 | `F18_pca_drift` | Drift path of agentic / agentique / agentisch / agentico |
 | Figure 4 | `F19_trends_by_country` | Loanword vs local word in search, five countries |
 | Figure 5 | `F20_agency_does_not_translate` | Agency, agentic and the state words into FR, DE, IT |
 | Figure 6 | `F21_german_words_holders` | Whose agency each German word names |
-| A1–A4 | `F16`, `F3`, `U1`, `F17` | Human agency vs AI; agentic senses; whose sovereignty; drift tracks |
+| Figure 7 | `F24_sovereignty_by_country` | Sovereignty vs agent vocabulary by author country |
+| A1–A5 | `F16`, `U2`, `F3`, `U1`, `F17` | Human agency vs AI; agent framing by venue; agentic senses; whose sovereignty; drift tracks |
 
 ## F. Cut list
 

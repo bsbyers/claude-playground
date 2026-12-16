@@ -24,9 +24,12 @@ P = [
  ('xc_agentic_native',None,[('agentic AI','US'),('agentische KI','DE'),('IA agentique','FR'),('IA agentica','IT'),('KI-Agent','DE')]),
  ('it_terms','IT',['agente IA','agenti AI','IA agentica','sovranità digitale','agentic AI']),
  ('xc_agency_plain',None,[('agency','US'),('Handlungsfähigkeit','DE'),('agentivité','FR'),('agentività','IT'),('high agency','US')]),
+ ('xc_gen_loan',None,[('generative AI',g) for g in ['US','DE','FR','IT','CH']]),
+ ('xc_gen_native',None,[('generative AI','US'),('generative KI','DE'),('IA générative','FR'),('IA generativa','IT'),('agentic AI','US')]),
+ ('xc_llm',None,[('ChatGPT',g) for g in ['US','DE','FR','IT','CH']]),
 ]
 TF2 = '2022-01-01 2026-12-14'
-TIMES = {n:TF2 for n in ('xc_agentic_loan','xc_agentic_native','it_terms','xc_agency_plain')}
+TIMES = {n:TF2 for n in ('xc_agentic_loan','xc_agentic_native','it_terms','xc_agency_plain','xc_gen_loan','xc_gen_native','xc_llm')}
 def items(geo, terms):
     """Normalise a payload to [(term, geo)]: legacy entries share one geo; new ones list (term, geo) pairs."""
     return [t if isinstance(t, tuple) else (t, geo) for t in terms]

@@ -1,0 +1,768 @@
+source,source_type,lang,term,month,count
+hn_story,tech forum,en,agentic,2022-01,0
+hn_story,tech forum,en,agentic,2022-02,0
+hn_story,tech forum,en,agentic,2022-03,0
+hn_story,tech forum,en,agentic,2022-04,0
+hn_story,tech forum,en,agentic,2022-05,0
+hn_story,tech forum,en,agentic,2022-06,1
+hn_story,tech forum,en,agentic,2022-07,0
+hn_story,tech forum,en,agentic,2022-08,0
+hn_story,tech forum,en,agentic,2022-09,0
+hn_story,tech forum,en,agentic,2022-10,0
+hn_story,tech forum,en,agentic,2022-11,0
+hn_story,tech forum,en,agentic,2022-12,0
+hn_story,tech forum,en,agentic,2023-01,2
+hn_story,tech forum,en,agentic,2023-02,0
+hn_story,tech forum,en,agentic,2023-03,1
+hn_story,tech forum,en,agentic,2023-04,0
+hn_story,tech forum,en,agentic,2023-05,2
+hn_story,tech forum,en,agentic,2023-06,0
+hn_story,tech forum,en,agentic,2023-07,0
+hn_story,tech forum,en,agentic,2023-08,1
+hn_story,tech forum,en,agentic,2023-09,1
+hn_story,tech forum,en,agentic,2023-10,0
+hn_story,tech forum,en,agentic,2023-11,0
+hn_story,tech forum,en,agentic,2023-12,2
+hn_story,tech forum,en,agentic,2024-01,4
+hn_story,tech forum,en,agentic,2024-02,0
+hn_story,tech forum,en,agentic,2024-03,8
+hn_story,tech forum,en,agentic,2024-04,7
+hn_story,tech forum,en,agentic,2024-05,11
+hn_story,tech forum,en,agentic,2024-06,8
+hn_story,tech forum,en,agentic,2024-07,22
+hn_story,tech forum,en,agentic,2024-08,17
+hn_story,tech forum,en,agentic,2024-09,15
+hn_story,tech forum,en,agentic,2024-10,31
+hn_story,tech forum,en,agentic,2024-11,41
+hn_story,tech forum,en,agentic,2024-12,35
+hn_story,tech forum,en,agentic,2025-01,60
+hn_story,tech forum,en,agentic,2025-02,63
+hn_story,tech forum,en,agentic,2025-03,75
+hn_story,tech forum,en,agentic,2025-04,76
+hn_story,tech forum,en,agentic,2025-05,131
+hn_story,tech forum,en,agentic,2025-06,110
+hn_story,tech forum,en,agentic,2025-07,161
+hn_story,tech forum,en,agentic,2025-08,115
+hn_story,tech forum,en,agentic,2025-09,136
+hn_story,tech forum,en,agentic,2025-10,158
+hn_story,tech forum,en,agentic,2025-11,162
+hn_story,tech forum,en,agentic,2025-12,192
+hn_story,tech forum,en,agentic,2026-01,255
+hn_story,tech forum,en,agentic,2026-02,455
+hn_story,tech forum,en,agentic,2026-03,435
+hn_story,tech forum,en,agentic,2026-04,324
+hn_story,tech forum,en,agentic,2026-05,304
+hn_story,tech forum,en,agentic,2026-06,358
+hn_story,tech forum,en,agentic,2026-07,308
+hn_story,tech forum,en,agentic,2026-08,270
+hn_story,tech forum,en,agentic,2026-09,267
+hn_story,tech forum,en,agentic,2026-10,263
+hn_story,tech forum,en,agentic,2026-11,296
+hn_comment,tech forum,en,agentic,2022-01,1
+hn_comment,tech forum,en,agentic,2022-02,0
+hn_comment,tech forum,en,agentic,2022-03,0
+hn_comment,tech forum,en,agentic,2022-04,3
+hn_comment,tech forum,en,agentic,2022-05,0
+hn_comment,tech forum,en,agentic,2022-06,1
+hn_comment,tech forum,en,agentic,2022-07,1
+hn_comment,tech forum,en,agentic,2022-08,0
+hn_comment,tech forum,en,agentic,2022-09,1
+hn_comment,tech forum,en,agentic,2022-10,0
+hn_comment,tech forum,en,agentic,2022-11,2
+hn_comment,tech forum,en,agentic,2022-12,3
+hn_comment,tech forum,en,agentic,2023-01,1
+hn_comment,tech forum,en,agentic,2023-02,2
+hn_comment,tech forum,en,agentic,2023-03,11
+hn_comment,tech forum,en,agentic,2023-04,18
+hn_comment,tech forum,en,agentic,2023-05,20
+hn_comment,tech forum,en,agentic,2023-06,8
+hn_comment,tech forum,en,agentic,2023-07,5
+hn_comment,tech forum,en,agentic,2023-08,4
+hn_comment,tech forum,en,agentic,2023-09,5
+hn_comment,tech forum,en,agentic,2023-10,4
+hn_comment,tech forum,en,agentic,2023-11,16
+hn_comment,tech forum,en,agentic,2023-12,4
+hn_comment,tech forum,en,agentic,2024-01,11
+hn_comment,tech forum,en,agentic,2024-02,10
+hn_comment,tech forum,en,agentic,2024-03,22
+hn_comment,tech forum,en,agentic,2024-04,25
+hn_comment,tech forum,en,agentic,2024-05,39
+hn_comment,tech forum,en,agentic,2024-06,34
+hn_comment,tech forum,en,agentic,2024-07,43
+hn_comment,tech forum,en,agentic,2024-08,43
+hn_comment,tech forum,en,agentic,2024-09,41
+hn_comment,tech forum,en,agentic,2024-10,49
+hn_comment,tech forum,en,agentic,2024-11,47
+hn_comment,tech forum,en,agentic,2024-12,141
+hn_comment,tech forum,en,agentic,2025-01,114
+hn_comment,tech forum,en,agentic,2025-02,134
+hn_comment,tech forum,en,agentic,2025-03,219
+hn_comment,tech forum,en,agentic,2025-04,260
+hn_comment,tech forum,en,agentic,2025-05,393
+hn_comment,tech forum,en,agentic,2025-06,416
+hn_comment,tech forum,en,agentic,2025-07,577
+hn_comment,tech forum,en,agentic,2025-08,630
+hn_comment,tech forum,en,agentic,2025-09,379
+hn_comment,tech forum,en,agentic,2025-10,454
+hn_comment,tech forum,en,agentic,2025-11,601
+hn_comment,tech forum,en,agentic,2025-12,630
+hn_comment,tech forum,en,agentic,2026-01,905
+hn_comment,tech forum,en,agentic,2026-02,1205
+hn_comment,tech forum,en,agentic,2026-03,1242
+hn_comment,tech forum,en,agentic,2026-04,1177
+hn_comment,tech forum,en,agentic,2026-05,1348
+hn_comment,tech forum,en,agentic,2026-06,1099
+hn_comment,tech forum,en,agentic,2026-07,1147
+hn_comment,tech forum,en,agentic,2026-08,1141
+hn_comment,tech forum,en,agentic,2026-09,1129
+hn_comment,tech forum,en,agentic,2026-10,1066
+hn_comment,tech forum,en,agentic,2026-11,988
+openalex,academic,en,agentic,2022-01,130
+openalex,academic,en,agentic,2022-02,54
+openalex,academic,en,agentic,2022-03,52
+openalex,academic,en,agentic,2022-04,50
+openalex,academic,en,agentic,2022-05,49
+openalex,academic,en,agentic,2022-06,54
+openalex,academic,en,agentic,2022-07,75
+openalex,academic,en,agentic,2022-08,62
+openalex,academic,en,agentic,2022-09,47
+openalex,academic,en,agentic,2022-10,55
+openalex,academic,en,agentic,2022-11,67
+openalex,academic,en,agentic,2022-12,71
+openalex,academic,en,agentic,2023-01,145
+openalex,academic,en,agentic,2023-02,49
+openalex,academic,en,agentic,2023-03,71
+openalex,academic,en,agentic,2023-04,55
+openalex,academic,en,agentic,2023-05,70
+openalex,academic,en,agentic,2023-06,81
+openalex,academic,en,agentic,2023-07,96
+openalex,academic,en,agentic,2023-08,72
+openalex,academic,en,agentic,2023-09,55
+openalex,academic,en,agentic,2023-10,53
+openalex,academic,en,agentic,2023-11,92
+openalex,academic,en,agentic,2023-12,105
+openalex,academic,en,agentic,2024-01,239
+openalex,academic,en,agentic,2024-02,62
+openalex,academic,en,agentic,2024-03,78
+openalex,academic,en,agentic,2024-04,62
+openalex,academic,en,agentic,2024-05,57
+openalex,academic,en,agentic,2024-06,83
+openalex,academic,en,agentic,2024-07,108
+openalex,academic,en,agentic,2024-08,94
+openalex,academic,en,agentic,2024-09,98
+openalex,academic,en,agentic,2024-10,124
+openalex,academic,en,agentic,2024-11,118
+openalex,academic,en,agentic,2024-12,180
+openalex,academic,en,agentic,2025-01,1024
+openalex,academic,en,agentic,2025-02,155
+openalex,academic,en,agentic,2025-03,177
+openalex,academic,en,agentic,2025-04,198
+openalex,academic,en,agentic,2025-05,337
+openalex,academic,en,agentic,2025-06,296
+openalex,academic,en,agentic,2025-07,349
+openalex,academic,en,agentic,2025-08,347
+openalex,academic,en,agentic,2025-09,472
+openalex,academic,en,agentic,2025-10,710
+openalex,academic,en,agentic,2025-11,804
+openalex,academic,en,agentic,2025-12,1010
+openalex,academic,en,agentic,2026-01,5242
+openalex,academic,en,agentic,2026-02,1166
+openalex,academic,en,agentic,2026-03,1609
+openalex,academic,en,agentic,2026-04,2070
+openalex,academic,en,agentic,2026-05,2531
+openalex,academic,en,agentic,2026-06,2930
+openalex,academic,en,agentic,2026-07,2655
+openalex,academic,en,agentic,2026-08,2438
+openalex,academic,en,agentic,2026-09,3262
+openalex,academic,en,agentic,2026-10,3463
+openalex,academic,en,agentic,2026-11,3095
+openalex,academic,en,agentic (CS),2022-01,5
+openalex,academic,en,agentic (CS),2022-02,0
+openalex,academic,en,agentic (CS),2022-03,1
+openalex,academic,en,agentic (CS),2022-04,0
+openalex,academic,en,agentic (CS),2022-05,1
+openalex,academic,en,agentic (CS),2022-06,5
+openalex,academic,en,agentic (CS),2022-07,2
+openalex,academic,en,agentic (CS),2022-08,2
+openalex,academic,en,agentic (CS),2022-09,0
+openalex,academic,en,agentic (CS),2022-10,2
+openalex,academic,en,agentic (CS),2022-11,3
+openalex,academic,en,agentic (CS),2022-12,4
+openalex,academic,en,agentic (CS),2023-01,11
+openalex,academic,en,agentic (CS),2023-02,4
+openalex,academic,en,agentic (CS),2023-03,1
+openalex,academic,en,agentic (CS),2023-04,2
+openalex,academic,en,agentic (CS),2023-05,0
+openalex,academic,en,agentic (CS),2023-06,4
+openalex,academic,en,agentic (CS),2023-07,3
+openalex,academic,en,agentic (CS),2023-08,3
+openalex,academic,en,agentic (CS),2023-09,1
+openalex,academic,en,agentic (CS),2023-10,2
+openalex,academic,en,agentic (CS),2023-11,3
+openalex,academic,en,agentic (CS),2023-12,13
+openalex,academic,en,agentic (CS),2024-01,44
+openalex,academic,en,agentic (CS),2024-02,6
+openalex,academic,en,agentic (CS),2024-03,6
+openalex,academic,en,agentic (CS),2024-04,4
+openalex,academic,en,agentic (CS),2024-05,9
+openalex,academic,en,agentic (CS),2024-06,6
+openalex,academic,en,agentic (CS),2024-07,18
+openalex,academic,en,agentic (CS),2024-08,16
+openalex,academic,en,agentic (CS),2024-09,13
+openalex,academic,en,agentic (CS),2024-10,29
+openalex,academic,en,agentic (CS),2024-11,35
+openalex,academic,en,agentic (CS),2024-12,47
+openalex,academic,en,agentic (CS),2025-01,526
+openalex,academic,en,agentic (CS),2025-02,64
+openalex,academic,en,agentic (CS),2025-03,66
+openalex,academic,en,agentic (CS),2025-04,93
+openalex,academic,en,agentic (CS),2025-05,181
+openalex,academic,en,agentic (CS),2025-06,137
+openalex,academic,en,agentic (CS),2025-07,133
+openalex,academic,en,agentic (CS),2025-08,186
+openalex,academic,en,agentic (CS),2025-09,244
+openalex,academic,en,agentic (CS),2025-10,404
+openalex,academic,en,agentic (CS),2025-11,453
+openalex,academic,en,agentic (CS),2025-12,553
+openalex,academic,en,agentic (CS),2026-01,3057
+openalex,academic,en,agentic (CS),2026-02,700
+openalex,academic,en,agentic (CS),2026-03,984
+openalex,academic,en,agentic (CS),2026-04,1316
+openalex,academic,en,agentic (CS),2026-05,1589
+openalex,academic,en,agentic (CS),2026-06,1746
+openalex,academic,en,agentic (CS),2026-07,1527
+openalex,academic,en,agentic (CS),2026-08,1499
+openalex,academic,en,agentic (CS),2026-09,2092
+openalex,academic,en,agentic (CS),2026-10,2185
+openalex,academic,en,agentic (CS),2026-11,1859
+openalex,academic,de,agentisch,2022-01,0
+openalex,academic,de,agentisch,2022-02,0
+openalex,academic,de,agentisch,2022-03,0
+openalex,academic,de,agentisch,2022-04,0
+openalex,academic,de,agentisch,2022-05,1
+openalex,academic,de,agentisch,2022-06,0
+openalex,academic,de,agentisch,2022-07,0
+openalex,academic,de,agentisch,2022-08,0
+openalex,academic,de,agentisch,2022-09,0
+openalex,academic,de,agentisch,2022-10,0
+openalex,academic,de,agentisch,2022-11,0
+openalex,academic,de,agentisch,2022-12,0
+openalex,academic,de,agentisch,2023-01,0
+openalex,academic,de,agentisch,2023-02,0
+openalex,academic,de,agentisch,2023-03,1
+openalex,academic,de,agentisch,2023-04,0
+openalex,academic,de,agentisch,2023-05,0
+openalex,academic,de,agentisch,2023-06,0
+openalex,academic,de,agentisch,2023-07,0
+openalex,academic,de,agentisch,2023-08,0
+openalex,academic,de,agentisch,2023-09,0
+openalex,academic,de,agentisch,2023-10,0
+openalex,academic,de,agentisch,2023-11,0
+openalex,academic,de,agentisch,2023-12,0
+openalex,academic,de,agentisch,2024-01,0
+openalex,academic,de,agentisch,2024-02,0
+openalex,academic,de,agentisch,2024-03,0
+openalex,academic,de,agentisch,2024-04,0
+openalex,academic,de,agentisch,2024-05,0
+openalex,academic,de,agentisch,2024-06,0
+openalex,academic,de,agentisch,2024-07,0
+openalex,academic,de,agentisch,2024-08,0
+openalex,academic,de,agentisch,2024-09,0
+openalex,academic,de,agentisch,2024-10,0
+openalex,academic,de,agentisch,2024-11,0
+openalex,academic,de,agentisch,2024-12,0
+openalex,academic,de,agentisch,2025-01,4
+openalex,academic,de,agentisch,2025-02,0
+openalex,academic,de,agentisch,2025-03,2
+openalex,academic,de,agentisch,2025-04,0
+openalex,academic,de,agentisch,2025-05,0
+openalex,academic,de,agentisch,2025-06,0
+openalex,academic,de,agentisch,2025-07,0
+openalex,academic,de,agentisch,2025-08,0
+openalex,academic,de,agentisch,2025-09,1
+openalex,academic,de,agentisch,2025-10,3
+openalex,academic,de,agentisch,2025-11,1
+openalex,academic,de,agentisch,2025-12,1
+openalex,academic,de,agentisch,2026-01,23
+openalex,academic,de,agentisch,2026-02,1
+openalex,academic,de,agentisch,2026-03,1
+openalex,academic,de,agentisch,2026-04,2
+openalex,academic,de,agentisch,2026-05,9
+openalex,academic,de,agentisch,2026-06,15
+openalex,academic,de,agentisch,2026-07,16
+openalex,academic,de,agentisch,2026-08,20
+openalex,academic,de,agentisch,2026-09,25
+openalex,academic,de,agentisch,2026-10,14
+openalex,academic,de,agentisch,2026-11,8
+openalex,academic,fr,agentique,2022-01,1
+openalex,academic,fr,agentique,2022-02,0
+openalex,academic,fr,agentique,2022-03,1
+openalex,academic,fr,agentique,2022-04,0
+openalex,academic,fr,agentique,2022-05,2
+openalex,academic,fr,agentique,2022-06,0
+openalex,academic,fr,agentique,2022-07,0
+openalex,academic,fr,agentique,2022-08,0
+openalex,academic,fr,agentique,2022-09,0
+openalex,academic,fr,agentique,2022-10,1
+openalex,academic,fr,agentique,2022-11,1
+openalex,academic,fr,agentique,2022-12,0
+openalex,academic,fr,agentique,2023-01,0
+openalex,academic,fr,agentique,2023-02,0
+openalex,academic,fr,agentique,2023-03,0
+openalex,academic,fr,agentique,2023-04,0
+openalex,academic,fr,agentique,2023-05,2
+openalex,academic,fr,agentique,2023-06,1
+openalex,academic,fr,agentique,2023-07,0
+openalex,academic,fr,agentique,2023-08,0
+openalex,academic,fr,agentique,2023-09,1
+openalex,academic,fr,agentique,2023-10,0
+openalex,academic,fr,agentique,2023-11,0
+openalex,academic,fr,agentique,2023-12,0
+openalex,academic,fr,agentique,2024-01,6
+openalex,academic,fr,agentique,2024-02,0
+openalex,academic,fr,agentique,2024-03,0
+openalex,academic,fr,agentique,2024-04,0
+openalex,academic,fr,agentique,2024-05,2
+openalex,academic,fr,agentique,2024-06,5
+openalex,academic,fr,agentique,2024-07,2
+openalex,academic,fr,agentique,2024-08,0
+openalex,academic,fr,agentique,2024-09,0
+openalex,academic,fr,agentique,2024-10,0
+openalex,academic,fr,agentique,2024-11,0
+openalex,academic,fr,agentique,2024-12,0
+openalex,academic,fr,agentique,2025-01,1
+openalex,academic,fr,agentique,2025-02,1
+openalex,academic,fr,agentique,2025-03,1
+openalex,academic,fr,agentique,2025-04,0
+openalex,academic,fr,agentique,2025-05,1
+openalex,academic,fr,agentique,2025-06,0
+openalex,academic,fr,agentique,2025-07,0
+openalex,academic,fr,agentique,2025-08,1
+openalex,academic,fr,agentique,2025-09,0
+openalex,academic,fr,agentique,2025-10,2
+openalex,academic,fr,agentique,2025-11,3
+openalex,academic,fr,agentique,2025-12,2
+openalex,academic,fr,agentique,2026-01,11
+openalex,academic,fr,agentique,2026-02,4
+openalex,academic,fr,agentique,2026-03,5
+openalex,academic,fr,agentique,2026-04,4
+openalex,academic,fr,agentique,2026-05,19
+openalex,academic,fr,agentique,2026-06,13
+openalex,academic,fr,agentique,2026-07,7
+openalex,academic,fr,agentique,2026-08,6
+openalex,academic,fr,agentique,2026-09,1
+openalex,academic,fr,agentique,2026-10,9
+openalex,academic,fr,agentique,2026-11,5
+openalex,academic,it,agentico,2022-01,0
+openalex,academic,it,agentico,2022-02,0
+openalex,academic,it,agentico,2022-03,0
+openalex,academic,it,agentico,2022-04,0
+openalex,academic,it,agentico,2022-05,0
+openalex,academic,it,agentico,2022-06,0
+openalex,academic,it,agentico,2022-07,0
+openalex,academic,it,agentico,2022-08,0
+openalex,academic,it,agentico,2022-09,0
+openalex,academic,it,agentico,2022-10,0
+openalex,academic,it,agentico,2022-11,0
+openalex,academic,it,agentico,2022-12,0
+openalex,academic,it,agentico,2023-01,0
+openalex,academic,it,agentico,2023-02,0
+openalex,academic,it,agentico,2023-03,0
+openalex,academic,it,agentico,2023-04,0
+openalex,academic,it,agentico,2023-05,0
+openalex,academic,it,agentico,2023-06,0
+openalex,academic,it,agentico,2023-07,0
+openalex,academic,it,agentico,2023-08,0
+openalex,academic,it,agentico,2023-09,0
+openalex,academic,it,agentico,2023-10,0
+openalex,academic,it,agentico,2023-11,0
+openalex,academic,it,agentico,2023-12,0
+openalex,academic,it,agentico,2024-01,0
+openalex,academic,it,agentico,2024-02,0
+openalex,academic,it,agentico,2024-03,0
+openalex,academic,it,agentico,2024-04,0
+openalex,academic,it,agentico,2024-05,0
+openalex,academic,it,agentico,2024-06,0
+openalex,academic,it,agentico,2024-07,0
+openalex,academic,it,agentico,2024-08,0
+openalex,academic,it,agentico,2024-09,0
+openalex,academic,it,agentico,2024-10,0
+openalex,academic,it,agentico,2024-11,0
+openalex,academic,it,agentico,2024-12,0
+openalex,academic,it,agentico,2025-01,5
+openalex,academic,it,agentico,2025-02,0
+openalex,academic,it,agentico,2025-03,0
+openalex,academic,it,agentico,2025-04,0
+openalex,academic,it,agentico,2025-05,0
+openalex,academic,it,agentico,2025-06,0
+openalex,academic,it,agentico,2025-07,0
+openalex,academic,it,agentico,2025-08,0
+openalex,academic,it,agentico,2025-09,0
+openalex,academic,it,agentico,2025-10,0
+openalex,academic,it,agentico,2025-11,0
+openalex,academic,it,agentico,2025-12,1
+openalex,academic,it,agentico,2026-01,12
+openalex,academic,it,agentico,2026-02,2
+openalex,academic,it,agentico,2026-03,2
+openalex,academic,it,agentico,2026-04,2
+openalex,academic,it,agentico,2026-05,9
+openalex,academic,it,agentico,2026-06,0
+openalex,academic,it,agentico,2026-07,2
+openalex,academic,it,agentico,2026-08,1
+openalex,academic,it,agentico,2026-09,3
+openalex,academic,it,agentico,2026-10,5
+openalex,academic,it,agentico,2026-11,0
+federal_register,policy,en,agentic,2022-01,159
+federal_register,policy,en,agentic,2022-02,166
+federal_register,policy,en,agentic,2022-03,194
+federal_register,policy,en,agentic,2022-04,164
+federal_register,policy,en,agentic,2022-05,154
+federal_register,policy,en,agentic,2022-06,152
+federal_register,policy,en,agentic,2022-07,164
+federal_register,policy,en,agentic,2022-08,146
+federal_register,policy,en,agentic,2022-09,195
+federal_register,policy,en,agentic,2022-10,143
+federal_register,policy,en,agentic,2022-11,174
+federal_register,policy,en,agentic,2022-12,190
+federal_register,policy,en,agentic,2023-01,148
+federal_register,policy,en,agentic,2023-02,165
+federal_register,policy,en,agentic,2023-03,194
+federal_register,policy,en,agentic,2023-04,160
+federal_register,policy,en,agentic,2023-05,191
+federal_register,policy,en,agentic,2023-06,171
+federal_register,policy,en,agentic,2023-07,182
+federal_register,policy,en,agentic,2023-08,186
+federal_register,policy,en,agentic,2023-09,161
+federal_register,policy,en,agentic,2023-10,180
+federal_register,policy,en,agentic,2023-11,160
+federal_register,policy,en,agentic,2023-12,176
+federal_register,policy,en,agentic,2024-01,150
+federal_register,policy,en,agentic,2024-02,158
+federal_register,policy,en,agentic,2024-03,164
+federal_register,policy,en,agentic,2024-04,209
+federal_register,policy,en,agentic,2024-05,171
+federal_register,policy,en,agentic,2024-06,127
+federal_register,policy,en,agentic,2024-07,179
+federal_register,policy,en,agentic,2024-08,164
+federal_register,policy,en,agentic,2024-09,213
+federal_register,policy,en,agentic,2024-10,148
+federal_register,policy,en,agentic,2024-11,157
+federal_register,policy,en,agentic,2024-12,203
+federal_register,policy,en,agentic,2025-01,211
+federal_register,policy,en,agentic,2025-02,131
+federal_register,policy,en,agentic,2025-03,135
+federal_register,policy,en,agentic,2025-04,148
+federal_register,policy,en,agentic,2025-05,165
+federal_register,policy,en,agentic,2025-06,167
+federal_register,policy,en,agentic,2025-07,223
+federal_register,policy,en,agentic,2025-08,185
+federal_register,policy,en,agentic,2025-09,177
+federal_register,policy,en,agentic,2025-10,55
+federal_register,policy,en,agentic,2025-11,130
+federal_register,policy,en,agentic,2025-12,179
+federal_register,policy,en,agentic,2026-01,129
+federal_register,policy,en,agentic,2026-02,155
+federal_register,policy,en,agentic,2026-03,172
+federal_register,policy,en,agentic,2026-04,186
+federal_register,policy,en,agentic,2026-05,201
+federal_register,policy,en,agentic,2026-06,195
+federal_register,policy,en,agentic,2026-07,170
+federal_register,policy,en,agentic,2026-08,164
+federal_register,policy,en,agentic,2026-09,162
+federal_register,policy,en,agentic,2026-10,165
+federal_register,policy,en,agentic,2026-11,180
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-01,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-02,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-03,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-04,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-05,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-06,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-07,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-08,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-09,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-10,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-11,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2022-12,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-01,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-02,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-03,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-04,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-05,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-06,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-07,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-08,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-09,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-10,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-11,0
+wikipedia_en,reference,en,AI agent [en:AI_agent],2023-12,12
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-01,23
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-02,21
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-03,34
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-04,41
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-05,45
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-06,53
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-07,37
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-08,46
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-09,51
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-10,62
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-11,60
+wikipedia_en,reference,en,AI agent [en:AI_agent],2024-12,88
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-01,280
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-02,336
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-03,620
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-04,329
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-05,358
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-06,457
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-07,859
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-08,1008
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-09,571
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-10,732
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-11,538
+wikipedia_en,reference,en,AI agent [en:AI_agent],2025-12,9040
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-01,20179
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-02,31493
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-03,27800
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-04,19562
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-05,20091
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-06,17063
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-07,13369
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-08,16067
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-09,36160
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-10,30680
+wikipedia_en,reference,en,AI agent [en:AI_agent],2026-11,20873
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-01,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-02,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-03,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-04,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-05,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-06,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-07,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-08,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-09,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-10,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-11,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2022-12,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-01,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-02,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-03,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-04,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-05,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-06,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-07,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-08,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-09,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-10,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-11,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2023-12,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-01,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-02,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-03,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-04,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-05,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-06,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-07,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-08,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-09,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-10,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-11,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2024-12,0
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-01,1698
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-02,2008
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-03,2895
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-04,1999
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-05,2796
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-06,2651
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-07,2089
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-08,1841
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-09,1823
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-10,2045
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-11,1990
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2025-12,1335
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-01,1838
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-02,4749
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-03,3465
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-04,2561
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-05,3038
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-06,2781
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-07,2661
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-08,2713
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-09,7681
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-10,6615
+wikipedia_de,reference,de,AI agent [de:KI-Agent],2026-11,4607
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-01,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-02,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-03,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-04,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-05,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-06,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-07,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-08,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-09,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-10,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-11,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2022-12,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-01,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-02,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-03,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-04,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-05,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-06,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-07,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-08,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-09,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-10,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-11,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2023-12,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-01,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-02,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-03,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-04,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-05,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-06,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-07,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-08,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-09,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-10,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-11,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2024-12,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-01,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-02,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-03,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-04,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-05,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-06,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-07,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-08,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-09,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-10,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-11,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2025-12,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-01,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-02,0
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-03,1521
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-04,2323
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-05,2755
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-06,3416
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-07,1926
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-08,1249
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-09,2642
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-10,1947
+wikipedia_fr,reference,fr,AI agent [fr:Intelligence_artificielle_agentique],2026-11,1792
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-01,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-02,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-03,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-04,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-05,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-06,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-07,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-08,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-09,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-10,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-11,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2022-12,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-01,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-02,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-03,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-04,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-05,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-06,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-07,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-08,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-09,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-10,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-11,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2023-12,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-01,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-02,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-03,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-04,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-05,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-06,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-07,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-08,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-09,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-10,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-11,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2024-12,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-01,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-02,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-03,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-04,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-05,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-06,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-07,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-08,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-09,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-10,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-11,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2025-12,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-01,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-02,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-03,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-04,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-05,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-06,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-07,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-08,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-09,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-10,0
+wikipedia_it,reference,it,AI agent [it:Agente_IA],2026-11,123
+gdelt,news,en,agentic,2022-01,12
+gdelt,news,en,agentic,2022-02,7
+gdelt,news,en,agentic,2022-03,60
+gdelt,news,en,agentic,2022-04,7
+gdelt,news,en,agentic,2022-05,7
+gdelt,news,en,agentic,2022-06,14
+gdelt,news,en,agentic,2022-07,17
+gdelt,news,en,agentic,2022-08,15
+gdelt,news,en,agentic,2022-09,4
+gdelt,news,en,agentic,2022-10,9
+gdelt,news,en,agentic,2022-11,10
+gdelt,news,en,agentic,2022-12,3
+gdelt,news,en,agentic,2023-01,9
+gdelt,news,en,agentic,2023-02,3
+gdelt,news,en,agentic,2023-03,24
+gdelt,news,en,agentic,2023-04,8
+gdelt,news,en,agentic,2023-05,10
+gdelt,news,en,agentic,2023-06,8
+gdelt,news,en,agentic,2023-07,12
+gdelt,news,en,agentic,2023-08,9
+gdelt,news,en,agentic,2023-09,12
+gdelt,news,en,agentic,2023-10,3
+gdelt,news,en,agentic,2023-11,15
+gdelt,news,en,agentic,2023-12,9
+gdelt,news,en,agentic,2024-01,4
+gdelt,news,en,agentic,2024-02,11
+gdelt,news,en,agentic,2024-03,20
+gdelt,news,en,agentic,2024-04,25
+gdelt,news,en,agentic,2024-05,23
+gdelt,news,en,agentic,2024-06,40
+gdelt,news,en,agentic,2024-07,50
+gdelt,news,en,agentic,2024-08,66
+gdelt,news,en,agentic,2024-09,123
+gdelt,news,en,agentic,2024-10,268
+gdelt,news,en,agentic,2024-11,308
+gdelt,news,en,agentic,2024-12,569
+gdelt,news,en,agentic,2025-01,671
+gdelt,news,en,agentic,2025-02,749
+gdelt,news,en,agentic,2025-03,1138
+gdelt,news,en,agentic,2025-04,1040
+gdelt,news,en,agentic,2025-05,1485
+gdelt,news,en,agentic,2025-06,782
+gdelt,news,en,agentic,2025-07,1995
+gdelt,news,en,agentic,2025-08,2112
+gdelt,news,en,agentic,2025-09,2295
+gdelt,news,en,agentic,2025-10,2983
+gdelt,news,en,agentic,2025-11,3039
+gdelt,news,en,agentic,2025-12,2968
+gdelt,news,en,agentic,2026-01,3047
+gdelt,news,en,agentic,2026-02,3372
+gdelt,news,en,agentic,2026-03,4277
+gdelt,news,en,agentic,2026-04,4355
+gdelt,news,en,agentic,2026-05,5149
+gdelt,news,en,agentic,2026-06,5308
+gdelt,news,en,agentic,2026-07,4061
+gdelt,news,en,agentic,2026-08,4025
+gdelt,news,en,agentic,2026-09,3220
+gdelt,news,en,agentic,2026-10,1757
+gdelt,news,en,agentic,2026-11,631

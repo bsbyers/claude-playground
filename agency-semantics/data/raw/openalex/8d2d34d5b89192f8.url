@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"IA+agentica"%7C"agente+IA"%7C"agenti+IA"%7C"agenti+di+IA",language:it&group_by=publication_year&mailto=research-client%40example.org

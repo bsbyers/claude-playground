@@ -1,0 +1,267 @@
+block,series,type,quarter,scaled,first_5pct,half
+English,Hacker News comments,tech forum,2022-01-01,0.0002759381898454746,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2022-04-01,0.0011037527593818985,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2022-07-01,0.0005518763796909492,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2022-10-01,0.0013796909492273732,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2023-01-01,0.003863134657836645,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2023-04-01,0.012693156732891833,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2023-07-01,0.003863134657836645,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2023-10-01,0.006622516556291391,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2024-01-01,0.011865342163355408,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2024-04-01,0.02704194260485651,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2024-07-01,0.035044150110375274,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2024-10-01,0.06539735099337748,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2025-01-01,0.12886313465783664,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2025-04-01,0.29497792494481234,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2025-07-01,0.43763796909492275,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2025-10-01,0.46495584988962474,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2026-01-01,0.9249448123620309,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2026-04-01,1.0,2024-10-01,2026-01-01
+English,Hacker News comments,tech forum,2026-07-01,0.9428807947019867,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2022-01-01,0.0,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2022-04-01,0.0008733624454148472,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2022-07-01,0.0,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2022-10-01,0.0,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2023-01-01,0.0026200873362445414,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2023-04-01,0.0017467248908296944,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2023-07-01,0.0017467248908296944,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2023-10-01,0.0017467248908296944,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2024-01-01,0.010480349344978166,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2024-04-01,0.022707423580786028,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2024-07-01,0.04716157205240175,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2024-10-01,0.09344978165938865,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2025-01-01,0.17292576419213973,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2025-04-01,0.27685589519650655,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2025-07-01,0.359825327510917,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2025-10-01,0.44716157205240176,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2026-01-01,1.0,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2026-04-01,0.8611353711790393,2024-10-01,2026-01-01
+English,Hacker News stories,tech forum,2026-07-01,0.7379912663755459,2024-10-01,2026-01-01
+English,News (GDELT),news,2022-01-01,0.0053335133675398326,2024-10-01,2025-10-01
+English,News (GDELT),news,2022-04-01,0.001890359168241966,2024-10-01,2025-10-01
+English,News (GDELT),news,2022-07-01,0.0024304617877396704,2024-10-01,2025-10-01
+English,News (GDELT),news,2022-10-01,0.0014852822036186875,2024-10-01,2025-10-01
+English,News (GDELT),news,2023-01-01,0.0024304617877396704,2024-10-01,2025-10-01
+English,News (GDELT),news,2023-04-01,0.0017553335133675399,2024-10-01,2025-10-01
+English,News (GDELT),news,2023-07-01,0.0022279233054280315,2024-10-01,2025-10-01
+English,News (GDELT),news,2023-10-01,0.0018228463408047528,2024-10-01,2025-10-01
+English,News (GDELT),news,2024-01-01,0.0023629489603024575,2024-10-01,2025-10-01
+English,News (GDELT),news,2024-04-01,0.00594112881447475,2024-10-01,2025-10-01
+English,News (GDELT),news,2024-07-01,0.016135565757493923,2024-10-01,2025-10-01
+English,News (GDELT),news,2024-10-01,0.07730218741560897,2024-10-01,2025-10-01
+English,News (GDELT),news,2025-01-01,0.17269781258439104,2024-10-01,2025-10-01
+English,News (GDELT),news,2025-04-01,0.22326492033486361,2024-10-01,2025-10-01
+English,News (GDELT),news,2025-07-01,0.4322171212530381,2024-10-01,2025-10-01
+English,News (GDELT),news,2025-10-01,0.6069403186605455,2024-10-01,2025-10-01
+English,News (GDELT),news,2026-01-01,0.722117202268431,2024-10-01,2025-10-01
+English,News (GDELT),news,2026-04-01,1.0,2024-10-01,2025-10-01
+English,News (GDELT),news,2026-07-01,0.763300027005131,2024-10-01,2025-10-01
+English,"Google searches, US",search,2022-01-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2022-04-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2022-07-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2022-10-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2023-01-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2023-04-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2023-07-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2023-10-01,0.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2024-01-01,0.00041597337770382697,2025-01-01,2025-10-01
+English,"Google searches, US",search,2024-04-01,0.0074875207986688855,2025-01-01,2025-10-01
+English,"Google searches, US",search,2024-07-01,0.014143094841930116,2025-01-01,2025-10-01
+English,"Google searches, US",search,2024-10-01,0.038269550748752074,2025-01-01,2025-10-01
+English,"Google searches, US",search,2025-01-01,0.15640599001663893,2025-01-01,2025-10-01
+English,"Google searches, US",search,2025-04-01,0.28806156405990013,2025-01-01,2025-10-01
+English,"Google searches, US",search,2025-07-01,0.49521630615640594,2025-01-01,2025-10-01
+English,"Google searches, US",search,2025-10-01,0.5272462562396006,2025-01-01,2025-10-01
+English,"Google searches, US",search,2026-01-01,0.778702163061564,2025-01-01,2025-10-01
+English,"Google searches, US",search,2026-04-01,1.0,2025-01-01,2025-10-01
+English,"Google searches, US",search,2026-07-01,0.5172628951747088,2025-01-01,2025-10-01
+English,"Papers, computer science",academic,2022-01-01,0.0011723329425556857,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2022-04-01,0.0011723329425556857,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2022-07-01,0.0007815552950371239,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2022-10-01,0.0017584994138335288,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2023-01-01,0.0031262211801484957,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2023-04-01,0.0011723329425556857,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2023-07-01,0.0013677217663149667,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2023-10-01,0.0035169988276670576,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2024-01-01,0.010941774130519734,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2024-04-01,0.0037123876514263384,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2024-07-01,0.009183274716686205,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2024-10-01,0.021688159437280186,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2025-01-01,0.1281750683860883,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2025-04-01,0.08030480656506447,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2025-07-01,0.11000390777647519,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2025-10-01,0.27549824150058616,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2026-01-01,0.926338413442751,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2026-04-01,0.9087534193044158,2025-01-01,2026-01-01
+English,"Papers, computer science",academic,2026-07-01,1.0,2025-01-01,2026-01-01
+English,"Papers, all fields",academic,2022-01-01,0.02824655894673848,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2022-04-01,0.018312387791741474,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2022-07-01,0.022022740873728307,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2022-10-01,0.023099940155595453,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2023-01-01,0.03171753441053261,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2023-04-01,0.024655894673847996,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2023-07-01,0.026690604428485937,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2023-10-01,0.029922202274087373,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2024-01-01,0.045362058647516454,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2024-04-01,0.024177139437462598,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2024-07-01,0.03590664272890485,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2024-10-01,0.050508677438659486,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2025-01-01,0.16229802513464991,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2025-04-01,0.09946140035906642,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2025-07-01,0.1397965290245362,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2025-10-01,0.3020945541591861,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2026-01-01,0.9595451825254339,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2026-04-01,0.901376421304608,2024-10-01,2026-01-01
+English,"Papers, all fields",academic,2026-07-01,1.0,2024-10-01,2026-01-01
+English,Wikipedia views,reference,2022-01-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2022-04-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2022-07-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2022-10-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2023-01-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2023-04-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2023-07-01,0.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2023-10-01,0.00015099657741091203,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2024-01-01,0.000981477753170928,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2024-04-01,0.0017490436883430642,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2024-07-01,0.0016861284477551841,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2024-10-01,0.00264244010469096,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2025-01-01,0.015552647473323938,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2025-04-01,0.014395007046506945,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2025-07-01,0.03067747131065029,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2025-10-01,0.12973122609220858,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2026-01-01,1.0,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2026-04-01,0.7136601570364405,2025-10-01,2026-01-01
+English,Wikipedia views,reference,2026-07-01,0.8253976243205154,2025-10-01,2026-01-01
+Other languages,"Google searches, France",search,2022-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2022-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2022-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2022-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2023-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2023-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2023-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2023-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2024-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2024-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2024-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2024-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2025-01-01,0.1460506706408346,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2025-04-01,0.20417287630402386,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2025-07-01,0.22280178837555886,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2025-10-01,0.7242921013412817,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2026-01-01,0.951564828614009,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2026-04-01,1.0,2025-01-01,2025-10-01
+Other languages,"Google searches, France",search,2026-07-01,0.43517138599105815,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2022-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2022-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2022-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2022-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2023-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2023-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2023-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2023-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2024-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2024-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2024-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2024-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2025-01-01,0.08058252427184466,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2025-04-01,0.2543689320388349,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2025-07-01,0.33559870550161813,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2025-10-01,0.6828478964401294,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2026-01-01,1.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2026-04-01,0.996116504854369,2025-01-01,2025-10-01
+Other languages,"Google searches, Switzerland",search,2026-07-01,0.39611650485436894,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2022-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2022-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2022-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2022-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2023-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2023-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2023-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2023-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2024-01-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2024-04-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2024-07-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2024-10-01,0.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2025-01-01,0.06558704453441296,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2025-04-01,0.22105263157894736,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2025-07-01,0.20566801619433198,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2025-10-01,0.6129554655870446,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2026-01-01,0.8404858299595142,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2026-04-01,1.0,2025-01-01,2025-10-01
+Other languages,"Google searches, Italy",search,2026-07-01,0.5060728744939271,2025-01-01,2025-10-01
+Other languages,"Google searches, Germany",search,2022-01-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2022-04-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2022-07-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2022-10-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2023-01-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2023-04-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2023-07-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2023-10-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2024-01-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2024-04-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2024-07-01,0.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2024-10-01,0.007031000319590925,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2025-01-01,0.09491850431447747,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2025-04-01,0.15755832534356023,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2025-07-01,0.19910514541387025,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2025-10-01,0.45605624800255673,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2026-01-01,0.6206455736657079,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2026-04-01,1.0,2025-01-01,2026-01-01
+Other languages,"Google searches, Germany",search,2026-07-01,0.5273250239693194,2025-01-01,2026-01-01
+Other languages,"Wikipedia views, German",reference,2022-01-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2022-04-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2022-07-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2022-10-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2023-01-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2023-04-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2023-07-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2023-10-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2024-01-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2024-04-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2024-07-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2024-10-01,0.0,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2025-01-01,0.5056300268096515,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2025-04-01,0.5703561853695902,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2025-07-01,0.4406740712370739,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2025-10-01,0.4113366526235159,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2026-01-01,0.7699731903485255,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2026-04-01,0.641899655304481,2025-01-01,2025-01-01
+Other languages,"Wikipedia views, German",reference,2026-07-01,1.0,2025-01-01,2025-01-01
+Other languages,"Papers, German (agentisch)",academic,2022-01-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2022-04-01,0.01639344262295082,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2022-07-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2022-10-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2023-01-01,0.01639344262295082,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2023-04-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2023-07-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2023-10-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2024-01-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2024-04-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2024-07-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2024-10-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2025-01-01,0.09836065573770492,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2025-04-01,0.0,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2025-07-01,0.01639344262295082,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2025-10-01,0.08196721311475409,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2026-01-01,0.4098360655737705,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2026-04-01,0.4262295081967213,2025-01-01,2026-07-01
+Other languages,"Papers, German (agentisch)",academic,2026-07-01,1.0,2025-01-01,2026-07-01
+Other languages,"Wikipedia views, French",reference,2022-01-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2022-04-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2022-07-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2022-10-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2023-01-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2023-04-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2023-07-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2023-10-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2024-01-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2024-04-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2024-07-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2024-10-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2025-01-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2025-04-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2025-07-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2025-10-01,0.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2026-01-01,0.1790675771132564,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2026-04-01,1.0,2026-01-01,2026-04-01
+Other languages,"Wikipedia views, French",reference,2026-07-01,0.68483635507417,2026-01-01,2026-04-01

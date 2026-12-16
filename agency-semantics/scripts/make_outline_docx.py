@@ -23,12 +23,12 @@ FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
 # (markdown source, output, figure placement by section number, figures for the closing appendix, title, subtitle, how-to note)
 DOCS = [
-    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F22"], "2.": ["U2"], "3.": ["F18", "F19"], "4.": ["F20", "F21"]}, [],
+    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["F22"], "2.": ["F23"], "3.": ["F18", "F19"], "4.": ["F20", "F21"], "5.": ["F24"]}, [],
      "Agency Doesn't Translate to European", "Outline for comments (~1,000 words) · EN / DE / FR / IT, with Switzerland at the centre · 16 Dec 2026",
      "How to use this doc: comment anywhere. Each section lists its claims with confidence, its figure, and questions for each of us. "
      "Numbers come from FINDINGS.md; everything that did not fit, including both red-team passes, is in the companion addendum.", ""),
     ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {},
-     ["F16", "F3", "U1", "F17"],
+     ["F16", "U2", "F3", "U1", "F17"],
      "Agency Doesn't Translate to European: addendum", "Input, red-team notes, methods, sources, figure index · 16 Dec 2026",
      "Companion to the ~1,000-word outline.", "A"),
 ]
@@ -189,7 +189,7 @@ def build(src, dst, PLACE, APPENDIX, title, subtitle, howto, prefix=""):
             p = doc.add_paragraph(style="Quote"); inline(p, s[2:]); continue
         if s.startswith("- "):
             p = doc.add_paragraph(style="List Bullet"); inline(p, s[2:])
-            if cur_sec in PLACE and re.match(r"- \*\*Figures?:", s):
+            if cur_sec in PLACE and re.match(r"- \*\*Figures?\b", s):
                 pending_figs = PLACE[cur_sec]
             continue
         if is_num:

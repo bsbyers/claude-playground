@@ -6,6 +6,10 @@ sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 
 FIG = Path(__file__).parents[1] / "figures"
 ITEMS = [  # (file id, tag, headline, caption, RQ, section)
+    ("F23_one_way_mirror", "Figure 2 · one-way mirror", "Human-agency research now writes about AI, but AI-agent research almost never writes about human agency; the human appears as an overseer",
+     "Share of papers mentioning each phrase: human-agency papers mentioning AI vs AI-agent papers mentioning human agency, oversight, a principal, sovereignty.", "H2", "main"),
+    ("F24_sovereignty_by_country", "Figure 7 · sovereignty by country", "Authors in Europe weigh sovereignty against agents 1.7 to 6 times more than US authors, whatever language they write in",
+     "Tech-sovereignty ÷ AI-agent papers by author country, 2022 vs 2026.", "H3", "main"),
     ("F22_cultural_lag", "Figure 1 · lag", "When 'agentic' took off in forums, papers, search, news and policy",
      "Monthly uses of 'agentic' by source type, each scaled to its own peak; dots mark the month each reached half its peak.", "agency", "main"),
     ("F18_pca_drift", "Figure 3 · drift", "English walked from the psychology sense to the AI-agent sense over three years; German, French and Italian arrived at the end of the path",
@@ -26,8 +30,8 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "Contextual embeddings (~50 real sentences per term, multilingual MPNet), PCA to 2D. Grey lines join translations; darker = far apart.", "RQ5", "appendix"),
     ("F3_agentic_senses", "A2 · agentic senses", "'Agentic' was a psychology word for 30 years. AI took it over in 2025, not 2023",
      "OpenAlex sense audit (200 abstracts/yr, hand-audited) plus volume in each language and the English-loanword share in German and French papers.", "RQ1 · RQ8", "appendix"),
-    ("U2_agent_framing", "Figure 2 · usage", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
-     "Framing of every AI-agent sentence in papers (EN/DE/FR), Hacker News and the US Federal Register. Multi-label; hand-audited.", "beyond frequency", "main"),
+    ("U2_agent_framing", "A2 · agent framing", "The 'agent' almost never acts for anyone: acting on someone's behalf appears in at most 4% of sentences; papers talk oversight, US regulators talk risk",
+     "Framing of every AI-agent sentence in papers (EN/DE/FR), Hacker News and the US Federal Register. Multi-label; hand-audited.", "beyond frequency", "appendix"),
     ("F12_translation_rope", "F12 · translation", "Souveränität crosses into English as one word; Mündigkeit and Entscheidungsgewalt fray into five or more",
      "Each German word is a rung; ribbons carry it into English, width = share of Europarl sentence pairs using that rendering. Rungs sorted by effective renderings (2^entropy).", "RQ5", "appendix"),
     ("F8_selbstbestimmung_spikes", "F8", "'Selbstbestimmung' is three words wearing one coat: a Swiss sovereignty vote, a German gender-identity law, and a fading data-protection sense",
@@ -74,7 +78,7 @@ h2.sec{font-size:22px;margin:40px 0 8px}
 nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
 """
 
-ORDER = ["F22", "U2", "F18", "F19", "F20", "F21"]  # outline order for the main figures; appendix keeps file order
+ORDER = ["F22", "F23", "F18", "F19", "F20", "F21", "F24"]  # outline order for the main figures; appendix keeps file order
 ITEMS = sorted(ITEMS, key=lambda x: (x[5] != "main", ORDER.index(x[0].split("_")[0]) if x[0].split("_")[0] in ORDER else 99))
 
 

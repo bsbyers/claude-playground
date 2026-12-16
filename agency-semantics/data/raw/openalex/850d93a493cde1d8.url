@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=language:fr,authorships.institutions.country_code:BE&group_by=publication_year&mailto=research-client%40example.org
