@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"human+agency"%7C"sense+of+agency"%7C"personal+agency"%7C"individual+agency"%7C"agentivit%C3%A9"%7C"pouvoir+d%27agir"%7C"Handlungsf%C3%A4higkeit"%7C"agentivit%C3%A0",authorships.institutions.country_code:IN&group_by=publication_year&mailto=research-client%40example.org

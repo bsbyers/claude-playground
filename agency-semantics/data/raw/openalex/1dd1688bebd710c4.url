@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agency",authorships.institutions.country_code:FR&group_by=publication_year&mailto=research-client%40example.org

@@ -499,4 +499,49 @@ The outline is now told as a story (agency first, sovereignty second); the hypot
 
 - `S1_handover`: yearly sense shares of English "agentic" (§11 sense audit), 2011–2026, plotted at mid-year. AI share 8% (2023), 24% (2024), 74% (2025), 84% (2026); psychology 6% in 2026. Moments marked are the verified dates in §11h. The earlier draft mixed yearly and quarterly samples and showed a false spike in 2022; it now uses the yearly sample only.
 - `S2_one_way_mirror`: human-agency papers mentioning AI vs AI-agent papers mentioning human agency or oversight (§11i, T2).
-- `S3_atlantic_crossing`: EU-27 vs US author rates for digital sovereignty and AI-agent vocabulary, with the lag arrows from §11i (1.8 and 3.0 years west; 5 and 7 months east).
+- `S3_atlantic_crossing`: EU-27 vs US author rates (superseded in §11k: now four panels, abstract-only denominators; lags 1.5 and 2.0 years west, about 9 months east).
+
+## 11k. Round 9 (16 Dec): why "agentic", job ads, "agentic" vs "agentic AI", four words across the Atlantic, whose sovereignty
+
+**Why computer science said "agentic" (`analysis_why_agentic.py`, Figure S4).** Cue words in English sentences that use "agentic", AI sense 2023–26 (647 sentences) vs psychology sense (2,829):
+
+| Cue | AI sense | Psychology sense |
+|---|---|---|
+| acts on its own (autonomous, independently, without humans) | 14.5% | 3.2% |
+| takes actions, uses tools | 12.2% | 5.3% |
+| goals and plans | 5.9% | 3.7% |
+| decides and chooses | 5.6% | 3.7% |
+| will, intention, the self | 2.3% | 5.9% |
+| human oversight, in the loop | 1.8% | 0.2% |
+| acts for someone (on behalf of, a user, a principal) | 1.2% | 0.4% |
+
+Brandon's hunch holds with one refinement: the AI sense keeps "acting on its own" and "deciding", and drops the will and intention that psychology attaches to it. Definitions found in abstracts: "systems that can make autonomous decisions and act in multi-step processes"; "systems that can make decisions on their own". Sources, verified: Wooldridge & Jennings (1995), the "weak notion of agency": agents "operate without the direct intervention of humans or others" (autonomy, reactivity, pro-activeness, social ability). Andrew Ng, The Batch, 12 Jun 2024: "Rather than arguing over which work to include or exclude as being a true agent, we can acknowledge that there are different degrees to which systems can be agentic", and the adjective, unlike the noun, lets the field "include all of them in this growing movement". The letter does not claim he coined the term.
+
+**Job ads (`pull_jobs.py`, Figure F26).** Every top-level post in Hacker News "Ask HN: Who is hiring?" threads, Jan 2018 to Dec 2026 (59,014 openings). Share of postings per year:
+
+| Year | Postings | "high agency" | "self-starter" | "agentic" | "AI / LLM agents" | "high / full ownership" |
+|---|---|---|---|---|---|---|
+| 2018 | 9,687 | 0 | 0.74% | 0 | 0 | 0.22% |
+| 2022 | 7,577 | 0 | 0.41% | 0 | 0.04% | 0.36% |
+| 2024 | 3,912 | 0.38% | 0.77% | 0.26% | 1.1% | 0.46% |
+| 2025 | 4,018 | 0.80% | 0.65% | 3.9% | 6.5% | 2.1% |
+| 2026 | 3,349 | 0.63% | 0.18% | 9.1% | 8.7% | 3.4% |
+
+"High agency" first appears in 2024 and overtakes "self-starter" in 2025; "agentic" goes from 0 to 9.1% of openings. By region (header line, 2025–26): "agentic" US 6.3% (258 of 4,078) vs Europe 5.5% (72 of 1,310); "high agency" US 0.8% (32) vs Europe 0.6% (8). HN skews to US software startups writing in English; the "high agency" counts are small (68 posts in all).
+
+**"Agentic" vs "agentic AI" in search (Figure F25, F20 rows).** One Trends request per country, Jul–Dec 2026 averages. "Agentic AI" is 42–56% of "agentic" searches in every country. Local words as a share of loanword + local word: France *agentique* 31%, *IA agentique* 34%; Germany *agentisch* 0%, *agentische KI* 1%; Italy *agentico* 2%, *IA agentica* 1%; Switzerland *agentisch* and *agentique* under 5% of "agentic". US row resolution is coarse because the request also held "agency".
+
+**Four words across the Atlantic (Figure S3, four panels; `pull_openalex_regions.py`).** Correction: rates now divide by papers *with an abstract* from each region. All-record totals for US institutions jump in 2019–2022 (1.03 M to 1.70 M records, many without abstracts) and had deflated US rates. The earlier "agent" family also counted psychology "agentic"; the AI-agents family now uses AI phrases only. Per 10,000 papers, 2026 (EU-27 vs US): sovereignty (any) 23.8 vs 21.8, Europe ahead every year since 2018; human agency 9.8 vs 8.2, Europe ahead since 2020; digital / data sovereignty 5.5 vs 4.0, the US took 1.5 years (2019 level) and 2.0 years (2021 level) to catch up; AI agents 25.9 vs 75.4, Europe reached the US 2024 level in about 9 months but US papers still use the vocabulary 3× as often. These replace the S3 lags in §11j (1.8 / 3.0 years, 5 / 7 months).
+
+**Whose sovereignty: general vs digital (`analysis_sov_general_vs_digital.py`).** 400 seeded abstracts per term and language, 2020–26, holder coded with the U1 dictionaries plus a "the people" class for popular sovereignty; shares of sentences naming a holder:
+
+| Holder | General EN | General DE | General FR | Digital EN | Digital DE | Digital FR |
+|---|---|---|---|---|---|---|
+| state / nation | 56% | 50% | 57% | 48% | 32% | 35% |
+| Europe / EU | 6% | 25% | 13% | 24% | 28% | 53% |
+| individual / citizen | (13%)* | 10% | 7% | 15% | 20% | 4% |
+| organisation / customer | 4% | 6% | 4% | 8% | 18% | 5% |
+| the people (popular) | 10% | 1% | 9% | 0 | 0 | 1% |
+| n named / all sentences | 278 / 457 | 123 / 281 | 231 / 514 | 313 / 633 | 121 / 366 | 137 / 343 |
+
+\*About half the English general "individual" sentences are noise on audit ("persons with disabilities" as voters, "human beings" in theology), so that cell is not reported. The German digital "individual" sentences audit clean (teachers' and users' *digitale Souveränität* as competence). Reading: general sovereignty still belongs to the state; digital sovereignty moves up to Europe in English and French, and down to the person in German.

@@ -27,9 +27,16 @@ P = [
  ('xc_gen_loan',None,[('generative AI',g) for g in ['US','DE','FR','IT','CH']]),
  ('xc_gen_native',None,[('generative AI','US'),('generative KI','DE'),('IA générative','FR'),('IA generativa','IT'),('agentic AI','US')]),
  ('xc_llm',None,[('ChatGPT',g) for g in ['US','DE','FR','IT','CH']]),
+ # Round 9: bare adjective vs "agentic AI", per country on one scale, and the bare loanword across countries
+ ('us_agentic_split','US',['agentic','agentic AI','AI agent','agency','high agency']),
+ ('de_agentic_split','DE',['agentic','agentic AI','agentisch','agentische KI','KI-Agent']),
+ ('fr_agentic_split','FR',['agentic','agentic AI','agentique','IA agentique','agent IA']),
+ ('it_agentic_split','IT',['agentic','agentic AI','agentico','IA agentica','agente IA']),
+ ('ch_agentic_split','CH',['agentic','agentic AI','agentisch','agentique','KI-Agent']),
+ ('xc_agentic_bare',None,[('agentic',g) for g in ['US','DE','FR','IT','CH']]),
 ]
 TF2 = '2022-01-01 2026-12-14'
-TIMES = {n:TF2 for n in ('xc_agentic_loan','xc_agentic_native','it_terms','xc_agency_plain','xc_gen_loan','xc_gen_native','xc_llm')}
+TIMES = {n:TF2 for n in ('us_agentic_split','de_agentic_split','fr_agentic_split','it_agentic_split','ch_agentic_split','xc_agentic_bare','xc_agentic_loan','xc_agentic_native','it_terms','xc_agency_plain','xc_gen_loan','xc_gen_native','xc_llm')}
 def items(geo, terms):
     """Normalise a payload to [(term, geo)]: legacy entries share one geo; new ones list (term, geo) pairs."""
     return [t if isinstance(t, tuple) else (t, geo) for t in terms]

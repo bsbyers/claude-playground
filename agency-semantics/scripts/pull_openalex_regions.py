@@ -19,6 +19,14 @@ FAM = {
     "sovereign AI": ['"sovereign AI"', '"IA souveraine"', '"souveräne KI"'],
     "data/digital sovereignty": ['"digital sovereignty"', '"data sovereignty"', '"digitale Souveränität"', '"Datensouveränität"', '"souveraineté numérique"'],
     "agent": ['"agentic"', '"AI agent"', '"AI agents"', '"agentique"', '"KI-Agent"', '"KI-Agenten"'],
+    # Round 9: the four words of the Atlantic figure
+    "sovereignty (any)": ['"sovereignty"', '"Souveränität"', '"souveraineté"', '"sovranità"'],
+    "AI agents": ['"AI agent"', '"AI agents"', '"agentic AI"', '"LLM agent"', '"LLM agents"', '"KI-Agent"', '"KI-Agenten"',
+                  '"agent IA"', '"agents IA"', '"IA agentique"', '"agente IA"', '"agenti IA"'],
+    "agency (human sense)": ['"human agency"', '"sense of agency"', '"personal agency"', '"individual agency"', '"agentivité"',
+                             '"pouvoir d\'agir"', '"Handlungsfähigkeit"', '"agentività"'],
+    "agency (any)": ['"agency"'],
+    "agentic (any)": ['"agentic"', '"agentique"', '"agentisch"', '"agentische"', '"agentico"', '"agentica"'],
 }
 
 
@@ -30,7 +38,9 @@ def grouped(filt):
 def main():
     rows = []
     for reg, cc in REGIONS.items():
-        tot = grouped(f"authorships.institutions.country_code:{cc}")
+        # denominator: papers with an abstract (the phrase search reads titles and abstracts). All-records totals jump for the
+        # US in 2019-2022 (records without abstracts), which would deflate US rates.
+        tot = grouped(f"authorships.institutions.country_code:{cc},has_abstract:true")
         for fam, phr in FAM.items():
             c = grouped("title_and_abstract.search.exact:" + "|".join(phr) + f",authorships.institutions.country_code:{cc}")
             for y in range(2005, 2027):

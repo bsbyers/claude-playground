@@ -13,6 +13,7 @@ pull:
 	OFFLINE=0 $(PY) $(S)pull_openalex_regions.py
 	OFFLINE=0 $(PY) $(S)pull_ngram.py
 	OFFLINE=0 $(PY) $(S)pull_hn.py
+	OFFLINE=0 $(PY) $(S)pull_jobs.py
 	OFFLINE=0 $(PY) $(S)pull_hn_overlap.py
 	OFFLINE=0 $(PY) $(S)pull_lemonde.py
 	OFFLINE=0 NORESOLVE=1 $(PY) $(S)pull_wikipedia.py
@@ -60,9 +61,12 @@ tables:
 	$(PY) $(S)analysis_opus_agency.py
 	$(PY) $(S)analysis_holders.py
 	$(PY) $(S)pull_hypotheses.py
+	$(PY) $(S)analysis_why_agentic.py
+	$(PY) $(S)analysis_sov_general_vs_digital.py
+	$(PY) $(S)pull_jobs.py --offline
 
 figures:
-	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy fig_trends fig_fan fig_human_agency fig_drift fig_pca_drift fig_trends_lang fig_holders fig_lag fig_tests fig_story; do $(PY) $$f.py || exit 1; done
+	cd $(S) && for f in fig_f1 fig_ngram fig_f3 fig_f4 fig_f4b fig_f5 fig_f6 fig_f7 fig_f8 fig_f11 fig_usage fig_creative fig_genealogy fig_trends fig_fan fig_human_agency fig_drift fig_pca_drift fig_trends_lang fig_holders fig_lag fig_tests fig_story fig_trends_split fig_jobs; do $(PY) $$f.py || exit 1; done
 
 gallery:
 	$(PY) $(S)make_gallery.py

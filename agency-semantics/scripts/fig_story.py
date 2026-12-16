@@ -86,64 +86,122 @@ def mirror():
                                                   "agent_papers_mentioning_oversight": oversee.values}))
 
 
+def lag(p, lead, follow, y_lead):
+    """Years until the follower reaches the leader's level in y_lead (linear interpolation between years)."""
+    lvl = p.loc[y_lead, lead]; fl = p[follow]
+    hit = fl[fl >= lvl].index.min()
+    if pd.isna(hit):
+        return lvl, None
+    prev = fl[fl.index < hit]
+    if len(prev):
+        y1, v1, v2 = prev.index.max(), prev.iloc[-1], fl.loc[hit]
+        hit = y1 + (lvl - v1) / (v2 - v1) if v2 > v1 else hit
+    return lvl, hit
+
+
 def crossing():
-    """Two words, opposite directions: digital sovereignty EU→US (slow), AI agents US→EU (fast). Papers per 10k by region."""
+    """Four words, EU-27 vs US authors: sovereignty, human agency (top); digital sovereignty, AI agents (bottom)."""
     r = pd.read_csv(C / "openalex_regions.csv")
-    fig, axes = plt.subplots(1, 2, figsize=(14, 6.8), gridspec_kw=dict(wspace=0.18))
+    fig, axes = plt.subplots(2, 2, figsize=(14, 11), gridspec_kw=dict(wspace=0.16, hspace=0.42))
     rows = []
-    specs = [("data/digital sovereignty", "'Digital sovereignty' went west", "EU27", "US", 2014, (0.02, 8)),
-             ("agent", "'AI agents' went east", "US", "EU27", 2016, (0.2, 120))]
-    for ax, (term, title, lead, follow, x0, ylim) in zip(axes, specs):
-        p = r[(r.term == term) & r.country.isin(["EU27", "US"])].pivot_table(index="period", columns="country", values="rate").loc[x0:2026]
+    specs = [  # term, title, ylim, kind, extra
+        ("sovereignty (any)", "Sovereignty", (5, 30), "cross", None),
+        ("agency (human sense)", "Agency (human sense)", (1, 12), "cross", None),
+        ("data/digital sovereignty", "Digital sovereignty: went west, slowly", (0.02, 8), "lag", ("EU27", "US", [2019, 2021])),
+        ("AI agents", "AI agents: went east within a year", (0.05, 100), "lag", ("US", "EU27", [2024, 2025])),
+    ]
+    for ax, (term, title, ylim, kind, extra) in zip(axes.flat, specs):
+        p = r[(r.term == term) & r.country.isin(["EU27", "US"])].pivot_table(index="period", columns="country", values="rate").loc[2010:2026]
         for cc, col, lab in (("EU27", EU, "EU authors"), ("US", US, "US authors")):
-            s = p[cc].clip(lower=ylim[0])
-            ax.plot(s.index, s.values, color=col, lw=3, solid_capstyle="round")
-            ax.annotate(lab, (s.index[-1], s.values[-1]), xytext=(8, 0), textcoords="offset points", va="center", fontsize=12,
+            v = p[cc].clip(lower=ylim[0])
+            ax.plot(v.index, v.values, color=col, lw=3, solid_capstyle="round")
+            ax.annotate(lab, (v.index[-1], v.values[-1]), xytext=(8, 0), textcoords="offset points", va="center", fontsize=11.5,
                         color=col, fontweight="bold")
-            rows += [dict(term=term, region=cc, year=int(k), per_10k=v) for k, v in p[cc].items()]
-        # lag arrows: when does the follower reach the leader's level?
-        for y_lead in ([2019, 2021] if lead == "EU27" else [2024, 2025]):
-            lvl = p.loc[y_lead, lead]
-            fl = p[follow]
-            hit = fl[fl >= lvl].index.min()
-            if pd.isna(hit):
-                continue
-            prev = fl[fl.index < hit]
-            if len(prev):  # linear interpolation inside the year
-                y1, y2 = prev.index.max(), hit
-                v1, v2 = fl.loc[y1], fl.loc[y2]
-                hit = y1 + (lvl - v1) / (v2 - v1) if v2 > v1 else y2
-            ax.annotate("", xy=(hit, lvl), xytext=(y_lead, lvl), arrowprops=dict(arrowstyle="-|>", color=TEXT2, lw=1.4,
-                                                                                    shrinkA=4, shrinkB=2))
-            gap = hit - y_lead
-            lab = f"{gap:.1f} yr" if gap >= 0.95 else f"{gap * 12:.0f} mo"
-            if lead == "US":  # left of the arrow, above the leading line
-                ax.text(y_lead - 0.12, lvl, lab, ha="right", va="center", fontsize=11.5, color=TEXT2, fontweight="bold")
-            elif y_lead == 2019:  # past the arrow head, just above the follower's flat stretch
-                ax.text(hit + 0.1, lvl * 1.2, lab, ha="left", va="bottom", fontsize=11.5, color=TEXT2, fontweight="bold")
-            else:  # under the arrow, between the two lines
-                ax.text(y_lead + 0.1, lvl * 0.86, lab, ha="left", va="top", fontsize=11.5, color=TEXT2, fontweight="bold")
-        ax.set_yscale("log"); ax.set_ylim(*ylim); ax.set_xlim(x0, 2029.2)
+            rows += [dict(term=term, region=cc, year=int(k), per_10k=x) for k, x in p[cc].items()]
+        if kind == "cross":
+            d = p["EU27"] > p["US"]
+            yr = next(y for y in d.index if d.loc[y:].all())
+            ax.axvspan(yr - 0.5, 2026.3, color=EU, alpha=0.06, lw=0)
+            ax.text(yr - 0.3, ylim[0] * 1.08, f"Europe ahead\nsince {yr}", fontsize=11, color=EU, va="bottom")
+        else:
+            lead, follow, years = extra
+            for y_lead in years:
+                lvl, hit = lag(p, lead, follow, y_lead)
+                if hit is None:
+                    continue
+                ax.annotate("", xy=(hit, lvl), xytext=(y_lead, lvl), arrowprops=dict(arrowstyle="-|>", color=TEXT2, lw=1.4, shrinkA=4, shrinkB=2))
+                gap = hit - y_lead
+                lab = f"{gap:.1f} yr" if gap >= 0.95 else f"{gap * 12:.0f} mo"
+                if lead == "US":
+                    ax.text(y_lead - 0.15, lvl, lab, ha="right", va="center", fontsize=11.5, color=TEXT2, fontweight="bold")
+                else:
+                    ax.text(hit + 0.15, lvl * 0.92, lab, ha="left", va="top", fontsize=11.5, color=TEXT2, fontweight="bold")
+                rows.append(dict(term=term, region=f"lag {lead}->{follow} from {y_lead}", year=y_lead, per_10k=round(gap, 2)))
+        ax.set_yscale("log"); ax.set_ylim(*ylim); ax.set_xlim(2010, 2029.6)
         ticks = [v for v in (0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100) if ylim[0] < v <= ylim[1]]
         ax.set_yticks(ticks, [f"{v:g}" for v in ticks]); ax.minorticks_off()
-        ax.set_xticks(range(x0, 2027, 2 if x0 % 2 == 0 else 3))
-        ax.set_title(title, fontsize=14, color=TEXT, loc="left")
+        ax.set_xticks([2010, 2014, 2018, 2022, 2026], ["2010", "2014", "2018", "2022", "2026*"])
+        ax.set_title(title, fontsize=14, color=TEXT, loc="left", fontweight="bold")
         ax.grid(axis="x", visible=False)
-        ax.set_ylabel("papers per 10,000 (log)" if ax is axes[0] else "", fontsize=10.5)
-        ax.spines["bottom"].set_bounds(x0, 2026)
-    axes[0].annotate("Le Maire (2019):\n\"La souveraineté numérique\nest vitale pour notre pays\"", (2019, 0.24), xytext=(2014.3, 1.4),
-                     fontsize=10, color=EU, style="italic", arrowprops=dict(arrowstyle="-", color="#9fb0d6"))
-    axes[0].annotate("Microsoft (2025): \"the most\ncomprehensive set of\nsovereignty solutions\"", (2025, 1.33), xytext=(2019.6, 4.0),
-                     fontsize=10, color=US, style="italic", arrowprops=dict(arrowstyle="-", color="#f2b0b0"))
-    frame(fig, "Two words crossed the Atlantic in opposite directions: sovereignty went west over years, agents went east within months",
-          sub="Research papers per 10,000 using each vocabulary, by the region of the authors' institutions. Arrows: how long the "
-              "follower took to reach the leader's level.",
-          source="Source: OpenAlex exact phrases (digital / data sovereignty; AI agent(s), agentic AI, LLM agents, autonomous agents), "
-                 "all languages, EU-27 vs US author institutions; quotes from verified posts (FINDINGS §11f). 2026 = to 15 Dec.", top=0.80)
+        ax.spines["bottom"].set_bounds(2010, 2026)
+        if ax in axes[:, 0]:
+            ax.set_ylabel("papers per 10,000 (log)", fontsize=10.5)
+    axes[1, 0].annotate("Microsoft (2025): \"the most\ncomprehensive set of\nsovereignty solutions\"", (2025, 2.12), xytext=(2010.4, 2.2),
+                        fontsize=10, color=US, style="italic", arrowprops=dict(arrowstyle="-", color="#f2b0b0"))
+    axes[1, 1].text(2010.4, 30, "In 2026, US papers still\nuse it 3× as often", fontsize=11, color=TEXT2, ha="left", va="center")
+    frame(fig, "Two words crossed the Atlantic in opposite directions, and Europe now writes more about both sovereignty "
+               "and human agency than the US does",
+          sub="Research papers per 10,000 (papers with an abstract) by the region of the authors' institutions, any language. Top: the general words. "
+              "Bottom: their tech compounds. Arrows: how long the follower took to reach the leader's level.",
+          source="Source: OpenAlex exact phrases in titles and abstracts, EU-27 vs US author institutions. Sovereignty: sovereignty, "
+                 "Souveränität, souveraineté, sovranità. Agency: human / personal / individual agency, sense of agency, agentivité, "
+                 "pouvoir d'agir, Handlungsfähigkeit, agentività ('agency' alone mostly means an organisation). Digital: digital / data "
+                 "sovereignty and translations. AI agents: AI / LLM agent(s), agentic AI, KI-Agent(en), agent(s) IA, IA agentique, "
+                 "agente/i IA. *2026 = to 15 Dec.", top=0.84)
     save(fig, "S3_atlantic_crossing", pd.DataFrame(rows))
+
+
+def meaning():
+    """What 'agentic' means in each field: cue words in the same sentence, AI sense vs psychology sense (dumbbell)."""
+    c = pd.read_csv(C / "why_agentic_cues.csv")
+    p = c.pivot(index="cue", columns="group", values="share") * 100
+    ai, psy = "AI sense, 2023–2026", "psychology sense, all years"
+    order = ["acts on its own (autonomy, independently, without humans)", "takes actions, uses tools", "goals and plans",
+             "decides and chooses", "will, intention, self (psychology core)", "human control (oversight, in the loop)",
+             "acts for someone (on behalf of, user's, principal, delegate)"]
+    nice = {order[0]: "acts on its own\n(autonomous, without humans)", order[1]: "takes actions, uses tools",
+            order[2]: "has goals and plans", order[3]: "decides and chooses", order[4]: "will, intention, the self\n(the psychology core)",
+            order[5]: "human oversight, in the loop", order[6]: "acts for someone\n(on behalf of, a user, a principal)"}
+    p = p.loc[order]
+    n = c.groupby("group").n.first()
+    fig, ax = plt.subplots(figsize=(13, 7.4))
+    ys = np.arange(len(p))[::-1]
+    for y, (cue, row) in zip(ys, p.iterrows()):
+        a, h = row[ai], row[psy]
+        ax.plot([min(a, h), max(a, h)], [y, y], color="#d0d0d0", lw=6, solid_capstyle="round", zorder=1)
+        ax.scatter([h], [y], s=170, color=HUMAN, zorder=3)
+        ax.scatter([a], [y], s=170, color=MACHINE, zorder=3)
+        lo, hi = (a, h) if a < h else (h, a)
+        ax.text(hi + 0.45, y, f"{a:.1f}% vs {h:.1f}%" if a >= h else f"{a:.1f}% vs {h:.1f}%", va="center", fontsize=11, color=TEXT2)
+    ax.set_yticks(ys, [nice[k] for k in p.index], fontsize=12)
+    ax.set_xlim(0, 18); ax.set_xticks([0, 5, 10, 15], ["0%", "5%", "10%", "15%"])
+    ax.grid(axis="y", visible=False)
+    ax.scatter([], [], s=120, color=MACHINE, label=f"AI sense, 2023–2026 (n = {n[ai]:,} sentences)")
+    ax.scatter([], [], s=120, color=HUMAN, label=f"psychology sense (n = {n[psy]:,})")
+    ax.legend(loc="lower right", frameon=False, fontsize=11.5)
+    frame(fig, "Computer science took 'agentic' to mean acting on its own; it left out the will behind the act, "
+               "and it names almost no one the agent acts for",
+          sub="Share of sentences using 'agentic' that also use each cue, English research papers. AI sentences talk about "
+              "autonomy 4.5 times as often as psychology sentences; they mention will, intention or the self half as often, "
+              "and name someone the agent acts for in about 1%.",
+          source="Source: OpenAlex abstracts, sentences containing 'agentic', senses labelled by rules and hand-audited; cue words "
+                 "matched by regular expressions (scripts/analysis_why_agentic.py). Psychology sentences span 1990s–2026.", top=0.8)
+    fig.subplots_adjust(left=0.27, right=0.95)
+    save(fig, "S4_what_agentic_kept", p.reset_index())
 
 
 if __name__ == "__main__":
     handover()
     mirror()
     crossing()
+    meaning()

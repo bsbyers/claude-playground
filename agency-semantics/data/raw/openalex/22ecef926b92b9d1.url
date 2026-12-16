@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"AI+agent"%7C"AI+agents"%7C"agentic+AI"%7C"LLM+agent"%7C"LLM+agents"%7C"KI-Agent"%7C"KI-Agenten"%7C"agent+IA"%7C"agents+IA"%7C"IA+agentique"%7C"agente+IA"%7C"agenti+IA",authorships.institutions.country_code:US&group_by=publication_year&mailto=research-client%40example.org

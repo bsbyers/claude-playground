@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"agentic"%7C"agentique"%7C"agentisch"%7C"agentische"%7C"agentico"%7C"agentica",authorships.institutions.country_code:GB&group_by=publication_year&mailto=research-client%40example.org

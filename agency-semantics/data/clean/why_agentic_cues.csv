@@ -1,0 +1,15 @@
+group,cue,n,hits,share
+"AI sense, 2023–2026","acts on its own (autonomy, independently, without humans)",647,94,0.1453
+"AI sense, 2023–2026",goals and plans,647,38,0.0587
+"AI sense, 2023–2026",decides and chooses,647,36,0.0556
+"AI sense, 2023–2026","takes actions, uses tools",647,79,0.1221
+"AI sense, 2023–2026","will, intention, self (psychology core)",647,15,0.0232
+"AI sense, 2023–2026","acts for someone (on behalf of, user's, principal, delegate)",647,8,0.0124
+"AI sense, 2023–2026","human control (oversight, in the loop)",647,12,0.0185
+"psychology sense, all years","acts on its own (autonomy, independently, without humans)",2829,92,0.0325
+"psychology sense, all years",goals and plans,2829,105,0.0371
+"psychology sense, all years",decides and chooses,2829,105,0.0371
+"psychology sense, all years","takes actions, uses tools",2829,151,0.0534
+"psychology sense, all years","will, intention, self (psychology core)",2829,167,0.059
+"psychology sense, all years","acts for someone (on behalf of, user's, principal, delegate)",2829,11,0.0039
+"psychology sense, all years","human control (oversight, in the loop)",2829,5,0.0018

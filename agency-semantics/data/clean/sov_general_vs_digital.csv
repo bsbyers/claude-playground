@@ -1,0 +1,35 @@
+kind,lang,holder,share,n_named,n_all
+digital,de,state / nation,32.2,121,366
+digital,de,Europe / EU,28.1,121,366
+digital,de,individual / citizen,19.8,121,366
+digital,de,organisation / customer,18.2,121,366
+digital,de,community / Indigenous,1.7,121,366
+digital,en,state / nation,47.9,313,633
+digital,en,Europe / EU,24.3,313,633
+digital,en,individual / citizen,15.3,313,633
+digital,en,organisation / customer,8.0,313,633
+digital,en,community / Indigenous,4.5,313,633
+digital,fr,Europe / EU,53.3,137,343
+digital,fr,state / nation,35.0,137,343
+digital,fr,organisation / customer,5.1,137,343
+digital,fr,individual / citizen,4.4,137,343
+digital,fr,community / Indigenous,1.5,137,343
+digital,fr,the people (popular sovereignty),0.7,137,343
+general,de,state / nation,49.6,123,281
+general,de,Europe / EU,25.2,123,281
+general,de,individual / citizen,9.8,123,281
+general,de,community / Indigenous,8.9,123,281
+general,de,organisation / customer,5.7,123,281
+general,de,the people (popular sovereignty),0.8,123,281
+general,en,state / nation,56.5,278,457
+general,en,individual / citizen,12.9,278,457
+general,en,the people (popular sovereignty),10.4,278,457
+general,en,community / Indigenous,9.7,278,457
+general,en,Europe / EU,6.1,278,457
+general,en,organisation / customer,4.3,278,457
+general,fr,state / nation,57.1,231,514
+general,fr,Europe / EU,13.4,231,514
+general,fr,the people (popular sovereignty),9.1,231,514
+general,fr,community / Indigenous,8.7,231,514
+general,fr,individual / citizen,7.4,231,514
+general,fr,organisation / customer,4.3,231,514

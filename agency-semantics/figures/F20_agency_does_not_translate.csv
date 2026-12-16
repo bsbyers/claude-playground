@@ -11,12 +11,18 @@ agency (human sense),TED talks and op-eds,it,agire / azione (acting),0.273
 agency (human sense),TED talks and op-eds,it,potere / controllo (power),0.212
 agency (human sense),TED talks and op-eds,it,scelta / decidere (choice),0.061
 agency (human sense),TED talks and op-eds,it,rephrased or other,0.455
-agentic,"Google searches, autumn 2026",fr,'agentic AI' (as is),0.633
-agentic,"Google searches, autumn 2026",fr,IA agentique,0.367
-agentic,"Google searches, autumn 2026",de,'agentic AI' (as is),0.982
-agentic,"Google searches, autumn 2026",de,agentische KI,0.018
-agentic,"Google searches, autumn 2026",it,'agentic AI' (as is),0.971
-agentic,"Google searches, autumn 2026",it,IA agentica,0.029
+agentic,"Google searches, Jul–Dec 2026",fr,'agentic' (as is),0.686
+agentic,"Google searches, Jul–Dec 2026",fr,agentique,0.314
+agentic,"Google searches, Jul–Dec 2026",de,'agentic' (as is),0.999
+agentic,"Google searches, Jul–Dec 2026",de,agentisch,0.001
+agentic,"Google searches, Jul–Dec 2026",it,'agentic' (as is),0.978
+agentic,"Google searches, Jul–Dec 2026",it,agentico,0.022
+agentic AI,"Google searches, Jul–Dec 2026",fr,'agentic AI' (as is),0.662
+agentic AI,"Google searches, Jul–Dec 2026",fr,IA agentique,0.338
+agentic AI,"Google searches, Jul–Dec 2026",de,'agentic AI' (as is),0.99
+agentic AI,"Google searches, Jul–Dec 2026",de,agentische KI,0.01
+agentic AI,"Google searches, Jul–Dec 2026",it,'agentic AI' (as is),0.992
+agentic AI,"Google searches, Jul–Dec 2026",it,IA agentica,0.008
 empowerment / empower,EU Parliament speeches,fr,habiliter,0.155
 empowerment / empower,EU Parliament speeches,fr,renforcement,0.117
 empowerment / empower,EU Parliament speeches,fr,pouvoir,0.098

@@ -23,13 +23,13 @@ FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
 # (markdown source, output, figure placement by section number, figures for the closing appendix, title, subtitle, how-to note)
 DOCS = [
-    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["S1"], "2.": ["S2"], "3.": ["F19", "F18"], "4.": ["F20", "F21"], "6.": ["S3"]}, [],
-     "Agency Doesn't Translate to European", "Outline for comments (~1,000 words) · EN / DE / FR / IT, with Switzerland at the centre · 16 Dec 2026",
+    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["S1", "S4"], "2.": ["S2", "F26"], "3.": ["F25"], "4.": ["F20", "F21"], "6.": ["S3"]}, [],
+     "Two Words Crossed the Atlantic", "Outline for comments (~1,100 words) · EN / DE / FR / IT, with Switzerland at the centre · 16 Dec 2026",
      "How to use this doc: comment anywhere. Each section lists its claims with confidence, its figure, and questions for each of us. "
      "Numbers come from FINDINGS.md; everything that did not fit, including both red-team passes, is in the companion addendum.", ""),
     ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {},
-     ["F22", "F24", "F23", "F16", "F17"],
-     "Agency Doesn't Translate to European: addendum", "Input, red-team notes, methods, sources, figure index, hypotheses · 16 Dec 2026",
+     ["F18", "F19", "F22", "F24", "F17"],
+     "Two Words Crossed the Atlantic: addendum", "Input, red-team notes, methods, sources, figure index, hypotheses · 16 Dec 2026",
      "Companion to the ~1,000-word outline.", "A"),
 ]
 TOKEN = re.compile(r"(\*\*.+?\*\*|(?<![\w*])\*[^*\s][^*]*?\*(?![\w*])|`[^`]+`|https?://(?:[^\s()·]|\([^\s()]*\))+)")  # URLs may contain balanced parentheses

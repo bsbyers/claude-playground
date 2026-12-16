@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"sovereignty"%7C"Souver%C3%A4nit%C3%A4t"%7C"souverainet%C3%A9"%7C"sovranit%C3%A0",authorships.institutions.country_code:CN&group_by=publication_year&mailto=research-client%40example.org
