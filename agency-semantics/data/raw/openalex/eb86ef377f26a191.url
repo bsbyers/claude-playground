@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"digital+sovereignty"%7C"data+sovereignty",title_and_abstract.search.exact:"agency"%7C"capacity+to+act"%7C"ability+to+act",publication_year:2015-2026&group_by=publication_year&mailto=research-client%40example.org

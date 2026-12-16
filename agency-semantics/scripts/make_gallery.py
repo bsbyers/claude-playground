@@ -6,6 +6,8 @@ sys.path.insert(0, str(Path(__file__).parent))  # allow `python -I` runs
 
 FIG = Path(__file__).parents[1] / "figures"
 ITEMS = [  # (file id, tag, headline, caption, RQ, section)
+    ("S5_where_the_words_meet", "Figure 8 · where the words meet", "Agency and sovereignty are starting to meet in English, at the self-published edge first; German and French papers have not followed",
+     "Fused phrases ('sovereign agent' and kin) by year; share of papers on one vocabulary that also use the other, 2015–21 vs 2025–26.", "bridge", "main"),
     ("S4_what_agentic_kept", "Figure 2 · what 'agentic' kept", "Computer science took 'agentic' to mean acting on its own; it left out the will behind the act, and it names almost no one the agent acts for",
      "Share of sentences using 'agentic' that also use each cue, AI sense 2023–26 vs psychology sense, English papers.", "agency", "main"),
     ("F26_jobs_high_agency", "Figure 4 · job ads", "Startups ask people to be 'high agency' while they build 'agentic' software",
@@ -16,7 +18,7 @@ ITEMS = [  # (file id, tag, headline, caption, RQ, section)
      "Share of English research-paper uses of 'agentic' by sense, 2011–2026, with the moments that coincide with the crossing.", "agency", "main"),
     ("S2_one_way_mirror", "Figure 3 · one-way mirror", "A one-way mirror: research on human agency now looks at AI, research on AI agents barely looks back",
      "Human-agency papers that mention AI (right) vs AI-agent papers that mention human agency or human oversight (left), by year.", "agency", "main"),
-    ("S3_atlantic_crossing", "Figure 8 · two words crossed the Atlantic", "Two words crossed the Atlantic in opposite directions, and Europe now writes more about both sovereignty and human agency than the US does",
+    ("S3_atlantic_crossing", "Figure 9 · two words crossed the Atlantic", "Two words crossed the Atlantic in opposite directions, and Europe now writes more about both sovereignty and human agency than the US does",
      "Papers per 10,000 (with an abstract) by EU-27 vs US author institutions: sovereignty, human agency, digital sovereignty, AI agents.", "sovereignty", "main"),
     ("F23_one_way_mirror", "A · hypothesis panel", "Human-agency research now writes about AI, but AI-agent research almost never writes about human agency; the human appears as an overseer",
      "Share of papers mentioning each phrase: human-agency papers mentioning AI vs AI-agent papers mentioning human agency, oversight, a principal, sovereignty.", "H2", "appendix"),
@@ -90,7 +92,7 @@ h2.sec{font-size:22px;margin:40px 0 8px}
 nav{columns:2;font-size:14px;margin:0 0 32px} nav a{display:block;text-decoration:none;padding:2px 0} nav a:hover{text-decoration:underline}
 """
 
-ORDER = ["S1", "S4", "S2", "F26", "F25", "F20", "F21", "S3"]  # outline order for the main figures; appendix keeps file order
+ORDER = ["S1", "S4", "S2", "F26", "F25", "F20", "F21", "S5", "S3"]  # outline order for the main figures; appendix keeps file order
 ITEMS = sorted(ITEMS, key=lambda x: (x[5] != "main", ORDER.index(x[0].split("_")[0]) if x[0].split("_")[0] in ORDER else 99))
 
 

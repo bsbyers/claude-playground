@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"digitale+Souver%C3%A4nit%C3%A4t"%7C"Datensouver%C3%A4nit%C3%A4t",publication_year:2015-2026&group_by=publication_year&mailto=research-client%40example.org

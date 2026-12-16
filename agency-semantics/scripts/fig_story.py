@@ -200,8 +200,68 @@ def meaning():
     save(fig, "S4_what_agentic_kept", p.reset_index())
 
 
+def bridge():
+    """Where agency meets sovereignty: merged phrases by year (left) and co-mention shares, then vs now (right)."""
+    d = pd.read_csv(C / "bridge_counts.csv")
+    fig, (ax, bx) = plt.subplots(1, 2, figsize=(15, 7), gridspec_kw=dict(width_ratios=[1, 1.1], wspace=0.62))
+    m = d[d.kind == "merged phrase"].pivot_table(index="year", columns="base", values="count").fillna(0).loc[2018:2026]
+    cols = [("sovereign agent(s)", "#3d2a7a"), ("sovereign AI agent(s)", "#6a4ce2"), ("agentic sovereignty", "#a594f0"),
+            ("agent sovereignty", "#cfc6fa"), ("self-sovereign agent(s)", "#e6e1fd")]
+    bottom = np.zeros(len(m))
+    for c, col in cols:
+        ax.bar(m.index, m[c].values, bottom=bottom, color=col, width=0.72, label=c)
+        bottom += m[c].values
+    for x, tot in zip(m.index, bottom):
+        ax.text(x, tot + 1.5, f"{int(tot)}", ha="center", fontsize=11, color=TEXT2)
+    ax.set_xticks(list(m.index[::2]) + ([2026] if 2026 not in m.index[::2] else []), [str(y) if y < 2026 else "2026*" for y in list(m.index[::2]) + ([2026] if 2026 not in m.index[::2] else [])])
+    ax.legend(frameon=False, fontsize=10.5, loc="upper left")
+    ax.grid(axis="x", visible=False)
+    ax.set_ylabel("research papers", fontsize=10.5)
+    ax.set_title("The words fuse: 'sovereign agent' and kin", fontsize=14, fontweight="bold", loc="left", color=TEXT)
+    ax.text(2018, bottom.max() * 0.55, "2025–26: 60% computer science;\n54 of 102 self-deposited (Zenodo),\n5 with a ™ in the title",
+            fontsize=10.5, color=TEXT2, va="top")
+    co = d[d.kind == "co-mention"].copy()
+    co["per"] = np.where(co.year <= 2021, "then", np.where(co.year >= 2025, "now", "mid"))
+    g = co[co.per != "mid"].groupby(["base", "also", "per"])[["count", "base_count"]].sum()
+    g = (g["count"] / g["base_count"] * 100).unstack("per")
+    rows = [("human agency", "sovereignty (any)", "human agency → sovereignty"),
+            ("sovereignty (any)", "human agency", "sovereignty → human agency"),
+            ("sovereignty (any)", "AI agents", "sovereignty → AI agents"),
+            ("AI agents", "sovereignty (any)", "AI agents → sovereignty"),
+            ("digital sovereignty (EN)", "capacity to act (EN)", "EN digital sovereignty → agency, capacity to act"),
+            ("digitale Souveränität (DE)", "Handlungsfähigkeit (DE)", "DE digitale Souveränität → Handlungsfähigkeit"),
+            ("souveraineté numérique (FR)", "capacité / pouvoir d'agir (FR)", "FR souveraineté numérique → capacité d'agir")]
+    ys = np.arange(len(rows))[::-1]
+    out = []
+    for y, (a, b_, lab) in zip(ys, rows):
+        t, n = g.loc[(a, b_), "then"], g.loc[(a, b_), "now"]
+        bx.plot([t, n], [y, y], color="#d0d0d0", lw=6, solid_capstyle="round", zorder=1)
+        bx.scatter([t], [y], s=150, color="#b9b9b9", zorder=3)
+        bx.scatter([n], [y], s=150, color=HUMAN, zorder=3)
+        bx.text(max(t, n) + 0.15, y, f"{t:.2f}% → {n:.2f}%", va="center", fontsize=10.5, color=TEXT2)
+        out.append(dict(pair=lab, then_2015_21=round(t, 3), now_2025_26=round(n, 3)))
+    bx.set_yticks(ys, [r[2] for r in rows], fontsize=11)
+    bx.set_xlim(0, 7); bx.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}%"))
+    bx.grid(axis="y", visible=False)
+    bx.scatter([], [], s=110, color="#b9b9b9", label="2015–21"); bx.scatter([], [], s=110, color=HUMAN, label="2025–26*")
+    bx.legend(frameon=False, fontsize=11, loc="lower right")
+    bx.set_title("The vocabularies meet, in English", fontsize=14, fontweight="bold", loc="left", color=TEXT)
+    frame(fig, "Agency and sovereignty are starting to meet in English, at the self-published edge first; "
+               "German and French papers have not followed",
+          sub="Left: research papers using a phrase that fuses the two words. Right: A → B is the share of papers using A that also use B, "
+              "2015–21 vs 2025–26.",
+          source="Source: OpenAlex exact phrases in titles and abstracts (scripts/pull_bridge.py). Sovereignty: sovereignty, "
+                 "Souveränität, souveraineté. AI agents: AI / LLM agent(s), agentic AI, KI-Agent(en), agent IA, IA agentique. "
+                 "Human agency: human / personal / individual agency, sense of agency. Before 2024, 'sovereign agent' was a political "
+                 "theory and humanities phrase. *2026 = to 15 Dec.", top=0.80)
+    pa, pb = ax.get_position(), bx.get_position()
+    ax.set_position([0.06, pa.y0, 0.29, pa.height]); bx.set_position([0.62, pb.y0, 0.28, pb.height])
+    save(fig, "S5_where_the_words_meet", pd.DataFrame(out))
+
+
 if __name__ == "__main__":
     handover()
     mirror()
     crossing()
     meaning()
+    bridge()

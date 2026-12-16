@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"sovereign+agent"%7C"sovereign+agents"%7C"agentic+sovereignty"%7C"sovereign+AI+agent"%7C"sovereign+AI+agents",publication_year:2025-2026&per_page=200&select=id,title,primary_topic,primary_location,type&mailto=research-client%40example.org

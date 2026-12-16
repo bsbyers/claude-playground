@@ -23,8 +23,8 @@ FIG = ROOT / "figures"
 HEAD = {fid.split("_")[0]: (fid, head) for fid, _, head, _, _, _ in ITEMS}
 # (markdown source, output, figure placement by section number, figures for the closing appendix, title, subtitle, how-to note)
 DOCS = [
-    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["S1", "S4"], "2.": ["S2", "F26"], "3.": ["F25"], "4.": ["F20", "F21"], "6.": ["S3"]}, [],
-     "Two Words Crossed the Atlantic", "Outline for comments (~1,100 words) · EN / DE / FR / IT, with Switzerland at the centre · 16 Dec 2026",
+    ("OUTLINE.md", "OUTLINE.docx", {"1.": ["S1", "S4"], "2.": ["S2", "F26"], "3.": ["F25"], "4.": ["F20", "F21"], "5.": ["S5"], "6.": ["S3"]}, [],
+     "Two Words Crossed the Atlantic", "Outline for comments (~1,250 words) · EN / DE / FR / IT, with Switzerland at the centre · 16 Dec 2026",
      "How to use this doc: comment anywhere. Each section lists its claims with confidence, its figure, and questions for each of us. "
      "Numbers come from FINDINGS.md; everything that did not fit, including both red-team passes, is in the companion addendum.", ""),
     ("OUTLINE_ADDENDUM.md", "OUTLINE_ADDENDUM.docx", {},

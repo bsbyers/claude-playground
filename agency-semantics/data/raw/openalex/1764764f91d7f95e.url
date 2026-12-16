@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"souverainet%C3%A9+num%C3%A9rique"%7C"souverainet%C3%A9+des+donn%C3%A9es",title_and_abstract.search.exact:"capacit%C3%A9+d%27agir"%7C"capacit%C3%A9+d%27action"%7C"pouvoir+d%27agir",publication_year:2015-2026&group_by=publication_year&mailto=research-client%40example.org

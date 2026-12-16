@@ -1,0 +1,145 @@
+count,kind,base,also,year,base_count,share
+0,co-mention,digital sovereignty (EN),capacity to act (EN),2015,11.0,0.0
+0,co-mention,digital sovereignty (EN),capacity to act (EN),2016,25.0,0.0
+0,co-mention,digital sovereignty (EN),capacity to act (EN),2017,27.0,0.0
+1,co-mention,digital sovereignty (EN),capacity to act (EN),2018,64.0,0.015625
+0,co-mention,digital sovereignty (EN),capacity to act (EN),2019,79.0,0.0
+5,co-mention,digital sovereignty (EN),capacity to act (EN),2020,181.0,0.027624309392265192
+8,co-mention,digital sovereignty (EN),capacity to act (EN),2021,247.0,0.032388663967611336
+8,co-mention,digital sovereignty (EN),capacity to act (EN),2022,361.0,0.0221606648199446
+9,co-mention,digital sovereignty (EN),capacity to act (EN),2023,486.0,0.018518518518518517
+18,co-mention,digital sovereignty (EN),capacity to act (EN),2024,698.0,0.025787965616045846
+97,co-mention,digital sovereignty (EN),capacity to act (EN),2025,2116.0,0.045841209829867675
+294,co-mention,digital sovereignty (EN),capacity to act (EN),2026,5338.0,0.055076807793180964
+0,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2015,3.0,0.0
+0,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2016,20.0,0.0
+0,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2017,11.0,0.0
+0,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2018,16.0,0.0
+0,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2019,16.0,0.0
+2,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2020,42.0,0.047619047619047616
+1,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2021,45.0,0.022222222222222223
+1,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2022,56.0,0.017857142857142856
+1,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2023,22.0,0.045454545454545456
+1,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2024,36.0,0.027777777777777776
+0,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2025,85.0,0.0
+5,co-mention,digitale Souveränität (DE),Handlungsfähigkeit (DE),2026,244.0,0.020491803278688523
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2015,4.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2016,4.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2017,12.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2018,7.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2019,14.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2020,33.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2021,27.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2022,33.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2023,24.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2024,22.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2025,60.0,0.0
+0,co-mention,souveraineté numérique (FR),capacité / pouvoir d'agir (FR),2026,164.0,0.0
+0,co-mention,sovereignty (any),AI agents,2015,6049.0,0.0
+0,co-mention,sovereignty (any),AI agents,2016,6820.0,0.0
+14,co-mention,sovereignty (any),AI agents,2017,7548.0,0.0018547959724430313
+0,co-mention,sovereignty (any),AI agents,2018,7507.0,0.0
+0,co-mention,sovereignty (any),AI agents,2019,7766.0,0.0
+0,co-mention,sovereignty (any),AI agents,2020,8800.0,0.0
+0,co-mention,sovereignty (any),AI agents,2021,8434.0,0.0
+1,co-mention,sovereignty (any),AI agents,2022,8126.0,0.00012306177701206005
+1,co-mention,sovereignty (any),AI agents,2023,9440.0,0.0001059322033898305
+2,co-mention,sovereignty (any),AI agents,2024,10719.0,0.00018658456945610597
+44,co-mention,sovereignty (any),AI agents,2025,18350.0,0.0023978201634877383
+343,co-mention,sovereignty (any),AI agents,2026,33842.0,0.010135334791087997
+10,co-mention,sovereignty (any),human agency,2015,6049.0,0.0016531658125309968
+13,co-mention,sovereignty (any),human agency,2016,6820.0,0.001906158357771261
+21,co-mention,sovereignty (any),human agency,2017,7548.0,0.0027821939586645467
+12,co-mention,sovereignty (any),human agency,2018,7507.0,0.0015985080591447982
+10,co-mention,sovereignty (any),human agency,2019,7766.0,0.0012876641771825909
+7,co-mention,sovereignty (any),human agency,2020,8800.0,0.0007954545454545455
+13,co-mention,sovereignty (any),human agency,2021,8434.0,0.0015413801280531184
+11,co-mention,sovereignty (any),human agency,2022,8126.0,0.0013536795471326606
+16,co-mention,sovereignty (any),human agency,2023,9440.0,0.001694915254237288
+18,co-mention,sovereignty (any),human agency,2024,10719.0,0.0016792611251049538
+84,co-mention,sovereignty (any),human agency,2025,18350.0,0.004577656675749319
+255,co-mention,sovereignty (any),human agency,2026,33842.0,0.007535015661012942
+0,co-mention,AI agents,sovereignty (any),2015,25.0,0.0
+0,co-mention,AI agents,sovereignty (any),2016,44.0,0.0
+14,co-mention,AI agents,sovereignty (any),2017,82.0,0.17073170731707318
+0,co-mention,AI agents,sovereignty (any),2018,107.0,0.0
+0,co-mention,AI agents,sovereignty (any),2019,184.0,0.0
+0,co-mention,AI agents,sovereignty (any),2020,213.0,0.0
+0,co-mention,AI agents,sovereignty (any),2021,286.0,0.0
+1,co-mention,AI agents,sovereignty (any),2022,339.0,0.0029498525073746312
+1,co-mention,AI agents,sovereignty (any),2023,566.0,0.0017667844522968198
+2,co-mention,AI agents,sovereignty (any),2024,1614.0,0.0012391573729863693
+44,co-mention,AI agents,sovereignty (any),2025,7932.0,0.005547150781643974
+343,co-mention,AI agents,sovereignty (any),2026,36741.0,0.009335619607522931
+10,co-mention,human agency,sovereignty (any),2015,1180.0,0.00847457627118644
+13,co-mention,human agency,sovereignty (any),2016,1276.0,0.01018808777429467
+21,co-mention,human agency,sovereignty (any),2017,1470.0,0.014285714285714285
+12,co-mention,human agency,sovereignty (any),2018,1499.0,0.008005336891260841
+10,co-mention,human agency,sovereignty (any),2019,1540.0,0.006493506493506494
+7,co-mention,human agency,sovereignty (any),2020,1721.0,0.004067402672864613
+13,co-mention,human agency,sovereignty (any),2021,1588.0,0.00818639798488665
+11,co-mention,human agency,sovereignty (any),2022,1544.0,0.007124352331606218
+16,co-mention,human agency,sovereignty (any),2023,1867.0,0.00856989823245849
+18,co-mention,human agency,sovereignty (any),2024,2166.0,0.008310249307479225
+84,co-mention,human agency,sovereignty (any),2025,4076.0,0.020608439646712464
+255,co-mention,human agency,sovereignty (any),2026,7678.0,0.033211773899452984
+3,merged phrase,sovereign agent(s),,2015,,
+3,merged phrase,sovereign agent(s),,2016,,
+1,merged phrase,sovereign agent(s),,2017,,
+1,merged phrase,sovereign agent(s),,2018,,
+2,merged phrase,sovereign agent(s),,2019,,
+5,merged phrase,sovereign agent(s),,2020,,
+2,merged phrase,sovereign agent(s),,2021,,
+4,merged phrase,sovereign agent(s),,2022,,
+3,merged phrase,sovereign agent(s),,2023,,
+2,merged phrase,sovereign agent(s),,2024,,
+11,merged phrase,sovereign agent(s),,2025,,
+69,merged phrase,sovereign agent(s),,2026,,
+0,merged phrase,sovereign AI agent(s),,2015,,
+0,merged phrase,sovereign AI agent(s),,2016,,
+0,merged phrase,sovereign AI agent(s),,2017,,
+0,merged phrase,sovereign AI agent(s),,2018,,
+0,merged phrase,sovereign AI agent(s),,2019,,
+0,merged phrase,sovereign AI agent(s),,2020,,
+0,merged phrase,sovereign AI agent(s),,2021,,
+0,merged phrase,sovereign AI agent(s),,2022,,
+0,merged phrase,sovereign AI agent(s),,2023,,
+0,merged phrase,sovereign AI agent(s),,2024,,
+3,merged phrase,sovereign AI agent(s),,2025,,
+13,merged phrase,sovereign AI agent(s),,2026,,
+0,merged phrase,agentic sovereignty,,2015,,
+0,merged phrase,agentic sovereignty,,2016,,
+8,merged phrase,agentic sovereignty,,2017,,
+0,merged phrase,agentic sovereignty,,2018,,
+0,merged phrase,agentic sovereignty,,2019,,
+0,merged phrase,agentic sovereignty,,2020,,
+0,merged phrase,agentic sovereignty,,2021,,
+0,merged phrase,agentic sovereignty,,2022,,
+0,merged phrase,agentic sovereignty,,2023,,
+0,merged phrase,agentic sovereignty,,2024,,
+1,merged phrase,agentic sovereignty,,2025,,
+8,merged phrase,agentic sovereignty,,2026,,
+0,merged phrase,self-sovereign agent(s),,2015,,
+0,merged phrase,self-sovereign agent(s),,2016,,
+0,merged phrase,self-sovereign agent(s),,2017,,
+0,merged phrase,self-sovereign agent(s),,2018,,
+0,merged phrase,self-sovereign agent(s),,2019,,
+0,merged phrase,self-sovereign agent(s),,2020,,
+0,merged phrase,self-sovereign agent(s),,2021,,
+0,merged phrase,self-sovereign agent(s),,2022,,
+0,merged phrase,self-sovereign agent(s),,2023,,
+0,merged phrase,self-sovereign agent(s),,2024,,
+1,merged phrase,self-sovereign agent(s),,2025,,
+3,merged phrase,self-sovereign agent(s),,2026,,
+0,merged phrase,agent sovereignty,,2015,,
+0,merged phrase,agent sovereignty,,2016,,
+0,merged phrase,agent sovereignty,,2017,,
+0,merged phrase,agent sovereignty,,2018,,
+0,merged phrase,agent sovereignty,,2019,,
+1,merged phrase,agent sovereignty,,2020,,
+0,merged phrase,agent sovereignty,,2021,,
+1,merged phrase,agent sovereignty,,2022,,
+0,merged phrase,agent sovereignty,,2023,,
+0,merged phrase,agent sovereignty,,2024,,
+1,merged phrase,agent sovereignty,,2025,,
+5,merged phrase,agent sovereignty,,2026,,

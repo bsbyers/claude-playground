@@ -1,0 +1,1 @@
+https://api.openalex.org/works?filter=title_and_abstract.search.exact:"sovereign+agent"%7C"sovereign+agents",publication_year:2025-2026&per_page=40&select=title,publication_year,primary_topic&mailto=research-client%40example.org
