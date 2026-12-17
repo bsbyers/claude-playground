@@ -20,11 +20,11 @@ Principle: **one canonical record, rendered twice.** Every page is generated fro
 | Writing | The site becomes the **canonical home**. Medium, LinkedIn, and Zurich Institute copies link back with `rel=canonical` |
 | Format | Every essay is a Markdown file with YAML front matter, downloadable, with authorship metadata, SHA-256, and a timestamp proof |
 | Personal | Spiritual reading may appear (on the shelf, in the concordance) but is never announced for its own sake |
-| Easter eggs | Yes. Konami code, typing "entropy", signature ×3 opens a letter, console greeting, *Ceci n'est pas un site web* |
+| Easter eggs | Yes. Konami code, typing "entropy", signature ×3 opens a letter, typing "voyager" opens the golden record (Bach's Brandenburg No. 2 in the exact Karl Richter recording that flew, and Blind Willie Johnson, both from his library), console greeting, *Ceci n'est pas un site web* |
 | Agent notes | Yes, hidden from people, friendly and honest (see rules below) |
 | Type (paper) | **Pairing A, "Folio"**: IM Fell English · EB Garamond · IBM Plex Mono · hand (below) |
 | Hand | **Brandon's own handwriting** (Calligraphr sheet → font; scanned signature and notes). Cedarville Cursive stands in until then |
-| First look | **Paper first**; the underlayer is a toggle (and the Konami code). The underlayer gets its **own cyber-phunk typography** (candidates N1 to N3 in `sandbox/underlayer-compare.png`) |
+| First look | **Paper first**; the underlayer is a toggle (and the Konami code). The underlayer gets its **own typography: N2 "Terminal"** (VT323 display, IBM Plex Mono text, amber and cyan) with a rare jitter on titles (every 7 to 11 s, respects reduced motion) |
 | Music | `data/music_map.md`: paper layer = classical, jazz, folk; underlayer = electronic and cyber (hacker boi); groove (hip-hop, soul) enters through rhythm and "sampling as citation" |
 
 ## Proposed (awaiting a yes)
