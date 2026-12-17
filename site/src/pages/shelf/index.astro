@@ -21,17 +21,17 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: "
       <div class="photo" data-x={`${B.length} hotspots · marked by hand`}>
         <img src="/assets/shelf-books.webp" width="820" height="990" alt="Three reclaimed-timber shelves of books, photographed straight on. The marked spines are listed beside the photograph." decoding="async">
         {B.map((b) => (
-          <button type="button" class="hot" data-id={b.id} aria-label={`${b.title}${b.author ? `, ${b.author}` : ''}`}
-            style={`left:${((b.rect[0] - OX) / W * 100).toFixed(2)}%;top:${((b.rect[1] - OY) / H * 100).toFixed(2)}%;width:${(b.rect[2] / W * 100).toFixed(2)}%;height:${(b.rect[3] / H * 100).toFixed(2)}%`}></button>
+          <span class="hot" data-id={b.id} aria-hidden="true" title={b.title}
+            style={`left:${((b.rect[0] - OX) / W * 100).toFixed(2)}%;top:${((b.rect[1] - OY) / H * 100).toFixed(2)}%;width:${(b.rect[2] / W * 100).toFixed(2)}%;height:${(b.rect[3] / H * 100).toFixed(2)}%`}></span>
         ))}
       </div>
       <div class="side">
-        <div class="panel" id="panel" aria-live="polite"><p class="hint">Hover, focus, or tap a spine.</p></div>
+        <div class="panel" id="panel" aria-live="polite"><p class="hint">Hover or tap a spine in the photograph, or choose a title from the list.</p></div>
         <h2 class="h">On the shelf</h2>
         <ol class="books">
           {B.map((b) => (
             <li id={`book-${b.id}`} data-id={b.id}>
-              <span class="bt">{b.title}</span>{b.author && <span class="ba">, {b.author}</span>}{b.year && <span class="by"> ({b.year})</span>}
+              <button type="button" class="bt" data-id={b.id}>{b.title}</button>{b.author && <span class="ba">, {b.author}</span>}{b.year && <span class="by"> ({b.year})</span>}
               {b.conc && <a class="src" href={b.conc}>concordance</a>}
               {b.why && <p class="why">{b.why}</p>}
             </li>
@@ -60,7 +60,8 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: "
   .books{list-style:none;padding:0;margin:0;font-size:15px;max-height:60vh;overflow:auto}
   .books li{padding:3px 0;border-bottom:1px solid var(--rule)}
   .books li.on{background:var(--paper-2)}
-  .bt{font-style:italic}
+  .bt{font:italic 400 15px var(--text);color:var(--ink);background:none;border:0;padding:2px 0;cursor:pointer;text-align:left;min-height:24px}
+  .bt:hover{text-decoration:underline;text-decoration-color:var(--pen)}
   .ba,.by{color:var(--ink-2)}
   .books .src{margin-left:6px}
   @media (max-width:900px){.shelf{grid-template-columns:1fr}.side{position:static}.books{max-height:none}}
@@ -75,7 +76,11 @@ const jsonld = [{ '@context': 'https://schema.org', '@type': 'ItemList', name: "
     document.querySelectorAll('.hot, .books li').forEach((el) => el.classList.toggle('on', (el as HTMLElement).dataset.id === id));
     panel.innerHTML = `<h3>${esc(b.title)}</h3>${b.author ? `<p>${esc(b.author)}${b.year ? `, ${b.year}` : ''}</p>` : b.year ? `<p>${b.year}</p>` : ''}${b.conc ? `<p><a href="${b.conc}">Shares vocabulary with the essays: see the concordance</a></p>` : ''}${b.why ? `<p>${esc(b.why)}</p>` : ''}`;
   };
+  // the photo hotspots are for pointers; the list of buttons beside it is the keyboard and screen-reader route
   document.querySelectorAll<HTMLElement>('.hot').forEach((h) => {
-    ['mouseenter', 'focus', 'click'].forEach((ev) => h.addEventListener(ev, () => show(h.dataset.id!)));
+    ['mouseenter', 'click'].forEach((ev) => h.addEventListener(ev, () => show(h.dataset.id!)));
+  });
+  document.querySelectorAll<HTMLElement>('button.bt').forEach((b) => {
+    ['mouseenter', 'focus', 'click'].forEach((ev) => b.addEventListener(ev, () => show(b.dataset.id!)));
   });
 </script>

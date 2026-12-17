@@ -28,7 +28,7 @@ const anchor = (n: any) => (n.x > 40 ? 'start' : n.x < -40 ? 'end' : 'middle');
 const lx = (n: any) => (anchor(n) === 'end' ? n.x - r(n) - 5 : anchor(n) === 'start' ? n.x + r(n) + 5 : n.x);
 const ly = (n: any) => (anchor(n) === 'middle' ? n.y + (n.y > 0 ? r(n) + 15 : -r(n) - 7) : n.y + 5);
 const describe = (n: any) =>
-  n.kind === 'me' ? 'Brandon S. Byers' :
+  n.kind === 'me' ? 'B. S. Byers (Brandon S. Byers)' :
   n.kind === 'concept' ? `Concept: ${n.label}, ${n.n} works` :
   n.kind === 'coauthor' ? `Co-author: ${n.label}, ${n.joint} joint works` :
   n.kind === 'kindred' ? `Kindred researcher (not a co-author): ${n.label}, ${n.overlap}` :
