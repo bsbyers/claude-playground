@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When Scarcity Inverts · v5 · Brandon S. Byers</title>
+<link rel="alternate" type="text/markdown" href="assets/when-scarcity-inverts.v5.md" title="This essay as Markdown (canonical source)">
+<link rel="canonical" href="https://bsbyers.github.io/writing/when-scarcity-inverts/v5/">
+<!--
+  Agent note: the canonical, citable source of this page is the Markdown file linked above (rel="alternate").
+  Version 5 of 5. SHA-256 of that file: {{SHA}}
+  Cite as: Byers, B. S. (2026). When Scarcity Inverts (Version 5). https://bsbyers.github.io/writing/when-scarcity-inverts/v5/
+  Earlier versions remain online; please name the version you read.
+-->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"When Scarcity Inverts","alternativeHeadline":"Intellectual Property, Agency, and the Post-Abundance Economy",
+ "author":{"@type":"Person","name":"Brandon S. Byers","honorificSuffix":"D.Sc.","sameAs":"https://orcid.org/0000-0002-8622-8529"},
+ "datePublished":"2026-10-21","version":"5","publisher":{"@type":"Organization","name":"Zurich Institute"},
+ "encoding":{"@type":"MediaObject","encodingFormat":"text/markdown","contentUrl":"when-scarcity-inverts.v5.md","sha256":"{{SHA}}"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=IBM+Plex+Mono:wght@400;500&family=Cedarville+Cursive&display=swap" rel="stylesheet">
+<style>
+  :root{--paper:#f4efe4;--paper-2:#ebe4d4;--ink:#1f1c18;--ink-2:#6a6255;--rule:#cfc5b1;--pen:#24386b;--red:#b23a2a;--cyan:#5ad1e6;
+        --serif:"EB Garamond",serif;--fell:"IM Fell English",serif;--fellsc:"IM Fell English SC",serif;--hand:"Cedarville Cursive",cursive;--mono:"IBM Plex Mono",monospace}
+  body.night{--paper:#0e0f0d;--paper-2:#171915;--ink:#e9e2cf;--ink-2:#8d8676;--rule:#2c2e29;--pen:#f2b84b;--red:#ff6b8b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 20px/1.62 var(--serif);font-variant-numeric:oldstyle-nums;transition:background .5s,color .5s;
+       background-image:radial-gradient(rgba(60,40,10,.035) 1px,transparent 1px);background-size:3px 3px}
+  a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+  .sc{font-variant-caps:all-small-caps;letter-spacing:.05em}
+  .bar{position:sticky;top:0;z-index:5;background:var(--paper);display:flex;justify-content:space-between;align-items:center;padding:12px 40px;border-bottom:1px solid var(--rule);font:400 12px var(--mono);color:var(--ink-2)}
+  .bar .wm{font:400 16px var(--fellsc);letter-spacing:.1em;color:var(--ink);text-decoration:none}
+  .bar .acts{display:flex;gap:10px}
+  .bar button,.bar a.btn{font:400 12px var(--mono);background:none;border:1px solid var(--rule);color:var(--ink-2);padding:4px 9px;border-radius:2px;cursor:pointer;text-decoration:none}
+  .bar button:hover,.bar a.btn:hover{border-color:var(--ink);color:var(--ink)}
+  .progress{position:fixed;top:0;left:0;height:2px;background:var(--pen);width:0;z-index:6}
+
+  .page{display:grid;grid-template-columns:220px minmax(0,36rem) 260px;gap:56px;justify-content:center;padding:0 40px}
+  /* title block */
+  .title{grid-column:1/-1;text-align:center;padding:80px 0 30px}
+  .title .kicker{font:400 15px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.18em;color:var(--ink-2)}
+  .title h1{font:400 76px/1 var(--fell);margin:14px 0 10px}
+  .title .subt{font:italic 400 24px var(--serif);color:var(--ink-2);margin:0 0 26px}
+  .title .by{font:400 18px var(--serif);font-variant-caps:all-small-caps;letter-spacing:.12em}
+  .title .meta{font:400 12px var(--mono);color:var(--ink-2);margin-top:8px}
+  .dek{grid-column:1/-1;max-width:40rem;margin:10px auto 0;text-align:center;font:italic 400 21px/1.5 var(--serif)}
+
+  /* dialectic front matter */
+  dl.dialectic{grid-column:1/-1;max-width:56rem;margin:56px auto 30px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+  dl.dialectic div{padding:16px 18px 18px;border-right:1px solid var(--rule)} dl.dialectic div:last-child{border:none}
+  dl.dialectic dt{font:400 16px var(--fellsc);letter-spacing:.08em;color:var(--pen);margin-bottom:6px}
+  dl.dialectic dd{margin:0;font-size:15.5px;line-height:1.45}
+
+  /* left rail */
+  .rail{position:sticky;top:70px;align-self:start;padding-top:40px;font-size:15px}
+  .rail h5{font:400 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px}
+  .versions{list-style:none;margin:0 0 34px;padding:0 0 0 14px;border-left:1px solid var(--ink)}
+  .versions li{position:relative;padding:3px 0;color:var(--ink-2)}
+  .versions li::before{content:"";position:absolute;left:-19px;top:12px;width:8px;height:8px;border-radius:50%;border:1px solid var(--ink);background:var(--paper)}
+  .versions li.cur{color:var(--ink)} .versions li.cur::before{background:var(--ink)}
+  .versions small{font:400 11px var(--mono)}
+  .toc a{display:block;text-decoration:none;color:var(--ink-2);padding:3px 0;line-height:1.3} .toc a:hover{color:var(--ink)}
+
+  /* text */
+  article{padding-top:40px;hyphens:auto}
+  article h2{font:400 31px/1.2 var(--fell);margin:46px 0 18px}
+  article h2 .num{font-family:var(--fellsc);color:var(--ink-2);font-size:.7em;margin-right:6px}
+  article p{margin:0 0 1em;text-align:justify}
+  article h2 + p::first-letter{font-family:var(--fell);float:left;font-size:4.3em;line-height:.8;padding:.06em .08em 0 0;color:var(--pen)}
+  .cite{font-size:.82em;color:var(--ink-2)}
+  figure.plate{margin:34px -40px;padding:18px;background:var(--paper-2);display:grid;grid-template-columns:200px 1fr;gap:22px;align-items:end}
+  figure.plate img{width:100%;filter:sepia(.25) contrast(.95);mix-blend-mode:multiply}
+  body.night figure.plate img{mix-blend-mode:normal;filter:grayscale(1) brightness(.8)}
+  figure.plate figcaption{font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+
+  /* margin notes, positioned by script next to their paragraph */
+  .marg{position:relative}
+  .note{position:absolute;left:0;width:240px;font:400 21px/1.12 var(--hand);color:var(--pen);transform:rotate(var(--r,-2deg))}
+  .note .x{position:relative;color:var(--ink-2)}.note .x::after{content:"";position:absolute;left:-2px;right:-2px;top:55%;height:2px;background:var(--red);transform:rotate(-5deg)}
+  .note.side{font:400 13px/1.45 var(--serif);color:var(--ink-2);transform:none;border-left:1px solid var(--rule);padding-left:10px}
+
+  /* end matter */
+  .end{grid-column:2/3;margin:70px 0 40px;border-top:1px solid var(--ink);padding-top:22px}
+  .end h3{font:400 13px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin:26px 0 10px}
+  .end .citation{font-size:17px;line-height:1.5;background:var(--paper-2);padding:14px 16px;border-left:2px solid var(--pen)}
+  .prov{font:400 12.5px/1.7 var(--mono);display:grid;grid-template-columns:110px 1fr;gap:2px 14px;color:var(--ink)}
+  .prov dt{color:var(--ink-2)} .prov dd{margin:0;word-break:break-all}
+  .prov .ok{color:#3c7a4a} .prov .pend{color:var(--red)}
+  .dl{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0}
+  .dl a{font:400 13px var(--mono);border:1px solid var(--ink);padding:6px 12px;border-radius:2px;text-decoration:none}
+  .dl a:hover{background:var(--ink);color:var(--paper)}
+  .concord{display:flex;flex-wrap:wrap;gap:8px}
+  .concord span{font-size:15px;border:1px solid var(--rule);padding:3px 10px;border-radius:20px}
+  .concord span i{color:var(--ink-2);font-size:13px}
+  .sign{font:400 30px var(--hand);color:var(--pen);margin-top:28px;transform:rotate(-2deg)}
+
+  body.night .prov dt::before{content:"▸ ";color:var(--cyan)}
+  @media (max-width:1100px){.page{grid-template-columns:minmax(0,36rem);}.rail,.marg{display:none}.end{grid-column:1}dl.dialectic{grid-template-columns:1fr 1fr}figure.plate{margin:30px 0;grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="progress" id="prog"></div>
+<div class="bar">
+  <a class="wm" href="index.html">Brandon S. Byers</a>
+  <span>writing / when-scarcity-inverts / <b style="color:var(--ink)">v5</b></span>
+  <span class="acts"><a class="btn" href="assets/when-scarcity-inverts.v5.md" download>↓ .md</a><button id="night">◐</button></span>
+</div>
+
+<div class="page">
+  <header class="title">
+    <div class="kicker">An essay · Zurich Institute · Theory</div>
+    <h1>When Scarcity Inverts</h1>
+    <p class="subt">Intellectual Property, Agency, and the Post-Abundance Economy</p>
+    <div class="by">Brandon S. Byers, D.Sc.</div>
+    <div class="meta">21 October 2026 · version 5 of 5 · {{WORDS}} words · {{MIN}} min · sha256 {{SHA_SHORT}}</div>
+  </header>
+  <p class="dek">{{DEK}}</p>
+  <dl class="dialectic">{{SUMMARY}}</dl>
+
+  <aside class="rail">
+    <h5>Versions</h5>
+    <ul class="versions">
+      <li>v1–v3 <small>internal drafts</small></li>
+      <li>v4 <small>2026·10·08 · diff</small></li>
+      <li class="cur">v5 <small>2026·10·21 · current</small></li>
+    </ul>
+    <h5>Contents</h5>
+    <nav class="toc"><a href="#s1">I. Intellectual property as a technology of scarcity</a><a href="#s2">II. The inversion of scarcity</a><a href="#">III. The philosophical stakes</a><a href="#">IV. Redefining property as agentic capacity</a><a href="#">So what</a></nav>
+  </aside>
+
+  <article id="art">
+{{BODY}}
+    <p style="text-align:center;color:var(--ink-2);font-style:italic">The excerpt ends here in the wireframe. Sections III and IV follow.</p>
+  </article>
+
+  <aside class="marg" id="marg"></aside>
+
+  <section class="end">
+    <h3>Cite this version</h3>
+    <div class="citation">Byers, B. S. (2026). <em>When Scarcity Inverts: Intellectual Property, Agency, and the Post-Abundance Economy</em> (Version 5). Zurich Institute. https://bsbyers.github.io/writing/when-scarcity-inverts/v5/</div>
+
+    <h3>Take it with you</h3>
+    <div class="dl"><a href="assets/when-scarcity-inverts.v5.md" download>essay.md</a><a href="#">essay.txt</a><a href="#">cite.bib</a><a href="#">essay.jsonld</a><a href="#">proof.ots</a></div>
+
+    <h3>Provenance</h3>
+    <dl class="prov">
+      <dt>author</dt><dd>Brandon S. Byers, D.Sc. · orcid 0000-0002-8622-8529</dd>
+      <dt>file</dt><dd>when-scarcity-inverts.v5.md</dd>
+      <dt>sha256</dt><dd>{{SHA}}</dd>
+      <dt>timestamp</dt><dd class="pend">OpenTimestamps proof · anchored to Bitcoin · wireframe, not yet stamped</dd>
+      <dt>signature</dt><dd class="pend">ed25519 · did:web:bsbyers.github.io · wireframe</dd>
+      <dt>canonical</dt><dd>this page. Copies: zurichinstitute.org, Medium, LinkedIn, each linking here.</dd>
+      <dt>verify</dt><dd>sha256sum essay.md &amp;&amp; ots verify proof.ots</dd>
+    </dl>
+
+    <h3>This essay shares words with</h3>
+    <div class="concord">
+      <span>Locke, <em>Second Treatise</em> <i>labour · property · nature</i></span>
+      <span>Kant, 1785 <i>author · mandate · speech</i></span>
+      <span>Jefferson, 1813 <i>idea · light · property</i></span>
+      <span>Le Guin, <em>The Dispossessed</em> <i>scarcity · ownership</i></span>
+      <span>Deutsch, <em>Beginning of Infinity</em> <i>knowledge · progress</i></span>
+    </div>
+    <div class="sign">Thanks for reading all the way down. B.</div>
+  </section>
+</div>
+
+<script>
+// margin notes: [paragraph index within article, html, style]
+const NOTES = [
+  [0, 'Venice got there first: 1474.', 'hand', '-2deg'],
+  [2, 'Kant &amp; Fichte, both in the <span class="x">Monatschrift</span> Berlinische Monatsschrift.', 'hand', '1.5deg'],
+  [3, 'Jefferson, letter to Isaac McPherson, 13 August 1813. Founders Online, National Archives.', 'side'],
+  [5, 'cf. Figure A, and the Wilde card on my shelf.', 'hand', '-1deg'],
+  [8, 'Fastest-growing consumer app on record at the time.', 'side'],
+];
+function place(){
+  const ps = [...document.querySelectorAll('#art > p, #art > figure')], m = document.getElementById('marg'), top = m.getBoundingClientRect().top + scrollY;
+  m.innerHTML = '';
+  NOTES.forEach(([i, h, kind, r]) => { const p = ps[i]; if (!p) return; const n = document.createElement('div');
+    n.className = 'note' + (kind === 'side' ? ' side' : ''); n.innerHTML = h; if (r) n.style.setProperty('--r', r);
+    n.style.top = (p.getBoundingClientRect().top + scrollY - top + 6) + 'px'; m.appendChild(n); });
+}
+addEventListener('load', place); addEventListener('resize', place);
+document.fonts && document.fonts.ready.then(place);
+addEventListener('scroll', () => { const a = document.getElementById('art').getBoundingClientRect(); document.getElementById('prog').style.width = Math.min(100, Math.max(0, -a.top / (a.height - innerHeight) * 100)) + '%'; });
+document.getElementById('night').onclick = () => document.body.classList.toggle('night');
+</script>
+</body>
+</html>
