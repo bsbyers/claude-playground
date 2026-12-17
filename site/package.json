@@ -9,7 +9,8 @@
     "build": "astro build && node scripts/build_md_twins.mjs",
     "preview": "astro preview",
     "check": "node scripts/check_links.mjs dist && node scripts/check_jsonld.mjs dist && node scripts/check_copy.mjs dist && html-validate \"dist/**/*.html\"",
-    "test": "playwright test --trace off"
+    "test": "playwright test --trace off",
+    "test:importers": "python3 tests/importers/test_importers.py"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.20",

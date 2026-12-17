@@ -5,7 +5,7 @@ import graph from '../data/generated/constellation.json';
 interface Props { teaser?: boolean; id?: string }
 const { teaser = false, id = 'web' } = Astro.props;
 const keep = (k: string) => (teaser ? ['me', 'concept', 'canon'].includes(k) : true);
-const TR: Record<string, number> = { me: 0, concept: 235, canon: 400 };
+const TR: Record<string, number> = teaser ? { me: 0, concept: 235, canon: 400 } : { me: 0, concept: 190, coauthor: 330, kindred: 420, canon: 520 };
 const spread = (list: any[]) => {
   // keep the layout's order around the ring, but space neighbours evenly enough to read
   const sorted = list.map((n) => ({ n, a: Math.atan2(n.y, n.x) })).sort((p, q) => p.a - q.a);
@@ -14,16 +14,15 @@ const spread = (list: any[]) => {
   return sorted.map((p, i) => ({ ...p.n, a: offset + i * step }));
 };
 const all = (graph.nodes as any[]).filter((n) => keep(n.kind));
-const nodes = teaser
-  ? [all.find((n) => n.kind === 'me'), ...['concept', 'canon'].flatMap((k) => spread(all.filter((n) => n.kind === k)).map((n) => ({ ...n, x: Math.round(Math.cos(n.a) * TR[k]), y: Math.round(Math.sin(n.a) * TR[k] * 0.8) })))]
-  : all;
+const kinds = teaser ? ['concept', 'canon'] : ['concept', 'coauthor', 'kindred', 'canon'];
+const nodes = [all.find((n) => n.kind === 'me'), ...kinds.flatMap((k) => spread(all.filter((n) => n.kind === k)).map((n) => ({ ...n, x: Math.round(Math.cos(n.a) * TR[k]), y: Math.round(Math.sin(n.a) * TR[k] * (teaser ? 0.8 : 0.72)) })))];
 const ids = new Set(nodes.map((n) => n.id));
 const edges = (graph.edges as any[]).filter((e) => ids.has(e.a) && ids.has(e.b));
 const by = new Map(nodes.map((n) => [n.id, n]));
-const vb = teaser ? [-720, -360, 1440, 720] : graph.viewBox;
+const vb = teaser ? [-720, -360, 1440, 720] : [-860, -420, 1720, 840];
 const r = (n: any) => (n.kind === 'me' ? 9 : n.kind === 'concept' ? 6 : n.kind === 'coauthor' ? 2.5 + Math.min(6, Math.sqrt(n.joint) * 1.6) : 3.5);
 const labelFor = (n: any) => (n.kind === 'canon' ? n.author.split(' ').slice(-1)[0] + ', ' + n.title : n.label);
-const showLabel = (n: any) => n.kind !== 'coauthor' || n.joint >= 2 || teaser;
+const showLabel = (n: any) => teaser || n.kind === 'me' || n.kind === 'concept' || n.kind === 'canon' || (n.kind === 'coauthor' && n.joint >= 2);
 const anchor = (n: any) => (n.x > 40 ? 'start' : n.x < -40 ? 'end' : 'middle');
 const lx = (n: any) => (anchor(n) === 'end' ? n.x - r(n) - 5 : anchor(n) === 'start' ? n.x + r(n) + 5 : n.x);
 const ly = (n: any) => (anchor(n) === 'middle' ? n.y + (n.y > 0 ? r(n) + 15 : -r(n) - 7) : n.y + 5);
@@ -37,7 +36,7 @@ const payload = nodes.map((n) => ({ ...n }));
 ---
 <div class:list={['constel', { teaser }]} data-constellation={id}>
   <svg class="web" viewBox={vb.join(' ')} role="group" aria-label={teaser ? 'A network linking recurring concepts in Brandon\'s work to public-domain texts that share their vocabulary.' : 'A network of concepts, co-authors, kindred researchers and public-domain texts. A list version follows the figure.'} data-x={`${nodes.length} nodes · ${edges.length} edges · d3-force at build time`}>
-    {!teaser && [165, 330, 455].map((rr) => <circle class="ring" cx="0" cy="0" r={rr} />)}
+    {!teaser && [190, 330, 420, 520].map((rr) => <ellipse class="ring" cx="0" cy="0" rx={rr} ry={rr * 0.72} />)}
     <g class="edges">
       {edges.map((e) => { const a = by.get(e.a), b = by.get(e.b); return <line x1={a.x} y1={a.y} x2={b.x} y2={b.y} data-a={e.a} data-b={e.b} class:list={[{ dashed: e.dashed }]} />; })}
     </g>
@@ -60,7 +59,9 @@ const payload = nodes.map((n) => ({ ...n }));
 
 <style>
   .constel{display:grid;grid-template-columns:1fr 300px;gap:30px;padding-top:18px}
-  .web{width:100%;height:auto;max-height:760px;display:block;overflow:visible}
+  .constel:not(.teaser){grid-template-columns:1fr}
+  .constel:not(.teaser) .legend{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .web{width:100%;height:auto;max-height:none;display:block;overflow:visible}
   .teaser .web{max-height:520px}
   .web .ring{fill:none;stroke:var(--rule);stroke-dasharray:2 5}
   .web line{stroke:var(--rule);stroke-width:1;transition:stroke .25s,stroke-width .25s,opacity .25s}
