@@ -40,7 +40,7 @@ const jsonld = [{
           </span>
           <span class="chips-r">
             <span class="src">{i.venue}</span>
-            {i.external ? <a class="src" href={i.href} aria-label={`${i.title} on ${i.venue}`}>↗</a> : <a class="src md" href={i.md} aria-label={`Markdown source of ${i.title}`}>.md</a>}
+            {i.external ? <a class="src" href={i.href} aria-label={`${i.title} on ${i.venue}`}>↗</a> : <a class="src md" href={i.md} aria-label={`.md: Markdown source of ${i.title}`}>.md</a>}
           </span>
         </div>
       ))}

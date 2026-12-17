@@ -82,7 +82,7 @@ const jsonld = [{
           <div class="row">
             <span class="y">{dotDate(e.date)}</span>
             <span class="tt"><a href={`/writing/${e.slug}/`} data-original>{e.title}</a><em>{e.subtitle ? <span data-original>{e.subtitle}</span> : e.venue}{e.versions.length > 1 ? ` · v${e.v}` : ''}</em></span>
-            <a class="src md" href={`${e.url}essay.md`} aria-label={`Markdown source of ${e.title}`}>.md</a>
+            <a class="src md" href={`${e.url}essay.md`} aria-label={`.md: Markdown source of ${e.title}`}>.md</a>
           </div>
         ))}
         <p class="more"><a href="/writing/">all writing →</a></p>
@@ -93,7 +93,7 @@ const jsonld = [{
           <div class="row">
             <span class="y">{p.year}</span>
             <span class="tt"><a href={`/papers/${p.id}/`}>{short(p.title)}</a><em>{p.venue}</em></span>
-            {p.doi ? <a class="src" href={`https://doi.org/${p.doi}`} aria-label={`DOI for ${short(p.title)}`}>doi</a> : <span class="src">{p.type_label}</span>}
+            {p.doi ? <a class="src" href={`https://doi.org/${p.doi}`} aria-label={`doi: ${short(p.title)}`}>doi</a> : <span class="src">{p.type_label}</span>}
           </div>
         ))}
         <p class="more"><a href="/papers/">all {papersData.totals.records} records →</a></p>
