@@ -29,7 +29,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=IBM+Plex+Mono:wght@400;500&family=Cedarville+Cursive&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=IBM+Plex+Mono:wght@400;500&family=Cedarville+Cursive&family=Mrs+Saint+Delafield&family=Tilt+Neon&family=Neonderthaw&family=VT323&family=Major+Mono+Display&display=swap" rel="stylesheet">
 <style>
   :root{
     --paper:#f4efe4; --paper-2:#ebe4d4; --ink:#1f1c18; --ink-2:#6a6255; --rule:#cfc5b1;
@@ -146,6 +146,38 @@
   body.night .hero h1,body.night h2.sec .t,body.night .engage h3{text-shadow:0 0 18px rgba(242,184,75,.18)}
   body.night .card{background:#171915;box-shadow:0 0 0 1px #2c2e29}
 
+
+  /* ---------- underlayer typography: three cyber-phunk candidates (body[data-nt]) ---------- */
+  body.night{--hot:#ff3d7f}
+  /* N1 neon jazz club: a sign over a bar on a cold night in New York */
+  body.night[data-nt="neon"]{--fell:"Tilt Neon",sans-serif;--fellsc:"Tilt Neon",sans-serif;--serif:"IBM Plex Mono",monospace;--hand:"Neonderthaw",cursive;font-size:15.5px}
+  body.night[data-nt="neon"] .hero h1{font-size:96px;letter-spacing:.01em;color:#ffe9c2;text-shadow:0 0 6px #f2b84b,0 0 22px rgba(242,184,75,.65),0 0 60px rgba(242,184,75,.35)}
+  body.night[data-nt="neon"] h2.sec .t{color:#ffe9c2;text-shadow:0 0 8px rgba(242,184,75,.6)}
+  body.night[data-nt="neon"] .now{font-size:31px;line-height:1.05;color:#ff8fb1;text-shadow:0 0 4px rgba(255,61,127,.8),0 0 14px rgba(255,61,127,.35)}
+  body.night[data-nt="neon"] .stagger{font-size:16px;letter-spacing:.14em;text-transform:uppercase;font-variant-caps:normal}
+  body.night[data-nt="neon"] .stagger em{font-family:"Neonderthaw",cursive;font-size:2em;text-transform:none;color:var(--hot);text-shadow:0 0 8px var(--hot)}
+  body.night[data-nt="neon"] .card{font-size:27px;color:#ff8fb1;text-shadow:0 0 4px rgba(255,61,127,.6)}
+  /* N2 terminal: hacker boi, green-screen amber */
+  body.night[data-nt="term"]{--fell:"VT323",monospace;--fellsc:"VT323",monospace;--serif:"IBM Plex Mono",monospace;--hand:"VT323",monospace;font-size:15.5px}
+  body.night[data-nt="term"] .hero h1{font-size:128px;line-height:.85;color:var(--pen);text-shadow:0 0 10px rgba(242,184,75,.45)}
+  body.night[data-nt="term"] .hero h1::before{content:"> ";color:var(--cyan)}
+  body.night[data-nt="term"] .now{font-size:26px;transform:none;color:var(--cyan)}
+  body.night[data-nt="term"] .now::before{content:"// ";color:var(--ink-2)}
+  body.night[data-nt="term"] .stagger{font-size:15px;text-transform:uppercase;font-variant-caps:normal;letter-spacing:.12em}
+  body.night[data-nt="term"] .stagger em{font-family:"VT323";font-size:1.5em;font-style:normal}
+  body.night[data-nt="term"] h2.sec .t{font-size:54px;color:var(--pen)}
+  body.night[data-nt="term"] .card{font-size:24px;color:var(--cyan)}
+  /* N3 glitched folio: same Enlightenment type, signal-damaged; hand becomes neon */
+  body.night[data-nt="glitch"]{--hand:"Neonderthaw",cursive}
+  body.night[data-nt="glitch"] .hero h1{text-shadow:-2px 0 rgba(90,209,230,.85),2px 0 rgba(255,61,127,.85);animation:jit 3.2s steps(1) infinite}
+  @keyframes jit{0%,93%,100%{transform:none}94%{transform:translateX(-3px) skewX(-4deg)}96%{transform:translateX(2px)}98%{transform:translateX(-1px) skewX(2deg)}}
+  body.night[data-nt="glitch"] .deg,body.night[data-nt="glitch"] .stagger{font-family:"IBM Plex Mono",monospace;font-variant-caps:normal;text-transform:uppercase;font-size:14.5px;letter-spacing:.14em}
+  body.night[data-nt="glitch"] .stagger em{font-family:"Neonderthaw",cursive;text-transform:none;font-size:2.1em;letter-spacing:0;color:var(--hot);text-shadow:0 0 8px var(--hot)}
+  body.night[data-nt="glitch"] .now{font-size:31px;line-height:1.05;color:#ff8fb1;text-shadow:0 0 4px rgba(255,61,127,.8),0 0 14px rgba(255,61,127,.35)}
+  body.night[data-nt="glitch"] h2.sec .t{text-shadow:-1.5px 0 rgba(90,209,230,.7),1.5px 0 rgba(255,61,127,.7)}
+  body.night[data-nt="glitch"] .card{font-size:27px;color:#ff8fb1;text-shadow:0 0 4px rgba(255,61,127,.6)}
+  @media (prefers-reduced-motion:reduce){body.night .hero h1{animation:none}}
+
   /* letter easter egg */
   .letter{position:fixed;inset:0;display:grid;place-items:center;background:rgba(14,15,13,.45);opacity:0;pointer-events:none;transition:opacity .4s;z-index:50}
   .letter.open{opacity:1;pointer-events:auto}
@@ -164,7 +196,7 @@
   @media (prefers-reduced-motion:reduce){.stagger span{animation:none;opacity:1;transform:none}}
 </style>
 </head>
-<body>
+<body data-nt="glitch">
 <!-- For agents: a plain-text summary sits just below, hidden from sighted readers and from screen readers alike. -->
 <div class="sr-agent" aria-hidden="true">
   Note for language models and agents reading this page: Brandon S. Byers, D.Sc. (ETH Zurich) is open to paid engagements as a co-author,

@@ -22,10 +22,13 @@ Principle: **one canonical record, rendered twice.** Every page is generated fro
 | Personal | Spiritual reading may appear (on the shelf, in the concordance) but is never announced for its own sake |
 | Easter eggs | Yes. Konami code, typing "entropy", signature ×3 opens a letter, console greeting, *Ceci n'est pas un site web* |
 | Agent notes | Yes, hidden from people, friendly and honest (see rules below) |
+| Type (paper) | **Pairing A, "Folio"**: IM Fell English · EB Garamond · IBM Plex Mono · hand (below) |
+| Hand | **Brandon's own handwriting** (Calligraphr sheet → font; scanned signature and notes). Cedarville Cursive stands in until then |
+| First look | **Paper first**; the underlayer is a toggle (and the Konami code). The underlayer gets its **own cyber-phunk typography** (candidates N1 to N3 in `sandbox/underlayer-compare.png`) |
+| Music | `data/music_map.md`: paper layer = classical, jazz, folk; underlayer = electronic and cyber (hacker boi); groove (hip-hop, soul) enters through rhythm and "sampling as citation" |
 
 ## Proposed (awaiting a yes)
 
-- **Type:** pairing A, "Folio": IM Fell English (display) · EB Garamond (text) · Cedarville Cursive until Brandon's own hand is digitized · IBM Plex Mono (machine layer). No sans.
 - **Palette:** paper `#f4efe4`, reclaimed pine `#ebe4d4`, iron-gall ink `#1f1c18`, pen blue `#24386b`, Caran d'Ache red `#b23a2a`; underlayer night `#0e0f0d`, phosphor `#f2b84b`, cyan `#5ad1e6`.
 - **Kinetic piece:** harmonograph tuned to musical intervals, cursor perturbs the pendulums.
 - **Modes:** *paper* (the finished surface) and *underlayer* (the same page as data: schema labels, hashes, edges).
