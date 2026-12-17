@@ -15,6 +15,21 @@ tags:
 - ai
 - post-scarcity
 version: 5
+dek: >-
+  Intellectual property was a response to incentivize useful ideas. What happens to intellectual property and to human agency when the scarcity of useful ideas is removed?
+dialectic:
+  - label: Thesis
+    text: >-
+      Intellectual property emerged as a legal technology for allocating rights over scarce ideas and expressive labor in an economy of material constraint.
+  - label: Antithesis
+    text: >-
+      AI and robotics collapse the cost of both ideation and physical production toward zero, inverting the scarcity of supply of useful ideas (and labor) to an abundance. The supply of useful ideas is commoditized, and relative scarcity moves to demand, rendering traditional IP economically and socially obsolete.
+  - label: Synthesis
+    text: >-
+      Market value therefore migrates from the thing produced to the capacity of useful consumption. This suggests a new category, agentic property, which treats the human power of selection and direction as the fundamental scarce resource to be protected and allocated. Agentic property is not ownership of a thing, but a bundle of rights: the right to decide, the right to exclude others from deciding for you, and the right to delegate or transfer that power.
+  - label: So what
+    text: >-
+      In a post-abundance economy, the scarce thing worth protecting is no longer what humans make, but the power to decide what gets made and consumed. Otherwise, humans risk becoming passengers in a system run by silicon intelligence. This is not a moral judgment against silicon-based intelligence. It is a posit that we must preserve the preferences and agency of carbon-based intelligence.
 summary: An essay arguing that as AI and robotics make useful ideas and labor abundant, value shifts from what is produced to the human capacity to choose, and proposing agentic property as a bundle of rights to protect that capacity.
 license: © Brandon S. Byers. All rights reserved.
 essay_series: when-scarcity-inverts

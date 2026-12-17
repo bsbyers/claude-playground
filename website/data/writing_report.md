@@ -30,7 +30,6 @@ Word counts include the summary block and reference list for the essays, and exc
 
 - **Two Words Crossed the Atlantic** (outline, round 10, 2026-12-16) and its **findings** companion. Branch `claude/peaceful-davinci-gm8c8t`, `agency-semantics/`. Co-authors named in the outline: Matthias Brenner, Lucas Froissart.
 - **From relay to handshake** (Belidor guest post outline, 2026-11-30) and its **findings** companion. Branch `claude/wonderful-volta-ihh9bl`, `belidor-post/`.
-- **The Espionage Paradox** (outline v1, 2026-10-16, with Jake Lesinski). Copied from the Google Doc.
 
 Outlines are kept as written; only front matter was added. The findings files refer to CSVs and figures that live only on their branches.
 
