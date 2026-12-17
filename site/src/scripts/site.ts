@@ -122,3 +122,6 @@ document.querySelectorAll<HTMLAnchorElement>('a.mail[data-u]').forEach((a) => {
   };
   ['mouseenter', 'focus', 'touchstart', 'click'].forEach((ev) => a.addEventListener(ev, build, { once: ev !== 'click', passive: true }));
 });
+
+// buttons that open an overlay directly (e.g. the golden record from /listening/)
+document.querySelectorAll<HTMLElement>('[data-open]').forEach((b) => b.addEventListener('click', () => openOverlay(document.getElementById(b.dataset.open!))));

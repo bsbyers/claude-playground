@@ -28,6 +28,8 @@
     "@playwright/test": "^1.63.0",
     "d3-force": "^3.0.1",
     "html-validate": "^11.29.0",
-    "turndown": "^7.2.5"
+    "topojson-client": "^3.1.0",
+    "turndown": "^7.2.5",
+    "world-atlas": "^2.0.2"
   }
 }
