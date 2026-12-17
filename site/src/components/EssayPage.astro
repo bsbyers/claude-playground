@@ -22,6 +22,8 @@ const canonMeta = (concordance as any).canon;
 let html: string = entry.rendered?.html ?? '';
 if (v.dek) html = html.replace(/^\s*<p><em>[\s\S]*?<\/em><\/p>/, '');
 if (v.dialectic?.length) html = html.replace(/<h2 id="summary">Summary<\/h2>[\s\S]*?(?=<h2)/, '');
+// keep the outline valid: an essay that starts its sections at ### is promoted one level
+if (!/<h2[\s>]/.test(html) && /<h3[\s>]/.test(html)) html = html.replace(/<(\/?)h3([\s>])/g, '<$1h2$2').replace(/<(\/?)h4([\s>])/g, '<$1h3$2');
 const images: Record<string, string> = series.images || {};
 const unesc = (s: string) => s.replace(/&amp;/g, '&');
 html = html.replace(/<img([^>]*?)src="([^"]+)"([^>]*?)>/g, (_m: string, a: string, src: string, b: string) => {
@@ -40,7 +42,9 @@ if (v.margin_notes?.length) {
     return m + notes.map((n: any) => `<aside class="note${n.hand === false ? ' side' : ''}" style="--r:${n.r || '-2deg'}">${n.html}</aside>`).join('');
   });
 }
-const headings = (entry.rendered?.metadata?.headings || []).filter((h: any) => h.depth === 2 && h.slug !== 'summary');
+const allH = (entry.rendered?.metadata?.headings || []) as any[];
+const topDepth = allH.some((h) => h.depth === 2) ? 2 : 3;
+const headings = allH.filter((h: any) => h.depth === topDepth && h.slug !== 'summary');
 const numbered = (v.dialectic?.length ?? 0) > 0;
 const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 const tocLabel = (h: any, i: number) => (numbered && !/^(so what|about this essay|references)/i.test(h.text) ? `${roman[i]}. ${h.text}` : h.text);
@@ -124,7 +128,7 @@ const status = (x: any) => (x.v === series.latest ? 'current' : 'superseded');
 
     <section class="end" aria-label="About this file">
       <h2 class="h3">Cite this version</h2>
-      <div class="citation">Byers, B. S. ({year}). <em data-original>{titleFull}</em> (Version {v.v}). {v.source === 'zurich-institute' ? 'Zurich Institute. ' : ''}<a href={base}>{permalink}</a></div>
+      <div class="citation">Byers, B. S. ({year}). <em data-original>{titleFull}</em> (Version {v.v}). {v.source === 'zurich-institute' ? 'Zurich Institute. ' : ''}<span class="url">{permalink}</span></div>
 
       <h2 class="h3">Take it with you</h2>
       <div class="dl">
