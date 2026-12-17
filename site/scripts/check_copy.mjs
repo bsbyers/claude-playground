@@ -11,6 +11,15 @@ const EMOJI = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{1F1E6}-\u{1F1FF}]/u;
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z.]{2,}/g;
 const PLACEHOLDER = 'hello@example.com';
 const errors = [];
+// Brandon's own titles may contain dashes; they are allowed wherever they are quoted.
+const W = JSON.parse(fs.readFileSync(path.resolve('src/data/generated/writing.json'), 'utf8'));
+const ORIGINAL = W.series.flatMap((s) => s.versions.flatMap((v) => [v.title, v.subtitle])).filter((t) => t && /[\u2013\u2014]/.test(t));
+const PAPERS = JSON.parse(fs.readFileSync(path.resolve('src/data/generated/papers.json'), 'utf8')).papers;
+const TALKS = JSON.parse(fs.readFileSync(path.resolve('data/talks_press.json'), 'utf8'));
+const SOURCES = [...PAPERS.flatMap((p) => [p.title, p.abstract, p.venue]), ...TALKS.flatMap((t) => [t.title, t.venue])].filter(Boolean);
+ORIGINAL.push(...SOURCES.filter((t) => /[\u2013\u2014]/.test(t) && t.length < 200));
+const quoted = (t) => t.trim().length > 20 && SOURCES.some((o) => o.includes(t.trim()));
+const unquote = (t) => ORIGINAL.reduce((acc, o) => acc.split(o).join(''), t);
 const skip = (el) => {
   for (let e = el; e; e = e.parentElement) {
     if (e.hasAttribute?.('data-original')) return true;
@@ -31,8 +40,9 @@ for (const f of walk(dist)) {
     for (const a of ['title', 'alt', 'aria-label', 'content']) if (el.getAttribute(a)) texts.push(el.getAttribute(a));
     if (el.tagName === 'TITLE') texts.push(el.textContent);
   }
-  for (const t of texts) {
-    if (DASH.test(t)) errors.push(`${rel}: dash in copy: "${t.trim().slice(0, 90)}"`);
+  for (const t0 of texts) {
+    const t = unquote(t0);
+    if (DASH.test(t) && !quoted(t0)) errors.push(`${rel}: dash in copy: "${t.trim().slice(0, 90)}"`);
     if (/!(?=\s|$)/.test(t)) errors.push(`${rel}: exclamation point: "${t.trim().slice(0, 90)}"`);
     if (EMOJI.test(t)) errors.push(`${rel}: emoji: "${t.trim().slice(0, 90)}"`);
     const b = t.match(BANNED);

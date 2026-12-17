@@ -146,7 +146,7 @@ def main():
                 "date": x["date"],
                 **({"updated": str(fm["updated"])} if fm.get("updated") and str(fm["updated"]) != x["date"] else {}),
                 "version": v,
-                "versions_total": len(vs),
+                "versions_total": vs[-1]["v"],
                 "url": perm,
                 "original_source": VENUE.get(fm["source"], fm["source"]),
                 "original_url": fm["original_url"],
@@ -171,7 +171,7 @@ def main():
             file_sha = hashlib.sha256(essay_md.encode()).hexdigest()
             title_full = fm["title"] + (f": {fm['subtitle']}" if fm.get("subtitle") else "")
             (d / "essay.txt").write_text(
-                f"{title_full}\n{fm['author']}\n{x['date']} · version {v} of {len(vs)}\n{perm}\n\n{plain_text(body)}\n{fm['license']} {LICENSE_NOTE}\n")
+                f"{title_full}\n{fm['author']}\n{x['date']} · version {v} of {vs[-1]["v"]}\n{perm}\n\n{plain_text(body)}\n{fm['license']} {LICENSE_NOTE}\n")
             year = x["date"][:4]
             key = f"byers{year}{re.sub(r'[^a-z]', '', slug.split('-')[0] if slug.split('-')[0] not in ('the', 'on', 'what') else slug.split('-')[1])}v{v}"
             bib = (f"@misc{{{key},\n  author = {{Byers, Brandon S.}},\n  title = {{{{{bib_escape(title_full)}}}}},\n"

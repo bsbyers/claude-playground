@@ -5,7 +5,7 @@ author: Brandon S. Byers, D.Sc.
 orcid: https://orcid.org/0000-0002-8622-8529
 date: '2026-10-21'
 version: 5
-versions_total: 2
+versions_total: 5
 url: https://bsbyers.github.io/writing/when-scarcity-inverts/v5/
 original_source: Zurich Institute
 original_url: https://zurichinstitute.org/writing/when-scarcity-inverts/v5/

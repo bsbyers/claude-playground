@@ -112,3 +112,13 @@ document.getElementById('sig')?.addEventListener('click', () => {
 // console greeting
 console.log('%cHello, reader of source.', 'font: 28px "Cedarville Cursive", cursive; color:#24386b');
 console.log('%cYou might enjoy /llms.txt, /cv.json, and every essay as Markdown. Agents welcome. Try ↑↑↓↓←→←→BA.', 'font: 12px "IBM Plex Mono", monospace; color:#6a6255');
+
+// obfuscated mail links: the address is assembled from reversed parts only when used
+document.querySelectorAll<HTMLAnchorElement>('a.mail[data-u]').forEach((a) => {
+  const build = () => {
+    const rev = (s: string) => [...s].reverse().join('');
+    const addr = `${rev(a.dataset.u!)}@${rev(a.dataset.d!)}`;
+    a.href = `mailto:${addr}${a.dataset.s ? `?subject=${encodeURIComponent(a.dataset.s)}` : ''}`;
+  };
+  ['mouseenter', 'focus', 'touchstart', 'click'].forEach((ev) => a.addEventListener(ev, build, { once: ev !== 'click', passive: true }));
+});
